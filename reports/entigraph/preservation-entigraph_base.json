@@ -1,0 +1,11 @@
+{
+  "completed_reads": 290,
+  "hardware": "NVIDIA A100-SXM4-80GB",
+  "job_id": "8590863",
+  "load_seconds": 15.114247297984548,
+  "planned_reads": 290,
+  "predictions_sha256": "90bd4e0e1c625c3cefc78eae74b7a882d95b7aa846489f59c5bdc3f830c78ead",
+  "role": "entigraph_base",
+  "run_id": "9970afbfa47cb0e7e510",
+  "status": "ok"
+}

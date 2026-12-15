@@ -1,0 +1,30 @@
+{
+  "archive_sha256": "cbef5fd203417a60f89c094eac749c0ac3e84267e377dc8c9b99a3a772530806",
+  "cached_successful_rows_keep_original_timings": true,
+  "oom_rows": {
+    "results/analysis_round1/9b7c7e49deb2f904a062/predictions/033255ed5d57809a88cfd32247215659bad2ad194a52a8e1292c422ad4dd9df3.json": "26a785f52eb094e2e69d3ec3975eee105b8cf40b0cdac9cf4578cfb9760dd1d5",
+    "results/analysis_round1/9b7c7e49deb2f904a062/predictions/062a3d3fdc76fb6eaf17491ccb7d1d83cedb5104d1fb79f75a80a31ad2c4fa27.json": "c9bc6319980306d5a40515b64cc33cdfa52da246df0f1e1b7edbdd819d6db889",
+    "results/analysis_round1/9b7c7e49deb2f904a062/predictions/07b5c3b15cf5359c2f618fe9af79ffa7988247f3582fc9dd1620aabcd289fd07.json": "1f940cc40b6a8a5babbf7d9c7f97a623e49036a7bfb0a80a84bff1dbd4dfa860",
+    "results/analysis_round1/9b7c7e49deb2f904a062/predictions/0f6689e26da3763df6d3542b70018c0a44104a765d176fcff52eb63009a392b5.json": "46d1a61d582502e9513cae616ae2f8090275f6f66bc57088f7f7401d68925105",
+    "results/analysis_round1/9b7c7e49deb2f904a062/predictions/0f7cd2f4cdf9b3065a6dbbb67dc57d6eda60f1ab84b7c5280a47766b11cf004f.json": "938f58df30c8965f9376aaf94f6fef7a1c3a7b3339ca1dbc16ad79a44bd9a8d0",
+    "results/analysis_round1/9b7c7e49deb2f904a062/predictions/2339c6ca639935203f6b55340a0191996db93a2bd161810fdbfff5cd50c060b8.json": "02c83741cb2a415b7dd792a3559c26b0e68542b11a8fc6f8b53239bc6f4ff4a4",
+    "results/analysis_round1/9b7c7e49deb2f904a062/predictions/561bba3e5be7b9c3df23bdcda3f18bc9b70b48884b0af6ede55f41cecbc45782.json": "a6dae416193dc956c7f6bb4aa724b5218a5f0a366f3a075f71ae60f093eaab68",
+    "results/analysis_round1/9b7c7e49deb2f904a062/predictions/57ff508a0428adee357c95d4ca5bc1a7238201ae02d10baa192c0201cea5000a.json": "7f36cd072c60ad483d382ef4ab6da12de9a88efcdd3c94f9923514d44e82cda6",
+    "results/analysis_round1/9b7c7e49deb2f904a062/predictions/6ebc5140a870e3bbeb7f0f010b96579dd1e5cc638e44e29be5cbddad66412a4b.json": "ced92de30efcd143e10d35c56991bf29c54bde663e77e9525f4bf4ccfe5cc276",
+    "results/analysis_round1/9b7c7e49deb2f904a062/predictions/73f7e056666d533982b409b1d3660dad7ef6ab669d9fe11d7c922459cd92d4a9.json": "c75b747af99713401e29955a991bea2056f86eb3ba907db82b2ea2fae5bf4e14",
+    "results/analysis_round1/9b7c7e49deb2f904a062/predictions/778f0b15a341664fefb3d19ccd5566a011543c36d7a5ab21e39bdc4ee4dc3807.json": "d3c1266edc787556d98e5431667e00c596a37f60c9d2e2d1254bfacf26afbf22",
+    "results/analysis_round1/9b7c7e49deb2f904a062/predictions/a75ff5cd94179e290a5499f532a35cb98b6ffa3e1fe2cb8ec8305ba173582226.json": "af84cad8c5a8a02e1f7dfa6db6bbd0b0b2fb104605a53fa26a81719a3992657b",
+    "results/analysis_round1/9b7c7e49deb2f904a062/predictions/bab4bfa2dedee51ae581d85dad0aff9682868337ea5a2977a2ad16f009a79102.json": "1e2a3c1254f0d8bf6a5ca02e71198769680061bf362a98600bec12e781926d63",
+    "results/analysis_round1/9b7c7e49deb2f904a062/predictions/be40beb1caa8b421c8b235c4d056f7e849938775a453ada4f65daf9fd59b3f30.json": "dbf8e6bd0953eea7595442c5242eab2c4b5b4d5a306e7ece9e00246bed752725",
+    "results/analysis_round1/9b7c7e49deb2f904a062/predictions/d5f22633f39127d14388b28b9b9537af6f1c94f57c3d82928ffef394d75b5c0f.json": "bac8c0720b02a0cb75ce529db132809aa93bd385f2c88b933dea68d670b3bb91",
+    "results/analysis_round1/9b7c7e49deb2f904a062/predictions/f835f6509852976d15280b79e384191401e9bcc5263f9a44824ac805b4b12b8a.json": "a9f05975bf5f1ddc9aeddbc2829d4abda25f36eb3831061bd04e7298f9ee0d21",
+    "results/analysis_round1/9b7c7e49deb2f904a062/predictions/fa19b417c99ee1cb7354a364dec7673238c2f03b1631680b62fa687e7ba2b56f.json": "11186ad6dc81d628021aa7d96baf0c55409a5f02f6f0cca7dce0afeac240d916",
+    "results/analysis_round1/9b7c7e49deb2f904a062/predictions/fb11115e4886c780c73b3a328e946df44f06568cbad55f013a5e262e00e0fdfe.json": "ff0b2a8f64dc051f0f70c5621f490b6a51d93e45b6e8b4f3af726cfa93c5d35e"
+  },
+  "original_hardware": "NVIDIA A100-PCIE-40GB",
+  "original_job": "8590770",
+  "retry_job": "8592934",
+  "retry_kind": "40GB infrastructure OOM to80GB; same source/memory/prompt/recipe",
+  "run_id": "9b7c7e49deb2f904a062",
+  "shard": 7
+}

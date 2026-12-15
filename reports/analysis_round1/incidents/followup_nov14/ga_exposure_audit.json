@@ -1,0 +1,11 @@
+{
+  "files_complete": 1,
+  "files_planned": 911,
+  "job_id": "8591021",
+  "matched_sources": 0,
+  "revision": "9aacaed191b2d3dcd75cb36120ee44c1b6ed3db3",
+  "scope": "readable released SFT and MetaICL JSONL only; excludes raw SlimPajama and tokenized pretraining copies",
+  "selection_changes_permitted": false,
+  "source_count": 128,
+  "status": "running"
+}

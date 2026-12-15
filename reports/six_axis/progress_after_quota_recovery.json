@@ -1,0 +1,11 @@
+{
+  "observed_utc": "2026-11-18T23:26:13.989103+00:00",
+  "preparation": "complete",
+  "submitted_job_groups": 27,
+  "core_shard_status": {
+    "ok": 30,
+    "running": 4
+  },
+  "completed_predictions": 3018,
+  "queue": "8659166 pma-six-native_teacher_requests PENDING Dependency\n8659165 pma-six-seal_reviewed_derivatives PENDING Dependency\n8658920 pma-six-source_review_and_questions PENDING Priority\n8659199 pma-six-generation_assessment_interventions PENDING Dependency\n8659198 pma-six-generation_assessment_core PENDING Dependency\n8659167 pma-six-native_lift_teacher PENDING Dependency\n8659175 pma-six-d2l_retention_readout_retrieval PENDING Priority\n8659169 pma-six-ga_retention_readout_retrieval PENDING JobArrayTaskLimit\n8659192 pma-six-lift_retention_readout_retrieval PENDING Priority\n8659196 pma-six-lift_merger_and_cross_lora PENDING Dependency\n8659189 pma-six-d2l_merger_and_cross_lora PENDING Dependency\n8659173 pma-six-ga_merger_and_cross_lora PENDING Dependency\n8659264 pma-six-lift_existing_adapter_questions PENDING Dependency\n8659195 pma-six-lift_capability_preservation PENDING Priority\n8659194 pma-six-lift_granularity_sensitivity_factload PENDING Dependency\n8659193 pma-six-lift_scaling_and_independent_pieces PENDING Dependency\n8659188 pma-six-d2l_capability_preservation PENDING Priority\n8659187 pma-six-d2l_granularity_sensitivity_factload PENDING Dependency\n8659186 pma-six-d2l_scaling_and_independent_pieces PENDING Priority\n8659168 pma-six-full_recipe_lift_training PENDING Dependency\n8659172 pma-six-ga_capability_preservation PENDING Priority\n8659171 pma-six-ga_granularity_sensitivity_factload PENDING Dependency\n8659170 pma-six-ga_scaling_and_independent_pieces PENDING Priority\n8659197 pma-six-lift_repeated_query_cost PENDING Dependency\n8659191 pma-six-d2l_repeated_query_cost PENDING Dependency\n8659174 pma-six-ga_repeated_query_cost PENDING Dependency\n8659293 pma-six-ga_retention_readout_retrieval RUNNING None\n8659290 pma-six-ga_retention_readout_retrieval RUNNING None\n8659289 pma-six-ga_retention_readout_retrieval RUNNING None\n8659284 pma-six-ga_retention_readout_retrieval RUNNING None\n"
+}

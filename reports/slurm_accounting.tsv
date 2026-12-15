@@ -1,0 +1,17 @@
+JobID|JobName|State|ExitCode|Elapsed|AllocTRES
+8559021|pma-prepare|FAILED|1:0|00:05:03|billing=4,cpu=4,mem=32G,node=1
+8559021.batch|batch|FAILED|1:0|00:05:03|cpu=4,mem=32G,node=1
+8559021.extern|extern|COMPLETED|0:0|00:05:03|billing=4,cpu=4,mem=32G,node=1
+8559269|pma-ga-smoke|CANCELLED|0:0|00:00:00|
+8559445|pma-prepare|COMPLETED|0:0|00:00:16|billing=4,cpu=4,mem=32G,node=1
+8559445.batch|batch|COMPLETED|0:0|00:00:16|cpu=4,mem=32G,node=1
+8559445.extern|extern|COMPLETED|0:0|00:00:16|billing=4,cpu=4,mem=32G,node=1
+8559490|pma-ga-smoke|CANCELLED by 46117|0:0|00:01:05|billing=10,cpu=10,gres/gpu:a100=1,gres/gpu=1,mem=96G,node=1
+8559490.batch|batch|CANCELLED|0:15|00:01:06|cpu=10,gres/gpu:a100=1,gres/gpu=1,mem=96G,node=1
+8559490.extern|extern|COMPLETED|0:0|00:01:07|billing=10,cpu=10,gres/gpu:a100=1,gres/gpu=1,mem=96G,node=1
+8559658|pma-ga-smoke|FAILED|1:0|00:01:54|billing=10,cpu=10,gres/gpu:a100=1,gres/gpu=1,mem=96G,node=1
+8559658.batch|batch|FAILED|1:0|00:01:54|cpu=10,gres/gpu:a100=1,gres/gpu=1,mem=96G,node=1
+8559658.extern|extern|COMPLETED|0:0|00:01:54|billing=10,cpu=10,gres/gpu:a100=1,gres/gpu=1,mem=96G,node=1
+8559676|pma-ga-smoke|COMPLETED|0:0|00:02:56|billing=10,cpu=10,gres/gpu:a100=1,gres/gpu=1,mem=96G,node=1
+8559676.batch|batch|COMPLETED|0:0|00:02:56|cpu=10,gres/gpu:a100=1,gres/gpu=1,mem=96G,node=1
+8559676.extern|extern|COMPLETED|0:0|00:02:56|billing=10,cpu=10,gres/gpu:a100=1,gres/gpu=1,mem=96G,node=1

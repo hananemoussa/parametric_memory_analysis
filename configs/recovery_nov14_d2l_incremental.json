@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-11-14T16:39:34.533065+00:00",
+  "tasks": [
+    {
+      "method": "d2l",
+      "scope": "incremental",
+      "shard": 9,
+      "runner": "run_incremental_shard.py",
+      "analyzer": "analyze_incremental_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "incremental",
+      "shard": 10,
+      "runner": "run_incremental_shard.py",
+      "analyzer": "analyze_incremental_shard.py",
+      "retry_partial": false
+    }
+  ],
+  "scientific_settings_unchanged": true
+}

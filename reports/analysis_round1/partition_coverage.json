@@ -1,0 +1,519 @@
+{
+  "checks": [
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "fe873cc3c1d65910c761362197dced869184b3148bcc3515de19743526d05520",
+      "source_id": "round1-synthetic-000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "8631066c0f654c8dcde131417c310df53923a0269467684f9c9ce79aac0067a5",
+      "source_id": "round1-synthetic-001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "d3addf2f18b2e9d12310f44d7fca0c1efcd56ac3db2df32cd5038cd2f9d27f97",
+      "source_id": "round1-synthetic-002--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "705d1584a2950b67921b4e39d1937fd540b8b1cdc18d1147f3590a3cc6b62202",
+      "source_id": "round1-synthetic-003--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "407fcf732badb6ffb1b093e50f04c2c2ed9adec3eb10f1e75606f2ebdbe5830b",
+      "source_id": "round1-synthetic-004--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "498c789b34282b31dd27e6468148df13d13af620fee7be3f34513555bf6e4855",
+      "source_id": "round1-synthetic-005--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "4f7335367632a53a844dec8ad3431f52baf8815c9fdf62bbfbab51df2fa49624",
+      "source_id": "round1-synthetic-006--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "5e749cf78075d942803bb43daa141453e23aa6e6fd0f703caeccd7c45e7cb340",
+      "source_id": "round1-synthetic-007--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "d2a5fee935b401dff81453bde09213895e445ef15a0d3ceba612d9124645ea7d",
+      "source_id": "round1-synthetic-008--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "907ddf894987708108a09c4befdd596cea96cd6cf14355211c763a574b097f1c",
+      "source_id": "round1-synthetic-009--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "be1b3796370a42218cd8d55979198b42ea063cb2749d6b21fff16b6ff054d60d",
+      "source_id": "round1-synthetic-010--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "5748140055e0b857277ec5fa9fa70d4af696fc350d1173a1070f73b165a05745",
+      "source_id": "round1-synthetic-011--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "298eb108b0f2b7d48bbf38628b226b81a6a6f05499f0e66acdd2c70e73bc058b",
+      "source_id": "round1-synthetic-012--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "5c2057b8a304ff553f38f0281998f013fe0b2da3440424a495c9db74557fb20d",
+      "source_id": "round1-synthetic-013--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "0de15f9745d88559f36cf549888f21d5c49d1aad72478b39f59642bd22eedfd2",
+      "source_id": "round1-synthetic-014--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "0befd0359161cd3c00865c8d7ba2b4829c1dc679014e544f609cdd2eab1ac863",
+      "source_id": "round1-synthetic-015--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "ec39584ffcdc515f3dbf25ba794a89f507f1a9ffeaca0e82b71b18ced742bf18",
+      "source_id": "round1-synthetic-016--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "22bcbdbc8e3544ac76673b900e7d759a61d449fc88fa663a1aa9f9c994254765",
+      "source_id": "round1-synthetic-017--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "6b3ee9b7fdee43e3e6972b40be21aeb48840e5be3b936433000d2c0a2fb7b277",
+      "source_id": "round1-synthetic-018--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "554b17aaad9a6744555425ed456b36980cd6f5f1f41f475daebb8cb847f444b3",
+      "source_id": "round1-synthetic-019--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "7c74dfdc1cdc553aafe262ba45e5db26995b17247fee4d25e5a6987b80ff0651",
+      "source_id": "round1-synthetic-020--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "2b816786fa0e79b99807543717c6adba749c540d31a6e97ec5b7dc812685ba05",
+      "source_id": "round1-synthetic-021--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "86c6a0c951bfe0a985e61ab64ceb2d86e49c77b1c43d27e9ea1679af7cb052b9",
+      "source_id": "round1-synthetic-022--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "84e3cd7259555297909c530704f2fa2b9afe31bf87d1cfd567bb3166640da39a",
+      "source_id": "round1-synthetic-023--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "a614b9036dbcd86e38c66c3d24e54c27188fd4aad401fc9b57f31cf41e4bf803",
+      "source_id": "round1-synthetic-024--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "8867722710e2258b125348bd54bb8e3fee381031f33b54fe4f2434ceea409ef5",
+      "source_id": "round1-synthetic-025--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "666c6bfd891a5574971bdce298c586426d8a7f37ffdb644470fcf87f5c61c961",
+      "source_id": "round1-synthetic-026--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "5f549da472dddbdbe5392b340138ec981492f421f7b60f21b7c21afc2cbb8aff",
+      "source_id": "round1-synthetic-027--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "32cab3a0f364bd3717668874098327f8254eab45c280559a8dc829ab65fb8049",
+      "source_id": "round1-synthetic-028--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "3ee4e1770d2789c0ecfe01f7a9efea1115b84af6237fab29f0c5008d177dda01",
+      "source_id": "round1-synthetic-029--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "ed39b7e09e774da525078a3a7841211c5ce264f26772b6648f5d0c33169a2a40",
+      "source_id": "round1-synthetic-030--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "d58431d60f9b5a2f0dc649637e92f435b5f16a5377d9aed4078c236f5486e26b",
+      "source_id": "round1-synthetic-031--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "937cd22466d3db8474fb112148d3c317aeed67361b7859eb96ebe288427a20db",
+      "source_id": "round1-synthetic-032--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "2eeb4c55cf85f1f844c49720613ae4e63adfd44be8bbc50274a86b8b4d41f57a",
+      "source_id": "round1-synthetic-033--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "98aee50181f84df71c067d650498dc5cd0bf24866368e23306a38c065fffeca9",
+      "source_id": "round1-synthetic-034--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "4c9cc8b2b249b540c766f3b21fe8ef84e4ef267470b9d3a1cb2cebc0dd18072f",
+      "source_id": "round1-synthetic-035--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "c9de6406b5a1bf9a72870abd81e7dafb2327203bcfbe554d94247ac57abcedfe",
+      "source_id": "round1-synthetic-036--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "4b7c6896ef36eabbc4ccee4a38bfd37f53517b1a866df062e2fba700aa958dda",
+      "source_id": "round1-synthetic-037--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "dd898561ec2777ab02b53efb063301c4e7d56f4fee0fff56afa1a3d801a011b9",
+      "source_id": "round1-synthetic-038--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "71495864ce979979ff1c2621bcca9ca391b044974b43cdb2c7d3d1af697b78bf",
+      "source_id": "round1-synthetic-039--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "c1714b61a3d5dd414590d6140630a700a9e54ca2c22cf68b4e03c051e4bde09f",
+      "source_id": "round1-synthetic-040--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "18da94cc1567d31f418aa00e371ad455902657f86502247bcf0fad815ff30db3",
+      "source_id": "round1-synthetic-041--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "79c0197b7364b61128453d819c8e5905234cf720411487f0c82f3f90c3f4a68b",
+      "source_id": "round1-synthetic-042--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "28bb5b3a8e909af04c2e71255d206e408989bf2a495f973b91e21041e90b6cc6",
+      "source_id": "round1-synthetic-043--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "ac9684bb7f8be859f93521669b095aae271143472fa17bc26a5ec23b79cb9a58",
+      "source_id": "round1-synthetic-044--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "4108fcef60e2835701289b339bf3ab805361c41f3ea9c560cf490eb8fa0ad3f3",
+      "source_id": "round1-synthetic-045--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "76fb448070d1da01014ef1774e2a86df241d5214c4620432190e94ef8adf4ccb",
+      "source_id": "round1-synthetic-046--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "f28f3592c1e36d1c0d580926879a674cc70742873e8cc32972463a7c9767ad41",
+      "source_id": "round1-synthetic-047--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "9b9d285fc16221ddebef10e8eddaf1f6e206fcbad3baac2c1cb7dc8d93760297",
+      "source_id": "round1-synthetic-048--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "ee5296e92ed32f65a40fa0b5dac1bd986154629e3890e3dea2c6b2ef88a06b73",
+      "source_id": "round1-synthetic-049--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "d57072b98acc2f9a0abe5fa157156d5648747441fb4f70cf46ec1271d5ccd103",
+      "source_id": "round1-synthetic-050--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "b46a7d86734a3f338f1ba1fb143a86bc2058089f61771eca8c1db32cb9c7529e",
+      "source_id": "round1-synthetic-051--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "e730ba2b0343d44869e4555e6135bed80b622e5d2d3bb24d69c3678d5c57216d",
+      "source_id": "round1-synthetic-052--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "12a9853b609c8ae952b3ad6ddb48197911152a89c8d83c93e07ea7fbea0ba5ee",
+      "source_id": "round1-synthetic-053--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "87f3198f7b9bc8dab32c91be8564172fe8fd115c43bc2bb82f9d937f4dc7efe1",
+      "source_id": "round1-synthetic-054--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "b8f6f95e4b37d69793e14a632bb74b29d4f978ba1df2c77837b4eeadcaee4e27",
+      "source_id": "round1-synthetic-055--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "d4949483ff1645b98d391ae1efcf6c97c5676d62582697b26b4f1acc3b20d3a5",
+      "source_id": "round1-synthetic-056--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "994dd25868a36e7fae3c788a512d08923d12e2113599c7ac959242be517669a4",
+      "source_id": "round1-synthetic-057--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "eb02e52e5e5659ce8b9728367d0a07595d594702945b249a7b8e6232aa964a10",
+      "source_id": "round1-synthetic-058--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "afccc98e65614c4e65b313679bd55045dd82981768c6981efd4b004111d06230",
+      "source_id": "round1-synthetic-059--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "ea8611545811ee49685deff0fb6f2401896408ee0da9a876c5ab58053f0d7ef4",
+      "source_id": "round1-synthetic-060--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "d5cc9aaa2709eece55d7625bc28c2a8293b266cf01da4d708899d8d14178c1ae",
+      "source_id": "round1-synthetic-061--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "05aa9a98c4ed2cde3d211f0a98a8e37e2e78e22c85503bb385c18954c00cab77",
+      "source_id": "round1-synthetic-062--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 18,
+      "source_hash": "c632e62905bef09a8cd7623442892a460c68727b84d71905593b8d6a4a5393e5",
+      "source_id": "round1-synthetic-063--length16384"
+    }
+  ],
+  "families": 64,
+  "intervention_sha256": "f72857c2be16ee98efc536d71c7001855454b27cea1d2bc55bef38da136e9b5e",
+  "status": "ok"
+}

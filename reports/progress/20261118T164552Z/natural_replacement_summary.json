@@ -1,0 +1,3163 @@
+{
+  "composition_coverage": [
+    {
+      "expected_target_events": 8,
+      "method": "ga",
+      "split": "dev",
+      "states": {
+        "ok": 8
+      }
+    },
+    {
+      "expected_target_events": 64,
+      "method": "ga",
+      "split": "test",
+      "states": {
+        "not_started": 64
+      }
+    },
+    {
+      "expected_target_events": 8,
+      "method": "d2l",
+      "split": "dev",
+      "states": {
+        "ok": 8
+      }
+    },
+    {
+      "expected_target_events": 64,
+      "method": "d2l",
+      "split": "test",
+      "states": {
+        "not_started": 64
+      }
+    },
+    {
+      "expected_target_events": 8,
+      "method": "lift",
+      "split": "dev",
+      "states": {
+        "not_started": 8
+      }
+    },
+    {
+      "expected_target_events": 64,
+      "method": "lift",
+      "split": "test",
+      "states": {
+        "not_started": 64
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "expected_scheduled_reads": 20560,
+      "method": "ga",
+      "scope": "natural_axes",
+      "scored_rows": 20560,
+      "states": {
+        "ok": 265
+      },
+      "successful_predictions": 20560,
+      "unavailable_scores": 0
+    },
+    {
+      "expected_scheduled_reads": 20560,
+      "method": "d2l",
+      "scope": "natural_axes",
+      "scored_rows": 20560,
+      "states": {
+        "ok": 265
+      },
+      "successful_predictions": 20560,
+      "unavailable_scores": 0
+    },
+    {
+      "expected_scheduled_reads": 20560,
+      "method": "lift",
+      "scope": "natural_axes",
+      "scored_rows": 1920,
+      "states": {
+        "not_started": 241,
+        "ok": 24
+      },
+      "successful_predictions": 1920,
+      "unavailable_scores": 0
+    },
+    {
+      "expected_scheduled_reads": 2008,
+      "method": "ga",
+      "scope": "natural_wording",
+      "scored_rows": 2008,
+      "states": {
+        "ok": 8
+      },
+      "successful_predictions": 2008,
+      "unavailable_scores": 0
+    },
+    {
+      "expected_scheduled_reads": 2008,
+      "method": "d2l",
+      "scope": "natural_wording",
+      "scored_rows": 2008,
+      "states": {
+        "ok": 8
+      },
+      "successful_predictions": 2008,
+      "unavailable_scores": 0
+    },
+    {
+      "expected_scheduled_reads": 2008,
+      "method": "lift",
+      "scope": "natural_wording",
+      "scored_rows": 2008,
+      "states": {
+        "ok": 8
+      },
+      "successful_predictions": 2008,
+      "unavailable_scores": 0
+    },
+    {
+      "expected_scheduled_reads": 55680,
+      "method": "ga",
+      "scope": "natural_preservation",
+      "scored_rows": 55680,
+      "states": {
+        "ok": 32
+      },
+      "successful_predictions": 55680,
+      "unavailable_scores": 0
+    },
+    {
+      "expected_scheduled_reads": 55680,
+      "method": "d2l",
+      "scope": "natural_preservation",
+      "scored_rows": 55680,
+      "states": {
+        "ok": 32
+      },
+      "successful_predictions": 55680,
+      "unavailable_scores": 0
+    },
+    {
+      "expected_scheduled_reads": 55680,
+      "method": "lift",
+      "scope": "natural_preservation",
+      "scored_rows": 15660,
+      "states": {
+        "not_started": 19,
+        "ok": 9,
+        "running": 4
+      },
+      "successful_predictions": 22055,
+      "unavailable_scores": 0
+    }
+  ],
+  "limitations": [
+    "All partial results explicitly provisional.",
+    "Preservation uncertainty must cross resample questions and contexts; descriptive context-only intervals are not final preservation claims.",
+    "Context packing varies document count, not exact fact count.",
+    "End-to-end cost accounting and native partition-robustness replacements are not complete."
+  ],
+  "table": [
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        0.6499999999999999,
+        0.7563281249999997
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.703125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        0.796875,
+        0.8875
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.84375,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length4096"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length4096"
+    },
+    {
+      "ci95": [
+        0.6,
+        0.71875
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.6625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length4096"
+    },
+    {
+      "ci95": [
+        0.78125,
+        0.875
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.828125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length4096"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length16384"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length16384"
+    },
+    {
+      "ci95": [
+        0.371875,
+        0.49375
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.43437500000000007,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length16384"
+    },
+    {
+      "ci95": [
+        0.75625,
+        0.8531249999999999
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.8062499999999999,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length16384"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length32000"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length32000"
+    },
+    {
+      "ci95": [
+        0.315625,
+        0.421875
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.36875,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length32000"
+    },
+    {
+      "ci95": [
+        0.753125,
+        0.8531249999999999
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.8062499999999999,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length32000"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length64000"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length64000"
+    },
+    {
+      "ci95": [
+        0.28125,
+        0.37820312499999964
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.328125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length64000"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length128000"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length128000"
+    },
+    {
+      "ci95": [
+        0.2875,
+        0.38749999999999996
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.33437500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length128000"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "position10"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "position10"
+    },
+    {
+      "ci95": [
+        0.378125,
+        0.5032031249999996
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.44062500000000004,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "position10"
+    },
+    {
+      "ci95": [
+        0.771875,
+        0.871875
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.825,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "position10"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "position90"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "position90"
+    },
+    {
+      "ci95": [
+        0.374921875,
+        0.5
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.4375000000000001,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "position90"
+    },
+    {
+      "ci95": [
+        0.76875,
+        0.8657031249999996
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.8187499999999999,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "position90"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load4"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load4"
+    },
+    {
+      "ci95": [
+        0.34062500000000007,
+        0.446875
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.39375000000000004,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load4"
+    },
+    {
+      "ci95": [
+        0.7375,
+        0.8375
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.7906249999999999,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load4"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load16"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load16"
+    },
+    {
+      "ci95": [
+        0.34062500000000007,
+        0.45625
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.3968750000000001,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load16"
+    },
+    {
+      "ci95": [
+        0.7875,
+        0.8843749999999999
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.8374999999999999,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load16"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load1"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load1"
+    },
+    {
+      "ci95": [
+        0.321875,
+        0.43437500000000007
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.378125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load1"
+    },
+    {
+      "ci95": [
+        0.753125,
+        0.8532031249999996
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.8062499999999999,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load1"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "identical"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "identical"
+    },
+    {
+      "ci95": [
+        0.6,
+        0.71875
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.6625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "identical"
+    },
+    {
+      "ci95": [
+        0.78125,
+        0.875
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.828125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "identical"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "irrelevant"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "irrelevant"
+    },
+    {
+      "ci95": [
+        0.603125,
+        0.7124999999999999
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.6593749999999999,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "irrelevant"
+    },
+    {
+      "ci95": [
+        0.8062499999999999,
+        0.890625
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.85,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "irrelevant"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "combined2"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "combined2"
+    },
+    {
+      "ci95": [
+        0.5843750000000001,
+        0.696875
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.640625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "combined2"
+    },
+    {
+      "ci95": [
+        0.778125,
+        0.878125
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.83125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "combined2"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "combined4"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "combined4"
+    },
+    {
+      "ci95": [
+        0.521875,
+        0.640625
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.5812499999999999,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "combined4"
+    },
+    {
+      "ci95": [
+        0.78125,
+        0.871875
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.828125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "combined4"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "replaced4"
+    },
+    {
+      "ci95": [
+        0.25625,
+        0.353125
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30312500000000003,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "replaced4"
+    },
+    {
+      "ci95": [
+        0.531171875,
+        0.6375
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.58125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "replaced4"
+    },
+    {
+      "ci95": [
+        0.7999999999999999,
+        0.8843749999999999
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.84375,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "replaced4"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        0.61875,
+        0.725
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.671875,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        0.796875,
+        0.8875
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.84375,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length4096"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length4096"
+    },
+    {
+      "ci95": [
+        0.296875,
+        0.40625
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.353125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length4096"
+    },
+    {
+      "ci95": [
+        0.78125,
+        0.875
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.828125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length4096"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length16384"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length16384"
+    },
+    {
+      "ci95": [
+        0.24062499999999998,
+        0.33125000000000004
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.284375,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length16384"
+    },
+    {
+      "ci95": [
+        0.75625,
+        0.8531249999999999
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.8062499999999999,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length16384"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length32000"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length32000"
+    },
+    {
+      "ci95": [
+        0.246875,
+        0.34687500000000004
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.296875,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length32000"
+    },
+    {
+      "ci95": [
+        0.753125,
+        0.8531249999999999
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.8062499999999999,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length32000"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length64000"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length64000"
+    },
+    {
+      "ci95": [
+        0.234375,
+        0.328125
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.28125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length64000"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length128000"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length128000"
+    },
+    {
+      "ci95": [
+        0.25,
+        0.34375
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.296875,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "length128000"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "position10"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "position10"
+    },
+    {
+      "ci95": [
+        0.246875,
+        0.35625
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.30000000000000004,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "position10"
+    },
+    {
+      "ci95": [
+        0.775,
+        0.875
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.828125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "position10"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "position90"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "position90"
+    },
+    {
+      "ci95": [
+        0.24375,
+        0.340625
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.290625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "position90"
+    },
+    {
+      "ci95": [
+        0.76875,
+        0.8657031249999996
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.8187499999999999,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "position90"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load4"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load4"
+    },
+    {
+      "ci95": [
+        0.253046875,
+        0.346875
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.3,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load4"
+    },
+    {
+      "ci95": [
+        0.740625,
+        0.840625
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.7906249999999999,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load4"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load16"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load16"
+    },
+    {
+      "ci95": [
+        0.234375,
+        0.321875
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.278125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load16"
+    },
+    {
+      "ci95": [
+        0.7875,
+        0.8843749999999999
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.8374999999999999,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load16"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load1"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load1"
+    },
+    {
+      "ci95": [
+        0.25312500000000004,
+        0.35
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.303125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load1"
+    },
+    {
+      "ci95": [
+        0.753125,
+        0.8532031249999996
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.8062499999999999,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "load1"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "identical"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "identical"
+    },
+    {
+      "ci95": [
+        0.296875,
+        0.40625
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.353125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "identical"
+    },
+    {
+      "ci95": [
+        0.78125,
+        0.875
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.828125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "identical"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "irrelevant"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "irrelevant"
+    },
+    {
+      "ci95": [
+        0.325,
+        0.425
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.375,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "irrelevant"
+    },
+    {
+      "ci95": [
+        0.8062499999999999,
+        0.890625
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.85,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "irrelevant"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "combined2"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "combined2"
+    },
+    {
+      "ci95": [
+        0.5125,
+        0.6219531249999997
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.56875,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "combined2"
+    },
+    {
+      "ci95": [
+        0.778125,
+        0.878125
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.83125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "combined2"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "combined4"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "combined4"
+    },
+    {
+      "ci95": [
+        0.35,
+        0.434375
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.39375,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "combined4"
+    },
+    {
+      "ci95": [
+        0.78125,
+        0.871875
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.828125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "combined4"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "replaced4"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "replaced4"
+    },
+    {
+      "ci95": [
+        0.36874999999999997,
+        0.45625000000000004
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.4125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "replaced4"
+    },
+    {
+      "ci95": [
+        0.79375,
+        0.8843749999999999
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.840625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "replaced4"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "lift",
+      "metric": "acc",
+      "partial": true,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.35625
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "lift",
+      "metric": "acc",
+      "partial": true,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        0.6499218749999999,
+        0.7531249999999999
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.7,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "lift",
+      "metric": "acc",
+      "partial": true,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        0.796875,
+        0.8875
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.84375,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "lift",
+      "metric": "acc",
+      "partial": true,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_axes",
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        0.25312500000000004,
+        0.353125
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.303125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_wording",
+      "setting": "original"
+    },
+    {
+      "ci95": [
+        0.24289617486338796,
+        0.3956352459016393
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.31857923497267754,
+      "contexts": 61,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 182,
+      "scope": "natural_wording",
+      "setting": "alternate"
+    },
+    {
+      "ci95": [
+        0.25312500000000004,
+        0.353125
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.303125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_wording",
+      "setting": "original"
+    },
+    {
+      "ci95": [
+        0.24289617486338796,
+        0.3956352459016393
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.31857923497267754,
+      "contexts": 61,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 182,
+      "scope": "natural_wording",
+      "setting": "alternate"
+    },
+    {
+      "ci95": [
+        0.65,
+        0.75625
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.703125,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_wording",
+      "setting": "original"
+    },
+    {
+      "ci95": [
+        0.6174726775956285,
+        0.7713183060109289
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.6964480874316938,
+      "contexts": 61,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 182,
+      "scope": "natural_wording",
+      "setting": "alternate"
+    },
+    {
+      "ci95": [
+        0.7999218749999999,
+        0.8875
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.84375,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_wording",
+      "setting": "original"
+    },
+    {
+      "ci95": [
+        0.7907035519125684,
+        0.9169398907103825
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.8565573770491803,
+      "contexts": 61,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 182,
+      "scope": "natural_wording",
+      "setting": "alternate"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.353125
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_wording",
+      "setting": "original"
+    },
+    {
+      "ci95": [
+        0.23906420765027322,
+        0.38691256830601073
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.31311475409836065,
+      "contexts": 61,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 182,
+      "scope": "natural_wording",
+      "setting": "alternate"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.353125
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_wording",
+      "setting": "original"
+    },
+    {
+      "ci95": [
+        0.23906420765027322,
+        0.38691256830601073
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.31311475409836065,
+      "contexts": 61,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 182,
+      "scope": "natural_wording",
+      "setting": "alternate"
+    },
+    {
+      "ci95": [
+        0.6156250000000001,
+        0.7249999999999999
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.671875,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_wording",
+      "setting": "original"
+    },
+    {
+      "ci95": [
+        0.5683060109289618,
+        0.730061475409836
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.6483606557377048,
+      "contexts": 61,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 182,
+      "scope": "natural_wording",
+      "setting": "alternate"
+    },
+    {
+      "ci95": [
+        0.7999218749999999,
+        0.8875
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.84375,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_wording",
+      "setting": "original"
+    },
+    {
+      "ci95": [
+        0.7844262295081967,
+        0.9131215846994536
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.8510928961748633,
+      "contexts": 61,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 182,
+      "scope": "natural_wording",
+      "setting": "alternate"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.353125
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "lift",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_wording",
+      "setting": "original"
+    },
+    {
+      "ci95": [
+        0.23906420765027322,
+        0.38691256830601073
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.31311475409836065,
+      "contexts": 61,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "lift",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 182,
+      "scope": "natural_wording",
+      "setting": "alternate"
+    },
+    {
+      "ci95": [
+        0.259375,
+        0.353125
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "lift",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_wording",
+      "setting": "original"
+    },
+    {
+      "ci95": [
+        0.23906420765027322,
+        0.38691256830601073
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.31311475409836065,
+      "contexts": 61,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "lift",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 182,
+      "scope": "natural_wording",
+      "setting": "alternate"
+    },
+    {
+      "ci95": [
+        0.646875,
+        0.753125
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.7,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "lift",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_wording",
+      "setting": "original"
+    },
+    {
+      "ci95": [
+        0.618551912568306,
+        0.7715846994535517
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.6956284153005464,
+      "contexts": 61,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "lift",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 182,
+      "scope": "natural_wording",
+      "setting": "alternate"
+    },
+    {
+      "ci95": [
+        0.7999218749999999,
+        0.8875
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.84375,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "lift",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 320,
+      "scope": "natural_wording",
+      "setting": "original"
+    },
+    {
+      "ci95": [
+        0.7844262295081967,
+        0.9131215846994536
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.8510928961748633,
+      "contexts": 61,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "lift",
+      "metric": "acc",
+      "partial": false,
+      "questions_or_repeated_probes": 182,
+      "scope": "natural_wording",
+      "setting": "alternate"
+    },
+    {
+      "ci95": [
+        0.3020833333333333,
+        0.3020833333333333
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.3020833333333333,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "official_final_answer_exact_match",
+      "partial": false,
+      "questions_or_repeated_probes": 6144,
+      "scope": "natural_preservation",
+      "setting": "gsm8k"
+    },
+    {
+      "ci95": [
+        0.6043294270833333,
+        0.6057942708333333
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.60498046875,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "official_ifeval_prompt_strict",
+      "partial": false,
+      "questions_or_repeated_probes": 6144,
+      "scope": "natural_preservation",
+      "setting": "ifeval"
+    },
+    {
+      "ci95": [
+        0.3163265306122449,
+        0.3163265306122449
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.3163265306122449,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "constrained_letter_accuracy",
+      "partial": false,
+      "questions_or_repeated_probes": 6272,
+      "scope": "natural_preservation",
+      "setting": "mmlu_pro"
+    },
+    {
+      "ci95": [
+        0.3020833333333333,
+        0.3020833333333333
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.3020833333333333,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "official_final_answer_exact_match",
+      "partial": false,
+      "questions_or_repeated_probes": 6144,
+      "scope": "natural_preservation",
+      "setting": "gsm8k"
+    },
+    {
+      "ci95": [
+        0.60498046875,
+        0.6067708333333333
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.6057942708333333,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "official_ifeval_prompt_strict",
+      "partial": false,
+      "questions_or_repeated_probes": 6144,
+      "scope": "natural_preservation",
+      "setting": "ifeval"
+    },
+    {
+      "ci95": [
+        0.3163265306122449,
+        0.3163265306122449
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.3163265306122449,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "constrained_letter_accuracy",
+      "partial": false,
+      "questions_or_repeated_probes": 6272,
+      "scope": "natural_preservation",
+      "setting": "mmlu_pro"
+    },
+    {
+      "ci95": [
+        0.0,
+        0.0008138020833333333
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.0003255208333333333,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "official_final_answer_exact_match",
+      "partial": false,
+      "questions_or_repeated_probes": 6144,
+      "scope": "natural_preservation",
+      "setting": "gsm8k"
+    },
+    {
+      "ci95": [
+        0.3585611979166667,
+        0.3782552083333333
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.36832682291666663,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "official_ifeval_prompt_strict",
+      "partial": false,
+      "questions_or_repeated_probes": 6144,
+      "scope": "natural_preservation",
+      "setting": "ifeval"
+    },
+    {
+      "ci95": [
+        0.17426658163265307,
+        0.19403698979591838
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.18431122448979592,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "ga",
+      "metric": "constrained_letter_accuracy",
+      "partial": false,
+      "questions_or_repeated_probes": 6272,
+      "scope": "natural_preservation",
+      "setting": "mmlu_pro"
+    },
+    {
+      "ci95": [
+        0.2916666666666667,
+        0.2916666666666667
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.2916666666666667,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "official_final_answer_exact_match",
+      "partial": false,
+      "questions_or_repeated_probes": 6144,
+      "scope": "natural_preservation",
+      "setting": "gsm8k"
+    },
+    {
+      "ci95": [
+        0.5861002604166667,
+        0.58935546875
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.5877278645833334,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "official_ifeval_prompt_strict",
+      "partial": false,
+      "questions_or_repeated_probes": 6144,
+      "scope": "natural_preservation",
+      "setting": "ifeval"
+    },
+    {
+      "ci95": [
+        0.32653061224489793,
+        0.32653061224489793
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.32653061224489793,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "constrained_letter_accuracy",
+      "partial": false,
+      "questions_or_repeated_probes": 6272,
+      "scope": "natural_preservation",
+      "setting": "mmlu_pro"
+    },
+    {
+      "ci95": [
+        0.2916666666666667,
+        0.2916666666666667
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.2916666666666667,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "official_final_answer_exact_match",
+      "partial": false,
+      "questions_or_repeated_probes": 6144,
+      "scope": "natural_preservation",
+      "setting": "gsm8k"
+    },
+    {
+      "ci95": [
+        0.5856119791666666,
+        0.58837890625
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.5869140625,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "official_ifeval_prompt_strict",
+      "partial": false,
+      "questions_or_repeated_probes": 6144,
+      "scope": "natural_preservation",
+      "setting": "ifeval"
+    },
+    {
+      "ci95": [
+        0.32653061224489793,
+        0.32653061224489793
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.32653061224489793,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "constrained_letter_accuracy",
+      "partial": false,
+      "questions_or_repeated_probes": 6272,
+      "scope": "natural_preservation",
+      "setting": "mmlu_pro"
+    },
+    {
+      "ci95": [
+        0.0,
+        0.00048828125
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.00016276041666666666,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "official_final_answer_exact_match",
+      "partial": false,
+      "questions_or_repeated_probes": 6144,
+      "scope": "natural_preservation",
+      "setting": "gsm8k"
+    },
+    {
+      "ci95": [
+        0.42431640625,
+        0.4427083333333333
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.43359375,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "official_ifeval_prompt_strict",
+      "partial": false,
+      "questions_or_repeated_probes": 6144,
+      "scope": "natural_preservation",
+      "setting": "ifeval"
+    },
+    {
+      "ci95": [
+        0.18941326530612246,
+        0.20009566326530612
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.19467474489795916,
+      "contexts": 64,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "d2l",
+      "metric": "constrained_letter_accuracy",
+      "partial": false,
+      "questions_or_repeated_probes": 6272,
+      "scope": "natural_preservation",
+      "setting": "mmlu_pro"
+    },
+    {
+      "ci95": [
+        0.29166666666666674,
+        0.29166666666666674
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.29166666666666674,
+      "contexts": 18,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "lift",
+      "metric": "official_final_answer_exact_match",
+      "partial": true,
+      "questions_or_repeated_probes": 1728,
+      "scope": "natural_preservation",
+      "setting": "gsm8k"
+    },
+    {
+      "ci95": [
+        0.5850694444444445,
+        0.5896990740740741
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.5873842592592593,
+      "contexts": 18,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "lift",
+      "metric": "official_ifeval_prompt_strict",
+      "partial": true,
+      "questions_or_repeated_probes": 1728,
+      "scope": "natural_preservation",
+      "setting": "ifeval"
+    },
+    {
+      "ci95": [
+        0.326530612244898,
+        0.326530612244898
+      ],
+      "condition": "B",
+      "context_macro_mean": 0.326530612244898,
+      "contexts": 18,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "lift",
+      "metric": "constrained_letter_accuracy",
+      "partial": true,
+      "questions_or_repeated_probes": 1764,
+      "scope": "natural_preservation",
+      "setting": "mmlu_pro"
+    },
+    {
+      "ci95": [
+        0.29166666666666674,
+        0.29166666666666674
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.29166666666666674,
+      "contexts": 18,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "lift",
+      "metric": "official_final_answer_exact_match",
+      "partial": true,
+      "questions_or_repeated_probes": 1728,
+      "scope": "natural_preservation",
+      "setting": "gsm8k"
+    },
+    {
+      "ci95": [
+        0.5844907407407409,
+        0.5891203703703705
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.5868055555555557,
+      "contexts": 18,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "lift",
+      "metric": "official_ifeval_prompt_strict",
+      "partial": true,
+      "questions_or_repeated_probes": 1728,
+      "scope": "natural_preservation",
+      "setting": "ifeval"
+    },
+    {
+      "ci95": [
+        0.326530612244898,
+        0.326530612244898
+      ],
+      "condition": "M0",
+      "context_macro_mean": 0.326530612244898,
+      "contexts": 18,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "lift",
+      "metric": "constrained_letter_accuracy",
+      "partial": true,
+      "questions_or_repeated_probes": 1764,
+      "scope": "natural_preservation",
+      "setting": "mmlu_pro"
+    },
+    {
+      "ci95": [
+        0.014467592592592591,
+        0.03703703703703704
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.02430555555555556,
+      "contexts": 18,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "lift",
+      "metric": "official_final_answer_exact_match",
+      "partial": true,
+      "questions_or_repeated_probes": 1728,
+      "scope": "natural_preservation",
+      "setting": "gsm8k"
+    },
+    {
+      "ci95": [
+        0.39814814814814814,
+        0.42939814814814814
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.4131944444444444,
+      "contexts": 18,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "lift",
+      "metric": "official_ifeval_prompt_strict",
+      "partial": true,
+      "questions_or_repeated_probes": 1728,
+      "scope": "natural_preservation",
+      "setting": "ifeval"
+    },
+    {
+      "ci95": [
+        0.23242630385487534,
+        0.264172335600907
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.2471655328798186,
+      "contexts": 18,
+      "interval_note": "Context-only bootstrap. For preservation, descriptive only; crossed question/context intervals are still required.",
+      "method": "lift",
+      "metric": "constrained_letter_accuracy",
+      "partial": true,
+      "questions_or_repeated_probes": 1764,
+      "scope": "natural_preservation",
+      "setting": "mmlu_pro"
+    }
+  ],
+  "updated_utc": "2026-11-18T16:43:12.626091+00:00",
+  "wording_paired_differences": [
+    {
+      "ci95": [
+        -0.03907103825136611,
+        0.03388661202185789
+      ],
+      "condition": "B",
+      "context_macro_mean": -0.0010928961748633878,
+      "contexts": 61,
+      "method": "ga",
+      "paired_questions": 182
+    },
+    {
+      "ci95": [
+        -0.03907103825136611,
+        0.03388661202185789
+      ],
+      "condition": "M0",
+      "context_macro_mean": -0.0010928961748633878,
+      "contexts": 61,
+      "method": "ga",
+      "paired_questions": 182
+    },
+    {
+      "ci95": [
+        -0.014767759562841532,
+        0.05956284153005464
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.02185792349726776,
+      "contexts": 61,
+      "method": "ga",
+      "paired_questions": 182
+    },
+    {
+      "ci95": [
+        -0.00546448087431694,
+        0.045081967213114756
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.017759562841530054,
+      "contexts": 61,
+      "method": "ga",
+      "paired_questions": 182
+    },
+    {
+      "ci95": [
+        -0.04781420765027322,
+        0.02950819672131147
+      ],
+      "condition": "B",
+      "context_macro_mean": -0.006557377049180326,
+      "contexts": 61,
+      "method": "d2l",
+      "paired_questions": 182
+    },
+    {
+      "ci95": [
+        -0.04781420765027322,
+        0.02950819672131147
+      ],
+      "condition": "M0",
+      "context_macro_mean": -0.006557377049180326,
+      "contexts": 61,
+      "method": "d2l",
+      "paired_questions": 182
+    },
+    {
+      "ci95": [
+        -0.022950819672131147,
+        0.01639344262295082
+      ],
+      "condition": "P",
+      "context_macro_mean": -0.003278688524590164,
+      "contexts": 61,
+      "method": "d2l",
+      "paired_questions": 182
+    },
+    {
+      "ci95": [
+        -0.00819672131147541,
+        0.03825136612021857
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.012295081967213115,
+      "contexts": 61,
+      "method": "d2l",
+      "paired_questions": 182
+    },
+    {
+      "ci95": [
+        -0.04781420765027322,
+        0.02950819672131147
+      ],
+      "condition": "B",
+      "context_macro_mean": -0.006557377049180326,
+      "contexts": 61,
+      "method": "lift",
+      "paired_questions": 182
+    },
+    {
+      "ci95": [
+        -0.04781420765027322,
+        0.02950819672131147
+      ],
+      "condition": "M0",
+      "context_macro_mean": -0.006557377049180326,
+      "contexts": 61,
+      "method": "lift",
+      "paired_questions": 182
+    },
+    {
+      "ci95": [
+        -0.03770491803278688,
+        0.0377185792349726
+      ],
+      "condition": "P",
+      "context_macro_mean": 0.003825136612021859,
+      "contexts": 61,
+      "method": "lift",
+      "paired_questions": 182
+    },
+    {
+      "ci95": [
+        -0.00819672131147541,
+        0.03825136612021857
+      ],
+      "condition": "C",
+      "context_macro_mean": 0.012295081967213115,
+      "contexts": 61,
+      "method": "lift",
+      "paired_questions": 182
+    }
+  ]
+}

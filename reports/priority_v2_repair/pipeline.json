@@ -1,0 +1,35 @@
+{
+  "jobs": {
+    "annotations": {
+      "job_id": "8687391",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-r2-repair-annotations-v2",
+        "--array=0-1%2",
+        "--export=ALL,SIX_PROGRAM=scripts/repair_priority_v2_annotations.py",
+        "slurm/six_axis_server.sbatch"
+      ]
+    }
+  },
+  "submitted_utc": "2026-11-20T14:53:44.791939+00:00",
+  "previous_deployments": [
+    {
+      "jobs": {
+        "annotations": {
+          "job_id": "8687163",
+          "command": [
+            "sbatch",
+            "--parsable",
+            "--job-name=pma-r2-repair-annotations",
+            "--array=0-1%2",
+            "--export=ALL,SIX_PROGRAM=scripts/repair_priority_v2_annotations.py",
+            "slurm/six_axis_server.sbatch"
+          ]
+        }
+      },
+      "failure": "Calibration correctly stopped execution: reviewer missed inconsistent subgroup totals. No document annotation repair was attempted."
+    }
+  ],
+  "updated_utc": "2026-11-20T15:01:36.517035+00:00"
+}

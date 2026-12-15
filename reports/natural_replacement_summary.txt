@@ -1,0 +1,26 @@
+Natural benchmark replacement coverage
+2026-11-18T22:44:42.804000+00:00
+
+natural_axes ga: 20560/20560 successful reads; {'ok': 265}
+natural_axes d2l: 20560/20560 successful reads; {'ok': 265}
+natural_axes lift: 2955/20560 successful reads; {'ok': 36, 'not_started': 228, 'completed_with_failures': 1}
+natural_wording ga: 2008/2008 successful reads; {'ok': 8}
+natural_wording d2l: 2008/2008 successful reads; {'ok': 8}
+natural_wording lift: 2008/2008 successful reads; {'ok': 8}
+natural_preservation ga: 55680/55680 successful reads; {'ok': 32}
+natural_preservation d2l: 55680/55680 successful reads; {'ok': 32}
+natural_preservation lift: 55680/55680 successful reads; {'ok': 32}
+
+Composition:
+{'method': 'ga', 'split': 'dev', 'expected_target_events': 8, 'states': {'ok': 8}}
+{'method': 'ga', 'split': 'test', 'expected_target_events': 64, 'states': {'ok': 11, 'running': 3, 'not_started': 50}}
+{'method': 'd2l', 'split': 'dev', 'expected_target_events': 8, 'states': {'ok': 8}}
+{'method': 'd2l', 'split': 'test', 'expected_target_events': 64, 'states': {'ok': 7, 'running': 4, 'not_started': 53}}
+{'method': 'lift', 'split': 'dev', 'expected_target_events': 8, 'states': {'running': 1, 'not_started': 7}}
+{'method': 'lift', 'split': 'test', 'expected_target_events': 64, 'states': {'not_started': 64}}
+
+Remaining limitations:
+All partial results explicitly provisional.
+Preservation uncertainty must cross resample questions and contexts; descriptive context-only intervals are not final preservation claims.
+Context packing varies document count, not exact fact count.
+End-to-end cost accounting and native partition-robustness replacements are not complete.

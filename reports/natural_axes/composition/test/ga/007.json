@@ -1,0 +1,11 @@
+{
+  "completed_configs": 49,
+  "family_id": "rf-fictionalqa-event_069",
+  "job_id": "8657072",
+  "method": "ga",
+  "planned_configs": 49,
+  "processed_rows": 245,
+  "run_id": "fe8e0d75bc8a0dc38b04",
+  "split": "test",
+  "status": "ok"
+}

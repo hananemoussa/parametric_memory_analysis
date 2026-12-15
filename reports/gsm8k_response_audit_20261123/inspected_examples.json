@@ -1,0 +1,57 @@
+[
+  {
+    "method": "ga",
+    "probe_id": "gsm8k-1081",
+    "source_id": "qasper-1705.10272",
+    "read_id": "176b67c8886f9e6322b2a55b7d5a52a8825482107dd57dfb2bac6706bf0ade46",
+    "run_id": "50db0a526d36488e3a2d",
+    "question": "Frankie and Binkie went bowling together.  Frankie's score was 15 better more than twice as high as Binkie's. If Binkie bowled a score of 90, what was Frankie's score?",
+    "gold": "195",
+    "raw_output": "Binkie bowled a score of 90. \nFrankie's score was 15 more than twice as high as Binkie's. \nSo Frankie's score was 15 + (2 * 90) = <<15+2*90=195>>195.",
+    "inspection": "Correct answer missed by strict parser: 2*90+15=195, no #### marker."
+  },
+  {
+    "method": "lift",
+    "probe_id": "gsm8k-1183",
+    "source_id": "qasper-1705.10272",
+    "read_id": "e2fa9ff85b196ba84e0695d2591d587dc22e26fb151e1a755a41c03ef446240b",
+    "run_id": "e34079f782d832d25ace",
+    "question": "Two apples fell out of the tree, and one of them landed on Newton's head.  Newton picked up the two apples, put one in his pocket and threw the other apple into the tree, causing 5 more apples to fall out of the tree.  Newton picked up these apples, put all but one in his pocket and threw the remaining one at the tree.  This caused another 6 apples to fall out of the tree.  Newton picked up all of the remaining apples and went home to make a pie.  How many apples did he bring home?",
+    "gold": "11",
+    "raw_output": "Newton brought home 11 apples.",
+    "inspection": "Correct answer missed by strict parser: Newton brought home 11 apples."
+  },
+  {
+    "method": "ga",
+    "probe_id": "gsm8k-1020",
+    "source_id": "qasper-1705.10272",
+    "read_id": "eba31a63702dd4e08d1431df49e6be85a7df46bcac86d6e842111801daf94478",
+    "run_id": "50db0a526d36488e3a2d",
+    "question": "John picks 4 bananas on Wednesday. Then he picks 6 bananas on Thursday. On Friday, he picks triple the number of bananas he did on Wednesday. How many bananas does John have?",
+    "gold": "22",
+    "raw_output": "4 bananas on Wednesday + 6 bananas on Thursday + 3 bananas on Friday = <<4+6+3>>13 bananas",
+    "inspection": "Incorrect reasoning: treats triple Wednesday's four bananas as three bananas."
+  },
+  {
+    "method": "d2l",
+    "probe_id": "gsm8k-1020",
+    "source_id": "qasper-1705.10272",
+    "read_id": "eba31a63702dd4e08d1431df49e6be85a7df46bcac86d6e842111801daf94478",
+    "run_id": "ff639836d086be0b8619",
+    "question": "John picks 4 bananas on Wednesday. Then he picks 6 bananas on Thursday. On Friday, he picks triple the number of bananas he did on Wednesday. How many bananas does John have?",
+    "gold": "22",
+    "raw_output": "On Wednesday, John picked 4 bananas.\nOn Thursday, he picked 6 bananas.\nOn Friday, he picked 3 * 4 = <<3*4=12>>12 bananas.\nTotal bananas: 4 + 6 + 12 = <<4+6+12=12>>12\n\nJohn has 12 bananas.",
+    "inspection": "Incorrect arithmetic: writes 4+6+12=12 rather than 22."
+  },
+  {
+    "method": "lift",
+    "probe_id": "gsm8k-1081",
+    "source_id": "qasper-1705.10272",
+    "read_id": "176b67c8886f9e6322b2a55b7d5a52a8825482107dd57dfb2bac6706bf0ade46",
+    "run_id": "e34079f782d832d25ace",
+    "question": "Frankie and Binkie went bowling together.  Frankie's score was 15 better more than twice as high as Binkie's. If Binkie bowled a score of 90, what was Frankie's score?",
+    "gold": "195",
+    "raw_output": "Frankie's score was 210.",
+    "inspection": "Incorrect final answer: 210 rather than 195."
+  }
+]

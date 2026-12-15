@@ -1,0 +1,179 @@
+{
+  "tasks": [
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 7,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 8,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 9,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 10,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 11,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 12,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 13,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 14,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 15,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 16,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 17,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 18,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 19,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 20,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 21,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 22,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 23,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 24,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 25,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 26,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 27,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 28,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 29,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 30,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "ga",
+      "scope": "variants",
+      "shard": 31,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "completed_reads": 2667,
+  "job_id": "8591073",
+  "length_limited": 265,
+  "planned_reads": 2667,
+  "predictions_sha256": "dce9331e7aa99ae51ca3d1d980ce89d0ed88cc5c67a49f7496611767dd4af96f",
+  "role": "entigraph",
+  "run_id": "ab033971f3a425240828",
+  "shard": 7,
+  "split": "test",
+  "status": "ok",
+  "unsupported": 227,
+  "wall_seconds": 751.0520137040876
+}

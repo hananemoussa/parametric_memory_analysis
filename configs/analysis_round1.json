@@ -1,0 +1,147 @@
+{
+  "study": "analysis_round1",
+  "authorization": "User approved all planned evaluations with approximately60\u2013100 evaluation units; official implementations required; 3\u20134day first write-up target.",
+  "n_sources": 64,
+  "source_split_seed": 20261113,
+  "methods": [
+    "ga",
+    "d2l",
+    "lift"
+  ],
+  "source_lengths": [
+    4096,
+    16384,
+    32000,
+    64000,
+    128000
+  ],
+  "record_loads": [
+    32,
+    128,
+    512
+  ],
+  "retrieval_budgets": [
+    512,
+    1024,
+    2048
+  ],
+  "mergers": [
+    "native_full_source",
+    "sum",
+    "mean",
+    "rank_truncated_sum",
+    "ties_official"
+  ],
+  "compression_ranks": [
+    8,
+    32,
+    128
+  ],
+  "block_counts": [
+    1,
+    2,
+    4
+  ],
+  "merger_strengths_dev_only": [
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "ties_retained_fractions_dev_only": [
+    0.2,
+    0.5,
+    1.0
+  ],
+  "partitions_single_gpu": [
+    "preemptible-nextgen",
+    "preemptible-quad"
+  ],
+  "partition_teacher": "preemptible-quad",
+  "concurrency": {
+    "ga_shards": 6,
+    "d2l_shards": 6,
+    "lift_teacher_shards": 2,
+    "lift_training_read_shards": 6,
+    "variant_ga_shards": 4,
+    "variant_d2l_shards": 4,
+    "variant_teacher_shards": 2,
+    "variant_lift_shards": 6,
+    "benchmark_ga_shards": 4,
+    "benchmark_d2l_shards": 4,
+    "benchmark_teacher_shards": 2,
+    "benchmark_lift_shards": 6,
+    "retrieval_ga_shards": 4,
+    "retrieval_d2l_shards": 4,
+    "retrieval_lift_shards": 4,
+    "read_extensions_ga_shards": 4,
+    "read_extensions_d2l_shards": 4,
+    "read_extensions_lift_shards": 4,
+    "preservation_ga_shards": 4,
+    "preservation_d2l_shards": 4,
+    "preservation_lift_shards": 4,
+    "cost_one_gpu_jobs": 4
+  },
+  "scope": [
+    "retention",
+    "natural_qa",
+    "sensitivity",
+    "irrelevant_change",
+    "identical_source_reencoding",
+    "length_scaling",
+    "fact_load",
+    "position",
+    "composition",
+    "merger_rules",
+    "babilong_official",
+    "babilong_controlled_placement",
+    "read_task_transfer",
+    "preservation",
+    "bm25_retrieval",
+    "dense_retrieval",
+    "distractor_library",
+    "cost",
+    "abstention",
+    "incremental_revisability",
+    "partition_robustness",
+    "repoqa",
+    "entigraph",
+    "lift_supervision_coverage",
+    "optimizer_seed_variation"
+  ],
+  "storage": {
+    "large_reconstructible_artifacts": "work/analysis_round1 -> PAS2836 scratch",
+    "persistent": "source/evaluation manifests, pinned code, completed JSONL results, QA archives, training metadata, reports",
+    "old_completed_results": "unchanged"
+  },
+  "pg19_extension": {
+    "authorized_by_user": true,
+    "main": "validation corpus excluding development books",
+    "64k_128k_extension": "disjoint official PG19 training books; explicitly recorded source construction change"
+  },
+  "no_smaller_teacher": true,
+  "lift_native_recipe": "five QA/sentence, rank128 alpha256 all-linear, LR5e-5, batch4 accumulation1,5epochs native callback, no gradient checkpointing",
+  "deadline_target_local_dates": [
+    "2026-11-16",
+    "2026-11-17"
+  ],
+  "deadline_is_estimate_not_guarantee": true,
+  "concurrency_note": "Caps are per array, not global. Several independent4GPUteacher arrays can overlap; source families grouped where needed for per-user submission cap. No unbounded retries.",
+  "registered_workload": {
+    "native_sources_per_method_including_composition_dev": 2062,
+    "additional_ga_d2l_partition_writes_each": 64,
+    "additional_lift_seed_trainings": 512,
+    "total_new_lift_trainings": 2574,
+    "forecast": "reports/workload_forecast_analysis_round1.json",
+    "sealed_teacher_requests": 1141287
+  },
+  "execution_updates": {
+    "memory_heavy_partition": "preemptible-quad",
+    "d2l_recovery": "official iterative mode; native chunk-row microbatch1; native CPUmerge; GPU parity dependency",
+    "variant_teacher_context": 32768,
+    "benchmark_teacher_context": 32768,
+    "main_teacher_context": 16384,
+    "native_output_allowance": 8000,
+    "scheduler_limit": "Family grouping preserves every family; seeSlurm scripts andpipeline ledger"
+  }
+}

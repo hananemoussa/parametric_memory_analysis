@@ -1,0 +1,24 @@
+{
+  "selection": "First 20 SHA256(em-audit-review-v1:question_id) items for each of BioCite/title, FictionalQA/released and MuSiQue/main/LongBench; original GA-run full-text outputs, with no adapter active. Same samples retained regardless of score.",
+  "reviewer": "Single assistant qualitative inspection; unblinded, not independent human annotation.",
+  "counts": {
+    "biocite": {
+      "correct_answer_with_extra_words": 18,
+      "source_question_mismatch": 1,
+      "incomplete_specificity": 1
+    },
+    "fictionalqa": {
+      "correct_answer_with_extra_words": 12,
+      "reference_not_supported_by_selected_source": 4,
+      "semantically_equivalent_wording": 4
+    },
+    "musique": {
+      "incomplete_or_wrong_granularity": 3,
+      "exact_match": 5,
+      "wrong_answer_or_relation": 6,
+      "abstention_against_answerable_reference": 2,
+      "correct_answer_with_extra_words": 4
+    }
+  },
+  "not_a_replacement_accuracy_estimate": true
+}

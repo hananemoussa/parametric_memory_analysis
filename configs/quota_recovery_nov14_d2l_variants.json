@@ -1,0 +1,53 @@
+{
+  "tasks": [
+    {
+      "method": "d2l",
+      "scope": "variants",
+      "shard": 13,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "d2l",
+      "scope": "variants",
+      "shard": 14,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "d2l",
+      "scope": "variants",
+      "shard": 16,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "d2l",
+      "scope": "variants",
+      "shard": 17,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "d2l",
+      "scope": "variants",
+      "shard": 20,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "d2l",
+      "scope": "variants",
+      "shard": 21,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    },
+    {
+      "method": "d2l",
+      "scope": "variants",
+      "shard": 22,
+      "runner": "run_variant_shard.py",
+      "analyzer": "analyze_variant_shard.py"
+    }
+  ]
+}

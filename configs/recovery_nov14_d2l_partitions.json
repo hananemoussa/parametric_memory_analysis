@@ -1,0 +1,102 @@
+{
+  "created_utc": "2026-11-14T16:39:34.533065+00:00",
+  "tasks": [
+    {
+      "method": "d2l",
+      "scope": "partitions",
+      "shard": 0,
+      "runner": "run_partition_shard.py",
+      "analyzer": "analyze_partition_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "partitions",
+      "shard": 1,
+      "runner": "run_partition_shard.py",
+      "analyzer": "analyze_partition_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "partitions",
+      "shard": 2,
+      "runner": "run_partition_shard.py",
+      "analyzer": "analyze_partition_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "partitions",
+      "shard": 12,
+      "runner": "run_partition_shard.py",
+      "analyzer": "analyze_partition_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "partitions",
+      "shard": 16,
+      "runner": "run_partition_shard.py",
+      "analyzer": "analyze_partition_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "partitions",
+      "shard": 17,
+      "runner": "run_partition_shard.py",
+      "analyzer": "analyze_partition_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "partitions",
+      "shard": 18,
+      "runner": "run_partition_shard.py",
+      "analyzer": "analyze_partition_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "partitions",
+      "shard": 22,
+      "runner": "run_partition_shard.py",
+      "analyzer": "analyze_partition_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "partitions",
+      "shard": 24,
+      "runner": "run_partition_shard.py",
+      "analyzer": "analyze_partition_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "partitions",
+      "shard": 25,
+      "runner": "run_partition_shard.py",
+      "analyzer": "analyze_partition_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "partitions",
+      "shard": 26,
+      "runner": "run_partition_shard.py",
+      "analyzer": "analyze_partition_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "partitions",
+      "shard": 31,
+      "runner": "run_partition_shard.py",
+      "analyzer": "analyze_partition_shard.py",
+      "retry_partial": false
+    }
+  ],
+  "scientific_settings_unchanged": true
+}

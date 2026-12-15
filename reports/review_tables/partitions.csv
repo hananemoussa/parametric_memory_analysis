@@ -1,0 +1,5 @@
+answer_type,completed_rows,condition,dataset,failed_rows,mean_over_families,method,probe_variant,question_weighted_mean,retrieval_budget,retriever,scope,scored_rows,source_families,source_variant,unavailable_rows
+category,512,P,synthetic,0,0.0,d2l,generation,0.0,,,partitions,512,64,original,0
+value,512,P,synthetic,0,0.0,d2l,generation,0.0,,,partitions,512,64,original,0
+category,512,P,synthetic,0,0.009765625,ga,generation,0.009765625,,,partitions,512,64,original,0
+value,512,P,synthetic,0,0.0,ga,generation,0.0,,,partitions,512,64,original,0

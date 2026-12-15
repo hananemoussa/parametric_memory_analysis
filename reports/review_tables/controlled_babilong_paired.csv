@@ -1,0 +1,19 @@
+answer_type,condition,contrast,dataset,estimate.ci95,estimate.families,estimate.mean,estimate.resamples,method,probe_variant,retrieval_budget,retriever,scope,source_variant
+atomic,P,P-M0,babilong/qa1,"[0.0, 0.0]",31,0.0,10000,d2l,generation,,,controlled_babilong,original
+joint,P,P-M0,babilong/qa1,"[0.0, 0.0]",31,0.0,10000,d2l,generation,,,controlled_babilong,original
+atomic,P,P-M0,babilong/qa2,"[0.0, 0.0]",64,0.0,10000,d2l,generation,,,controlled_babilong,original
+joint,P,P-M0,babilong/qa2,"[0.0, 0.0]",64,0.0,10000,d2l,generation,,,controlled_babilong,original
+atomic,P,P-M0,babilong/qa3,"[0.0, 0.0]",64,0.0,10000,d2l,generation,,,controlled_babilong,original
+joint,P,P-M0,babilong/qa3,"[-0.109375, 0.0]",64,-0.046875,10000,d2l,generation,,,controlled_babilong,original
+atomic,P,P-M0,babilong/qa1,"[0.0, 0.22580645161290322]",31,0.0967741935483871,10000,ga,generation,,,controlled_babilong,original
+joint,P,P-M0,babilong/qa1,"[0.03225806451612903, 0.25806451612903225]",31,0.12903225806451613,10000,ga,generation,,,controlled_babilong,original
+atomic,P,P-M0,babilong/qa2,"[0.01171875, 0.078125]",64,0.04296875,10000,ga,generation,,,controlled_babilong,original
+joint,P,P-M0,babilong/qa2,"[0.0, 0.0625]",64,0.0234375,10000,ga,generation,,,controlled_babilong,original
+atomic,P,P-M0,babilong/qa3,"[0.07291666666666667, 0.14843749999999994]",64,0.10937499999999997,10000,ga,generation,,,controlled_babilong,original
+joint,P,P-M0,babilong/qa3,"[0.078125, 0.296875]",64,0.1875,10000,ga,generation,,,controlled_babilong,original
+atomic,P,P-M0,babilong/qa1,"[0.0, 0.0]",31,0.0,10000,lift,generation,,,controlled_babilong,original
+joint,P,P-M0,babilong/qa1,"[0.14516129032258066, 0.3064516129032258]",31,0.22580645161290322,10000,lift,generation,,,controlled_babilong,original
+atomic,P,P-M0,babilong/qa2,"[0.0, 0.03515625]",64,0.015625,10000,lift,generation,,,controlled_babilong,original
+joint,P,P-M0,babilong/qa2,"[0.1328125, 0.265625]",64,0.1953125,10000,lift,generation,,,controlled_babilong,original
+atomic,P,P-M0,babilong/qa3,"[0.0, 0.018229166666666664]",64,0.0078125,10000,lift,generation,,,controlled_babilong,original
+joint,P,P-M0,babilong/qa3,"[0.09375, 0.265625]",64,0.1796875,10000,lift,generation,,,controlled_babilong,original

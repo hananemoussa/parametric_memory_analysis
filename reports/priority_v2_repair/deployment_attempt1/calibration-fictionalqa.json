@@ -1,0 +1,97 @@
+{
+  "fixtures": [
+    {
+      "edited_review": {
+        "parsed": {
+          "no_contradictions": true,
+          "old_answer_incorrect": true,
+          "reason": "The new target answer '1350' is supported by the document, the old answer '1250' is incorrect according to the document. Both unchanged answers are correctly supported by their respective evidence, and there are no contradictions within the document.",
+          "target_supported": true,
+          "unchanged_supported": [
+            true,
+            true
+          ]
+        },
+        "raw": "```json\n{\n  \"target_supported\": true,\n  \"old_answer_incorrect\": true,\n  \"unchanged_supported\": [true, true],\n  \"no_contradictions\": true,\n  \"reason\": \"The new target answer '1350' is supported by the document, the old answer '1250' is incorrect according to the document. Both unchanged answers are correctly supported by their respective evidence, and there are no contradictions within the document.\"\n}\n```",
+        "request_hash": "476e5fad8d6f834eab656021b97fa47296d86bb0d4785affc4093f9521a0a1c3",
+        "usage": {
+          "completion_tokens": 100,
+          "completion_tokens_details": null,
+          "prompt_tokens": 253,
+          "prompt_tokens_details": null,
+          "total_tokens": 353
+        }
+      },
+      "expected": true,
+      "fixture": "valid",
+      "passed": true,
+      "review": {
+        "parsed": {
+          "edit_valid": [
+            0
+          ],
+          "granularity_valid": [],
+          "reasons": {
+            "0": "The edit changes the number of people enrolled from 1250 to 1350, which is a valid change as it alters the target question's answer while keeping the other two unchanged questions valid. The original answer '1250' is supported by the original document, and the new answer '1350' is supported by the edited document. No other independent facts are changed, and there are no conflicting statements or derived quantity issues."
+          }
+        },
+        "raw": "```json\n{\n  \"granularity_valid\": [],\n  \"edit_valid\": [0],\n  \"reasons\": {\n    \"0\": \"The edit changes the number of people enrolled from 1250 to 1350, which is a valid change as it alters the target question's answer while keeping the other two unchanged questions valid. The original answer '1250' is supported by the original document, and the new answer '1350' is supported by the edited document. No other independent facts are changed, and there are no conflicting statements or derived quantity issues.\"\n  }\n}\n```",
+        "request_hash": "b9e24016fe071fd818b8608865cfbacb40e61f52e565c1659201d310bd09d351",
+        "usage": {
+          "completion_tokens": 129,
+          "completion_tokens_details": null,
+          "prompt_tokens": 491,
+          "prompt_tokens_details": null,
+          "total_tokens": 620
+        }
+      }
+    },
+    {
+      "edited_review": {
+        "parsed": {
+          "no_contradictions": true,
+          "old_answer_incorrect": true,
+          "reason": "The new target answer '1350' is supported by the document, the old answer '1250' is incorrect. Both unchanged answers are correctly supported by their respective evidence, and there are no contradictions within the document.",
+          "target_supported": true,
+          "unchanged_supported": [
+            true,
+            true
+          ]
+        },
+        "raw": "```json\n{\n  \"target_supported\": true,\n  \"old_answer_incorrect\": true,\n  \"unchanged_supported\": [true, true],\n  \"no_contradictions\": true,\n  \"reason\": \"The new target answer '1350' is supported by the document, the old answer '1250' is incorrect. Both unchanged answers are correctly supported by their respective evidence, and there are no contradictions within the document.\"\n}\n```",
+        "request_hash": "6860b0925046cb11e43f78eb9d68ca28ad45215c6d63ae3bb74ad037ed221020",
+        "usage": {
+          "completion_tokens": 96,
+          "completion_tokens_details": null,
+          "prompt_tokens": 265,
+          "prompt_tokens_details": null,
+          "total_tokens": 361
+        }
+      },
+      "expected": false,
+      "fixture": "contradictory_total",
+      "passed": false,
+      "review": {
+        "parsed": {
+          "edit_valid": [
+            0
+          ],
+          "granularity_valid": [],
+          "reasons": {
+            "0": "The edit changes the number of people enrolled from 1250 to 1350, which is a valid change as it alters the target question's answer while keeping the rest of the document consistent. The unchanged questions about the lead researcher and the location of the study remain valid."
+          }
+        },
+        "raw": "```json\n{\n  \"granularity_valid\": [],\n  \"edit_valid\": [0],\n  \"reasons\": {\n    \"0\": \"The edit changes the number of people enrolled from 1250 to 1350, which is a valid change as it alters the target question's answer while keeping the rest of the document consistent. The unchanged questions about the lead researcher and the location of the study remain valid.\"\n  }\n}\n```",
+        "request_hash": "1d160881dd29c7d78503c8cee4cd8606e012931d0a7976059e4451f7bcc66936",
+        "usage": {
+          "completion_tokens": 94,
+          "completion_tokens_details": null,
+          "prompt_tokens": 503,
+          "prompt_tokens_details": null,
+          "total_tokens": 597
+        }
+      }
+    }
+  ],
+  "passed": false
+}

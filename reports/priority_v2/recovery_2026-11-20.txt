@@ -1,0 +1,9 @@
+The original annotation array completed QASPER but failed the 64-document gates for MultiFieldQA and FictionalQA edits. No original model-evaluation jobs ran.
+
+Original accepted counts: {"qasper": {"edit": 64, "granularity": 64}, "multifieldqa": {"edit": 32, "granularity": 54}, "fictionalqa": {"edit": 27, "granularity": 64}}
+
+Recovery: launch QASPER granularity, QASPER single-fact edits and FictionalQA granularity independently in priority_v2_ready. Each has64 distinct documents, and the actual frozen-manifest validator passed all192 document experiments. A separate bounded three-attempt correction pass preserves previously accepted annotations and fixes the counterfactual-review specification plus hard-check feedback. Its positive/negative calibration checks distinguish valid factual replacements from conflicting totals. The remaining wave independently gates each deficient cell at64 and cannot rerun ready-wave cells. No benchmark, sample-size requirement, native writer recipe, teacher, or scoring definition has changed. Annotation and semantic-score validity remain provisional pending human review.
+
+New namespace scripts are snapshots of the original pipeline, with path substitutions and explicit per-cell readiness; official writer implementations and checkpoints remain unchanged.
+
+Repair deployment8687163 was stopped by its calibration check: it correctly accepted a counterfactual but missed an inconsistent total. No new document annotations were approved in that deployment. Deployment8687391 adds explicit arithmetic and temporal consistency auditing. Its MultiFieldQA calibration now passes and annotation requests are running; FictionalQA awaits GPUs. Remaining-stage dependencies were rebuilt, and a missing/failed benchmark selection cannot block other complete64-document cells. 17 CPU tests pass, including that exact missing-benchmark regression.

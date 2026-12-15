@@ -1,0 +1,2736 @@
+{
+  "conditional_counts": "LIFT denominators count paired document-seed observations; primary means weight each document equally",
+  "human_review": "pending",
+  "intervals": "2000 paired document bootstrap replicates; seeds averaged within documents, not counted as independent documents",
+  "results": [
+    {
+      "condition": "B",
+      "conditional_counts": {
+        "fine_given_coarse_denominator": 12,
+        "fine_given_coarse_numerator": 4
+      },
+      "dataset": "multifieldqa",
+      "documents": 64,
+      "human_review_status": "pending",
+      "method": "ga",
+      "metric_denominator_policy": "Fixed documents; operational metrics include failed writes/reads as incorrect. Inference-only metrics are separately shown for documents with every required read successful.",
+      "metrics": {
+        "coarse_correct": {
+          "ci95": [
+            0.09375,
+            0.28125
+          ],
+          "mean": 0.1875,
+          "n_documents": 64
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.046875,
+            0.21875
+          ],
+          "mean": 0.125,
+          "n_documents": 64
+        },
+        "fine_correct": {
+          "ci95": [
+            0.015625,
+            0.125
+          ],
+          "mean": 0.0625,
+          "n_documents": 64
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.59375,
+            0.8125
+          ],
+          "mean": 0.703125,
+          "n_documents": 64
+        },
+        "recognition_close": {
+          "ci95": [
+            0.3125,
+            0.546875
+          ],
+          "mean": 0.4375,
+          "n_documents": 64
+        }
+      },
+      "metrics_successful_documents_only": {
+        "coarse_correct": {
+          "ci95": [
+            0.09375,
+            0.28125
+          ],
+          "mean": 0.1875,
+          "n_documents": 64
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.046875,
+            0.21875
+          ],
+          "mean": 0.125,
+          "n_documents": 64
+        },
+        "fine_correct": {
+          "ci95": [
+            0.015625,
+            0.125
+          ],
+          "mean": 0.0625,
+          "n_documents": 64
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.59375,
+            0.8125
+          ],
+          "mean": 0.703125,
+          "n_documents": 64
+        },
+        "recognition_close": {
+          "ci95": [
+            0.3125,
+            0.546875
+          ],
+          "mean": 0.4375,
+          "n_documents": 64
+        }
+      },
+      "per_seed": {
+        "42": {
+          "coarse_correct": {
+            "mean": 0.1875,
+            "n_documents": 64
+          },
+          "coarse_minus_fine": {
+            "mean": 0.125,
+            "n_documents": 64
+          },
+          "fine_correct": {
+            "mean": 0.0625,
+            "n_documents": 64
+          },
+          "recognition_broad": {
+            "mean": 0.703125,
+            "n_documents": 64
+          },
+          "recognition_close": {
+            "mean": 0.4375,
+            "n_documents": 64
+          }
+        }
+      },
+      "provisional": true,
+      "resource_status_counts": {
+        "ok": 192
+      },
+      "study_task": "granularity_v2",
+      "successful_documents": 64,
+      "target_documents": 64
+    },
+    {
+      "condition": "C",
+      "conditional_counts": {
+        "fine_given_coarse_denominator": 64,
+        "fine_given_coarse_numerator": 60
+      },
+      "dataset": "multifieldqa",
+      "documents": 64,
+      "human_review_status": "pending",
+      "method": "ga",
+      "metric_denominator_policy": "Fixed documents; operational metrics include failed writes/reads as incorrect. Inference-only metrics are separately shown for documents with every required read successful.",
+      "metrics": {
+        "coarse_correct": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n_documents": 64
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.015625,
+            0.125
+          ],
+          "mean": 0.0625,
+          "n_documents": 64
+        },
+        "fine_correct": {
+          "ci95": [
+            0.875,
+            0.984375
+          ],
+          "mean": 0.9375,
+          "n_documents": 64
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.921875,
+            1.0
+          ],
+          "mean": 0.96875,
+          "n_documents": 64
+        },
+        "recognition_close": {
+          "ci95": [
+            0.84375,
+            0.984375
+          ],
+          "mean": 0.921875,
+          "n_documents": 64
+        }
+      },
+      "metrics_successful_documents_only": {
+        "coarse_correct": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n_documents": 64
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.015625,
+            0.125
+          ],
+          "mean": 0.0625,
+          "n_documents": 64
+        },
+        "fine_correct": {
+          "ci95": [
+            0.875,
+            0.984375
+          ],
+          "mean": 0.9375,
+          "n_documents": 64
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.921875,
+            1.0
+          ],
+          "mean": 0.96875,
+          "n_documents": 64
+        },
+        "recognition_close": {
+          "ci95": [
+            0.84375,
+            0.984375
+          ],
+          "mean": 0.921875,
+          "n_documents": 64
+        }
+      },
+      "per_seed": {
+        "42": {
+          "coarse_correct": {
+            "mean": 1.0,
+            "n_documents": 64
+          },
+          "coarse_minus_fine": {
+            "mean": 0.0625,
+            "n_documents": 64
+          },
+          "fine_correct": {
+            "mean": 0.9375,
+            "n_documents": 64
+          },
+          "recognition_broad": {
+            "mean": 0.96875,
+            "n_documents": 64
+          },
+          "recognition_close": {
+            "mean": 0.921875,
+            "n_documents": 64
+          }
+        }
+      },
+      "provisional": true,
+      "resource_status_counts": {
+        "ok": 192
+      },
+      "study_task": "granularity_v2",
+      "successful_documents": 64,
+      "target_documents": 64
+    },
+    {
+      "condition": "P",
+      "conditional_counts": {
+        "fine_given_coarse_denominator": 20,
+        "fine_given_coarse_numerator": 7
+      },
+      "dataset": "multifieldqa",
+      "documents": 64,
+      "human_review_status": "pending",
+      "method": "ga",
+      "metric_denominator_policy": "Fixed documents; operational metrics include failed writes/reads as incorrect. Inference-only metrics are separately shown for documents with every required read successful.",
+      "metrics": {
+        "coarse_correct": {
+          "ci95": [
+            0.203125,
+            0.4375
+          ],
+          "mean": 0.3125,
+          "n_documents": 64
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.109375,
+            0.3125
+          ],
+          "mean": 0.203125,
+          "n_documents": 64
+        },
+        "fine_correct": {
+          "ci95": [
+            0.03125,
+            0.1875
+          ],
+          "mean": 0.109375,
+          "n_documents": 64
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.578125,
+            0.8125
+          ],
+          "mean": 0.703125,
+          "n_documents": 64
+        },
+        "recognition_close": {
+          "ci95": [
+            0.359375,
+            0.609375
+          ],
+          "mean": 0.484375,
+          "n_documents": 64
+        }
+      },
+      "metrics_successful_documents_only": {
+        "coarse_correct": {
+          "ci95": [
+            0.203125,
+            0.4375
+          ],
+          "mean": 0.3125,
+          "n_documents": 64
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.109375,
+            0.3125
+          ],
+          "mean": 0.203125,
+          "n_documents": 64
+        },
+        "fine_correct": {
+          "ci95": [
+            0.03125,
+            0.1875
+          ],
+          "mean": 0.109375,
+          "n_documents": 64
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.578125,
+            0.8125
+          ],
+          "mean": 0.703125,
+          "n_documents": 64
+        },
+        "recognition_close": {
+          "ci95": [
+            0.359375,
+            0.609375
+          ],
+          "mean": 0.484375,
+          "n_documents": 64
+        }
+      },
+      "per_seed": {
+        "42": {
+          "coarse_correct": {
+            "mean": 0.3125,
+            "n_documents": 64
+          },
+          "coarse_minus_fine": {
+            "mean": 0.203125,
+            "n_documents": 64
+          },
+          "fine_correct": {
+            "mean": 0.109375,
+            "n_documents": 64
+          },
+          "recognition_broad": {
+            "mean": 0.703125,
+            "n_documents": 64
+          },
+          "recognition_close": {
+            "mean": 0.484375,
+            "n_documents": 64
+          }
+        }
+      },
+      "provisional": true,
+      "resource_status_counts": {
+        "ok": 192
+      },
+      "study_task": "granularity_v2",
+      "successful_documents": 64,
+      "target_documents": 64
+    },
+    {
+      "condition": "B",
+      "conditional_counts": {
+        "fine_given_coarse_denominator": 7,
+        "fine_given_coarse_numerator": 2
+      },
+      "dataset": "multifieldqa",
+      "documents": 45,
+      "human_review_status": "pending",
+      "method": "lift",
+      "metric_denominator_policy": "Fixed documents; operational metrics include failed writes/reads as incorrect. Inference-only metrics are separately shown for documents with every required read successful.",
+      "metrics": {
+        "coarse_correct": {
+          "ci95": [
+            0.06666666666666667,
+            0.26666666666666666
+          ],
+          "mean": 0.15555555555555556,
+          "n_documents": 45
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.022222222222222223,
+            0.2
+          ],
+          "mean": 0.1111111111111111,
+          "n_documents": 45
+        },
+        "fine_correct": {
+          "ci95": [
+            0.0,
+            0.1111111111111111
+          ],
+          "mean": 0.044444444444444446,
+          "n_documents": 45
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.5555555555555556,
+            0.8222222222222222
+          ],
+          "mean": 0.6888888888888889,
+          "n_documents": 45
+        },
+        "recognition_close": {
+          "ci95": [
+            0.24444444444444444,
+            0.5111111111111111
+          ],
+          "mean": 0.37777777777777777,
+          "n_documents": 45
+        }
+      },
+      "metrics_successful_documents_only": {
+        "coarse_correct": {
+          "ci95": [
+            0.06666666666666667,
+            0.26666666666666666
+          ],
+          "mean": 0.15555555555555556,
+          "n_documents": 45
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.022222222222222223,
+            0.2
+          ],
+          "mean": 0.1111111111111111,
+          "n_documents": 45
+        },
+        "fine_correct": {
+          "ci95": [
+            0.0,
+            0.1111111111111111
+          ],
+          "mean": 0.044444444444444446,
+          "n_documents": 45
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.5555555555555556,
+            0.8222222222222222
+          ],
+          "mean": 0.6888888888888889,
+          "n_documents": 45
+        },
+        "recognition_close": {
+          "ci95": [
+            0.24444444444444444,
+            0.5111111111111111
+          ],
+          "mean": 0.37777777777777777,
+          "n_documents": 45
+        }
+      },
+      "per_seed": {
+        "42": {
+          "coarse_correct": {
+            "mean": 0.15555555555555556,
+            "n_documents": 45
+          },
+          "coarse_minus_fine": {
+            "mean": 0.1111111111111111,
+            "n_documents": 45
+          },
+          "fine_correct": {
+            "mean": 0.044444444444444446,
+            "n_documents": 45
+          },
+          "recognition_broad": {
+            "mean": 0.6888888888888889,
+            "n_documents": 45
+          },
+          "recognition_close": {
+            "mean": 0.37777777777777777,
+            "n_documents": 45
+          }
+        }
+      },
+      "provisional": true,
+      "resource_status_counts": {
+        "ok": 135
+      },
+      "study_task": "granularity_v2",
+      "successful_documents": 45,
+      "target_documents": 64
+    },
+    {
+      "condition": "C",
+      "conditional_counts": {
+        "fine_given_coarse_denominator": 45,
+        "fine_given_coarse_numerator": 44
+      },
+      "dataset": "multifieldqa",
+      "documents": 45,
+      "human_review_status": "pending",
+      "method": "lift",
+      "metric_denominator_policy": "Fixed documents; operational metrics include failed writes/reads as incorrect. Inference-only metrics are separately shown for documents with every required read successful.",
+      "metrics": {
+        "coarse_correct": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n_documents": 45
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.0,
+            0.06666666666666667
+          ],
+          "mean": 0.022222222222222223,
+          "n_documents": 45
+        },
+        "fine_correct": {
+          "ci95": [
+            0.9333333333333333,
+            1.0
+          ],
+          "mean": 0.9777777777777777,
+          "n_documents": 45
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.9333333333333333,
+            1.0
+          ],
+          "mean": 0.9777777777777777,
+          "n_documents": 45
+        },
+        "recognition_close": {
+          "ci95": [
+            0.8222222222222222,
+            0.9777777777777777
+          ],
+          "mean": 0.9111111111111111,
+          "n_documents": 45
+        }
+      },
+      "metrics_successful_documents_only": {
+        "coarse_correct": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n_documents": 45
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.0,
+            0.06666666666666667
+          ],
+          "mean": 0.022222222222222223,
+          "n_documents": 45
+        },
+        "fine_correct": {
+          "ci95": [
+            0.9333333333333333,
+            1.0
+          ],
+          "mean": 0.9777777777777777,
+          "n_documents": 45
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.9333333333333333,
+            1.0
+          ],
+          "mean": 0.9777777777777777,
+          "n_documents": 45
+        },
+        "recognition_close": {
+          "ci95": [
+            0.8222222222222222,
+            0.9777777777777777
+          ],
+          "mean": 0.9111111111111111,
+          "n_documents": 45
+        }
+      },
+      "per_seed": {
+        "42": {
+          "coarse_correct": {
+            "mean": 1.0,
+            "n_documents": 45
+          },
+          "coarse_minus_fine": {
+            "mean": 0.022222222222222223,
+            "n_documents": 45
+          },
+          "fine_correct": {
+            "mean": 0.9777777777777777,
+            "n_documents": 45
+          },
+          "recognition_broad": {
+            "mean": 0.9777777777777777,
+            "n_documents": 45
+          },
+          "recognition_close": {
+            "mean": 0.9111111111111111,
+            "n_documents": 45
+          }
+        }
+      },
+      "provisional": true,
+      "resource_status_counts": {
+        "ok": 135
+      },
+      "study_task": "granularity_v2",
+      "successful_documents": 45,
+      "target_documents": 64
+    },
+    {
+      "condition": "P",
+      "conditional_counts": {
+        "fine_given_coarse_denominator": 28,
+        "fine_given_coarse_numerator": 23
+      },
+      "dataset": "multifieldqa",
+      "documents": 45,
+      "human_review_status": "pending",
+      "method": "lift",
+      "metric_denominator_policy": "Fixed documents; operational metrics include failed writes/reads as incorrect. Inference-only metrics are separately shown for documents with every required read successful.",
+      "metrics": {
+        "coarse_correct": {
+          "ci95": [
+            0.4888888888888889,
+            0.7555555555555555
+          ],
+          "mean": 0.6222222222222222,
+          "n_documents": 45
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.022222222222222223,
+            0.2
+          ],
+          "mean": 0.1111111111111111,
+          "n_documents": 45
+        },
+        "fine_correct": {
+          "ci95": [
+            0.35555555555555557,
+            0.6666666666666666
+          ],
+          "mean": 0.5111111111111111,
+          "n_documents": 45
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.5777777777777777,
+            0.8444444444444444
+          ],
+          "mean": 0.7111111111111111,
+          "n_documents": 45
+        },
+        "recognition_close": {
+          "ci95": [
+            0.37777777777777777,
+            0.6666666666666666
+          ],
+          "mean": 0.5111111111111111,
+          "n_documents": 45
+        }
+      },
+      "metrics_successful_documents_only": {
+        "coarse_correct": {
+          "ci95": [
+            0.4888888888888889,
+            0.7555555555555555
+          ],
+          "mean": 0.6222222222222222,
+          "n_documents": 45
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.022222222222222223,
+            0.2
+          ],
+          "mean": 0.1111111111111111,
+          "n_documents": 45
+        },
+        "fine_correct": {
+          "ci95": [
+            0.35555555555555557,
+            0.6666666666666666
+          ],
+          "mean": 0.5111111111111111,
+          "n_documents": 45
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.5777777777777777,
+            0.8444444444444444
+          ],
+          "mean": 0.7111111111111111,
+          "n_documents": 45
+        },
+        "recognition_close": {
+          "ci95": [
+            0.37777777777777777,
+            0.6666666666666666
+          ],
+          "mean": 0.5111111111111111,
+          "n_documents": 45
+        }
+      },
+      "per_seed": {
+        "42": {
+          "coarse_correct": {
+            "mean": 0.6222222222222222,
+            "n_documents": 45
+          },
+          "coarse_minus_fine": {
+            "mean": 0.1111111111111111,
+            "n_documents": 45
+          },
+          "fine_correct": {
+            "mean": 0.5111111111111111,
+            "n_documents": 45
+          },
+          "recognition_broad": {
+            "mean": 0.7111111111111111,
+            "n_documents": 45
+          },
+          "recognition_close": {
+            "mean": 0.5111111111111111,
+            "n_documents": 45
+          }
+        }
+      },
+      "provisional": true,
+      "resource_status_counts": {
+        "ok": 135
+      },
+      "study_task": "granularity_v2",
+      "successful_documents": 45,
+      "target_documents": 64
+    },
+    {
+      "condition": "B",
+      "conditional_counts": {
+        "initially_correct_denominator": 3,
+        "successful_switch_numerator": 0
+      },
+      "dataset": "fictionalqa",
+      "documents": 64,
+      "human_review_status": "pending",
+      "method": "ga",
+      "metric_denominator_policy": "Fixed documents; operational metrics include failed writes/reads as incorrect. Inference-only metrics are separately shown for documents with every required read successful.",
+      "metrics": {
+        "correct_before_and_after": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 64
+        },
+        "new_correct": {
+          "ci95": [
+            0.0,
+            0.046875
+          ],
+          "mean": 0.015625,
+          "n_documents": 64
+        },
+        "obsolete_answer_after_edit": {
+          "ci95": [
+            0.0,
+            0.046875
+          ],
+          "mean": 0.015625,
+          "n_documents": 64
+        },
+        "original_correct": {
+          "ci95": [
+            0.0,
+            0.109375
+          ],
+          "mean": 0.046875,
+          "n_documents": 64
+        },
+        "same_text_target_disagreement": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 64
+        },
+        "unchanged_accuracy_delta": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 64
+        },
+        "unchanged_edited_correct": {
+          "ci95": [
+            0.0546875,
+            0.171875
+          ],
+          "mean": 0.109375,
+          "n_documents": 64
+        },
+        "unchanged_lost_correct_unconditional": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 64
+        },
+        "unchanged_original_correct": {
+          "ci95": [
+            0.0546875,
+            0.171875
+          ],
+          "mean": 0.109375,
+          "n_documents": 64
+        }
+      },
+      "metrics_successful_documents_only": {
+        "correct_before_and_after": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 64
+        },
+        "new_correct": {
+          "ci95": [
+            0.0,
+            0.046875
+          ],
+          "mean": 0.015625,
+          "n_documents": 64
+        },
+        "obsolete_answer_after_edit": {
+          "ci95": [
+            0.0,
+            0.046875
+          ],
+          "mean": 0.015625,
+          "n_documents": 64
+        },
+        "original_correct": {
+          "ci95": [
+            0.0,
+            0.109375
+          ],
+          "mean": 0.046875,
+          "n_documents": 64
+        },
+        "same_text_target_disagreement": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 64
+        },
+        "unchanged_accuracy_delta": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 64
+        },
+        "unchanged_edited_correct": {
+          "ci95": [
+            0.0546875,
+            0.171875
+          ],
+          "mean": 0.109375,
+          "n_documents": 64
+        },
+        "unchanged_lost_correct_unconditional": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 64
+        },
+        "unchanged_original_correct": {
+          "ci95": [
+            0.0546875,
+            0.171875
+          ],
+          "mean": 0.109375,
+          "n_documents": 64
+        }
+      },
+      "per_seed": {
+        "42": {
+          "correct_before_and_after": {
+            "mean": 0.0,
+            "n_documents": 64
+          },
+          "new_correct": {
+            "mean": 0.015625,
+            "n_documents": 64
+          },
+          "obsolete_answer_after_edit": {
+            "mean": 0.015625,
+            "n_documents": 64
+          },
+          "original_correct": {
+            "mean": 0.046875,
+            "n_documents": 64
+          },
+          "same_text_target_disagreement": {
+            "mean": 0.0,
+            "n_documents": 64
+          },
+          "unchanged_accuracy_delta": {
+            "mean": 0.0,
+            "n_documents": 64
+          },
+          "unchanged_edited_correct": {
+            "mean": 0.109375,
+            "n_documents": 64
+          },
+          "unchanged_lost_correct_unconditional": {
+            "mean": 0.0,
+            "n_documents": 64
+          },
+          "unchanged_original_correct": {
+            "mean": 0.109375,
+            "n_documents": 64
+          }
+        }
+      },
+      "provisional": true,
+      "resource_status_counts": {
+        "ok": 576
+      },
+      "study_task": "single_fact_edit_v2",
+      "successful_documents": 64,
+      "target_documents": 64
+    },
+    {
+      "condition": "C",
+      "conditional_counts": {
+        "initially_correct_denominator": 50,
+        "successful_switch_numerator": 48
+      },
+      "dataset": "fictionalqa",
+      "documents": 58,
+      "human_review_status": "pending",
+      "method": "ga",
+      "metric_denominator_policy": "Fixed documents; operational metrics include failed writes/reads as incorrect. Inference-only metrics are separately shown for documents with every required read successful.",
+      "metrics": {
+        "correct_before_and_after": {
+          "ci95": [
+            0.7241379310344828,
+            0.9137931034482759
+          ],
+          "mean": 0.8275862068965517,
+          "n_documents": 58
+        },
+        "new_correct": {
+          "ci95": [
+            0.8103448275862069,
+            0.9655172413793104
+          ],
+          "mean": 0.896551724137931,
+          "n_documents": 58
+        },
+        "obsolete_answer_after_edit": {
+          "ci95": [
+            0.0,
+            0.05172413793103448
+          ],
+          "mean": 0.017241379310344827,
+          "n_documents": 58
+        },
+        "original_correct": {
+          "ci95": [
+            0.7758620689655172,
+            0.9482758620689655
+          ],
+          "mean": 0.8620689655172413,
+          "n_documents": 58
+        },
+        "same_text_target_disagreement": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 58
+        },
+        "unchanged_accuracy_delta": {
+          "ci95": [
+            -0.04310344827586207,
+            0.0
+          ],
+          "mean": -0.017241379310344827,
+          "n_documents": 58
+        },
+        "unchanged_edited_correct": {
+          "ci95": [
+            0.8189655172413793,
+            0.9482758620689655
+          ],
+          "mean": 0.8879310344827587,
+          "n_documents": 58
+        },
+        "unchanged_lost_correct_unconditional": {
+          "ci95": [
+            0.0,
+            0.04310344827586207
+          ],
+          "mean": 0.017241379310344827,
+          "n_documents": 58
+        },
+        "unchanged_original_correct": {
+          "ci95": [
+            0.8362068965517241,
+            0.9655172413793104
+          ],
+          "mean": 0.9051724137931034,
+          "n_documents": 58
+        }
+      },
+      "metrics_successful_documents_only": {
+        "correct_before_and_after": {
+          "ci95": [
+            0.7241379310344828,
+            0.9137931034482759
+          ],
+          "mean": 0.8275862068965517,
+          "n_documents": 58
+        },
+        "new_correct": {
+          "ci95": [
+            0.8103448275862069,
+            0.9655172413793104
+          ],
+          "mean": 0.896551724137931,
+          "n_documents": 58
+        },
+        "obsolete_answer_after_edit": {
+          "ci95": [
+            0.0,
+            0.05172413793103448
+          ],
+          "mean": 0.017241379310344827,
+          "n_documents": 58
+        },
+        "original_correct": {
+          "ci95": [
+            0.7758620689655172,
+            0.9482758620689655
+          ],
+          "mean": 0.8620689655172413,
+          "n_documents": 58
+        },
+        "same_text_target_disagreement": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 58
+        },
+        "unchanged_accuracy_delta": {
+          "ci95": [
+            -0.04310344827586207,
+            0.0
+          ],
+          "mean": -0.017241379310344827,
+          "n_documents": 58
+        },
+        "unchanged_edited_correct": {
+          "ci95": [
+            0.8189655172413793,
+            0.9482758620689655
+          ],
+          "mean": 0.8879310344827587,
+          "n_documents": 58
+        },
+        "unchanged_lost_correct_unconditional": {
+          "ci95": [
+            0.0,
+            0.04310344827586207
+          ],
+          "mean": 0.017241379310344827,
+          "n_documents": 58
+        },
+        "unchanged_original_correct": {
+          "ci95": [
+            0.8362068965517241,
+            0.9655172413793104
+          ],
+          "mean": 0.9051724137931034,
+          "n_documents": 58
+        }
+      },
+      "per_seed": {
+        "42": {
+          "correct_before_and_after": {
+            "mean": 0.8275862068965517,
+            "n_documents": 58
+          },
+          "new_correct": {
+            "mean": 0.896551724137931,
+            "n_documents": 58
+          },
+          "obsolete_answer_after_edit": {
+            "mean": 0.017241379310344827,
+            "n_documents": 58
+          },
+          "original_correct": {
+            "mean": 0.8620689655172413,
+            "n_documents": 58
+          },
+          "same_text_target_disagreement": {
+            "mean": 0.0,
+            "n_documents": 58
+          },
+          "unchanged_accuracy_delta": {
+            "mean": -0.017241379310344827,
+            "n_documents": 58
+          },
+          "unchanged_edited_correct": {
+            "mean": 0.8879310344827587,
+            "n_documents": 58
+          },
+          "unchanged_lost_correct_unconditional": {
+            "mean": 0.017241379310344827,
+            "n_documents": 58
+          },
+          "unchanged_original_correct": {
+            "mean": 0.9051724137931034,
+            "n_documents": 58
+          }
+        }
+      },
+      "provisional": true,
+      "resource_status_counts": {
+        "ok": 522
+      },
+      "study_task": "single_fact_edit_v2",
+      "successful_documents": 58,
+      "target_documents": 64
+    },
+    {
+      "condition": "P",
+      "conditional_counts": {
+        "initially_correct_denominator": 22,
+        "successful_switch_numerator": 13
+      },
+      "dataset": "fictionalqa",
+      "documents": 61,
+      "human_review_status": "pending",
+      "method": "ga",
+      "metric_denominator_policy": "Fixed documents; operational metrics include failed writes/reads as incorrect. Inference-only metrics are separately shown for documents with every required read successful.",
+      "metrics": {
+        "correct_before_and_after": {
+          "ci95": [
+            0.11475409836065574,
+            0.3114754098360656
+          ],
+          "mean": 0.21311475409836064,
+          "n_documents": 61
+        },
+        "new_correct": {
+          "ci95": [
+            0.2459016393442623,
+            0.47540983606557374
+          ],
+          "mean": 0.36065573770491804,
+          "n_documents": 61
+        },
+        "obsolete_answer_after_edit": {
+          "ci95": [
+            0.0,
+            0.04918032786885246
+          ],
+          "mean": 0.01639344262295082,
+          "n_documents": 61
+        },
+        "original_correct": {
+          "ci95": [
+            0.2459016393442623,
+            0.47540983606557374
+          ],
+          "mean": 0.36065573770491804,
+          "n_documents": 61
+        },
+        "same_text_target_disagreement": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 61
+        },
+        "unchanged_accuracy_delta": {
+          "ci95": [
+            -0.04918032786885246,
+            0.02459016393442623
+          ],
+          "mean": -0.00819672131147541,
+          "n_documents": 61
+        },
+        "unchanged_edited_correct": {
+          "ci95": [
+            0.3524590163934426,
+            0.5327868852459017
+          ],
+          "mean": 0.4426229508196721,
+          "n_documents": 61
+        },
+        "unchanged_lost_correct_unconditional": {
+          "ci95": [
+            0.0,
+            0.05737704918032787
+          ],
+          "mean": 0.02459016393442623,
+          "n_documents": 61
+        },
+        "unchanged_original_correct": {
+          "ci95": [
+            0.36065573770491804,
+            0.5409836065573771
+          ],
+          "mean": 0.45081967213114754,
+          "n_documents": 61
+        }
+      },
+      "metrics_successful_documents_only": {
+        "correct_before_and_after": {
+          "ci95": [
+            0.11475409836065574,
+            0.3114754098360656
+          ],
+          "mean": 0.21311475409836064,
+          "n_documents": 61
+        },
+        "new_correct": {
+          "ci95": [
+            0.2459016393442623,
+            0.47540983606557374
+          ],
+          "mean": 0.36065573770491804,
+          "n_documents": 61
+        },
+        "obsolete_answer_after_edit": {
+          "ci95": [
+            0.0,
+            0.04918032786885246
+          ],
+          "mean": 0.01639344262295082,
+          "n_documents": 61
+        },
+        "original_correct": {
+          "ci95": [
+            0.2459016393442623,
+            0.47540983606557374
+          ],
+          "mean": 0.36065573770491804,
+          "n_documents": 61
+        },
+        "same_text_target_disagreement": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 61
+        },
+        "unchanged_accuracy_delta": {
+          "ci95": [
+            -0.04918032786885246,
+            0.02459016393442623
+          ],
+          "mean": -0.00819672131147541,
+          "n_documents": 61
+        },
+        "unchanged_edited_correct": {
+          "ci95": [
+            0.3524590163934426,
+            0.5327868852459017
+          ],
+          "mean": 0.4426229508196721,
+          "n_documents": 61
+        },
+        "unchanged_lost_correct_unconditional": {
+          "ci95": [
+            0.0,
+            0.05737704918032787
+          ],
+          "mean": 0.02459016393442623,
+          "n_documents": 61
+        },
+        "unchanged_original_correct": {
+          "ci95": [
+            0.36065573770491804,
+            0.5409836065573771
+          ],
+          "mean": 0.45081967213114754,
+          "n_documents": 61
+        }
+      },
+      "per_seed": {
+        "42": {
+          "correct_before_and_after": {
+            "mean": 0.21311475409836064,
+            "n_documents": 61
+          },
+          "new_correct": {
+            "mean": 0.36065573770491804,
+            "n_documents": 61
+          },
+          "obsolete_answer_after_edit": {
+            "mean": 0.01639344262295082,
+            "n_documents": 61
+          },
+          "original_correct": {
+            "mean": 0.36065573770491804,
+            "n_documents": 61
+          },
+          "same_text_target_disagreement": {
+            "mean": 0.0,
+            "n_documents": 61
+          },
+          "unchanged_accuracy_delta": {
+            "mean": -0.00819672131147541,
+            "n_documents": 61
+          },
+          "unchanged_edited_correct": {
+            "mean": 0.4426229508196721,
+            "n_documents": 61
+          },
+          "unchanged_lost_correct_unconditional": {
+            "mean": 0.02459016393442623,
+            "n_documents": 61
+          },
+          "unchanged_original_correct": {
+            "mean": 0.45081967213114754,
+            "n_documents": 61
+          }
+        }
+      },
+      "provisional": true,
+      "resource_status_counts": {
+        "ok": 549
+      },
+      "study_task": "single_fact_edit_v2",
+      "successful_documents": 61,
+      "target_documents": 64
+    },
+    {
+      "condition": "B",
+      "conditional_counts": {
+        "initially_correct_denominator": 10,
+        "successful_switch_numerator": 1
+      },
+      "dataset": "multifieldqa",
+      "documents": 62,
+      "human_review_status": "pending",
+      "method": "ga",
+      "metric_denominator_policy": "Fixed documents; operational metrics include failed writes/reads as incorrect. Inference-only metrics are separately shown for documents with every required read successful.",
+      "metrics": {
+        "correct_before_and_after": {
+          "ci95": [
+            0.0,
+            0.04838709677419355
+          ],
+          "mean": 0.016129032258064516,
+          "n_documents": 62
+        },
+        "new_correct": {
+          "ci95": [
+            0.0,
+            0.04838709677419355
+          ],
+          "mean": 0.016129032258064516,
+          "n_documents": 62
+        },
+        "obsolete_answer_after_edit": {
+          "ci95": [
+            0.04838709677419355,
+            0.22580645161290322
+          ],
+          "mean": 0.12903225806451613,
+          "n_documents": 62
+        },
+        "original_correct": {
+          "ci95": [
+            0.08064516129032258,
+            0.25806451612903225
+          ],
+          "mean": 0.16129032258064516,
+          "n_documents": 62
+        },
+        "same_text_target_disagreement": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 62
+        },
+        "unchanged_accuracy_delta": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 62
+        },
+        "unchanged_edited_correct": {
+          "ci95": [
+            0.1693548387096774,
+            0.3387096774193548
+          ],
+          "mean": 0.25,
+          "n_documents": 62
+        },
+        "unchanged_lost_correct_unconditional": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 62
+        },
+        "unchanged_original_correct": {
+          "ci95": [
+            0.1693548387096774,
+            0.3387096774193548
+          ],
+          "mean": 0.25,
+          "n_documents": 62
+        }
+      },
+      "metrics_successful_documents_only": {
+        "correct_before_and_after": {
+          "ci95": [
+            0.0,
+            0.04838709677419355
+          ],
+          "mean": 0.016129032258064516,
+          "n_documents": 62
+        },
+        "new_correct": {
+          "ci95": [
+            0.0,
+            0.04838709677419355
+          ],
+          "mean": 0.016129032258064516,
+          "n_documents": 62
+        },
+        "obsolete_answer_after_edit": {
+          "ci95": [
+            0.04838709677419355,
+            0.22580645161290322
+          ],
+          "mean": 0.12903225806451613,
+          "n_documents": 62
+        },
+        "original_correct": {
+          "ci95": [
+            0.08064516129032258,
+            0.25806451612903225
+          ],
+          "mean": 0.16129032258064516,
+          "n_documents": 62
+        },
+        "same_text_target_disagreement": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 62
+        },
+        "unchanged_accuracy_delta": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 62
+        },
+        "unchanged_edited_correct": {
+          "ci95": [
+            0.1693548387096774,
+            0.3387096774193548
+          ],
+          "mean": 0.25,
+          "n_documents": 62
+        },
+        "unchanged_lost_correct_unconditional": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 62
+        },
+        "unchanged_original_correct": {
+          "ci95": [
+            0.1693548387096774,
+            0.3387096774193548
+          ],
+          "mean": 0.25,
+          "n_documents": 62
+        }
+      },
+      "per_seed": {
+        "42": {
+          "correct_before_and_after": {
+            "mean": 0.016129032258064516,
+            "n_documents": 62
+          },
+          "new_correct": {
+            "mean": 0.016129032258064516,
+            "n_documents": 62
+          },
+          "obsolete_answer_after_edit": {
+            "mean": 0.12903225806451613,
+            "n_documents": 62
+          },
+          "original_correct": {
+            "mean": 0.16129032258064516,
+            "n_documents": 62
+          },
+          "same_text_target_disagreement": {
+            "mean": 0.0,
+            "n_documents": 62
+          },
+          "unchanged_accuracy_delta": {
+            "mean": 0.0,
+            "n_documents": 62
+          },
+          "unchanged_edited_correct": {
+            "mean": 0.25,
+            "n_documents": 62
+          },
+          "unchanged_lost_correct_unconditional": {
+            "mean": 0.0,
+            "n_documents": 62
+          },
+          "unchanged_original_correct": {
+            "mean": 0.25,
+            "n_documents": 62
+          }
+        }
+      },
+      "provisional": true,
+      "resource_status_counts": {
+        "ok": 558
+      },
+      "study_task": "single_fact_edit_v2",
+      "successful_documents": 62,
+      "target_documents": 64
+    },
+    {
+      "condition": "C",
+      "conditional_counts": {
+        "initially_correct_denominator": 51,
+        "successful_switch_numerator": 48
+      },
+      "dataset": "multifieldqa",
+      "documents": 55,
+      "human_review_status": "pending",
+      "method": "ga",
+      "metric_denominator_policy": "Fixed documents; operational metrics include failed writes/reads as incorrect. Inference-only metrics are separately shown for documents with every required read successful.",
+      "metrics": {
+        "correct_before_and_after": {
+          "ci95": [
+            0.7818181818181819,
+            0.9454545454545454
+          ],
+          "mean": 0.8727272727272727,
+          "n_documents": 55
+        },
+        "new_correct": {
+          "ci95": [
+            0.8,
+            0.9636363636363636
+          ],
+          "mean": 0.8909090909090909,
+          "n_documents": 55
+        },
+        "obsolete_answer_after_edit": {
+          "ci95": [
+            0.0,
+            0.09090909090909091
+          ],
+          "mean": 0.03636363636363636,
+          "n_documents": 55
+        },
+        "original_correct": {
+          "ci95": [
+            0.8545454545454545,
+            0.9818181818181818
+          ],
+          "mean": 0.9272727272727272,
+          "n_documents": 55
+        },
+        "same_text_target_disagreement": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 55
+        },
+        "unchanged_accuracy_delta": {
+          "ci95": [
+            -0.045454545454545456,
+            0.01818181818181818
+          ],
+          "mean": -0.00909090909090909,
+          "n_documents": 55
+        },
+        "unchanged_edited_correct": {
+          "ci95": [
+            0.7818181818181819,
+            0.9181818181818182
+          ],
+          "mean": 0.8545454545454545,
+          "n_documents": 55
+        },
+        "unchanged_lost_correct_unconditional": {
+          "ci95": [
+            0.0,
+            0.06363636363636363
+          ],
+          "mean": 0.02727272727272727,
+          "n_documents": 55
+        },
+        "unchanged_original_correct": {
+          "ci95": [
+            0.7909090909090909,
+            0.9272727272727272
+          ],
+          "mean": 0.8636363636363636,
+          "n_documents": 55
+        }
+      },
+      "metrics_successful_documents_only": {
+        "correct_before_and_after": {
+          "ci95": [
+            0.7818181818181819,
+            0.9454545454545454
+          ],
+          "mean": 0.8727272727272727,
+          "n_documents": 55
+        },
+        "new_correct": {
+          "ci95": [
+            0.8,
+            0.9636363636363636
+          ],
+          "mean": 0.8909090909090909,
+          "n_documents": 55
+        },
+        "obsolete_answer_after_edit": {
+          "ci95": [
+            0.0,
+            0.09090909090909091
+          ],
+          "mean": 0.03636363636363636,
+          "n_documents": 55
+        },
+        "original_correct": {
+          "ci95": [
+            0.8545454545454545,
+            0.9818181818181818
+          ],
+          "mean": 0.9272727272727272,
+          "n_documents": 55
+        },
+        "same_text_target_disagreement": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 55
+        },
+        "unchanged_accuracy_delta": {
+          "ci95": [
+            -0.045454545454545456,
+            0.01818181818181818
+          ],
+          "mean": -0.00909090909090909,
+          "n_documents": 55
+        },
+        "unchanged_edited_correct": {
+          "ci95": [
+            0.7818181818181819,
+            0.9181818181818182
+          ],
+          "mean": 0.8545454545454545,
+          "n_documents": 55
+        },
+        "unchanged_lost_correct_unconditional": {
+          "ci95": [
+            0.0,
+            0.06363636363636363
+          ],
+          "mean": 0.02727272727272727,
+          "n_documents": 55
+        },
+        "unchanged_original_correct": {
+          "ci95": [
+            0.7909090909090909,
+            0.9272727272727272
+          ],
+          "mean": 0.8636363636363636,
+          "n_documents": 55
+        }
+      },
+      "per_seed": {
+        "42": {
+          "correct_before_and_after": {
+            "mean": 0.8727272727272727,
+            "n_documents": 55
+          },
+          "new_correct": {
+            "mean": 0.8909090909090909,
+            "n_documents": 55
+          },
+          "obsolete_answer_after_edit": {
+            "mean": 0.03636363636363636,
+            "n_documents": 55
+          },
+          "original_correct": {
+            "mean": 0.9272727272727272,
+            "n_documents": 55
+          },
+          "same_text_target_disagreement": {
+            "mean": 0.0,
+            "n_documents": 55
+          },
+          "unchanged_accuracy_delta": {
+            "mean": -0.00909090909090909,
+            "n_documents": 55
+          },
+          "unchanged_edited_correct": {
+            "mean": 0.8545454545454545,
+            "n_documents": 55
+          },
+          "unchanged_lost_correct_unconditional": {
+            "mean": 0.02727272727272727,
+            "n_documents": 55
+          },
+          "unchanged_original_correct": {
+            "mean": 0.8636363636363636,
+            "n_documents": 55
+          }
+        }
+      },
+      "provisional": true,
+      "resource_status_counts": {
+        "ok": 495
+      },
+      "study_task": "single_fact_edit_v2",
+      "successful_documents": 55,
+      "target_documents": 64
+    },
+    {
+      "condition": "P",
+      "conditional_counts": {
+        "initially_correct_denominator": 16,
+        "successful_switch_numerator": 2
+      },
+      "dataset": "multifieldqa",
+      "documents": 64,
+      "human_review_status": "pending",
+      "method": "ga",
+      "metric_denominator_policy": "Fixed documents; operational metrics include failed writes/reads as incorrect. Inference-only metrics are separately shown for documents with every required read successful.",
+      "metrics": {
+        "correct_before_and_after": {
+          "ci95": [
+            0.0,
+            0.078125
+          ],
+          "mean": 0.03125,
+          "n_documents": 64
+        },
+        "new_correct": {
+          "ci95": [
+            0.015625,
+            0.15625
+          ],
+          "mean": 0.078125,
+          "n_documents": 64
+        },
+        "obsolete_answer_after_edit": {
+          "ci95": [
+            0.09375,
+            0.265625
+          ],
+          "mean": 0.171875,
+          "n_documents": 64
+        },
+        "original_correct": {
+          "ci95": [
+            0.15625,
+            0.359375
+          ],
+          "mean": 0.25,
+          "n_documents": 64
+        },
+        "same_text_target_disagreement": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 64
+        },
+        "unchanged_accuracy_delta": {
+          "ci95": [
+            -0.03125,
+            0.03125
+          ],
+          "mean": 0.0,
+          "n_documents": 64
+        },
+        "unchanged_edited_correct": {
+          "ci95": [
+            0.15625,
+            0.328125
+          ],
+          "mean": 0.2421875,
+          "n_documents": 64
+        },
+        "unchanged_lost_correct_unconditional": {
+          "ci95": [
+            0.0,
+            0.0390625
+          ],
+          "mean": 0.015625,
+          "n_documents": 64
+        },
+        "unchanged_original_correct": {
+          "ci95": [
+            0.1640625,
+            0.3203125
+          ],
+          "mean": 0.2421875,
+          "n_documents": 64
+        }
+      },
+      "metrics_successful_documents_only": {
+        "correct_before_and_after": {
+          "ci95": [
+            0.0,
+            0.078125
+          ],
+          "mean": 0.03125,
+          "n_documents": 64
+        },
+        "new_correct": {
+          "ci95": [
+            0.015625,
+            0.15625
+          ],
+          "mean": 0.078125,
+          "n_documents": 64
+        },
+        "obsolete_answer_after_edit": {
+          "ci95": [
+            0.09375,
+            0.265625
+          ],
+          "mean": 0.171875,
+          "n_documents": 64
+        },
+        "original_correct": {
+          "ci95": [
+            0.15625,
+            0.359375
+          ],
+          "mean": 0.25,
+          "n_documents": 64
+        },
+        "same_text_target_disagreement": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 64
+        },
+        "unchanged_accuracy_delta": {
+          "ci95": [
+            -0.03125,
+            0.03125
+          ],
+          "mean": 0.0,
+          "n_documents": 64
+        },
+        "unchanged_edited_correct": {
+          "ci95": [
+            0.15625,
+            0.328125
+          ],
+          "mean": 0.2421875,
+          "n_documents": 64
+        },
+        "unchanged_lost_correct_unconditional": {
+          "ci95": [
+            0.0,
+            0.0390625
+          ],
+          "mean": 0.015625,
+          "n_documents": 64
+        },
+        "unchanged_original_correct": {
+          "ci95": [
+            0.1640625,
+            0.3203125
+          ],
+          "mean": 0.2421875,
+          "n_documents": 64
+        }
+      },
+      "per_seed": {
+        "42": {
+          "correct_before_and_after": {
+            "mean": 0.03125,
+            "n_documents": 64
+          },
+          "new_correct": {
+            "mean": 0.078125,
+            "n_documents": 64
+          },
+          "obsolete_answer_after_edit": {
+            "mean": 0.171875,
+            "n_documents": 64
+          },
+          "original_correct": {
+            "mean": 0.25,
+            "n_documents": 64
+          },
+          "same_text_target_disagreement": {
+            "mean": 0.0,
+            "n_documents": 64
+          },
+          "unchanged_accuracy_delta": {
+            "mean": 0.0,
+            "n_documents": 64
+          },
+          "unchanged_edited_correct": {
+            "mean": 0.2421875,
+            "n_documents": 64
+          },
+          "unchanged_lost_correct_unconditional": {
+            "mean": 0.015625,
+            "n_documents": 64
+          },
+          "unchanged_original_correct": {
+            "mean": 0.2421875,
+            "n_documents": 64
+          }
+        }
+      },
+      "provisional": true,
+      "resource_status_counts": {
+        "ok": 576
+      },
+      "study_task": "single_fact_edit_v2",
+      "successful_documents": 64,
+      "target_documents": 64
+    },
+    {
+      "condition": "B",
+      "conditional_counts": {
+        "initially_correct_denominator": 0,
+        "successful_switch_numerator": 0
+      },
+      "dataset": "multifieldqa",
+      "documents": 3,
+      "human_review_status": "pending",
+      "method": "lift",
+      "metric_denominator_policy": "Fixed documents; operational metrics include failed writes/reads as incorrect. Inference-only metrics are separately shown for documents with every required read successful.",
+      "metrics": {
+        "correct_before_and_after": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 3
+        },
+        "new_correct": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 3
+        },
+        "obsolete_answer_after_edit": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 3
+        },
+        "original_correct": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 3
+        },
+        "unchanged_accuracy_delta": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 3
+        },
+        "unchanged_edited_correct": {
+          "ci95": [
+            0.0,
+            0.5
+          ],
+          "mean": 0.16666666666666666,
+          "n_documents": 3
+        },
+        "unchanged_lost_correct_unconditional": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 3
+        },
+        "unchanged_original_correct": {
+          "ci95": [
+            0.0,
+            0.5
+          ],
+          "mean": 0.16666666666666666,
+          "n_documents": 3
+        }
+      },
+      "metrics_successful_documents_only": {
+        "correct_before_and_after": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 3
+        },
+        "new_correct": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 3
+        },
+        "obsolete_answer_after_edit": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 3
+        },
+        "original_correct": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 3
+        },
+        "unchanged_accuracy_delta": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 3
+        },
+        "unchanged_edited_correct": {
+          "ci95": [
+            0.0,
+            0.5
+          ],
+          "mean": 0.16666666666666666,
+          "n_documents": 3
+        },
+        "unchanged_lost_correct_unconditional": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 3
+        },
+        "unchanged_original_correct": {
+          "ci95": [
+            0.0,
+            0.5
+          ],
+          "mean": 0.16666666666666666,
+          "n_documents": 3
+        }
+      },
+      "per_seed": {
+        "42": {
+          "correct_before_and_after": {
+            "mean": 0.0,
+            "n_documents": 3
+          },
+          "new_correct": {
+            "mean": 0.0,
+            "n_documents": 3
+          },
+          "obsolete_answer_after_edit": {
+            "mean": 0.0,
+            "n_documents": 3
+          },
+          "original_correct": {
+            "mean": 0.0,
+            "n_documents": 3
+          },
+          "unchanged_accuracy_delta": {
+            "mean": 0.0,
+            "n_documents": 3
+          },
+          "unchanged_edited_correct": {
+            "mean": 0.16666666666666666,
+            "n_documents": 3
+          },
+          "unchanged_lost_correct_unconditional": {
+            "mean": 0.0,
+            "n_documents": 3
+          },
+          "unchanged_original_correct": {
+            "mean": 0.16666666666666666,
+            "n_documents": 3
+          }
+        }
+      },
+      "provisional": true,
+      "resource_status_counts": {
+        "ok": 18
+      },
+      "study_task": "single_fact_edit_v2",
+      "successful_documents": 3,
+      "target_documents": 64
+    },
+    {
+      "condition": "C",
+      "conditional_counts": {
+        "initially_correct_denominator": 3,
+        "successful_switch_numerator": 3
+      },
+      "dataset": "multifieldqa",
+      "documents": 3,
+      "human_review_status": "pending",
+      "method": "lift",
+      "metric_denominator_policy": "Fixed documents; operational metrics include failed writes/reads as incorrect. Inference-only metrics are separately shown for documents with every required read successful.",
+      "metrics": {
+        "correct_before_and_after": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n_documents": 3
+        },
+        "new_correct": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n_documents": 3
+        },
+        "obsolete_answer_after_edit": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 3
+        },
+        "original_correct": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n_documents": 3
+        },
+        "unchanged_accuracy_delta": {
+          "ci95": [
+            -0.5,
+            0.0
+          ],
+          "mean": -0.16666666666666666,
+          "n_documents": 3
+        },
+        "unchanged_edited_correct": {
+          "ci95": [
+            0.5,
+            1.0
+          ],
+          "mean": 0.8333333333333334,
+          "n_documents": 3
+        },
+        "unchanged_lost_correct_unconditional": {
+          "ci95": [
+            0.0,
+            0.5
+          ],
+          "mean": 0.16666666666666666,
+          "n_documents": 3
+        },
+        "unchanged_original_correct": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n_documents": 3
+        }
+      },
+      "metrics_successful_documents_only": {
+        "correct_before_and_after": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n_documents": 3
+        },
+        "new_correct": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n_documents": 3
+        },
+        "obsolete_answer_after_edit": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 3
+        },
+        "original_correct": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n_documents": 3
+        },
+        "unchanged_accuracy_delta": {
+          "ci95": [
+            -0.5,
+            0.0
+          ],
+          "mean": -0.16666666666666666,
+          "n_documents": 3
+        },
+        "unchanged_edited_correct": {
+          "ci95": [
+            0.5,
+            1.0
+          ],
+          "mean": 0.8333333333333334,
+          "n_documents": 3
+        },
+        "unchanged_lost_correct_unconditional": {
+          "ci95": [
+            0.0,
+            0.5
+          ],
+          "mean": 0.16666666666666666,
+          "n_documents": 3
+        },
+        "unchanged_original_correct": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n_documents": 3
+        }
+      },
+      "per_seed": {
+        "42": {
+          "correct_before_and_after": {
+            "mean": 1.0,
+            "n_documents": 3
+          },
+          "new_correct": {
+            "mean": 1.0,
+            "n_documents": 3
+          },
+          "obsolete_answer_after_edit": {
+            "mean": 0.0,
+            "n_documents": 3
+          },
+          "original_correct": {
+            "mean": 1.0,
+            "n_documents": 3
+          },
+          "unchanged_accuracy_delta": {
+            "mean": -0.16666666666666666,
+            "n_documents": 3
+          },
+          "unchanged_edited_correct": {
+            "mean": 0.8333333333333334,
+            "n_documents": 3
+          },
+          "unchanged_lost_correct_unconditional": {
+            "mean": 0.16666666666666666,
+            "n_documents": 3
+          },
+          "unchanged_original_correct": {
+            "mean": 1.0,
+            "n_documents": 3
+          }
+        }
+      },
+      "provisional": true,
+      "resource_status_counts": {
+        "ok": 18
+      },
+      "study_task": "single_fact_edit_v2",
+      "successful_documents": 3,
+      "target_documents": 64
+    },
+    {
+      "condition": "P",
+      "conditional_counts": {
+        "initially_correct_denominator": 3,
+        "successful_switch_numerator": 2
+      },
+      "dataset": "multifieldqa",
+      "documents": 3,
+      "human_review_status": "pending",
+      "method": "lift",
+      "metric_denominator_policy": "Fixed documents; operational metrics include failed writes/reads as incorrect. Inference-only metrics are separately shown for documents with every required read successful.",
+      "metrics": {
+        "correct_before_and_after": {
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "mean": 0.6666666666666666,
+          "n_documents": 3
+        },
+        "new_correct": {
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "mean": 0.6666666666666666,
+          "n_documents": 3
+        },
+        "obsolete_answer_after_edit": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 3
+        },
+        "original_correct": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n_documents": 3
+        },
+        "unchanged_accuracy_delta": {
+          "ci95": [
+            -0.5,
+            0.5
+          ],
+          "mean": -0.16666666666666666,
+          "n_documents": 3
+        },
+        "unchanged_edited_correct": {
+          "ci95": [
+            0.0,
+            0.5
+          ],
+          "mean": 0.3333333333333333,
+          "n_documents": 3
+        },
+        "unchanged_lost_correct_unconditional": {
+          "ci95": [
+            0.0,
+            0.5
+          ],
+          "mean": 0.3333333333333333,
+          "n_documents": 3
+        },
+        "unchanged_original_correct": {
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "mean": 0.5,
+          "n_documents": 3
+        }
+      },
+      "metrics_successful_documents_only": {
+        "correct_before_and_after": {
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "mean": 0.6666666666666666,
+          "n_documents": 3
+        },
+        "new_correct": {
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "mean": 0.6666666666666666,
+          "n_documents": 3
+        },
+        "obsolete_answer_after_edit": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_documents": 3
+        },
+        "original_correct": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n_documents": 3
+        },
+        "unchanged_accuracy_delta": {
+          "ci95": [
+            -0.5,
+            0.5
+          ],
+          "mean": -0.16666666666666666,
+          "n_documents": 3
+        },
+        "unchanged_edited_correct": {
+          "ci95": [
+            0.0,
+            0.5
+          ],
+          "mean": 0.3333333333333333,
+          "n_documents": 3
+        },
+        "unchanged_lost_correct_unconditional": {
+          "ci95": [
+            0.0,
+            0.5
+          ],
+          "mean": 0.3333333333333333,
+          "n_documents": 3
+        },
+        "unchanged_original_correct": {
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "mean": 0.5,
+          "n_documents": 3
+        }
+      },
+      "per_seed": {
+        "42": {
+          "correct_before_and_after": {
+            "mean": 0.6666666666666666,
+            "n_documents": 3
+          },
+          "new_correct": {
+            "mean": 0.6666666666666666,
+            "n_documents": 3
+          },
+          "obsolete_answer_after_edit": {
+            "mean": 0.0,
+            "n_documents": 3
+          },
+          "original_correct": {
+            "mean": 1.0,
+            "n_documents": 3
+          },
+          "unchanged_accuracy_delta": {
+            "mean": -0.16666666666666666,
+            "n_documents": 3
+          },
+          "unchanged_edited_correct": {
+            "mean": 0.3333333333333333,
+            "n_documents": 3
+          },
+          "unchanged_lost_correct_unconditional": {
+            "mean": 0.3333333333333333,
+            "n_documents": 3
+          },
+          "unchanged_original_correct": {
+            "mean": 0.5,
+            "n_documents": 3
+          }
+        }
+      },
+      "provisional": true,
+      "resource_status_counts": {
+        "ok": 18
+      },
+      "study_task": "single_fact_edit_v2",
+      "successful_documents": 3,
+      "target_documents": 64
+    }
+  ],
+  "rows": 4491,
+  "unresolved_document_condition_seed_groups": [
+    [
+      "single_fact_edit_v2",
+      "fictionalqa",
+      "ga",
+      "C",
+      "rf-fictionalqa-event_001",
+      42
+    ],
+    [
+      "single_fact_edit_v2",
+      "fictionalqa",
+      "ga",
+      "C",
+      "rf-fictionalqa-event_012",
+      42
+    ],
+    [
+      "single_fact_edit_v2",
+      "fictionalqa",
+      "ga",
+      "C",
+      "rf-fictionalqa-event_031",
+      42
+    ],
+    [
+      "single_fact_edit_v2",
+      "fictionalqa",
+      "ga",
+      "C",
+      "rf-fictionalqa-event_044",
+      42
+    ],
+    [
+      "single_fact_edit_v2",
+      "fictionalqa",
+      "ga",
+      "C",
+      "rf-fictionalqa-event_051",
+      42
+    ],
+    [
+      "single_fact_edit_v2",
+      "fictionalqa",
+      "ga",
+      "C",
+      "rf-fictionalqa-event_059",
+      42
+    ],
+    [
+      "single_fact_edit_v2",
+      "fictionalqa",
+      "ga",
+      "P",
+      "rf-fictionalqa-event_004",
+      42
+    ],
+    [
+      "single_fact_edit_v2",
+      "fictionalqa",
+      "ga",
+      "P",
+      "rf-fictionalqa-event_048",
+      42
+    ],
+    [
+      "single_fact_edit_v2",
+      "fictionalqa",
+      "ga",
+      "P",
+      "rf-fictionalqa-event_089",
+      42
+    ],
+    [
+      "single_fact_edit_v2",
+      "multifieldqa",
+      "ga",
+      "B",
+      "multifieldqa-29b768e3d6a1cf7692b2",
+      42
+    ],
+    [
+      "single_fact_edit_v2",
+      "multifieldqa",
+      "ga",
+      "B",
+      "multifieldqa-e18de053c9645f2e1ad8",
+      42
+    ],
+    [
+      "single_fact_edit_v2",
+      "multifieldqa",
+      "ga",
+      "C",
+      "multifieldqa-0f553dccb1c24ba29f53",
+      42
+    ],
+    [
+      "single_fact_edit_v2",
+      "multifieldqa",
+      "ga",
+      "C",
+      "multifieldqa-2449285a0a4b17e94915",
+      42
+    ],
+    [
+      "single_fact_edit_v2",
+      "multifieldqa",
+      "ga",
+      "C",
+      "multifieldqa-29b768e3d6a1cf7692b2",
+      42
+    ],
+    [
+      "single_fact_edit_v2",
+      "multifieldqa",
+      "ga",
+      "C",
+      "multifieldqa-3e6fbb65b6890a4cf020",
+      42
+    ],
+    [
+      "single_fact_edit_v2",
+      "multifieldqa",
+      "ga",
+      "C",
+      "multifieldqa-4f30068e4605b0a6e287",
+      42
+    ],
+    [
+      "single_fact_edit_v2",
+      "multifieldqa",
+      "ga",
+      "C",
+      "multifieldqa-79eb12fd71d8701f47bb",
+      42
+    ],
+    [
+      "single_fact_edit_v2",
+      "multifieldqa",
+      "ga",
+      "C",
+      "multifieldqa-b34bbf541acfbd52d829",
+      42
+    ],
+    [
+      "single_fact_edit_v2",
+      "multifieldqa",
+      "ga",
+      "C",
+      "multifieldqa-ce8a91afea80b36dd327",
+      42
+    ],
+    [
+      "single_fact_edit_v2",
+      "multifieldqa",
+      "ga",
+      "C",
+      "multifieldqa-efd3c94ac27f4998120b",
+      42
+    ]
+  ],
+  "unresolved_policy": "Unresolved judgments excluded from paired content scores, never counted as incorrect; all raw rows retained."
+}

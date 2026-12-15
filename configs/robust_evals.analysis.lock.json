@@ -1,0 +1,11 @@
+{
+  "files": {
+    "scripts/summarize_robust_evals.py": "6757e5a825212ca1d7ce70b34022cb9a32c16c4075ad6485457447dd0b460168",
+    "scripts/audit_natural_composition.py": "bc78b1bf83a113b15f0838d10e57ae51516da7f989568ec311cebbef36bf72dd",
+    "src/memory_study/analysis/robustness.py": "41e62efc28a3eb960587927162f984f6e34b983bf087927d5cc1d6af183d17e1",
+    "tests/test_robustness_analysis.py": "55a6cd04bc10ff96dfac639710f46f79fd7c47eec858d8faa31804bacbddf406",
+    "slurm/robust_summary.sbatch": "85a1964dcd9f5dc99ed147b6cd651c259f0c84513256b8bc4925ed9917cfc76b",
+    "scripts/launch_robust_evals.py": "69c07e1cc69d9b600a881d7d1096ae70e4a20e9750d510df11f62ae4623de43d"
+  },
+  "checks": "Five analysis edge-case tests passed before first GPU results."
+}

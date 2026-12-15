@@ -1,0 +1,49 @@
+
+\clearpage
+\section*{Axis 6 --- Updated general-ability preservation}
+\textbf{New --- November 18, 2026, 18:57 UTC results.}\par
+\textbf{What we test.} Does activating a document adapter impair unrelated tasks?
+\setup The same 96 GSM8K questions, 96 IFEval prompts and 98 MMLU-Pro questions are repeated for every document adapter. This scored snapshot contains 48/64 LIFT documents and all 64 GA/D2L documents. Scores are percentages. Intervals independently resample documents and unique probe IDs, keeping read conditions paired.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Task} & \shortstack{Documents} & \shortstack{Unique probes} & \shortstack{No memory} & \shortstack{Disabled} & \shortstack{Active}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Task} & \shortstack{Documents} & \shortstack{Unique probes} & \shortstack{No memory} & \shortstack{Disabled} & \shortstack{Active}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & GSM8K & 64 & 96 & 30.2 & 30.2 & 0.0\\
+GA & IFEval & 64 & 96 & 60.5 & 60.6 & 36.8\\
+GA & MMLU-Pro & 64 & 98 & 31.6 & 31.6 & 18.4\\
+D2L & GSM8K & 64 & 96 & 29.2 & 29.2 & 0.0\\
+D2L & IFEval & 64 & 96 & 58.8 & 58.7 & 43.4\\
+D2L & MMLU-Pro & 64 & 98 & 32.7 & 32.7 & 19.5\\
+LIFT & GSM8K & 48 & 96 & 29.2 & 29.2 & 2.6\\
+LIFT & IFEval & 48 & 96 & 58.6 & 58.7 & 40.7\\
+LIFT & MMLU-Pro & 48 & 98 & 32.7 & 32.7 & 24.9\\
+\end{longtable}}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrr}
+\toprule
+\shortstack{Method} & \shortstack{Task} & \shortstack{Active minus\\{}base (pp) [95\%\\{}CI]} & \shortstack{Active minus\\{}disabled (pp)\\{}[95\% CI]}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Task} & \shortstack{Active minus\\{}base (pp) [95\%\\{}CI]} & \shortstack{Active minus\\{}disabled (pp)\\{}[95\% CI]}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & GSM8K & -30.2 [-39.6, -20.8] & -30.2 [-39.6, -20.8]\\
+GA & IFEval & -23.7 [-34.0, -13.8] & -23.7 [-34.0, -13.9]\\
+GA & MMLU-Pro & -13.2 [-22.4, -3.6] & -13.2 [-22.4, -3.6]\\
+D2L & GSM8K & -29.2 [-38.5, -20.7] & -29.2 [-38.5, -20.7]\\
+D2L & IFEval & -15.4 [-22.6, -8.1] & -15.3 [-22.5, -7.8]\\
+D2L & MMLU-Pro & -13.2 [-20.5, -5.6] & -13.2 [-20.5, -5.6]\\
+LIFT & GSM8K & -26.5 [-35.9, -17.9] & -26.5 [-35.9, -17.9]\\
+LIFT & IFEval & -18.0 [-26.8, -9.1] & -18.0 [-26.8, -9.1]\\
+LIFT & MMLU-Pro & -7.8 [-14.1, -2.2] & -7.8 [-14.1, -2.2]\\
+\end{longtable}}
+
+\comment The partial LIFT results show declines of 26.5 points on GSM8K, 18.0 on IFEval and 7.8 on MMLU-Pro. The GSM8K scorer requires the final-answer marker \texttt{\#\#\#\#}, so a decline can include formatting failures. These are active-adapter behavioral effects, not permanent changes to the base weights. LIFT remains partial and should not yet be ranked against the full GA/D2L sets.

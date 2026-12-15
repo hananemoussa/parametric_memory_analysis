@@ -1,0 +1,42 @@
+{
+  "syntax": "all scripts parse",
+  "pytest": "17 passed in 18.18s",
+  "tests": [
+    "test_invariants.py",
+    "test_effective_operators.py",
+    "test_official_ties.py",
+    "test_merger_deployment.py"
+  ],
+  "files": {
+    "scripts/analyze_six_axis_preservation_shard.py": "d698f40862e6910ffa358ec5aa4a04066f79d2d10b0e0001b6272f9d821984f7",
+    "scripts/analyze_six_axis_shard.py": "cb7cf43b1a53631f10d370f6e4ab63a78f5057f720f4535140bbf5a3ec92d554",
+    "scripts/archive_six_axis_outputs.py": "09743460cf6c8b3c535d5d179386446480342377284386786987ffdc5e025fae",
+    "scripts/assess_six_axis_generation.py": "1db11abe05f8a7b40bd592aaed9c2ea7fe5749f2c1c36fe4289d3b3d60fe174f",
+    "scripts/author_six_axis_questions.py": "c1a6a4a841cd27e95152210172956204708879f5cc441aa72086d7802502f492",
+    "scripts/check_six_axis.py": "a7d5b19f5937dad3d8d24271865360ab07d15332ff7665f894aa52e289fdec46",
+    "scripts/generate_six_axis_lift_qa.py": "600f57a3949eebf6da7655e5869b11b0bb754eb962d4adb782b3186e7d1ef105",
+    "scripts/launch_six_axis.py": "5111d7fd78e2cecccbd6fa4ee5ea68e9689fdb62d9d26f06a25de58c426c6779",
+    "scripts/prepare_six_axis.py": "3d51d5ba1844b3a60437438cd76cc8a1cc8ad00dd783f6c54459077c5bcee7da",
+    "scripts/prepare_six_axis_lift_requests.py": "175ce4cb16783e6495d30a0fa1f563d5c732bdcc2adb7df8a66ff59406e00946",
+    "scripts/prepare_six_axis_preservation.py": "5ee63e720d6d3fce0d8925804e6a6f96a460762593a104b2e5949047e0c84a21",
+    "scripts/profile_six_axis_cost.py": "8054faf311ad1bb3626f81d24d05ca4e241dda8a0b31226de5bf3e157e2a2fc9",
+    "scripts/run_six_axis_composition.py": "16a5a5b5fba4814e174efc05b20eeed81a50bd0c925a454959c08acd567f7c28",
+    "scripts/run_six_axis_native_composition.py": "9469cf70ab6d59ad7a5d7e2f628f45d1c6ca5452a371f86168cfc07791d1d1e9",
+    "scripts/run_six_axis_preservation_shard.py": "0f0aee4a256c1a7e3af4347c3ac0bbb565e74cc6f89dcaf3b026f89204d0b79b",
+    "scripts/run_six_axis_shard.py": "206697ecb7d25d373121357e5b93406a1ffac1baa3bd68f8783301aa7dd750db",
+    "scripts/seal_six_axis_derivatives.py": "11fc54e882ed6d0388fff6feb1df6afdcc27a04dd694de55bfcb436aacb68e7d",
+    "scripts/six_axis_common.py": "198d00b6b0d4c4be28c7beae49d3002fad3b41d0ea88c3b8197b11bd7003f3f9",
+    "scripts/six_axis_worker.py": "330578cb16fefef759d8d5ea5d57330743b28f4c7a48cebaa01ca8b48981fd7c",
+    "scripts/train_six_axis_lift_source.py": "c6c3d0977293d4288662bd7e308a58ece7d63f905a1496568b91f3a9177e8c52",
+    "slurm/six_axis_prepare.sbatch": "2dd2bf312e4c2d69dcecc93f95a981bfc6e4f68010ecb1085ed364f0643f8fa8",
+    "slurm/six_axis_server.sbatch": "f99e624abeb102cb9eb9e6278d48f5d2aac08f9161f3d573782d8faaebdfa567",
+    "slurm/six_axis_worker.sbatch": "5dcbe0584dd90ed92d3642ddc34be4f62b9ee717e8f641228c2bc969766d310d",
+    "scripts/run_lift_ready_evals.py": "bbb55ecb37fcfcb5ceed4e6ad790c3df39dc3443d23e4e7f359872b63a595d08",
+    "scripts/prepare_lift_ready_evals.py": "ce35deb2e3fe867f0ec37919e93422c64518f057c0ff5a3203b854215b35acbe"
+  },
+  "gpu_validation": "Runs retain existing native compatibility gates; new GPU execution not yet complete",
+  "syntax_checked_utc": "2026-11-18T23:21:51.243538+00:00",
+  "test_note": "Previously recorded 17-test run; not rerun for storage and report-only changes.",
+  "ga_native_repair": "reports/six_axis/ga_native_repair/repair.json",
+  "ready_lift_validation": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/reports/six_axis/lift_ready_20261120T011701Z/validation.json"
+}

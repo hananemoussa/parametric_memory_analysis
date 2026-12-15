@@ -1,0 +1,352 @@
+{
+  "annotation_validation": "automatic; human review pending",
+  "cells": [
+    [
+      "qasper",
+      "granularity"
+    ],
+    [
+      "qasper",
+      "edit"
+    ],
+    [
+      "fictionalqa",
+      "granularity"
+    ]
+  ],
+  "jobs": {
+    "archive": {
+      "job_id": "8695434",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-r2ready-archive",
+        "--dependency=afterany:8695410:8695433",
+        "slurm/priority_v2_ready_prepare.sbatch",
+        "archive"
+      ],
+      "previous_attempts": [
+        {
+          "command": [
+            "sbatch",
+            "--parsable",
+            "--job-name=pma-r2ready-archive",
+            "--dependency=afterany:8687116:8687113",
+            "slurm/priority_v2_ready_prepare.sbatch",
+            "archive"
+          ],
+          "dependency": "afterany:8687116:8687113",
+          "job_id": "8687117",
+          "submitted_utc": "2026-11-20T14:52:10.541765+00:00",
+          "current_dependency": "afterany:8691950:8687113"
+        }
+      ],
+      "note": "Archive recovered grading outputs"
+    },
+    "d2l": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-r2ready-d2l",
+        "--dependency=afterok:8687105",
+        "--array=0-15%4",
+        "--export=ALL,PRIORITY_SEEDS=42",
+        "slurm/priority_v2_ready_worker.sbatch",
+        "eval",
+        "d2l"
+      ],
+      "dependency": "afterok:8687105",
+      "job_id": "8687107",
+      "submitted_utc": "2026-11-20T14:52:09.741651+00:00"
+    },
+    "ga": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-r2ready-ga",
+        "--dependency=afterok:8687105",
+        "--array=0-15%4",
+        "--export=ALL,PRIORITY_SEEDS=42",
+        "slurm/priority_v2_ready_worker.sbatch",
+        "eval",
+        "ga"
+      ],
+      "dependency": "afterok:8687105",
+      "job_id": "8687106",
+      "submitted_utc": "2026-11-20T14:52:09.660888+00:00"
+    },
+    "grade-ga-d2l": {
+      "job_id": "8695433",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-r2ready-grade-ga-d2l",
+        "--array=0-0%1",
+        "--export=ALL,SIX_PROGRAM=scripts/assess_priority_v2_ready_batch.py,PRIORITY_METHODS=ga:d2l",
+        "slurm/six_axis_server.sbatch"
+      ],
+      "previous_attempts": [
+        {
+          "command": [
+            "sbatch",
+            "--parsable",
+            "--job-name=pma-r2ready-grade-ga-d2l",
+            "--dependency=afterok:8687106:8687107",
+            "--array=0-0%1",
+            "--export=ALL,SIX_PROGRAM=scripts/assess_priority_v2_ready_batch.py,PRIORITY_METHODS=ga:d2l",
+            "slurm/six_axis_server.sbatch"
+          ],
+          "dependency": "afterok:8687106:8687107",
+          "job_id": "8687113",
+          "submitted_utc": "2026-11-20T14:52:10.222825+00:00"
+        }
+      ],
+      "note": "Resume complete GA/D2L outputs; skip sealed grades; unresolved cases no longer abort method"
+    },
+    "grade-lift-all": {
+      "job_id": "8695410",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-r2ready-grade-lift-all",
+        "--dependency=afterok:8687112:8687115:8695409",
+        "--array=0-0%1",
+        "--export=ALL,SIX_PROGRAM=scripts/assess_priority_v2_ready.py,PRIORITY_METHOD=lift",
+        "slurm/six_axis_server.sbatch"
+      ],
+      "dependency": "afterok:8687112:8687115:8695409",
+      "previous_attempts": [
+        {
+          "job_id": "8691950",
+          "command": [
+            "sbatch",
+            "--parsable",
+            "--job-name=pma-r2ready-grade-lift-all",
+            "--dependency=afterok:8687112:8687115:8691949",
+            "--array=0-0%1",
+            "--export=ALL,SIX_PROGRAM=scripts/assess_priority_v2_ready.py,PRIORITY_METHOD=lift",
+            "slurm/six_axis_server.sbatch"
+          ],
+          "dependency": "afterok:8687112:8687115:8691949",
+          "previous_attempts": [
+            {
+              "job_id": "8691210",
+              "command": [
+                "sbatch",
+                "--parsable",
+                "--job-name=pma-r2ready-grade-lift-all",
+                "--dependency=afterok:8687112:8687115:8691209",
+                "--array=0-0%1",
+                "--export=ALL,SIX_PROGRAM=scripts/assess_priority_v2_ready.py,PRIORITY_METHOD=lift",
+                "slurm/six_axis_server.sbatch"
+              ],
+              "dependency": "afterok:8687112:8687115:8691209",
+              "previous_attempts": [
+                {
+                  "command": [
+                    "sbatch",
+                    "--parsable",
+                    "--job-name=pma-r2ready-grade-lift-all",
+                    "--dependency=afterok:8687112:8687115:8687114",
+                    "--array=0-0%1",
+                    "--export=ALL,SIX_PROGRAM=scripts/assess_priority_v2_ready.py,PRIORITY_METHOD=lift",
+                    "slurm/six_axis_server.sbatch"
+                  ],
+                  "dependency": "afterok:8687112:8687115:8687114",
+                  "job_id": "8687116",
+                  "submitted_utc": "2026-11-20T14:52:10.462000+00:00"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "grade-lift-primary": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-r2ready-grade-lift-primary",
+        "--dependency=afterok:8687111",
+        "--array=0-0%1",
+        "--export=ALL,SIX_PROGRAM=scripts/assess_priority_v2_ready.py,PRIORITY_METHOD=lift,PRIORITY_GRADE_SEEDS=42",
+        "slurm/six_axis_server.sbatch"
+      ],
+      "dependency": "afterok:8687111",
+      "job_id": "8687115",
+      "submitted_utc": "2026-11-20T14:52:10.380904+00:00"
+    },
+    "grade-lift-ready": {
+      "job_id": "8695409",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-r2ready-grade-resilient",
+        "--array=0-0%1",
+        "--export=ALL,SIX_PROGRAM=scripts/assess_priority_v2_ready_batch.py,PRIORITY_METHODS=lift,PRIORITY_SCOPE=all,PRIORITY_GRADE_SEEDS=42",
+        "slurm/six_axis_server.sbatch"
+      ],
+      "previous_attempts": [
+        {
+          "job_id": "8691949",
+          "command": [
+            "sbatch",
+            "--parsable",
+            "--job-name=pma-r2ready-grade-resume",
+            "--array=0-0%1",
+            "--export=ALL,SIX_PROGRAM=scripts/assess_priority_v2_ready_batch.py,PRIORITY_METHODS=lift:ga,PRIORITY_SCOPE=all,PRIORITY_GRADE_SEEDS=42",
+            "slurm/six_axis_server.sbatch"
+          ],
+          "previous_attempts": [
+            {
+              "job_id": "8691209",
+              "command": [
+                "sbatch",
+                "--parsable",
+                "--job-name=pma-r2ready-grade-lift-retry",
+                "--array=0-0%1",
+                "--export=ALL,SIX_PROGRAM=scripts/assess_priority_v2_ready.py,PRIORITY_METHOD=lift,PRIORITY_SCOPE=all,PRIORITY_GRADE_SEEDS=42",
+                "slurm/six_axis_server.sbatch"
+              ],
+              "previous_attempts": [
+                {
+                  "command": [
+                    "sbatch",
+                    "--parsable",
+                    "--job-name=pma-r2ready-grade-lift-ready",
+                    "--dependency=afterok:8687108",
+                    "--array=0-0%1",
+                    "--export=ALL,SIX_PROGRAM=scripts/assess_priority_v2_ready.py,PRIORITY_METHOD=lift,PRIORITY_SCOPE=granularity,PRIORITY_GRADE_SEEDS=42",
+                    "slurm/six_axis_server.sbatch"
+                  ],
+                  "dependency": "afterok:8687108",
+                  "job_id": "8687114",
+                  "submitted_utc": "2026-11-20T14:52:10.302405+00:00"
+                }
+              ],
+              "completed_dependency_verified": "8687108_0|COMPLETED\n8687108_1|COMPLETED\n8687108_2|COMPLETED\n8687108_3|COMPLETED\n8687108_4|COMPLETED\n8687108_5|COMPLETED\n8687108_6|COMPLETED\n8687108_7|COMPLETED\n8687108_8|COMPLETED\n8687108_9|COMPLETED\n8687108_10|COMPLETED\n8687108_11|COMPLETED\n8687108_12|COMPLETED\n8687108_13|COMPLETED\n8687108_14|COMPLETED\n8687108_15|COMPLETED\n",
+              "note": "Grade completed seed42 predictions with corrected assertion schema; original completed array purged from scheduler dependency cache."
+            }
+          ],
+          "note": "Resume saved LIFT grades, then grade completed GA outputs using the same server; fixed async/cross-process cache race."
+        }
+      ],
+      "note": "Structured JSON; bounded recheck of inconsistent content grades; unresolved rows preserved without aborting other documents."
+    },
+    "lift-primary": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-r2ready-lift-primary",
+        "--dependency=aftercorr:8687110:8687108",
+        "--array=0-15%8",
+        "--export=ALL,PRIORITY_SEEDS=42",
+        "slurm/priority_v2_ready_worker.sbatch",
+        "train",
+        "lift"
+      ],
+      "dependency": "aftercorr:8687110:8687108",
+      "job_id": "8687111",
+      "submitted_utc": "2026-11-20T14:52:10.062207+00:00",
+      "current_array_throttle": 4
+    },
+    "lift-ready": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-r2ready-lift-ready",
+        "--dependency=afterok:8687105",
+        "--array=0-15%4",
+        "--export=ALL,PRIORITY_SEEDS=42",
+        "slurm/priority_v2_ready_worker.sbatch",
+        "ready",
+        "lift"
+      ],
+      "dependency": "afterok:8687105",
+      "job_id": "8687108",
+      "submitted_utc": "2026-11-20T14:52:09.822128+00:00"
+    },
+    "lift-replicates": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-r2ready-lift-replicates",
+        "--dependency=aftercorr:8687111",
+        "--array=0-15%4",
+        "--export=ALL,PRIORITY_SEEDS=43:44",
+        "slurm/priority_v2_ready_worker.sbatch",
+        "train",
+        "lift"
+      ],
+      "dependency": "aftercorr:8687111",
+      "job_id": "8687112",
+      "submitted_utc": "2026-11-20T14:52:10.141722+00:00",
+      "current_array_throttle": 2
+    },
+    "seal": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-r2ready-seal",
+        "slurm/priority_v2_ready_prepare.sbatch",
+        "seal"
+      ],
+      "dependency": null,
+      "job_id": "8687105",
+      "submitted_utc": "2026-11-20T14:52:09.578671+00:00"
+    },
+    "teacher": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-r2ready-teacher",
+        "--dependency=afterok:8687109",
+        "--array=0-15%2",
+        "--export=ALL,SIX_PROGRAM=scripts/generate_priority_v2_ready_lift_qa.py",
+        "slurm/six_axis_server.sbatch"
+      ],
+      "dependency": "afterok:8687109",
+      "job_id": "8687110",
+      "submitted_utc": "2026-11-20T14:52:09.982636+00:00",
+      "current_array_throttle": 1
+    },
+    "teacher-prepare": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-r2ready-teacher-prepare",
+        "--dependency=afterok:8687105",
+        "slurm/priority_v2_ready_prepare.sbatch",
+        "teacher_prepare"
+      ],
+      "dependency": "afterok:8687105",
+      "job_id": "8687109",
+      "submitted_utc": "2026-11-20T14:52:09.901669+00:00"
+    }
+  },
+  "parent_pipeline": "reports/priority_v2/pipeline.json",
+  "reason": "Launch complete 64-document cells independently after original annotation dependency failure",
+  "script_sha256": {
+    "scripts/author_priority_v2_ready.py": "7933c5cda202846d902579b9754900ae0389a082974de83607fbfae8fc139b6c",
+    "scripts/analyze_priority_v2_ready_shard.py": "f743503f747ae388a69fbbc36a094a12a9081353393f8f2226bba0a8972e655a",
+    "scripts/launch_priority_v2_ready.py": "729a3ab876697566f338412f93cf01b775a49686ab5c45700b040f2cbd25a535",
+    "scripts/prepare_priority_v2_ready_lift_requests.py": "cc7f961c7a0e6d1b99381605f64ee3e6fbbfdfccf9efb681532fada7c83c3ee3",
+    "scripts/seal_priority_v2_ready.py": "d2efacc75febf4f1721e945e566a4f9a37ff3eb79133ac6be09d9f1d81ac0d3c",
+    "scripts/summarize_priority_v2_ready.py": "15bd2ac99b66fd71dd2e18ef2eefb7e17e96286b335e8e18719ae93e2249a548",
+    "scripts/assess_priority_v2_ready.py": "c48120803405aad87391bfd9bd1687bf800eb8274cba9f660b1fd4455ba546e9",
+    "scripts/priority_v2_ready_worker.py": "ce9306b739168f3dae9122513dd29cc6368999a8d773ea19e22493580b00b623",
+    "scripts/assess_priority_v2_ready_batch.py": "0bcbdfbd6cecc5d70f387a2f648db6afb533d61e33830256d14128254125ad17",
+    "scripts/prepare_priority_v2_ready.py": "e165cccda81d4508007ed1a298a035d10c3b14fe9f15ec7b35c95b25c0552ed1",
+    "scripts/priority_v2_ready_common.py": "007e3d911f41bc4ff8504756a29867c471c82ecb2810e7855dec6c872bb96bdd",
+    "scripts/validate_priority_v2_ready.py": "1d5799d65dc077cd32a67c44bf7cfb32de994ad9b6010533950e951f68f1c32a",
+    "scripts/run_priority_v2_ready_shard.py": "fb90938b42c1e059b8660bc5222813ee18d95856af6880816412ff0faa06d2b2",
+    "scripts/archive_priority_v2_ready.py": "fd1d8c94a3d67fc5134d087a21cb1ea958643d2c3ddf09feeabfa574dca87883",
+    "scripts/generate_priority_v2_ready_lift_qa.py": "e34a7e994d0a3cee4834af96824417d7315ec66fca5e90eff125f2874dfcf4e6",
+    "scripts/train_priority_v2_ready_lift_source.py": "6b7b9ae1618ce4c7bb6928671d3d731bb8d8ccfa59701e2c709e0fe94f108e50",
+    "slurm/priority_v2_ready_prepare.sbatch": "d126166652f27c32c3d75eda2a7fcad6a4bc861d3f72260946bb87fa1ef20cc5",
+    "slurm/priority_v2_ready_worker.sbatch": "ebccd7b052fa5a7049bd3577ccb3efed97f599ce623d0715a3aea1f890101035",
+    "scripts/priority_judgment_cache.py": "0c16c73a3d16208c480e41291db1b92c04595ee57efac68bc06ca8bbac97712d"
+  },
+  "status": "submitted",
+  "updated_utc": "2026-11-20T16:10:54.779300+00:00"
+}

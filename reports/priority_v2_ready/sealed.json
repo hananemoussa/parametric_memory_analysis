@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "fictionalqa": {
+      "edit": 0,
+      "granularity": 64
+    },
+    "multifieldqa": {
+      "edit": 0,
+      "granularity": 0
+    },
+    "qasper": {
+      "edit": 64,
+      "granularity": 64
+    }
+  },
+  "human_review": "pending; all results provisional",
+  "source_count": 256,
+  "source_manifest_sha256": "2b3f7b983b03108f42b19c780d8d50996ec6111d1920b61d95f1bee68a0f5b69",
+  "status": "sealed",
+  "task_manifest_sha256": "f7a1a95df76e8d8244c49e087df3c7af5f367a4309bbaa58f764773c71d7f01a",
+  "tasks": 192
+}

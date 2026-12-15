@@ -1,0 +1,132 @@
+{
+  "previous": {
+    "utc": "2026-11-20T15:49:45.602069+00:00",
+    "grading_job": "8691209",
+    "reason": "Prioritize grading completed model outputs; pending teacher tasks resume automatically after this grading attempt. Active teacher jobs continue. Original CPU preparation dependencies already completed successfully.",
+    "modified_pending_tasks": [
+      {
+        "job_id": "8687110_8",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687110_9",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687110_10",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687110_11",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687110_12",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687110_13",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687110_14",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687110_15",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687398_0",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687398_1",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687398_2",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687398_3",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687398_4",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687398_5",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687398_6",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687398_7",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687398_8",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687398_9",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687398_10",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687398_11",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687398_12",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687398_13",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687398_14",
+        "dependency": "afterany:8691209"
+      },
+      {
+        "job_id": "8687398_15",
+        "dependency": "afterany:8691209"
+      }
+    ]
+  },
+  "grading_job": "8691949",
+  "reason": "Resume usable graded outputs and grade completed GA before further teacher jobs; active training continues",
+  "modified_pending_tasks": [
+    "8687398_13",
+    "8687398_14",
+    "8687398_15",
+    "8687398_11",
+    "8687398_12",
+    "8687398_10",
+    "8687398_9",
+    "8687398_5",
+    "8687398_7",
+    "8687398_8",
+    "8687398_6",
+    "8687398_1",
+    "8687398_2",
+    "8687398_3",
+    "8687398_4",
+    "8687398_0",
+    "8687110_15",
+    "8687110_14",
+    "8687110_13",
+    "8687110_12",
+    "8687110_11",
+    "8687110_10"
+  ],
+  "automatic_resume": "afterany:8691949"
+}

@@ -1,0 +1,29 @@
+{
+  "chunk_count": 2708,
+  "compatibility_port": "Translate official FlagEmbedding dtype keyword to torch_dtype for pinnedTransformers4.51; weights and neural functions unchanged",
+  "embedding_bytes": 5545984,
+  "hardware": "NVIDIA A100-SXM4-80GB",
+  "implementation_revision": "897baa67c0ffddbfccf4e6776ff55310d67809d4",
+  "index_seconds": 7.895500583923422,
+  "indexes": "episode-only and separately reported same-dataset64-source distractor library",
+  "max_encoder_tokens": 8192,
+  "model": "BAAI/bge-m3",
+  "precision": "native fp16, normalized dense embeddings",
+  "query_count": 1276,
+  "query_encoding_seconds": 0.5283767799846828,
+  "query_fields": [
+    "question_id",
+    "source_id",
+    "question",
+    "dataset"
+  ],
+  "query_instruction": null,
+  "rankings_sha256": "d2a13ab093e1aac4f5fcb463aca629839fa1fb2c6dbefdd5090e4de2eaff9ab1",
+  "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "similarity": "official compute_dense_score",
+  "source_count": 192,
+  "source_manifest_hash": "be4b41b2fb49401929aecb30d2f4d2c815b5420c7da58645afc480db0cc46988",
+  "status": "ok",
+  "truncation_observed": false,
+  "weight_lock_sha256": "3ea1170aa14db456c2a0f21e212b49a43215b6e5251e1d1e394382c5ef6e524b"
+}

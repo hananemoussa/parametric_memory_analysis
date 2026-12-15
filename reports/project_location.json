@@ -1,0 +1,14 @@
+{
+  "moved_at_utc": "2026-11-13T15:56:27.873686+00:00",
+  "project_directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis",
+  "previous_path": "/fs/ess/PAS2836/parametric_memory_analysis",
+  "previous_path_is_compatibility_symlink": true,
+  "reason": "User requested that the project live under their personal PAS2836 directory.",
+  "original_plan_sha256": "e015260e885a2c5e5df80502b7ef21677621cac86c93f61d535a6ed0929e0b41",
+  "same_filesystem_directory_rename": true,
+  "cache_and_environment_targets_unchanged": {
+    ".cache": "/fs/scratch/PAS2836/hananemoussa/parametric_memory_analysis/cache",
+    ".venvs": "/fs/scratch/PAS2836/hananemoussa/parametric_memory_analysis/venvs"
+  },
+  "provenance_policy": "Historical absolute paths and hashed manifests remain unchanged and resolve through the compatibility symlink."
+}

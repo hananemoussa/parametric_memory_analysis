@@ -1,0 +1,979 @@
+{
+  "created_utc": "2026-11-18T22:28:23.619318+00:00",
+  "jobs": {
+    "source_review_and_questions": {
+      "job_id": "8658920",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-source_review_and_questions",
+        "--dependency=afterok:8658892",
+        "--array=0-1%2",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_server.sbatch"
+      ]
+    },
+    "prepare": {
+      "job_id": "8659132",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-prepare",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_prepare.sbatch",
+        "prepare"
+      ]
+    },
+    "seal_reviewed_derivatives": {
+      "job_id": "8659165",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-seal_reviewed_derivatives",
+        "--dependency=afterok:8658920:8659132",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_prepare.sbatch",
+        "seal"
+      ]
+    },
+    "native_teacher_requests": {
+      "job_id": "8659166",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-native_teacher_requests",
+        "--dependency=afterok:8659165",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_prepare.sbatch",
+        "teacher_prepare"
+      ]
+    },
+    "native_lift_teacher": {
+      "job_id": "8659167",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-native_lift_teacher",
+        "--dependency=afterok:8659166",
+        "--array=0-31%2",
+        "--export=ALL,SIX_PROGRAM=scripts/generate_six_axis_lift_qa.py",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_server.sbatch"
+      ]
+    },
+    "full_recipe_lift_training": {
+      "job_id": "8659168",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-full_recipe_lift_training",
+        "--dependency=aftercorr:8659167",
+        "--array=0-31%8",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "train",
+        "lift"
+      ]
+    },
+    "ga_retention_readout_retrieval": {
+      "job_id": "8659169",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-ga_retention_readout_retrieval",
+        "--array=0-15%4",
+        "--export=ALL,SIX_SCOPES=core,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "eval",
+        "ga"
+      ]
+    },
+    "ga_scaling_and_independent_pieces": {
+      "job_id": "8659170",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-ga_scaling_and_independent_pieces",
+        "--dependency=afterok:8659132",
+        "--array=0-15%4",
+        "--export=ALL,SIX_SCOPES=coldwrite:scaling:pieces,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "eval",
+        "ga"
+      ]
+    },
+    "ga_granularity_sensitivity_factload": {
+      "job_id": "8659171",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-ga_granularity_sensitivity_factload",
+        "--dependency=afterok:8659165",
+        "--array=0-15%4",
+        "--export=ALL,SIX_SCOPES=derived:factload,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "eval",
+        "ga"
+      ]
+    },
+    "ga_capability_preservation": {
+      "job_id": "8659172",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-ga_capability_preservation",
+        "--dependency=afterok:8659132",
+        "--array=0-7%2",
+        "--export=ALL,SIX_WORKERS=8",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "preservation",
+        "ga"
+      ]
+    },
+    "ga_merger_and_cross_lora": {
+      "job_id": "8659173",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-ga_merger_and_cross_lora",
+        "--mem=300G",
+        "--dependency=afterok:8659169:8659170",
+        "--array=0-15%2",
+        "--export=ALL,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "composition",
+        "ga"
+      ]
+    },
+    "ga_repeated_query_cost": {
+      "job_id": "8659174",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-ga_repeated_query_cost",
+        "--nice=1000",
+        "--dependency=afterok:8659169",
+        "--array=0-15%2",
+        "--export=ALL,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "cost",
+        "ga"
+      ]
+    },
+    "d2l_retention_readout_retrieval": {
+      "job_id": "8659175",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-d2l_retention_readout_retrieval",
+        "--array=0-15%4",
+        "--export=ALL,SIX_SCOPES=core,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "eval",
+        "d2l"
+      ]
+    },
+    "d2l_scaling_and_independent_pieces": {
+      "job_id": "8659186",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-d2l_scaling_and_independent_pieces",
+        "--dependency=afterok:8659132",
+        "--array=0-15%4",
+        "--export=ALL,SIX_SCOPES=coldwrite:scaling:pieces,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "eval",
+        "d2l"
+      ]
+    },
+    "d2l_granularity_sensitivity_factload": {
+      "job_id": "8659187",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-d2l_granularity_sensitivity_factload",
+        "--dependency=afterok:8659165",
+        "--array=0-15%4",
+        "--export=ALL,SIX_SCOPES=derived:factload,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "eval",
+        "d2l"
+      ]
+    },
+    "d2l_capability_preservation": {
+      "job_id": "8659188",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-d2l_capability_preservation",
+        "--dependency=afterok:8659132",
+        "--array=0-7%2",
+        "--export=ALL,SIX_WORKERS=8",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "preservation",
+        "d2l"
+      ]
+    },
+    "d2l_merger_and_cross_lora": {
+      "job_id": "8659189",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-d2l_merger_and_cross_lora",
+        "--mem=300G",
+        "--dependency=afterok:8659175:8659186",
+        "--array=0-15%2",
+        "--export=ALL,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "composition",
+        "d2l"
+      ]
+    },
+    "d2l_repeated_query_cost": {
+      "job_id": "8659191",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-d2l_repeated_query_cost",
+        "--nice=1000",
+        "--dependency=afterok:8659175",
+        "--array=0-15%2",
+        "--export=ALL,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "cost",
+        "d2l"
+      ]
+    },
+    "lift_retention_readout_retrieval": {
+      "job_id": "8659192",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-lift_retention_readout_retrieval",
+        "--array=0-15%4",
+        "--export=ALL,SIX_SCOPES=core,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "eval",
+        "lift"
+      ]
+    },
+    "lift_scaling_and_independent_pieces": {
+      "job_id": "8659193",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-lift_scaling_and_independent_pieces",
+        "--dependency=afterok:8659168",
+        "--array=0-15%4",
+        "--export=ALL,SIX_SCOPES=coldwrite:scaling:pieces,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "eval",
+        "lift"
+      ]
+    },
+    "lift_granularity_sensitivity_factload": {
+      "job_id": "8659194",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-lift_granularity_sensitivity_factload",
+        "--dependency=afterok:8659168",
+        "--array=0-15%4",
+        "--export=ALL,SIX_SCOPES=derived:factload,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "eval",
+        "lift"
+      ]
+    },
+    "lift_capability_preservation": {
+      "job_id": "8659195",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-lift_capability_preservation",
+        "--dependency=afterok:8659132",
+        "--array=0-7%2",
+        "--export=ALL,SIX_WORKERS=8",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "preservation",
+        "lift"
+      ]
+    },
+    "lift_merger_and_cross_lora": {
+      "job_id": "8659196",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-lift_merger_and_cross_lora",
+        "--mem=300G",
+        "--dependency=afterok:8659192:8659193",
+        "--array=0-15%2",
+        "--export=ALL,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "composition",
+        "lift"
+      ]
+    },
+    "lift_repeated_query_cost": {
+      "job_id": "8659197",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-lift_repeated_query_cost",
+        "--nice=1000",
+        "--dependency=afterok:8659192",
+        "--array=0-15%2",
+        "--export=ALL,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "cost",
+        "lift"
+      ]
+    },
+    "generation_assessment_core": {
+      "job_id": "8659198",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-generation_assessment_core",
+        "--dependency=afterok:8659169:8659175:8659192",
+        "--array=0-1%1",
+        "--export=ALL,SIX_PROGRAM=scripts/assess_six_axis_generation.py,SIX_SCOPES=core",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_server.sbatch"
+      ]
+    },
+    "generation_assessment_interventions": {
+      "job_id": "8659199",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-generation_assessment_interventions",
+        "--dependency=afterok:8659170:8659186:8659193:8659171:8659187:8659194:8659173:8659189:8659196",
+        "--array=0-1%1",
+        "--export=ALL,SIX_PROGRAM=scripts/assess_six_axis_generation.py,SIX_SCOPES=coldwrite:scaling:pieces:derived:factload:composition",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_server.sbatch"
+      ]
+    },
+    "lift_existing_adapter_questions": {
+      "job_id": "8659264",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-lift_existing_adapter_questions",
+        "--dependency=afterok:8659165",
+        "--array=0-15%2",
+        "--export=ALL,SIX_SCOPES=derived,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "eval_existing",
+        "lift"
+      ]
+    },
+    "ga_native_repair_first": {
+      "job_id": "8666946",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-ga_native_repair_first",
+        "--array=0%1",
+        "--export=ALL,SIX_WORKERS=256",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "composition_native_repair",
+        "ga"
+      ]
+    },
+    "ga_native_repair_remaining": {
+      "job_id": "8666947",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-ga_native_repair_remaining",
+        "--array=1,16,17,32,33,48,49,64,65,80,81,96,97,112,113,128,129,144,145,160%2",
+        "--export=ALL,SIX_WORKERS=256",
+        "--dependency=afterok:8666946",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "composition_native_repair",
+        "ga"
+      ]
+    },
+    "lift_ready_derived": {
+      "job_id": "8676611",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-lift_ready_derived",
+        "--array=0-7%2",
+        "--export=ALL,SIX_SCOPES=derived,SIX_WORKERS=8,SIX_READY_PLAN=/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/reports/six_axis/lift_ready_20261120T011701Z/plan.json",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "ready_eval",
+        "lift"
+      ],
+      "ready_plan": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/reports/six_axis/lift_ready_20261120T011701Z/plan.json"
+    },
+    "lift_ready_scaling": {
+      "job_id": "8676612",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-lift_ready_scaling",
+        "--array=0-7%4",
+        "--export=ALL,SIX_SCOPES=scaling,SIX_WORKERS=8,SIX_READY_PLAN=/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/reports/six_axis/lift_ready_20261120T011701Z/plan.json",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "ready_eval",
+        "lift"
+      ],
+      "ready_plan": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/reports/six_axis/lift_ready_20261120T011701Z/plan.json"
+    },
+    "lift_ready_factload": {
+      "job_id": "8676613",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-lift_ready_factload",
+        "--array=0-7%2",
+        "--export=ALL,SIX_SCOPES=factload,SIX_WORKERS=8,SIX_READY_PLAN=/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/reports/six_axis/lift_ready_20261120T011701Z/plan.json",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "ready_eval",
+        "lift"
+      ],
+      "ready_plan": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/reports/six_axis/lift_ready_20261120T011701Z/plan.json"
+    },
+    "lift_ready_pieces": {
+      "job_id": "8676614",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-lift_ready_pieces",
+        "--array=0-7%2",
+        "--export=ALL,SIX_SCOPES=pieces,SIX_WORKERS=8,SIX_READY_PLAN=/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/reports/six_axis/lift_ready_20261120T011701Z/plan.json",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "ready_eval",
+        "lift"
+      ],
+      "ready_plan": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/reports/six_axis/lift_ready_20261120T011701Z/plan.json"
+    },
+    "lift_ready_coldwrite": {
+      "job_id": "8676615",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-lift_ready_coldwrite",
+        "--array=0-7%2",
+        "--export=ALL,SIX_SCOPES=coldwrite,SIX_WORKERS=8,SIX_READY_PLAN=/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/reports/six_axis/lift_ready_20261120T011701Z/plan.json",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "ready_eval",
+        "lift"
+      ],
+      "ready_plan": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/reports/six_axis/lift_ready_20261120T011701Z/plan.json"
+    },
+    "lift_ready_composition": {
+      "job_id": "8676616",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-lift_ready_composition",
+        "--array=0-15%2",
+        "--export=ALL,SIX_SCOPES=composition,SIX_WORKERS=16,SIX_READY_PLAN=/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/reports/six_axis/lift_ready_20261120T011701Z/plan.json",
+        "--mem=300G",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "ready_composition",
+        "lift"
+      ],
+      "ready_plan": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/reports/six_axis/lift_ready_20261120T011701Z/plan.json"
+    },
+    "lift_ready_answer_assessment": {
+      "job_id": "8676625",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-lift_ready_answer_assessment",
+        "--dependency=afterok:8676611:8676612:8676613:8676614:8676615",
+        "--array=0-1%1",
+        "--export=ALL,SIX_PROGRAM=scripts/assess_six_axis_generation.py,SIX_SCOPES=derived:scaling:factload:pieces:coldwrite,SIX_ASSESSMENT_LABEL=lift_ready_answer_assessment-20261120T011701Z,SIX_ASSESSMENT_METHOD=lift,SIX_READY_PLAN=/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/reports/six_axis/lift_ready_20261120T011701Z/plan.json",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_server.sbatch"
+      ]
+    },
+    "lift_ready_composition_assessment": {
+      "job_id": "8676626",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-lift_ready_composition_assessment",
+        "--dependency=afterok:8676616",
+        "--array=0-1%1",
+        "--export=ALL,SIX_PROGRAM=scripts/assess_six_axis_generation.py,SIX_SCOPES=composition,SIX_ASSESSMENT_LABEL=lift_ready_composition_assessment-20261120T011701Z,SIX_ASSESSMENT_METHOD=lift,SIX_READY_PLAN=/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/reports/six_axis/lift_ready_20261120T011701Z/plan.json",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_server.sbatch"
+      ]
+    }
+  },
+  "submission_complete": true,
+  "scope": "Six axes, no transfer; QASPER/MultiFieldQA/FictionalQA; MuSiQue composition",
+  "superseded_attempts": [
+    {
+      "job_id": "8658751",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-prepare",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_prepare.sbatch",
+        "prepare"
+      ],
+      "reason": "Import path corrected to existing pinned OfficialBM25 wrapper; no experiment ran."
+    },
+    {
+      "job_id": "8658836",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-prepare",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_prepare.sbatch",
+        "prepare"
+      ],
+      "reason": "Preparation stopped before evaluation to freeze explicit visible MC answer choices; all prepared files archived."
+    },
+    {
+      "job_id": "8658892",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-prepare",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_prepare.sbatch",
+        "prepare"
+      ],
+      "name": "prepare",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957614+00:00"
+    },
+    {
+      "job_id": "8658921",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-seal_reviewed_derivatives",
+        "--dependency=afterok:8658920",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_prepare.sbatch",
+        "seal"
+      ],
+      "name": "seal_reviewed_derivatives",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957631+00:00"
+    },
+    {
+      "job_id": "8658922",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-native_teacher_requests",
+        "--dependency=afterok:8658921",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_prepare.sbatch",
+        "teacher_prepare"
+      ],
+      "name": "native_teacher_requests",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957635+00:00"
+    },
+    {
+      "job_id": "8658923",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-native_lift_teacher",
+        "--dependency=afterok:8658922",
+        "--array=0-31%2",
+        "--export=ALL,SIX_PROGRAM=scripts/generate_six_axis_lift_qa.py",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_server.sbatch"
+      ],
+      "name": "native_lift_teacher",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957636+00:00"
+    },
+    {
+      "job_id": "8658924",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-full_recipe_lift_training",
+        "--dependency=aftercorr:8658923",
+        "--array=0-31%8",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "train",
+        "lift"
+      ],
+      "name": "full_recipe_lift_training",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957638+00:00"
+    },
+    {
+      "job_id": "8658925",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-ga_retention_readout_retrieval",
+        "--dependency=afterok:8658892",
+        "--array=0-15%4",
+        "--export=ALL,SIX_SCOPES=core,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "eval",
+        "ga"
+      ],
+      "name": "ga_retention_readout_retrieval",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957643+00:00"
+    },
+    {
+      "job_id": "8658926",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-ga_scaling_and_independent_pieces",
+        "--dependency=afterok:8658892",
+        "--array=0-15%4",
+        "--export=ALL,SIX_SCOPES=coldwrite:scaling:pieces,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "eval",
+        "ga"
+      ],
+      "name": "ga_scaling_and_independent_pieces",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957645+00:00"
+    },
+    {
+      "job_id": "8658927",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-ga_granularity_sensitivity_factload",
+        "--dependency=afterok:8658921",
+        "--array=0-15%4",
+        "--export=ALL,SIX_SCOPES=derived:factload,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "eval",
+        "ga"
+      ],
+      "name": "ga_granularity_sensitivity_factload",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957647+00:00"
+    },
+    {
+      "job_id": "8658928",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-ga_capability_preservation",
+        "--dependency=afterok:8658892",
+        "--array=0-7%2",
+        "--export=ALL,SIX_WORKERS=8",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "preservation",
+        "ga"
+      ],
+      "name": "ga_capability_preservation",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957649+00:00"
+    },
+    {
+      "job_id": "8658929",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-ga_merger_and_cross_lora",
+        "--mem=300G",
+        "--dependency=afterok:8658925:8658926",
+        "--array=0-15%2",
+        "--export=ALL,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "composition",
+        "ga"
+      ],
+      "name": "ga_merger_and_cross_lora",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957650+00:00"
+    },
+    {
+      "job_id": "8658930",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-ga_repeated_query_cost",
+        "--nice=1000",
+        "--dependency=afterok:8658925",
+        "--array=0-15%2",
+        "--export=ALL,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "cost",
+        "ga"
+      ],
+      "name": "ga_repeated_query_cost",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957653+00:00"
+    },
+    {
+      "job_id": "8658931",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-d2l_retention_readout_retrieval",
+        "--dependency=afterok:8658892",
+        "--array=0-15%4",
+        "--export=ALL,SIX_SCOPES=core,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "eval",
+        "d2l"
+      ],
+      "name": "d2l_retention_readout_retrieval",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957654+00:00"
+    },
+    {
+      "job_id": "8658942",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-d2l_scaling_and_independent_pieces",
+        "--dependency=afterok:8658892",
+        "--array=0-15%4",
+        "--export=ALL,SIX_SCOPES=coldwrite:scaling:pieces,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "eval",
+        "d2l"
+      ],
+      "name": "d2l_scaling_and_independent_pieces",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957656+00:00"
+    },
+    {
+      "job_id": "8658943",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-d2l_granularity_sensitivity_factload",
+        "--dependency=afterok:8658921",
+        "--array=0-15%4",
+        "--export=ALL,SIX_SCOPES=derived:factload,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "eval",
+        "d2l"
+      ],
+      "name": "d2l_granularity_sensitivity_factload",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957658+00:00"
+    },
+    {
+      "job_id": "8658944",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-d2l_capability_preservation",
+        "--dependency=afterok:8658892",
+        "--array=0-7%2",
+        "--export=ALL,SIX_WORKERS=8",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "preservation",
+        "d2l"
+      ],
+      "name": "d2l_capability_preservation",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957660+00:00"
+    },
+    {
+      "job_id": "8658945",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-d2l_merger_and_cross_lora",
+        "--mem=300G",
+        "--dependency=afterok:8658931:8658942",
+        "--array=0-15%2",
+        "--export=ALL,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "composition",
+        "d2l"
+      ],
+      "name": "d2l_merger_and_cross_lora",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957662+00:00"
+    },
+    {
+      "job_id": "8658946",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-d2l_repeated_query_cost",
+        "--nice=1000",
+        "--dependency=afterok:8658931",
+        "--array=0-15%2",
+        "--export=ALL,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "cost",
+        "d2l"
+      ],
+      "name": "d2l_repeated_query_cost",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957664+00:00"
+    },
+    {
+      "job_id": "8658947",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-lift_retention_readout_retrieval",
+        "--dependency=afterok:8658892",
+        "--array=0-15%4",
+        "--export=ALL,SIX_SCOPES=core,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "eval",
+        "lift"
+      ],
+      "name": "lift_retention_readout_retrieval",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957666+00:00"
+    },
+    {
+      "job_id": "8658948",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-lift_scaling_and_independent_pieces",
+        "--dependency=afterok:8658924",
+        "--array=0-15%4",
+        "--export=ALL,SIX_SCOPES=coldwrite:scaling:pieces,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "eval",
+        "lift"
+      ],
+      "name": "lift_scaling_and_independent_pieces",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957670+00:00"
+    },
+    {
+      "job_id": "8658949",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-lift_granularity_sensitivity_factload",
+        "--dependency=afterok:8658924",
+        "--array=0-15%4",
+        "--export=ALL,SIX_SCOPES=derived:factload,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "eval",
+        "lift"
+      ],
+      "name": "lift_granularity_sensitivity_factload",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957672+00:00"
+    },
+    {
+      "job_id": "8658950",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-lift_capability_preservation",
+        "--dependency=afterok:8658892",
+        "--array=0-7%2",
+        "--export=ALL,SIX_WORKERS=8",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "preservation",
+        "lift"
+      ],
+      "name": "lift_capability_preservation",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957673+00:00"
+    },
+    {
+      "job_id": "8658951",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-lift_merger_and_cross_lora",
+        "--mem=300G",
+        "--dependency=afterok:8658947:8658948",
+        "--array=0-15%2",
+        "--export=ALL,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "composition",
+        "lift"
+      ],
+      "name": "lift_merger_and_cross_lora",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957675+00:00"
+    },
+    {
+      "job_id": "8658952",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-lift_repeated_query_cost",
+        "--nice=1000",
+        "--dependency=afterok:8658947",
+        "--array=0-15%2",
+        "--export=ALL,SIX_WORKERS=16",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_worker.sbatch",
+        "cost",
+        "lift"
+      ],
+      "name": "lift_repeated_query_cost",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957677+00:00"
+    },
+    {
+      "job_id": "8658954",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-generation_assessment_core",
+        "--dependency=afterok:8658925:8658931:8658947",
+        "--array=0-1%1",
+        "--export=ALL,SIX_PROGRAM=scripts/assess_six_axis_generation.py,SIX_SCOPES=core",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_server.sbatch"
+      ],
+      "name": "generation_assessment_core",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957679+00:00"
+    },
+    {
+      "job_id": "8658955",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--job-name=pma-six-generation_assessment_interventions",
+        "--dependency=afterok:8658926:8658942:8658948:8658927:8658943:8658949:8658929:8658945:8658951",
+        "--array=0-1%1",
+        "--export=ALL,SIX_PROGRAM=scripts/assess_six_axis_generation.py,SIX_SCOPES=coldwrite:scaling:pieces:derived:factload:composition",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/six_axis_server.sbatch"
+      ],
+      "name": "generation_assessment_interventions",
+      "reason": "Quota recovery: failed preparation or cancelled dependency; replacement required.",
+      "recorded_utc": "2026-11-18T23:06:29.957681+00:00"
+    }
+  ],
+  "dependency_refinements": [
+    {
+      "job_id": "8658920",
+      "dependency": "none",
+      "reason": "Annotation reads only the already frozen original source/question manifests; no dependency on new read-token preparation."
+    },
+    {
+      "job_id": "8658921",
+      "dependency": "afterok:8658920:8658892",
+      "reason": "Sealing waits for both automatic annotations and source-manifest preparation."
+    },
+    {
+      "job_id": "8658920",
+      "action": "released_after_quota_recovery",
+      "reason": "Source-only annotations can run independently; validated core and bulk outputs now use scratch."
+    },
+    {
+      "job_id": "8659199",
+      "dependency": "afterok:8659193:8659194:8659173:8659189:8659196:8666946:8666947",
+      "reason": "Preserve all outstanding dependencies and wait for corrected GA native comparisons; completed dependencies already fulfilled."
+    },
+    {
+      "job_id": "8659193",
+      "dependency": "afterok:8659168:8676612:8676614:8676615",
+      "reason": "Full LIFT continuation waits for ready-only evaluation to finish, then reuses its prediction cache; original training prerequisites retained."
+    },
+    {
+      "job_id": "8659194",
+      "dependency": "afterok:8659168:8676611:8676613",
+      "reason": "Full LIFT continuation waits for ready-only evaluation to finish, then reuses its prediction cache; original training prerequisites retained."
+    },
+    {
+      "job_id": "8659196",
+      "dependency": "afterok:8659193:8676616",
+      "reason": "Full LIFT continuation waits for ready-only evaluation to finish, then reuses its prediction cache; original training prerequisites retained."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "checks": [
+    "Every ready source assigned once",
+    "All original prompt tokens and question IDs retained",
+    "No downstream performance selection",
+    "Partial batches exclude only unfinished source adapters",
+    "Source hash and sealed export validated before scheduling",
+    "Prediction cache shared with full continuation",
+    "Complete canonical rows supersede partial rows in report aggregation"
+  ],
+  "adapters": 1155,
+  "read_batches": 822,
+  "composition_cases": 234,
+  "partial_batches": 89,
+  "gpu_status": "Production partial wave has completed 81 read batches covering 106 adapters, including partially ready scaling batches; no new read failures in completed outputs.",
+  "gpu_checked_utc": "2026-11-20T02:09:12.701370+00:00"
+}

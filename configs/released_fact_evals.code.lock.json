@@ -1,0 +1,40 @@
+{
+  "derivatives": {
+    "LIFT scripts": "Existing benchmark scripts with dataset scope paths changed; official training and teacher recipes unchanged.",
+    "run_released_fact_shard.py": "Existing benchmark runner, isolated manifests/results, continuation likelihood interface; unchanged official writers and gates.",
+    "scoring": "Loads pinned upstream BioCite metrics and exact lm-eval MultipleChoiceTask.process_results function via AST to avoid unrelated dependencies; checked against ConfigurableTask used by FictionalQA YAML."
+  },
+  "files": {
+    "scripts/analyze_released_fact_shard.py": "b2eca2fc46faa126b60c1e5355bb80e67b29ae719f221ee9cb16053d5128c815",
+    "scripts/generate_released_fact_lift_qa.py": "4c20034ebfab113d91918530957ee2dc0b5e6bc0721672543d1e1140f86210dc",
+    "scripts/prepare_released_fact_evals.py": "84d14263b83f6fb8b1906538468dcc79f87123b74c256e34bbfe0fae2b475db7",
+    "scripts/prepare_released_fact_lift_requests.py": "b0e8bd6dd30d0fa94aee4666baf95aec657c8484b43617cce21d359cd7153f27",
+    "scripts/run_released_fact_shard.py": "e132b090d23cb6328065d3570104cf8fd905146cb699bb35716c58e0ea2584a1",
+    "scripts/summarize_released_fact_evals.py": "cb4f03890fdffd3d08dbafb1a8267a622770fb6fd845eb52f6d3f249c97d5c24",
+    "scripts/train_released_fact_lift_source.py": "8bd89886e070be2048ac4405a25bda89ab8f65f50d8e8dfca568c6a2f942f8a3",
+    "slurm/released_fact_eval.sbatch": "af2c791f5df864736f92aea17d73c5107831b5ba9d747b2a6b481b760e905bf3",
+    "slurm/released_fact_lift_prepare.sbatch": "2989247577a701cbba1a5d6a3979e16f5a08ffa8c8d8402f729f39d9b6884781",
+    "slurm/released_fact_lift_train_eval.sbatch": "38dc783f4c82a1160ed30b205519b86a9baa966bc0224f0f5b49c200cb797a31",
+    "slurm/released_fact_summary.sbatch": "5e9fb70418cc2e03880d8642be507e66a34b8be77640ff7dde9747b6f82da999",
+    "slurm/released_fact_teacher.sbatch": "7956fc2bd783498020a71816814ae89716ef1c939c1246467f9d2fe7a3f15d85",
+    "src/memory_study/evaluation/released_facts.py": "8fd64efaea5c72f7002b94e784883ecf97b6cc4f229f80e1a24be8b3a7a9067e",
+    "tests/test_released_fact_evals.py": "4a9e5cf302dba5844f540ce55a51be886e284003b5b0655c73767ead8e3aa769",
+    "third_party/biocite/utils/eval.py": "95e4c0739328063eae96d950e1b69c0c5d03890f91e7a0f0b153266810ef4ba5",
+    "third_party/biocite/utils/qa_eval.py": "9f9585886035c634c5a6d040d08967d55528868de5647a8dd79ea3b0fd639c5c",
+    "third_party/lm_eval/lm_eval/api/task.py": "4c25a4f1949488483b833ce4fcf91cfd3e066084a9ea00079c6879ae3ba95657"
+  },
+  "official_repositories": {
+    "biocite": {
+      "revision": "141ae91547d62692859f1e8455a7752f7f11d685",
+      "url": "https://github.com/mukhal/intrinsic-source-citation"
+    },
+    "fictionalqa": {
+      "revision": "0e5ed8d7d57486bf802e2d7f9c439f3e889efc5b",
+      "url": "https://github.com/jwkirchenbauer/fictionalqa"
+    },
+    "lm_eval": {
+      "revision": "d6de81643928d653435c431bae19945d41d32520",
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness"
+    }
+  }
+}

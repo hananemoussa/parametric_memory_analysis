@@ -1,0 +1,25 @@
+{
+  "scope": "Frozen primary and released-fact manifests; checks source/event identity and whitespace-normalized full text, not semantic topic overlap or runtime artifact identity.",
+  "results": {
+    "analysis_round1": {
+      "document_assignments": {
+        "qasper": 64,
+        "multifieldqa": 64
+      },
+      "questions": {
+        "qasper": 188,
+        "multifieldqa": 64
+      },
+      "violations": []
+    },
+    "released_fact_evals": {
+      "document_assignments": {
+        "fictionalqa": 64
+      },
+      "questions": {
+        "fictionalqa": 320
+      },
+      "violations": []
+    }
+  }
+}

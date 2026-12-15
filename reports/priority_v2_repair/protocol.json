@@ -1,0 +1,10 @@
+{
+  "reason": "Counterfactual-review instruction bug; hard-validation feedback was not returned to author",
+  "additional_attempts_per_incomplete_document": 3,
+  "accepted_annotations_preserved": true,
+  "no_evaluation_predictions_used": true,
+  "minimum_documents_per_launched_cell": 64,
+  "old_records": "reports/priority_v2/annotations",
+  "human_review": "pending",
+  "no_change_to_eligibility_requirements": true
+}

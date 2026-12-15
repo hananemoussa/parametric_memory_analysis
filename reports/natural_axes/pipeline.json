@@ -1,0 +1,320 @@
+{
+  "batching": "Logical shards25..264 grouped into32 workers; original pending array elements canceled, running elements allowed to finish before the grouped jobs",
+  "created_utc": "2026-11-18T06:09:10.241615+00:00",
+  "jobs": {
+    "d2l_composition_dev": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--array=0-7%2",
+        "--dependency=afterok:8646432",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_composition.sbatch",
+        "d2l",
+        "dev"
+      ],
+      "job_id": "8646498"
+    },
+    "d2l_composition_select": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterok:8646498",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_composition_select.sbatch",
+        "d2l"
+      ],
+      "job_id": "8646517"
+    },
+    "d2l_composition_test": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--array=0-63%4",
+        "--dependency=afterok:8646517",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_composition.sbatch",
+        "d2l",
+        "test"
+      ],
+      "job_id": "8646518"
+    },
+    "d2l_documents": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--array=0-24%4",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_axes_eval.sbatch",
+        "d2l"
+      ],
+      "job_id": "8646432"
+    },
+    "d2l_maintenance": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterok:8646432",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_maintenance.sbatch",
+        "d2l"
+      ],
+      "job_id": "8646519"
+    },
+    "d2l_variants": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--array=25-264%4",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_axes_eval.sbatch",
+        "d2l"
+      ],
+      "job_id": "8646433"
+    },
+    "d2l_variants_batched": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646433",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_axes_eval_batch.sbatch",
+        "d2l"
+      ],
+      "job_id": "8646488"
+    },
+    "ga_composition_dev": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--array=0-7%2",
+        "--dependency=afterok:8646430",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_composition.sbatch",
+        "ga",
+        "dev"
+      ],
+      "job_id": "8646494"
+    },
+    "ga_composition_select": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterok:8646494",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_composition_select.sbatch",
+        "ga"
+      ],
+      "job_id": "8646495"
+    },
+    "ga_composition_test": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--array=0-63%4",
+        "--dependency=afterok:8646495",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_composition.sbatch",
+        "ga",
+        "test"
+      ],
+      "job_id": "8646496"
+    },
+    "ga_documents": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--array=0-24%4",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_axes_eval.sbatch",
+        "ga"
+      ],
+      "job_id": "8646430"
+    },
+    "ga_maintenance": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterok:8646430",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_maintenance.sbatch",
+        "ga"
+      ],
+      "job_id": "8646497"
+    },
+    "ga_variants": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--array=25-264%4",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_axes_eval.sbatch",
+        "ga"
+      ],
+      "job_id": "8646431"
+    },
+    "ga_variants_batched": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646431",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_axes_eval_batch.sbatch",
+        "ga"
+      ],
+      "job_id": "8646487"
+    },
+    "lift_composition_dev": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--array=0-7%2",
+        "--dependency=afterok:8646491:8646492",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_composition.sbatch",
+        "lift",
+        "dev"
+      ],
+      "job_id": "8646520"
+    },
+    "lift_composition_select": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterok:8646520",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_composition_select.sbatch",
+        "lift"
+      ],
+      "job_id": "8646521"
+    },
+    "lift_composition_test": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--array=0-63%4",
+        "--dependency=afterok:8646521",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_composition.sbatch",
+        "lift",
+        "test"
+      ],
+      "job_id": "8646522"
+    },
+    "lift_existing_documents": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--array=0-15%4",
+        "--dependency=afterok:8645386",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_axes_lift_train_eval.sbatch"
+      ],
+      "job_id": "8646491"
+    },
+    "lift_new_documents": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--array=16-24%4",
+        "--dependency=aftercorr:8646489",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_axes_lift_train_eval.sbatch"
+      ],
+      "job_id": "8646492"
+    },
+    "lift_requests": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_axes_lift_prepare.sbatch"
+      ],
+      "job_id": "8646434"
+    },
+    "lift_variants_batched": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=aftercorr:8646490",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_axes_lift_train_eval_batch.sbatch"
+      ],
+      "job_id": "8646493"
+    },
+    "summary_d2l_composition_test": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646518",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_replacement_summary.sbatch"
+      ],
+      "job_id": "8646528"
+    },
+    "summary_d2l_documents": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646432",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_replacement_summary.sbatch"
+      ],
+      "job_id": "8646524"
+    },
+    "summary_d2l_variants_batched": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646488",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_replacement_summary.sbatch"
+      ],
+      "job_id": "8646526"
+    },
+    "summary_ga_composition_test": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646496",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_replacement_summary.sbatch"
+      ],
+      "job_id": "8646527"
+    },
+    "summary_ga_documents": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646430",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_replacement_summary.sbatch"
+      ],
+      "job_id": "8646523"
+    },
+    "summary_ga_variants_batched": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646487",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_replacement_summary.sbatch"
+      ],
+      "job_id": "8646525"
+    },
+    "summary_lift_composition_test": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646522",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_replacement_summary.sbatch"
+      ],
+      "job_id": "8646529"
+    },
+    "summary_lift_variants_batched": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646493",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_replacement_summary.sbatch"
+      ],
+      "job_id": "8646530"
+    },
+    "teacher_documents": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--array=16-24%2",
+        "--dependency=afterok:8646434",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_axes_teacher.sbatch"
+      ],
+      "job_id": "8646489"
+    },
+    "teacher_variants_batched": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterok:8646434",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_axes_teacher_batch.sbatch"
+      ],
+      "job_id": "8646490"
+    }
+  },
+  "partition": "preemptible-quad",
+  "resubmission_policy": "No automatic retries",
+  "scope": "Released FictionalQA contexts; controlled natural-text scaling/sensitivity, official merger comparisons and native maintenance",
+  "submission_complete": true
+}

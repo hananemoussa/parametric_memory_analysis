@@ -1,0 +1,55 @@
+{
+  "generated_utc": "2026-11-17T23:58:47.042016+00:00",
+  "scope": "Plan deliverables beyond execution-cell completion; the 47-cell counter is not full plan completion.",
+  "items": [
+    {
+      "plan": "Sections6\u201313: registered evaluations",
+      "status": "execution_complete",
+      "remaining": "All 47 registered cells have processed every unit; all 64 LIFT merger families complete. Native teacher failures remain in unconditional quality. No scientific jobs remain active at the queue audit.",
+      "evidence": "reports/analysis_plan_coverage.json"
+    },
+    {
+      "plan": "Sections7\u20138: sensitivity and fixed-fact load contrasts",
+      "status": "corrected_and_validated",
+      "remaining": "Counterbalanced edit selection and fixed-anchor fact-load selection corrected; 3 tests passed and summaries rebuilt. See aggregation_correction_nov16.json for before/after values.",
+      "evidence": "tests/test_axis_selection.py"
+    },
+    {
+      "plan": "Section6: granularity, natural strata and error examples",
+      "status": "diagnostics_published_examples_remaining",
+      "remaining": "Published exact/suffix accuracy, invalid-output rates, completion-conditional gold NLL, QASPER answer-type strata, and LIFT supervision coverage. Representative error examples and fuller diagnostic strata remain.",
+      "evidence": "paper/data/diagnostics.json"
+    },
+    {
+      "plan": "Section7: stale answers and prediction stability",
+      "status": "stale_answers_published_stability_remaining",
+      "remaining": "Published exact stale/new answer rates for all 64 counterbalanced families. Token-level prediction-change summaries remain; score stability is not prediction identity.",
+      "evidence": "paper/data/stale_answers.json"
+    },
+    {
+      "plan": "Sections8\u20139,12: capacity and end-to-end quality\u2013cost",
+      "status": "phase_cost_and_storage_published_end_to_end_remaining",
+      "remaining": "Published actual serialized-memory scaling, writing-phase medians, and read timing with explicit denominators. Matched end-to-end teacher/index/load/read costs and quality-cost/capacity accounting remain incomplete.",
+      "evidence": "paper/figures/storage_writing.pdf"
+    },
+    {
+      "plan": "Sections6\u201312,16: per-axis figures and final synthesis",
+      "status": "axis_report_complete",
+      "remaining": "Simplified eight-page axis-by-axis report delivered November 17; earlier ACL draft archived. Underlying frozen results unchanged. Remaining analyses are tracked separately; not full plan closure.",
+      "evidence": "paper/parametric_memory_analysis_report.pdf"
+    },
+    {
+      "plan": "Section13: answerability",
+      "status": "interpretation_limit",
+      "remaining": "Existing outputs use a declared lexical abstention parser and retain false_answer fields; no calibrated uncertainty claim. Risk\u2013coverage curves are conditional on using confidence scores, not automatically required.",
+      "evidence": "scripts/analyze_read_extension_shard.py"
+    },
+    {
+      "plan": "Section5: exposure",
+      "status": "documented_limit",
+      "remaining": "Readable GA SFT diagnostic complete; unavailable/tokenized pretraining and D2L exposure not cleared. Do not claim unseen-source generalization.",
+      "evidence": "reports/exposure_ledger.md"
+    }
+  ],
+  "not_applicable": "Fixed EntiGraph checkpoint cannot support new-source writing/edits/mergers; native LIFT external partition and incremental warm-start unsupported. Deletion/unlearning and temporal versioning are explicitly future work."
+}

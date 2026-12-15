@@ -1,0 +1,294 @@
+{
+  "all_reads_resource_complete": true,
+  "limitations": [
+    "Only four development families; intervals are descriptive and imprecise.",
+    "D2L/LIFT and natural-source results are not included.",
+    "No method was tuned to improve these scores.",
+    "These are not frozen-test results or steady-state latency measurements."
+  ],
+  "malformed_records": [],
+  "paired_cluster_intervals": [
+    {
+      "answer_type": "category",
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "contrast": "P-M0",
+      "failure_policy": "missing and failed scheduled reads count as zero in end-to-end score",
+      "families": 4,
+      "inference_complete": true,
+      "mean": 0.0,
+      "resamples": 10000,
+      "scope": "development_descriptive"
+    },
+    {
+      "answer_type": "value",
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "contrast": "P-M0",
+      "failure_policy": "missing and failed scheduled reads count as zero in end-to-end score",
+      "families": 4,
+      "inference_complete": true,
+      "mean": 0.0,
+      "resamples": 10000,
+      "scope": "development_descriptive"
+    },
+    {
+      "answer_type": "category",
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "contrast": "P-W",
+      "failure_policy": "missing and failed scheduled reads count as zero in end-to-end score",
+      "families": 4,
+      "inference_complete": true,
+      "mean": 0.0,
+      "resamples": 10000,
+      "scope": "development_descriptive"
+    },
+    {
+      "answer_type": "value",
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "contrast": "P-W",
+      "failure_policy": "missing and failed scheduled reads count as zero in end-to-end score",
+      "families": 4,
+      "inference_complete": true,
+      "mean": 0.0,
+      "resamples": 10000,
+      "scope": "development_descriptive"
+    },
+    {
+      "answer_type": "category",
+      "ci95": [
+        0.125,
+        0.5
+      ],
+      "contrast": "H-R",
+      "failure_policy": "missing and failed scheduled reads count as zero in end-to-end score",
+      "families": 4,
+      "inference_complete": true,
+      "mean": 0.28125,
+      "resamples": 10000,
+      "scope": "development_descriptive"
+    },
+    {
+      "answer_type": "value",
+      "ci95": [
+        0.0,
+        0.09375
+      ],
+      "contrast": "H-R",
+      "failure_policy": "missing and failed scheduled reads count as zero in end-to-end score",
+      "families": 4,
+      "inference_complete": true,
+      "mean": 0.03125,
+      "resamples": 10000,
+      "scope": "development_descriptive"
+    }
+  ],
+  "recorded": 512,
+  "run_id": "4b70c3bb4bebcc1fa89a",
+  "scheduled": 512,
+  "scope": "GA synthetic development component only",
+  "tables": [
+    {
+      "accuracy_given_resource_completion": 0.0,
+      "answer_type": "category",
+      "condition": "B",
+      "correct": 0,
+      "end_to_end_accuracy": 0.0,
+      "families": 4,
+      "invalid_output": 32,
+      "missing_or_failed": 0,
+      "resource_completed": 32,
+      "scheduled_questions": 32
+    },
+    {
+      "accuracy_given_resource_completion": 0.0,
+      "answer_type": "value",
+      "condition": "B",
+      "correct": 0,
+      "end_to_end_accuracy": 0.0,
+      "families": 4,
+      "invalid_output": 32,
+      "missing_or_failed": 0,
+      "resource_completed": 32,
+      "scheduled_questions": 32
+    },
+    {
+      "accuracy_given_resource_completion": 0.0,
+      "answer_type": "category",
+      "condition": "M0",
+      "correct": 0,
+      "end_to_end_accuracy": 0.0,
+      "families": 4,
+      "invalid_output": 32,
+      "missing_or_failed": 0,
+      "resource_completed": 32,
+      "scheduled_questions": 32
+    },
+    {
+      "accuracy_given_resource_completion": 0.0,
+      "answer_type": "value",
+      "condition": "M0",
+      "correct": 0,
+      "end_to_end_accuracy": 0.0,
+      "families": 4,
+      "invalid_output": 32,
+      "missing_or_failed": 0,
+      "resource_completed": 32,
+      "scheduled_questions": 32
+    },
+    {
+      "accuracy_given_resource_completion": 0.0,
+      "answer_type": "category",
+      "condition": "P",
+      "correct": 0,
+      "end_to_end_accuracy": 0.0,
+      "families": 4,
+      "invalid_output": 26,
+      "missing_or_failed": 0,
+      "resource_completed": 32,
+      "scheduled_questions": 32
+    },
+    {
+      "accuracy_given_resource_completion": 0.0,
+      "answer_type": "value",
+      "condition": "P",
+      "correct": 0,
+      "end_to_end_accuracy": 0.0,
+      "families": 4,
+      "invalid_output": 32,
+      "missing_or_failed": 0,
+      "resource_completed": 32,
+      "scheduled_questions": 32
+    },
+    {
+      "accuracy_given_resource_completion": 0.0,
+      "answer_type": "category",
+      "condition": "W",
+      "correct": 0,
+      "end_to_end_accuracy": 0.0,
+      "families": 4,
+      "invalid_output": 25,
+      "missing_or_failed": 0,
+      "resource_completed": 32,
+      "scheduled_questions": 32
+    },
+    {
+      "accuracy_given_resource_completion": 0.0,
+      "answer_type": "value",
+      "condition": "W",
+      "correct": 0,
+      "end_to_end_accuracy": 0.0,
+      "families": 4,
+      "invalid_output": 32,
+      "missing_or_failed": 0,
+      "resource_completed": 32,
+      "scheduled_questions": 32
+    },
+    {
+      "accuracy_given_resource_completion": 0.8125,
+      "answer_type": "category",
+      "condition": "C",
+      "correct": 26,
+      "end_to_end_accuracy": 0.8125,
+      "families": 4,
+      "invalid_output": 4,
+      "missing_or_failed": 0,
+      "resource_completed": 32,
+      "scheduled_questions": 32
+    },
+    {
+      "accuracy_given_resource_completion": 0.8125,
+      "answer_type": "value",
+      "condition": "C",
+      "correct": 26,
+      "end_to_end_accuracy": 0.8125,
+      "families": 4,
+      "invalid_output": 2,
+      "missing_or_failed": 0,
+      "resource_completed": 32,
+      "scheduled_questions": 32
+    },
+    {
+      "accuracy_given_resource_completion": 0.0625,
+      "answer_type": "category",
+      "condition": "O",
+      "correct": 2,
+      "end_to_end_accuracy": 0.0625,
+      "families": 4,
+      "invalid_output": 30,
+      "missing_or_failed": 0,
+      "resource_completed": 32,
+      "scheduled_questions": 32
+    },
+    {
+      "accuracy_given_resource_completion": 0.75,
+      "answer_type": "value",
+      "condition": "O",
+      "correct": 24,
+      "end_to_end_accuracy": 0.75,
+      "families": 4,
+      "invalid_output": 8,
+      "missing_or_failed": 0,
+      "resource_completed": 32,
+      "scheduled_questions": 32
+    },
+    {
+      "accuracy_given_resource_completion": 0.4375,
+      "answer_type": "category",
+      "condition": "R",
+      "correct": 14,
+      "end_to_end_accuracy": 0.4375,
+      "families": 4,
+      "invalid_output": 17,
+      "missing_or_failed": 0,
+      "resource_completed": 32,
+      "scheduled_questions": 32
+    },
+    {
+      "accuracy_given_resource_completion": 0.46875,
+      "answer_type": "value",
+      "condition": "R",
+      "correct": 15,
+      "end_to_end_accuracy": 0.46875,
+      "families": 4,
+      "invalid_output": 16,
+      "missing_or_failed": 0,
+      "resource_completed": 32,
+      "scheduled_questions": 32
+    },
+    {
+      "accuracy_given_resource_completion": 0.71875,
+      "answer_type": "category",
+      "condition": "H",
+      "correct": 23,
+      "end_to_end_accuracy": 0.71875,
+      "families": 4,
+      "invalid_output": 7,
+      "missing_or_failed": 0,
+      "resource_completed": 32,
+      "scheduled_questions": 32
+    },
+    {
+      "accuracy_given_resource_completion": 0.5,
+      "answer_type": "value",
+      "condition": "H",
+      "correct": 16,
+      "end_to_end_accuracy": 0.5,
+      "families": 4,
+      "invalid_output": 8,
+      "missing_or_failed": 0,
+      "resource_completed": 32,
+      "scheduled_questions": 32
+    }
+  ]
+}

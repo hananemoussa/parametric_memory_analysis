@@ -1,0 +1,32 @@
+{
+  "files": [
+    {
+      "file": "config.json",
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/.cache/huggingface/hub/models--codellama--CodeLlama-7b-Instruct-hf/snapshots/22cb240e0292b0b5ab4c17ccd97aa3a2f799cbed/config.json",
+      "sha256": "8db7009bfcbcf58373a23636f817999d43a4d02764dd94d6313230dfb6568372"
+    },
+    {
+      "file": "special_tokens_map.json",
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/.cache/huggingface/hub/models--codellama--CodeLlama-7b-Instruct-hf/snapshots/22cb240e0292b0b5ab4c17ccd97aa3a2f799cbed/special_tokens_map.json",
+      "sha256": "ff3b4a612c4e447acb02d40071bddd989fe0da87eb5b7fe0dbadfc4f74de7531"
+    },
+    {
+      "file": "tokenizer.json",
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/.cache/huggingface/hub/models--codellama--CodeLlama-7b-Instruct-hf/snapshots/22cb240e0292b0b5ab4c17ccd97aa3a2f799cbed/tokenizer.json",
+      "sha256": "dcb4337ba92f948b322e080f8b59a2a21cfe65dc2aa7ecf7df080ae8aa63c157"
+    },
+    {
+      "file": "tokenizer.model",
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/.cache/huggingface/hub/models--codellama--CodeLlama-7b-Instruct-hf/snapshots/22cb240e0292b0b5ab4c17ccd97aa3a2f799cbed/tokenizer.model",
+      "sha256": "45ccb9c8b6b561889acea59191d66986d314e7cbd6a78abc6e49b139ca91c1e6"
+    },
+    {
+      "file": "tokenizer_config.json",
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/.cache/huggingface/hub/models--codellama--CodeLlama-7b-Instruct-hf/snapshots/22cb240e0292b0b5ab4c17ccd97aa3a2f799cbed/tokenizer_config.json",
+      "sha256": "fc8807bb10349bacb929e8d051a2bf41cc624d9b0ff22dd467201af2846ba628"
+    }
+  ],
+  "local_path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/.cache/huggingface/hub/models--codellama--CodeLlama-7b-Instruct-hf/snapshots/22cb240e0292b0b5ab4c17ccd97aa3a2f799cbed",
+  "repo_id": "codellama/CodeLlama-7b-Instruct-hf",
+  "revision": "22cb240e0292b0b5ab4c17ccd97aa3a2f799cbed"
+}

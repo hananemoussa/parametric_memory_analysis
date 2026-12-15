@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-11-20T01:19:32.684581+00:00",
+  "jobs": {
+    "derived": "8676611",
+    "scaling": "8676612",
+    "factload": "8676613",
+    "pieces": "8676614",
+    "coldwrite": "8676615",
+    "composition": "8676616"
+  },
+  "plan": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/reports/six_axis/lift_ready_20261120T011701Z/plan.json",
+  "gpu_partition": "preemptible-quad",
+  "max_parallel_gpus": 14,
+  "assessment_jobs": {
+    "lift_ready_answer_assessment": "8676625",
+    "lift_ready_composition_assessment": "8676626"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "account": "PAS2836",
+  "partition_requested": "preemptive-quad",
+  "partition_resolved": "preemptible-quad",
+  "initial_jobs_only": false,
+  "prepare": {
+    "cpus": 4,
+    "memory_gb": 32,
+    "hours": 2,
+    "gpus": 0
+  },
+  "ga_smoke": {
+    "cpus": 8,
+    "memory_gb": 96,
+    "hours": 1,
+    "gpus": 1
+  },
+  "max_gpu_hours_requested": 70.75,
+  "full_sweep_enabled": false,
+  "teacher_download_enabled": true,
+  "note": "Deployment starting limits, not scientific hyperparameters. Preemption mode CANCEL; rerun manually using exact cache keys.",
+  "max_concurrent_jobs": 3,
+  "infrastructure_retries": "Explicitly recorded in reports/slurm_jobs.json; no retry loop",
+  "resume_validation": {
+    "max_gpu_jobs": 2,
+    "max_gpu_hours_requested": 2,
+    "purpose": "One read-format diagnostic and one native long-source compatibility validation",
+    "full_sweep": false
+  },
+  "ga_synthetic_component": {
+    "gpus": 1,
+    "hours": 1,
+    "cpus": 8,
+    "memory_gb": 96,
+    "sources": 4,
+    "writes": 4,
+    "reads": 512,
+    "retrieval_budget_tokens": 512,
+    "full_sweep": false
+  },
+  "d2l_prepare": {
+    "cpus": 4,
+    "memory_gb": 48,
+    "hours": 2,
+    "gpus": 0,
+    "environment": "native uv.lock plus pinned install.sh post-sync overrides",
+    "checkpoint_bytes": 2296925054
+  },
+  "stage1_authorized": {
+    "source_episodes": 8,
+    "source_types": {
+      "synthetic": 4,
+      "qasper": 2,
+      "multifieldqa": 2
+    },
+    "methods": [
+      "ga",
+      "d2l",
+      "lift"
+    ],
+    "teacher": "pinned Qwen2.5-72B-Instruct, no substitution",
+    "prepare_lift_cpu_hours": 3,
+    "gpu_job_limits": {
+      "ga": 2,
+      "d2l": 2,
+      "teacher_generation": 4,
+      "lift_per_source": 6,
+      "lift_read": 2,
+      "d2l_static_control": 0.75
+    },
+    "teacher_gpus": 4,
+    "full_test_sweep": false,
+    "maximum_requested_gpu_hours_excluding_recorded_retries": 70.75,
+    "note": "Upper Slurm limits, not a runtime estimate. Eight full-recipe LIFT writes; first source gates remaining seven. No test sweep."
+  },
+  "max_concurrent_gpu_jobs": 3,
+  "priority_v2_authorized": {
+    "authorization": "User November20: launch revised Axis1/2 and cancel older work that blocks it.",
+    "documents_per_benchmark_per_axis": 64,
+    "benchmarks": [
+      "qasper",
+      "multifieldqa",
+      "fictionalqa"
+    ],
+    "max_native_lift_training_sources": 576,
+    "max_new_lift_trainings": 1344,
+    "lift_seeds": [
+      42,
+      43,
+      44
+    ],
+    "workers": 16,
+    "gpu_array_concurrency": {
+      "ga": 4,
+      "d2l": 4,
+      "lift_ready": 4,
+      "teacher_four_gpu_workers": 2,
+      "lift_primary": 8,
+      "lift_replicate": 4
+    },
+    "gpu_concurrency_upper_bound": 48,
+    "gpu_job_wall_limit_hours": 24,
+    "annotation_attempts_per_document": 3,
+    "unbounded_retry": false,
+    "priority": "Primary seed42 results and ready LIFT adapters before extra seeds. This authorization supersedes historical pilot-only budgets for these two experiments.",
+    "recovery": {
+      "additional_annotation_attempts_per_incomplete_document": 3,
+      "four_gpu_repair_jobs": 2,
+      "combined_gpu_concurrency_upper_bound": 48,
+      "ready_wave_caps": {
+        "ga": 4,
+        "d2l": 4,
+        "lift_ready": 4,
+        "teacher": 1,
+        "lift_primary": 4,
+        "lift_replicates": 2
+      },
+      "remaining_wave_caps": {
+        "ga": 2,
+        "d2l": 2,
+        "lift_ready": 2,
+        "teacher": 1,
+        "lift_primary": 4,
+        "lift_replicates": 2
+      },
+      "remaining_starts_after_repair": true,
+      "no_unbounded_resubmission": true
+    }
+  }
+}

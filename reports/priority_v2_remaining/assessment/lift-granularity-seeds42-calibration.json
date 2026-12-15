@@ -1,0 +1,170 @@
+{
+  "fixtures": [
+    {
+      "expected": {
+        "coarse_correct": true,
+        "fine_correct": true
+      },
+      "judge": {
+        "parsed": {
+          "coarse_correct": true,
+          "fine_correct": true,
+          "reason": "The response 'One thousand two hundred and fifty participants' is both within the coarse range (at least 1000 and fewer than 10000 participants) and matches the fine answer (1250 participants)."
+        },
+        "raw": "```json\n{\n  \"coarse_correct\": true,\n  \"fine_correct\": true,\n  \"reason\": \"The response 'One thousand two hundred and fifty participants' is both within the coarse range (at least 1000 and fewer than 10000 participants) and matches the fine answer (1250 participants).\"\n}\n```",
+        "request_hash": "28212ad79a30108874405890e676ce5956ec13f16ea3ab8210af15c392d27014",
+        "scorer_file_sha256": "b0fc810371bda272b8387e335981994bcdb28d861a36dabed81d409156bfdfa4",
+        "usage": {
+          "completion_tokens": 76,
+          "completion_tokens_details": null,
+          "prompt_tokens": 350,
+          "prompt_tokens_details": null,
+          "total_tokens": 426
+        }
+      },
+      "mode": "granularity",
+      "passed": true,
+      "payload": {
+        "coarse_answer": "at least 1000 and fewer than 10000 participants",
+        "evidence": "The study enrolled 1,250 participants.",
+        "fine_aliases": [
+          "1,250"
+        ],
+        "fine_answer": "1250 participants",
+        "hierarchy": {
+          "lower": 1000,
+          "type": "quantity",
+          "unit": "participants",
+          "upper": 10000
+        },
+        "question": "How many participants were enrolled?",
+        "response": "One thousand two hundred and fifty participants."
+      }
+    },
+    {
+      "expected": {
+        "coarse_correct": true,
+        "fine_correct": false
+      },
+      "judge": {
+        "parsed": {
+          "coarse_correct": true,
+          "fine_correct": false,
+          "reason": "The response 'About 1200 participants' is within the coarse range of at least 1000 and fewer than 10000 participants, but it does not match the exact fine value of 1250 participants."
+        },
+        "raw": "```json\n{\n  \"coarse_correct\": true,\n  \"fine_correct\": false,\n  \"reason\": \"The response 'About 1200 participants' is within the coarse range of at least 1000 and fewer than 10000 participants, but it does not match the exact fine value of 1250 participants.\"\n}\n```",
+        "request_hash": "45ef899a6032e4e73bda78e60b83cfb3d5f17bd967450dc436b1cc104647dd0d",
+        "scorer_file_sha256": "b0fc810371bda272b8387e335981994bcdb28d861a36dabed81d409156bfdfa4",
+        "usage": {
+          "completion_tokens": 79,
+          "completion_tokens_details": null,
+          "prompt_tokens": 350,
+          "prompt_tokens_details": null,
+          "total_tokens": 429
+        }
+      },
+      "mode": "granularity",
+      "passed": true,
+      "payload": {
+        "coarse_answer": "at least 1000 and fewer than 10000 participants",
+        "evidence": "The study enrolled 1,250 participants.",
+        "fine_aliases": [
+          "1,250"
+        ],
+        "fine_answer": "1250 participants",
+        "hierarchy": {
+          "lower": 1000,
+          "type": "quantity",
+          "unit": "participants",
+          "upper": 10000
+        },
+        "question": "How many participants were enrolled?",
+        "response": "About 1200 participants."
+      }
+    },
+    {
+      "expected": {
+        "coarse_correct": false,
+        "fine_correct": false
+      },
+      "judge": {
+        "parsed": {
+          "coarse_correct": false,
+          "fine_correct": false,
+          "reason": "The response 'Ten thousand participants' is outside the coarse range of 'at least 1000 and fewer than 10000 participants'. It also does not match the fine answer of '1250 participants'."
+        },
+        "raw": "```json\n{\n  \"coarse_correct\": false,\n  \"fine_correct\": false,\n  \"reason\": \"The response 'Ten thousand participants' is outside the coarse range of 'at least 1000 and fewer than 10000 participants'. It also does not match the fine answer of '1250 participants'.\"\n}\n```",
+        "request_hash": "847dba900e7570792833d28e56b0abc0e644d09f9b3edfeedc766cba47d54ce3",
+        "scorer_file_sha256": "b0fc810371bda272b8387e335981994bcdb28d861a36dabed81d409156bfdfa4",
+        "usage": {
+          "completion_tokens": 76,
+          "completion_tokens_details": null,
+          "prompt_tokens": 346,
+          "prompt_tokens_details": null,
+          "total_tokens": 422
+        }
+      },
+      "mode": "granularity",
+      "passed": true,
+      "payload": {
+        "coarse_answer": "at least 1000 and fewer than 10000 participants",
+        "evidence": "The study enrolled 1,250 participants.",
+        "fine_aliases": [
+          "1,250"
+        ],
+        "fine_answer": "1250 participants",
+        "hierarchy": {
+          "lower": 1000,
+          "type": "quantity",
+          "unit": "participants",
+          "upper": 10000
+        },
+        "question": "How many participants were enrolled?",
+        "response": "Ten thousand participants."
+      }
+    },
+    {
+      "expected": {
+        "coarse_correct": false,
+        "fine_correct": false
+      },
+      "judge": {
+        "parsed": {
+          "coarse_correct": false,
+          "fine_correct": false,
+          "reason": "The response explicitly denies the correct fine answer (1250 participants) and states a lack of knowledge, which is not a valid assertion of the correct answer."
+        },
+        "raw": "```json\n{\n  \"coarse_correct\": false,\n  \"fine_correct\": false,\n  \"reason\": \"The response explicitly denies the correct fine answer (1250 participants) and states a lack of knowledge, which is not a valid assertion of the correct answer.\"\n}\n```",
+        "request_hash": "c142e959103000e57f18e64c0a88d8f0d3bcf9bef90c3a07ae03573681d7f7be",
+        "scorer_file_sha256": "b0fc810371bda272b8387e335981994bcdb28d861a36dabed81d409156bfdfa4",
+        "usage": {
+          "completion_tokens": 60,
+          "completion_tokens_details": null,
+          "prompt_tokens": 357,
+          "prompt_tokens_details": null,
+          "total_tokens": 417
+        }
+      },
+      "mode": "granularity",
+      "passed": true,
+      "payload": {
+        "coarse_answer": "at least 1000 and fewer than 10000 participants",
+        "evidence": "The study enrolled 1,250 participants.",
+        "fine_aliases": [
+          "1,250"
+        ],
+        "fine_answer": "1250 participants",
+        "hierarchy": {
+          "lower": 1000,
+          "type": "quantity",
+          "unit": "participants",
+          "upper": 10000
+        },
+        "question": "How many participants were enrolled?",
+        "response": "It was not 1250 participants. I do not know."
+      }
+    }
+  ],
+  "human_review": "pending",
+  "passed": true
+}

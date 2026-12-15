@@ -1,0 +1,25 @@
+contrast,estimate.ci95,estimate.families,estimate.mean,estimate.resamples,method,transition,tokenization
+native_online - native_offline_fixed_blocks,"[0.0, 0.0]",64,0.0,10000,ga,append1,
+fixed_block_maintenance - native_full_recompute,"[0.0, 0.0]",64,0.0,10000,ga,append1,Fixed-block and globally rebalanced whole-source procedures differ explicitly
+native_online - native_offline_fixed_blocks,"[0.0, 0.0]",64,0.0,10000,ga,append2,
+fixed_block_maintenance - native_full_recompute,"[0.0, 0.0]",64,0.0,10000,ga,append2,Fixed-block and globally rebalanced whole-source procedures differ explicitly
+native_online - native_offline_fixed_blocks,"[0.0, 0.0]",64,0.0,10000,ga,append4,
+fixed_block_maintenance - native_full_recompute,"[0.0, 0.0]",64,0.0,10000,ga,append4,Fixed-block and globally rebalanced whole-source procedures differ explicitly
+native_online - native_offline_fixed_blocks,"[0.0, 0.0]",64,0.0,10000,ga,replace4,
+fixed_block_maintenance - native_full_recompute,"[0.0, 0.0]",64,0.0,10000,ga,replace4,Fixed-block and globally rebalanced whole-source procedures differ explicitly
+native_online - native_offline_fixed_blocks,"[0.0, 0.0]",64,0.0,10000,d2l,append1,
+fixed_block_maintenance - native_full_recompute,"[0.0, 0.0]",64,0.0,10000,d2l,append1,Fixed-block and globally rebalanced whole-source procedures differ explicitly
+native_online - native_offline_fixed_blocks,"[0.0, 0.0]",64,0.0,10000,d2l,append2,
+fixed_block_maintenance - native_full_recompute,"[0.0, 0.0]",64,0.0,10000,d2l,append2,Fixed-block and globally rebalanced whole-source procedures differ explicitly
+native_online - native_offline_fixed_blocks,"[0.0, 0.0]",64,0.0,10000,d2l,append4,
+fixed_block_maintenance - native_full_recompute,"[0.0, 0.0]",64,0.0,10000,d2l,append4,Fixed-block and globally rebalanced whole-source procedures differ explicitly
+native_online - native_offline_fixed_blocks,"[0.0, 0.0]",64,0.0,10000,d2l,replace4,
+fixed_block_maintenance - native_full_recompute,"[0.0, 0.0]",64,0.0,10000,d2l,replace4,Fixed-block and globally rebalanced whole-source procedures differ explicitly
+native_online - native_offline_fixed_blocks,,0,,,lift,append1,
+fixed_block_maintenance - native_full_recompute,,0,,,lift,append1,Fixed-block and globally rebalanced whole-source procedures differ explicitly
+native_online - native_offline_fixed_blocks,,0,,,lift,append2,
+fixed_block_maintenance - native_full_recompute,,0,,,lift,append2,Fixed-block and globally rebalanced whole-source procedures differ explicitly
+native_online - native_offline_fixed_blocks,,0,,,lift,append4,
+fixed_block_maintenance - native_full_recompute,,0,,,lift,append4,Fixed-block and globally rebalanced whole-source procedures differ explicitly
+native_online - native_offline_fixed_blocks,,0,,,lift,replace4,
+fixed_block_maintenance - native_full_recompute,,0,,,lift,replace4,Fixed-block and globally rebalanced whole-source procedures differ explicitly

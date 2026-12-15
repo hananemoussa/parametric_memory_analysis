@@ -1,0 +1,28 @@
+{
+  "articles": 266,
+  "dev_articles": 53,
+  "evaluation_manifest_hash": "2bdb5ad6eb8744038edf74f63547f0fede663f3001ab94553dd46c7b8c4fd0ab",
+  "excluded": {},
+  "expected_articles_in_plan": 265,
+  "few_shot_prompt_hash": "0680fd2edf47ceb7135a78c741c80d922d754c3bd137dda57915e8132d0a67ff",
+  "model_evaluation": "Paired development and test pipelines submitted; no results yet",
+  "parser_fixtures": {
+    "Answer: A.": 0,
+    "Answer: D.\n": 3,
+    "Answer: Z.": null,
+    "No answer": null
+  },
+  "prompt_validation": "Official formatter with sep_after_question=newline and literal few-shot prefix; native stop strings must be appended before parsing, as in inference/llama.py.",
+  "questions_by_split": {
+    "dev": 932,
+    "test": 3677
+  },
+  "source_files": {
+    "dev": "99852d874994078e4b4112b71ceca4dd35aa3a24ff6d3a35c051be25295b4fef",
+    "train": "ed541bf758662d76628e2e217fb0dd07673d8ea98da3cddd9245373dbb7e6bc4"
+  },
+  "source_manifest_hash": "be70688f3cb16beb31ab7ff0a1bca2996cbf0194a7d14917846536294659306a",
+  "status": "mapping_built_count_discrepancy",
+  "test_articles": 213,
+  "unique_text_families": 265
+}

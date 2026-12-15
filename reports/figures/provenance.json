@@ -1,0 +1,7 @@
+{
+  "aggregate_sha256": "8aae2ca96efe7dc4af1d93a6670e627ddacb4f7f48a9395906e035105231a70b",
+  "coverage_sha256": "d432e5c6585476ccdb612036ce99afc38c16eaa777ae854b79460dd2c1f60778",
+  "matplotlib": "3.10.3",
+  "primary_caveat": "Recipe-level comparison, not causal writer-type attribution; retained LIFT writer failures count as incorrect. No pooled dataset score.",
+  "coverage_caveat": "Completed-with-failures counts as processed, not universally successful. Running reports can be stale after quota/preemption: consult live queue. Shards are batching units, not sample sizes."
+}

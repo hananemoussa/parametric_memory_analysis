@@ -1,0 +1,37 @@
+{
+  "byte_identical_R_H_inputs": true,
+  "config_sha256": "7619089733339c0ef02701a3bba195aa12e95217d39ad66a999037043f4ddb66",
+  "development_reports": [
+    {
+      "completed_reads": 448,
+      "job_id": "8592601",
+      "length_limited": 2,
+      "planned_reads": 448,
+      "predictions_sha256": "cb1844d82dcb7d6f564efd641e700510f8fd7947ff7911a5f4b48c119c9c6045",
+      "role": "entigraph_base",
+      "run_id": "df236c8515b250958406",
+      "shard": 0,
+      "split": "dev",
+      "status": "ok",
+      "unsupported": 30,
+      "wall_seconds": 91.82818527298514
+    },
+    {
+      "completed_reads": 448,
+      "job_id": "8591071",
+      "length_limited": 39,
+      "planned_reads": 448,
+      "predictions_sha256": "89d7942c96b258907119722c5d60ff08a64ce8e132a893e3bf8d5ea198f01c51",
+      "role": "entigraph",
+      "run_id": "c1880cc5edb7dd6e79d9",
+      "shard": 0,
+      "split": "dev",
+      "status": "ok",
+      "unsupported": 30,
+      "wall_seconds": 164.30222376005258
+    }
+  ],
+  "output_budget": "Previously development-validated600token task-wide allowance; invalid and length-limited answers counted incorrect",
+  "status": "ok",
+  "test_scores_used": false
+}

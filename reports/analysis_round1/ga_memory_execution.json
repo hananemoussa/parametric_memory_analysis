@@ -1,0 +1,15 @@
+{
+  "all_tokens_covered_once": true,
+  "audit_sha256": "627ceb794d40456be15f885cc9d3b93b4860f4e3d04751b58c3050ed1012acf9",
+  "chunks": 126,
+  "factor_hash": "7dac41af98898ce31bd3ad49b9d63d03262acdbc9511fe65640fa0b499442f01",
+  "full128k_write_seconds": 40.9378886600025,
+  "hardware": "NVIDIA A100-SXM4-80GB",
+  "job_id": "8585782",
+  "native16k_factors_bit_equal": true,
+  "peak_allocated_bytes": 62495654912,
+  "port_sha256": "711d5d02d89c9971b21d722a5ea00d7c94aec1275851b3404a437f2138bfdee6",
+  "source": "Artificial development shape fixtures; no test questions or scores",
+  "source_tokens": 128000,
+  "status": "ok"
+}

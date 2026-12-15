@@ -1,0 +1,14 @@
+{
+  "stage": "feasibility_ga_synthetic_component",
+  "split": "dev",
+  "retrieval_budget_tokens": 512,
+  "output_instructions": {
+    "category": "Return only the category name as one word. Do not include a number, punctuation, or explanation.",
+    "value": "Return only the complete value in category-six_digit_suffix form. Do not include quotation marks or an explanation."
+  },
+  "format_policy": "development task-type instructions fixed for all conditions before pilot scoring",
+  "max_new_tokens": 64,
+  "reader_precision": "bfloat16",
+  "do_sample": false,
+  "training_or_teacher_calls": 0
+}

@@ -1,0 +1,222 @@
+{
+  "created_utc": "2026-11-14T16:39:34.533065+00:00",
+  "tasks": [
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 1,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 2,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 3,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 4,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 5,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 6,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 7,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 18,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 19,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 20,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 21,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 22,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 23,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 24,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 25,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 26,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 27,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 28,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 29,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 30,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 31,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 34,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 35,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 36,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 37,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 38,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "controlled_babilong",
+      "shard": 39,
+      "runner": "run_controlled_babilong_shard.py",
+      "analyzer": "analyze_controlled_babilong_shard.py",
+      "retry_partial": false
+    }
+  ],
+  "scientific_settings_unchanged": true
+}

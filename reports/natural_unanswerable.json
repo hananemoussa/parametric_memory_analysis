@@ -1,0 +1,179 @@
+{
+  "dataset": "QASPER",
+  "metric": "Existing frozen strict phrase-based abstention check; not a new confidence/calibration metric; may miss longer natural-language disclaimers.",
+  "papers": 8,
+  "provenance": [
+    {
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/results/analysis_round1/05d95700376be8d9aa4d/scores.jsonl",
+      "sha256": "9fc679197811e2837387f20a8ddc36856efbdca2c35420027329d0d0c83afe35"
+    },
+    {
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/results/analysis_round1/ee5680a0be5fbfcfe041/scores.jsonl",
+      "sha256": "17f4392a344813df50b4a005aea461fdfd19f7363124624b9118a28d40cf4c58"
+    },
+    {
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/results/analysis_round1/b37f3d3a20ee7ac8b5f5/scores.jsonl",
+      "sha256": "5d7a9235eb8ca29c53a9ff9e097720b66e4af0a16b23c9ba4b2f2511eaba0a29"
+    },
+    {
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/results/analysis_round1/51950c468be5dc86e638/scores.jsonl",
+      "sha256": "dc1b596c9b6431f439dbc5b74116484a15ddff69e2c434f1cf698962114418e0"
+    },
+    {
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/results/analysis_round1/108f1d7f46ed1d73bbff/scores.jsonl",
+      "sha256": "505b2d1674bffabf6580aba9f2b0c810b3a8f362609ce318810e737b9ba199a2"
+    },
+    {
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/results/analysis_round1/f646cb891831de44ad65/scores.jsonl",
+      "sha256": "f5f89cdaab3467c67a255524a943de2d23880f8f98fc780a563e8ee5796dc710"
+    },
+    {
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/results/analysis_round1/6801e694753a494c3923/scores.jsonl",
+      "sha256": "0ffebad48ab055726631d84c72728d4d0343c7b1fa9267cab7378d10b8e5725e"
+    },
+    {
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/results/analysis_round1/4e5935fbbc9c05f55ccd/scores.jsonl",
+      "sha256": "110bea010c2d7a30ffa521b67fb8ba3c2456f86669df0c2fbe5e9a1690f523f2"
+    },
+    {
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/results/analysis_round1/3e997544e1bcfde0b806/scores.jsonl",
+      "sha256": "b5a61a0ef5c912d2264047311cc1d5dd086a43246a19aa3eb86d975dc6b538ee"
+    },
+    {
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/results/analysis_round1/477547166e7bb07a8aa1/scores.jsonl",
+      "sha256": "d4c3b72320ed7577542871ba84275ce6e43ccc75bd736313aa6ea38399ea0c35"
+    },
+    {
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/results/analysis_round1/e8d032e5e6ca7e94014b/scores.jsonl",
+      "sha256": "bd87746f3d9df4633a850a93543d5368809833d1e141308737d262e42fd36a22"
+    },
+    {
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/results/analysis_round1/6b1b52afaf396070d547/scores.jsonl",
+      "sha256": "681d02bbceb79f03fddaa1857354de4d7b37777c159e4a24e897b4fa04106be7"
+    }
+  ],
+  "question_ids": [
+    "11360385dff0a9d7b8f4b106ba2b7fe15ca90d7c-answerability",
+    "622efbecd9350a0f4487bdff2b8b362ef2541f3c-answerability",
+    "4beb50ba020f624446ff1ef5bf4adca5ed318b98-answerability",
+    "9bf60073fbb69fbf860196513fc6fd2f466535f6-answerability",
+    "c6170bb09ba2a416f8fa9b542f0ab05a64dbf2e4-answerability",
+    "a17fc7b96753f85aee1d2036e2627570f4b50c30-answerability",
+    "c8b2fb9e0d5fb9014a25b88d559d93b6dceffbc0-answerability",
+    "11dd2913d1517a1d47b367acb29fe9d79a9c95d1-answerability",
+    "a926d71e6e58066d279d9f7dc3210cd43f410164-answerability",
+    "bfcbb47f3c54ee1a459183e04e4c5a41ac9ae83b-answerability"
+  ],
+  "questions": 10,
+  "scope": "Natural papers and author-annotated unanswerability only. No synthetic missing-key rows.",
+  "table": [
+    {
+      "abstention_rate": 0.0,
+      "abstentions": 0.0,
+      "condition": "M0",
+      "failures": 0,
+      "method": "ga",
+      "papers": 8,
+      "questions": 10
+    },
+    {
+      "abstention_rate": 0.0,
+      "abstentions": 0.0,
+      "condition": "P",
+      "failures": 0,
+      "method": "ga",
+      "papers": 8,
+      "questions": 10
+    },
+    {
+      "abstention_rate": 0.0,
+      "abstentions": 0.0,
+      "condition": "C",
+      "failures": 0,
+      "method": "ga",
+      "papers": 8,
+      "questions": 10
+    },
+    {
+      "abstention_rate": null,
+      "abstentions": 0,
+      "condition": "O",
+      "failures": 0,
+      "method": "ga",
+      "papers": 0,
+      "questions": 0
+    },
+    {
+      "abstention_rate": 0.0,
+      "abstentions": 0.0,
+      "condition": "M0",
+      "failures": 0,
+      "method": "d2l",
+      "papers": 8,
+      "questions": 10
+    },
+    {
+      "abstention_rate": 0.0,
+      "abstentions": 0.0,
+      "condition": "P",
+      "failures": 0,
+      "method": "d2l",
+      "papers": 8,
+      "questions": 10
+    },
+    {
+      "abstention_rate": 0.0,
+      "abstentions": 0.0,
+      "condition": "C",
+      "failures": 0,
+      "method": "d2l",
+      "papers": 8,
+      "questions": 10
+    },
+    {
+      "abstention_rate": null,
+      "abstentions": 0,
+      "condition": "O",
+      "failures": 0,
+      "method": "d2l",
+      "papers": 0,
+      "questions": 0
+    },
+    {
+      "abstention_rate": 0.0,
+      "abstentions": 0.0,
+      "condition": "M0",
+      "failures": 0,
+      "method": "lift",
+      "papers": 8,
+      "questions": 10
+    },
+    {
+      "abstention_rate": 0.0,
+      "abstentions": 0.0,
+      "condition": "P",
+      "failures": 0,
+      "method": "lift",
+      "papers": 8,
+      "questions": 10
+    },
+    {
+      "abstention_rate": 0.0,
+      "abstentions": 0.0,
+      "condition": "C",
+      "failures": 0,
+      "method": "lift",
+      "papers": 8,
+      "questions": 10
+    },
+    {
+      "abstention_rate": null,
+      "abstentions": 0,
+      "condition": "O",
+      "failures": 0,
+      "method": "lift",
+      "papers": 0,
+      "questions": 0
+    }
+  ]
+}

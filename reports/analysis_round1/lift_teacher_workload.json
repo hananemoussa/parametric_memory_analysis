@@ -1,0 +1,1546 @@
+{
+  "estimated_gpu_hours": null,
+  "input_tokens": 22095693,
+  "maximum_output_tokens": 271000000,
+  "note": "Counts are exact; runtime awaits measurement. No downstream questions/options/golds accessed.",
+  "requests": 33875,
+  "source_count": 192,
+  "sources": [
+    {
+      "cache_key": "427d9e088a0d8d87401e02e52a47cd10f2b6206179f6eb0d55dee6b81e971ad8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-000/427d9e088a0d8d87401e02e52a47cd10f2b6206179f6eb0d55dee6b81e971ad8",
+      "input_tokens": 62751,
+      "sentences": 91,
+      "source_hash": "4f775454033196a1a4aa855ccac084adeaf9530cbbc09c50c5b03f2e6ac3500d",
+      "source_id": "round1-synthetic-000"
+    },
+    {
+      "cache_key": "ee6324aef8a4538ec17f17af2c6780d9c22ad2054732deb3c458c087e0737e3c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-001/ee6324aef8a4538ec17f17af2c6780d9c22ad2054732deb3c458c087e0737e3c",
+      "input_tokens": 74784,
+      "sentences": 115,
+      "source_hash": "07308d0302e1a78856210a30928c89d19f491eeb2dd6bceb9bee434ce72b913c",
+      "source_id": "round1-synthetic-001"
+    },
+    {
+      "cache_key": "da0d6f3eb151cce68422b39389b30e4ee2242225834f8d5e72f942020befcfa2",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-002/da0d6f3eb151cce68422b39389b30e4ee2242225834f8d5e72f942020befcfa2",
+      "input_tokens": 79787,
+      "sentences": 120,
+      "source_hash": "dc57f6a6b0d0e98a3f75550dd6f40a4ba386903cda70fc227239b277d144bc69",
+      "source_id": "round1-synthetic-002"
+    },
+    {
+      "cache_key": "891b1a2caf51b80accec790528ea5ef7bdd1a802edea5177f141c407bf1b88ef",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-003/891b1a2caf51b80accec790528ea5ef7bdd1a802edea5177f141c407bf1b88ef",
+      "input_tokens": 72094,
+      "sentences": 103,
+      "source_hash": "f3aeb3e72acd0130dabd33c4ea3971e981fc5e8fb4ab401c9242414d4994aee9",
+      "source_id": "round1-synthetic-003"
+    },
+    {
+      "cache_key": "fcc775246207c7afb841d6050748ea46a4898900797eeffa678e2b7681ec5ce2",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-004/fcc775246207c7afb841d6050748ea46a4898900797eeffa678e2b7681ec5ce2",
+      "input_tokens": 92465,
+      "sentences": 118,
+      "source_hash": "34528543b62b021f7e735dc26bff2c01c5a8ee2607ac9ae2bb0e47efb42af5bb",
+      "source_id": "round1-synthetic-004"
+    },
+    {
+      "cache_key": "f482a5a16a51f5706f05fbbb6848c9acc265f534ba23791c0375557ca164ba18",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-005/f482a5a16a51f5706f05fbbb6848c9acc265f534ba23791c0375557ca164ba18",
+      "input_tokens": 55515,
+      "sentences": 79,
+      "source_hash": "fa097ac18ee3183ebc2de938cca1dd28cfe93f87e23eb93148b726be64086336",
+      "source_id": "round1-synthetic-005"
+    },
+    {
+      "cache_key": "1c41b645e8e623dcb398714d0c5ea124338a54bf262bb3d06716764a17364bce",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-006/1c41b645e8e623dcb398714d0c5ea124338a54bf262bb3d06716764a17364bce",
+      "input_tokens": 53200,
+      "sentences": 75,
+      "source_hash": "4d9aa110bdcdeab7db779a94f189baf9f1bfa6afafc6def45b1a7059ca96faf1",
+      "source_id": "round1-synthetic-006"
+    },
+    {
+      "cache_key": "f0fa16645de28eab677886b36d545a71b46262577498f2bf758696f33f98144b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-007/f0fa16645de28eab677886b36d545a71b46262577498f2bf758696f33f98144b",
+      "input_tokens": 90352,
+      "sentences": 124,
+      "source_hash": "59fb6d523978d3bdfcfc99efd3e6130fd6c888eac62a880d48a3641f449eedf7",
+      "source_id": "round1-synthetic-007"
+    },
+    {
+      "cache_key": "22114dc8da7d17ae500390ed7c0df5b5f51b19d39bc3a78bffdabc29baecdf77",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-008/22114dc8da7d17ae500390ed7c0df5b5f51b19d39bc3a78bffdabc29baecdf77",
+      "input_tokens": 99963,
+      "sentences": 140,
+      "source_hash": "a0bd7883f39f1e5d611517b2fe04fcb92bd448bedd9c40cc8132f4a75f71a717",
+      "source_id": "round1-synthetic-008"
+    },
+    {
+      "cache_key": "28b87116293cf73cacd646cd6d972ea840a0cc2538483772dbf8f0d421c3da6c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-009/28b87116293cf73cacd646cd6d972ea840a0cc2538483772dbf8f0d421c3da6c",
+      "input_tokens": 83336,
+      "sentences": 112,
+      "source_hash": "bc1faa985f68ab7010d8441ac857f032a7b88b9c143fbd05c2f46594ae6682c5",
+      "source_id": "round1-synthetic-009"
+    },
+    {
+      "cache_key": "4f92068872363062bf865e22e827d0669acdac54d0810eb8c75b9b63f36942af",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-010/4f92068872363062bf865e22e827d0669acdac54d0810eb8c75b9b63f36942af",
+      "input_tokens": 75582,
+      "sentences": 106,
+      "source_hash": "3477e2b013aa3779cfd2b842663077eba3091be14fb9044eb2fc1c71538e5e89",
+      "source_id": "round1-synthetic-010"
+    },
+    {
+      "cache_key": "b5e6b3675612299d9253382ced02076bee405d8ac8f06a551204edaca0d81d59",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-011/b5e6b3675612299d9253382ced02076bee405d8ac8f06a551204edaca0d81d59",
+      "input_tokens": 87207,
+      "sentences": 123,
+      "source_hash": "fbd4f59c61264d3aa4358e0ff37153d609a73d521557756a58f8651073cf8bc9",
+      "source_id": "round1-synthetic-011"
+    },
+    {
+      "cache_key": "d4017698dc4d026f6462a6630fe546550abd3efe30ac414683698ac8b975212b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-012/d4017698dc4d026f6462a6630fe546550abd3efe30ac414683698ac8b975212b",
+      "input_tokens": 79013,
+      "sentences": 108,
+      "source_hash": "6ce6330fb6ae12e216e853029834b1ff0dd6f93beb1bcbbd37c853405b3f114b",
+      "source_id": "round1-synthetic-012"
+    },
+    {
+      "cache_key": "010c16257ef6d6ed58f557589461fa016a7a71dbcd2426313c92b400a61293e4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-013/010c16257ef6d6ed58f557589461fa016a7a71dbcd2426313c92b400a61293e4",
+      "input_tokens": 63636,
+      "sentences": 87,
+      "source_hash": "506b845dbbe08eac2f4c5682ecafabcc0b3e25a92fbd7db48eff150c6a626c70",
+      "source_id": "round1-synthetic-013"
+    },
+    {
+      "cache_key": "edec1e50155866478dedb7d3ebefb7f78dc0e457ba583209cb218ef229ee25f9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-014/edec1e50155866478dedb7d3ebefb7f78dc0e457ba583209cb218ef229ee25f9",
+      "input_tokens": 78217,
+      "sentences": 111,
+      "source_hash": "d3c93cb1642815e7ae355b1b2e714d575b63ffc3eeecb6fdcba771578627f889",
+      "source_id": "round1-synthetic-014"
+    },
+    {
+      "cache_key": "07e17dfe20b7ca67bab9570beb789dae3f9f9a1fbfaf565a703eebced26479f6",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-015/07e17dfe20b7ca67bab9570beb789dae3f9f9a1fbfaf565a703eebced26479f6",
+      "input_tokens": 102112,
+      "sentences": 137,
+      "source_hash": "8ce1359c8a5cbe54eeafb37c45642baa7d9d3f634b2370fad2305f9898edf601",
+      "source_id": "round1-synthetic-015"
+    },
+    {
+      "cache_key": "6cc53aa66084272ff35e4580bfd8b0550f2871c809db62ab4094fb19d9f05f51",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-016/6cc53aa66084272ff35e4580bfd8b0550f2871c809db62ab4094fb19d9f05f51",
+      "input_tokens": 115693,
+      "sentences": 168,
+      "source_hash": "4abcea097d87a71e4b880332b53bb90a312ea0279b2fa8f5995adc1b4eeab39f",
+      "source_id": "round1-synthetic-016"
+    },
+    {
+      "cache_key": "9f860e85298bd7414e082ae00659e229a0786e89c9907eb14ffbacd53596ea15",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-017/9f860e85298bd7414e082ae00659e229a0786e89c9907eb14ffbacd53596ea15",
+      "input_tokens": 147981,
+      "sentences": 214,
+      "source_hash": "10c4ce43375f0b0f2492f1d9ce4094812043d5e114ddf6013b721f7d158df443",
+      "source_id": "round1-synthetic-017"
+    },
+    {
+      "cache_key": "f2af56a79f3d7d91d8ed57e75ae65d9cffcaff44c8d909a05f9867ae44f18eb0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-018/f2af56a79f3d7d91d8ed57e75ae65d9cffcaff44c8d909a05f9867ae44f18eb0",
+      "input_tokens": 60702,
+      "sentences": 88,
+      "source_hash": "208b2131e3cfe841d956fe6a48aa71a2780e0f4038c3e5d45213d5c07be4a0ea",
+      "source_id": "round1-synthetic-018"
+    },
+    {
+      "cache_key": "005b65c5db29a00e0bbe1dc076dd474566ed8a4b90a36c0f7b40c86f71884b10",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-019/005b65c5db29a00e0bbe1dc076dd474566ed8a4b90a36c0f7b40c86f71884b10",
+      "input_tokens": 73247,
+      "sentences": 101,
+      "source_hash": "12f2f6e2b21db32d62a08a4b6539a2d1ccf137784c8ef4375c88e7ebe802078f",
+      "source_id": "round1-synthetic-019"
+    },
+    {
+      "cache_key": "5ad122db0c5fdb9cc49489c89fb6f7e108b5747b2057167443f6c0782b6f7f75",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-020/5ad122db0c5fdb9cc49489c89fb6f7e108b5747b2057167443f6c0782b6f7f75",
+      "input_tokens": 69802,
+      "sentences": 102,
+      "source_hash": "9dc50111f216dc7d457f3b2970ddda99c53ddfc414899e94ff489c1db468dd3d",
+      "source_id": "round1-synthetic-020"
+    },
+    {
+      "cache_key": "370f711db31e54871adc467df924a3c546eb5789fefcc3c86222169701d3392f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-021/370f711db31e54871adc467df924a3c546eb5789fefcc3c86222169701d3392f",
+      "input_tokens": 60820,
+      "sentences": 77,
+      "source_hash": "bc40e45fd7386851beafc08421fca72f230285e420e63f7d5189ce79b8525034",
+      "source_id": "round1-synthetic-021"
+    },
+    {
+      "cache_key": "b1f179b1506134f5d3e5d9bb759d1827564587380bf0d435885731ad28e44ae7",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-022/b1f179b1506134f5d3e5d9bb759d1827564587380bf0d435885731ad28e44ae7",
+      "input_tokens": 74829,
+      "sentences": 97,
+      "source_hash": "823eb6ba700c08b9e5de89b9944c0293e05010a6e201a56601e425852374561c",
+      "source_id": "round1-synthetic-022"
+    },
+    {
+      "cache_key": "dc94d2d5a650fa022c8490ffbd1f390521282048fae2923ccab6c902070e6e61",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-023/dc94d2d5a650fa022c8490ffbd1f390521282048fae2923ccab6c902070e6e61",
+      "input_tokens": 112287,
+      "sentences": 125,
+      "source_hash": "fdee86582afccff9093fbf5017262f043292b8d8f09e54f7a86999df19d263dd",
+      "source_id": "round1-synthetic-023"
+    },
+    {
+      "cache_key": "57ec3a2779093e28e7da18013da080ff1cba6ae3a8d9aeaf2764d3d2afaa6f21",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-024/57ec3a2779093e28e7da18013da080ff1cba6ae3a8d9aeaf2764d3d2afaa6f21",
+      "input_tokens": 64157,
+      "sentences": 94,
+      "source_hash": "e12851b6960d4466f465c737937920bf551a24b17fb76342b1ca387941f1cd7c",
+      "source_id": "round1-synthetic-024"
+    },
+    {
+      "cache_key": "98c51f97664d4e674bcb9d175ff1a4f676b5526670921061a0feb0e3677b342e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-025/98c51f97664d4e674bcb9d175ff1a4f676b5526670921061a0feb0e3677b342e",
+      "input_tokens": 67758,
+      "sentences": 99,
+      "source_hash": "1bfd03898ceb5502ab9e6d7e778c109d00a7f72535fb4154f5c543f4c82d9fe9",
+      "source_id": "round1-synthetic-025"
+    },
+    {
+      "cache_key": "2a148b83f5a40a2a51dea2bf2cb9d3d7a1e314db2986adb7e7561090e51053ff",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-026/2a148b83f5a40a2a51dea2bf2cb9d3d7a1e314db2986adb7e7561090e51053ff",
+      "input_tokens": 70231,
+      "sentences": 101,
+      "source_hash": "7512fa800dae1140736ecf795a5904bba2ea8e223f46b10db57021bd8998598e",
+      "source_id": "round1-synthetic-026"
+    },
+    {
+      "cache_key": "453ce35d1e02e198012291b82148482a1df8b41dd4fc0406f8a7217db57cf6c6",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-027/453ce35d1e02e198012291b82148482a1df8b41dd4fc0406f8a7217db57cf6c6",
+      "input_tokens": 120864,
+      "sentences": 167,
+      "source_hash": "e9d146d455d49c50ce1b2db4b6ed7429468585c30fc7d17ab7e6c30b240a3737",
+      "source_id": "round1-synthetic-027"
+    },
+    {
+      "cache_key": "f69985552d723ff7af9031e89874b5d48850d788c68e8d90cc9d83f84780c2f5",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-028/f69985552d723ff7af9031e89874b5d48850d788c68e8d90cc9d83f84780c2f5",
+      "input_tokens": 91774,
+      "sentences": 142,
+      "source_hash": "1544ba1b238e38bbc0043aed8bfd02517e4534730ae3f078a9c13ee3ca1c1328",
+      "source_id": "round1-synthetic-028"
+    },
+    {
+      "cache_key": "58cf08cb0d199591268d4de22e7fe1673bf747677c92dc71cde45c97ff4c34e5",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-029/58cf08cb0d199591268d4de22e7fe1673bf747677c92dc71cde45c97ff4c34e5",
+      "input_tokens": 84022,
+      "sentences": 122,
+      "source_hash": "08543041b206192ecce5b97a1c3c99be261bcad465b3a9a8c9032355ef3ca515",
+      "source_id": "round1-synthetic-029"
+    },
+    {
+      "cache_key": "4cbdaeac5b1141dc0311d1f4945be2b95f609c0f46591650becf6166e9fc0db8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-030/4cbdaeac5b1141dc0311d1f4945be2b95f609c0f46591650becf6166e9fc0db8",
+      "input_tokens": 81909,
+      "sentences": 119,
+      "source_hash": "837c3f00131e27f1cd09b01eff6d13bffe035dd4bf444eb14e8ed12fffc7b9e5",
+      "source_id": "round1-synthetic-030"
+    },
+    {
+      "cache_key": "577c8225e5336e00ddb873b6c7c9cfbeed73ffac42eace3777de7300c420ee34",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-031/577c8225e5336e00ddb873b6c7c9cfbeed73ffac42eace3777de7300c420ee34",
+      "input_tokens": 63963,
+      "sentences": 95,
+      "source_hash": "9110a49d4c3d0d949d39876edcf2e9b44ac1e7498a036919713fb2981bbdbb13",
+      "source_id": "round1-synthetic-031"
+    },
+    {
+      "cache_key": "7154b94a017b0b88a6f444cbe01bf770d8b0e4e9fbe43cbfb6314ba216a7dbbd",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-032/7154b94a017b0b88a6f444cbe01bf770d8b0e4e9fbe43cbfb6314ba216a7dbbd",
+      "input_tokens": 84492,
+      "sentences": 120,
+      "source_hash": "d3b8a4f68e30f29d8988f23597e93fa745e1e68928ac861b2dd65a8678bfb5e8",
+      "source_id": "round1-synthetic-032"
+    },
+    {
+      "cache_key": "754e5f14f951173ea8b38528932a528f5009e7d049540fd4de9d118e3bfffefa",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-033/754e5f14f951173ea8b38528932a528f5009e7d049540fd4de9d118e3bfffefa",
+      "input_tokens": 90242,
+      "sentences": 130,
+      "source_hash": "1c671a487f9bf06c22177fde2cbc04a7501b7b19ae1ca9312d017f59500e3450",
+      "source_id": "round1-synthetic-033"
+    },
+    {
+      "cache_key": "48cfc900ce946fd4de6057e29009d02428de7e0c8ccc16ff6487170db6ecbfa4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-034/48cfc900ce946fd4de6057e29009d02428de7e0c8ccc16ff6487170db6ecbfa4",
+      "input_tokens": 79428,
+      "sentences": 118,
+      "source_hash": "156d0330e6af5137221ae9ede5d7af99b0dde39dbdab86e751294b6472985c10",
+      "source_id": "round1-synthetic-034"
+    },
+    {
+      "cache_key": "42656ea543c2b257baedb96ff32940db3c5ba06b293554e1ce0d224267e536b5",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-035/42656ea543c2b257baedb96ff32940db3c5ba06b293554e1ce0d224267e536b5",
+      "input_tokens": 56386,
+      "sentences": 82,
+      "source_hash": "81da0967a15712feaa441460faefa8ecc207d82ffc5b389cd19a68ab8425f0ec",
+      "source_id": "round1-synthetic-035"
+    },
+    {
+      "cache_key": "0538408770c699537a0444c7714b7b4965a67e5c6500b656af9fe273762451ee",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-036/0538408770c699537a0444c7714b7b4965a67e5c6500b656af9fe273762451ee",
+      "input_tokens": 65092,
+      "sentences": 98,
+      "source_hash": "5f548bca7d284fcbcd83cfc8e999fbacdffd2290907ae7aab3177cda765b7144",
+      "source_id": "round1-synthetic-036"
+    },
+    {
+      "cache_key": "27190c5689f6f7559275b2af8dccf4d9b7eb84104088aeedd7e32895e38ca99e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-037/27190c5689f6f7559275b2af8dccf4d9b7eb84104088aeedd7e32895e38ca99e",
+      "input_tokens": 103654,
+      "sentences": 148,
+      "source_hash": "f552298b28daf6e591e6306f9c7785996503ce42bd62469c16ce8b16ea78cba9",
+      "source_id": "round1-synthetic-037"
+    },
+    {
+      "cache_key": "65ea109d1a365109507a4f71dbe946b1e57fc065e59f6ee4eea601f5f9df4089",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-038/65ea109d1a365109507a4f71dbe946b1e57fc065e59f6ee4eea601f5f9df4089",
+      "input_tokens": 57077,
+      "sentences": 82,
+      "source_hash": "0cd4eab11fb823f9220501ba007279c4188bd126e2bbc44692a7b44fda300ee5",
+      "source_id": "round1-synthetic-038"
+    },
+    {
+      "cache_key": "d673145f151de10eb6421c83f9509a167ebcf1f9bb5d32556ee9f8115abda6ad",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-039/d673145f151de10eb6421c83f9509a167ebcf1f9bb5d32556ee9f8115abda6ad",
+      "input_tokens": 64912,
+      "sentences": 94,
+      "source_hash": "dfa8423197263263ff8aab8a558b9f9f934a7fd8507abff8d6a2cf1a4e10db44",
+      "source_id": "round1-synthetic-039"
+    },
+    {
+      "cache_key": "62d16a6c2fbe633ca674a1eddcf7a5e8e79cc45d08b2a3f64b88c5dd52f72429",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-040/62d16a6c2fbe633ca674a1eddcf7a5e8e79cc45d08b2a3f64b88c5dd52f72429",
+      "input_tokens": 119244,
+      "sentences": 174,
+      "source_hash": "217eeaf0e9e60b63bf983225d8e843d520698f7ba13db6e00e875c34089d29e2",
+      "source_id": "round1-synthetic-040"
+    },
+    {
+      "cache_key": "1a5167b7a926f8e1ab2aec3d4aa90d01dc2450a427cb1632bd83f080c3e7d460",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-041/1a5167b7a926f8e1ab2aec3d4aa90d01dc2450a427cb1632bd83f080c3e7d460",
+      "input_tokens": 68105,
+      "sentences": 98,
+      "source_hash": "510378d13da4cb0b667c8615abb8ec44bb1560bbbed76d2108b8c7c57c19f0eb",
+      "source_id": "round1-synthetic-041"
+    },
+    {
+      "cache_key": "b712049f920c99da3323eff1f15fc018ce1d399bce19cbd258af4e20729107c4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-042/b712049f920c99da3323eff1f15fc018ce1d399bce19cbd258af4e20729107c4",
+      "input_tokens": 73832,
+      "sentences": 110,
+      "source_hash": "4d96571c2200b60f5c913e6a3dcabea1546b3f7ef79f4e7db19e4e3fa0ce8837",
+      "source_id": "round1-synthetic-042"
+    },
+    {
+      "cache_key": "92a2abe5899b8539acf1b726d89d14ea121930e92236f89811a16a4dcbc3918e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-043/92a2abe5899b8539acf1b726d89d14ea121930e92236f89811a16a4dcbc3918e",
+      "input_tokens": 91936,
+      "sentences": 132,
+      "source_hash": "f6a30b7c3a55518f605d024c8ae8e10c9dc9f06a27746c71898392fdc80a0373",
+      "source_id": "round1-synthetic-043"
+    },
+    {
+      "cache_key": "5bee2f9337c6875ce199b20e327b92cf13f2256811db5205aa3b71a092bd6929",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-044/5bee2f9337c6875ce199b20e327b92cf13f2256811db5205aa3b71a092bd6929",
+      "input_tokens": 125865,
+      "sentences": 178,
+      "source_hash": "2aa31dd187b5da0520186cd7459322babffb2557b5956b18f653101027159b6e",
+      "source_id": "round1-synthetic-044"
+    },
+    {
+      "cache_key": "8393f59e5316317f940e4bbf5ec46caec14641cda8cd9ef432775a1a67edb557",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-045/8393f59e5316317f940e4bbf5ec46caec14641cda8cd9ef432775a1a67edb557",
+      "input_tokens": 72859,
+      "sentences": 105,
+      "source_hash": "3c67d39bf9c4431bc8679480c18fb3191c4b305f6ede4c79c851b7397a0c364d",
+      "source_id": "round1-synthetic-045"
+    },
+    {
+      "cache_key": "3858c4e263676d046d90fb197027430926e917cf1d957497bfd09a9853d2e1d6",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-046/3858c4e263676d046d90fb197027430926e917cf1d957497bfd09a9853d2e1d6",
+      "input_tokens": 88347,
+      "sentences": 128,
+      "source_hash": "689e0080c2e5d4e69ae88c7f4ef37400dc82137e3c2e570cf4e59600f20ca59d",
+      "source_id": "round1-synthetic-046"
+    },
+    {
+      "cache_key": "f620a0482e646414dd09cba729b171b97c8ca489786030c171d354aa68415d86",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-047/f620a0482e646414dd09cba729b171b97c8ca489786030c171d354aa68415d86",
+      "input_tokens": 69987,
+      "sentences": 101,
+      "source_hash": "a4fa88e8a4caad77dea273d6bf18ae04198bc47ca4242e3028aa2b5c16aa222e",
+      "source_id": "round1-synthetic-047"
+    },
+    {
+      "cache_key": "ebe839472be7c4efa321e956c4bd196a91986e97dfa225002afeddc35528babb",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-048/ebe839472be7c4efa321e956c4bd196a91986e97dfa225002afeddc35528babb",
+      "input_tokens": 97277,
+      "sentences": 137,
+      "source_hash": "c1cf01c734d8e86cdfa8c6a993dcf916e031758d5754855f4ee16040878c4123",
+      "source_id": "round1-synthetic-048"
+    },
+    {
+      "cache_key": "0232cc82b82571efa78ade1e4e1d208c21212708b6a744b53baedcaa742167d5",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-049/0232cc82b82571efa78ade1e4e1d208c21212708b6a744b53baedcaa742167d5",
+      "input_tokens": 119727,
+      "sentences": 181,
+      "source_hash": "ca7ae24654e7630fb893ce013386fc8d8110a0ef8d527c06b11029505079b52e",
+      "source_id": "round1-synthetic-049"
+    },
+    {
+      "cache_key": "9e254e84073a18f7282569d80ecbc62d05b558a9e54a203988a0cae54529d7bd",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-050/9e254e84073a18f7282569d80ecbc62d05b558a9e54a203988a0cae54529d7bd",
+      "input_tokens": 105777,
+      "sentences": 160,
+      "source_hash": "ef280780f1b549b8d7c460231ab988ff32cd401d879417b57892c123262197a5",
+      "source_id": "round1-synthetic-050"
+    },
+    {
+      "cache_key": "e657af3d738877317a18c1c16cb669df9f18c6b286e070910b751cc330b9b8ec",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-051/e657af3d738877317a18c1c16cb669df9f18c6b286e070910b751cc330b9b8ec",
+      "input_tokens": 87199,
+      "sentences": 126,
+      "source_hash": "0fe387c4f30bd3723944ba0518d911b3141a23eaba1e5c8ab14f5748a417901b",
+      "source_id": "round1-synthetic-051"
+    },
+    {
+      "cache_key": "49806e7689bce0bd506283f5da2099132426dd255ced16d3decc6c82bafde037",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-052/49806e7689bce0bd506283f5da2099132426dd255ced16d3decc6c82bafde037",
+      "input_tokens": 63535,
+      "sentences": 90,
+      "source_hash": "dc52ccbef62f559be87a7134baa260381cef8065deb8e3646352b9e0d673c7cb",
+      "source_id": "round1-synthetic-052"
+    },
+    {
+      "cache_key": "1e9caf686842af868fea67bdc4ea6bee4f4303b7d25a5e83f2c9e8e3b2b97328",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-053/1e9caf686842af868fea67bdc4ea6bee4f4303b7d25a5e83f2c9e8e3b2b97328",
+      "input_tokens": 64811,
+      "sentences": 91,
+      "source_hash": "e2745c042a2686b5054721e626c4749413256ae3403e546134715d3f50d42a9f",
+      "source_id": "round1-synthetic-053"
+    },
+    {
+      "cache_key": "d38a3c990142846906d596c4c2a91132ef5201f5b1482e66f746988438b1c2e6",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-054/d38a3c990142846906d596c4c2a91132ef5201f5b1482e66f746988438b1c2e6",
+      "input_tokens": 74825,
+      "sentences": 112,
+      "source_hash": "854ee6d787437349f94815c60bc61a044d01094e1f16225f407edb0ecc4b7313",
+      "source_id": "round1-synthetic-054"
+    },
+    {
+      "cache_key": "3fb066eb83327e141fe8ab247db6d6ba8863f43b3b43fa006f3c3c4c52ac4046",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-055/3fb066eb83327e141fe8ab247db6d6ba8863f43b3b43fa006f3c3c4c52ac4046",
+      "input_tokens": 53872,
+      "sentences": 77,
+      "source_hash": "bc8343de830ea23cf4f321aaa1ea04b0caa3d802bd4bec9b1f01f85237552390",
+      "source_id": "round1-synthetic-055"
+    },
+    {
+      "cache_key": "b17f932ce032f06871ff980260c863e815eeb61467e0bd7645ec8b35c2ec7870",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-056/b17f932ce032f06871ff980260c863e815eeb61467e0bd7645ec8b35c2ec7870",
+      "input_tokens": 186616,
+      "sentences": 238,
+      "source_hash": "7314757824d6784e4a0639c3a27200ed92d2af176edfe9aa014949a66ed37069",
+      "source_id": "round1-synthetic-056"
+    },
+    {
+      "cache_key": "2a698f300f6df94971ff7a908464514a38ded5d242942f7dbfefc717dd205b82",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-057/2a698f300f6df94971ff7a908464514a38ded5d242942f7dbfefc717dd205b82",
+      "input_tokens": 92160,
+      "sentences": 134,
+      "source_hash": "6c2fc8d80e08377b983595c24229f1e67033461c9286d0b626c9bc678b7aaa0c",
+      "source_id": "round1-synthetic-057"
+    },
+    {
+      "cache_key": "8d7d3f6700728f36da10568d1535304154139ab64fd88a4456d582449011963a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-058/8d7d3f6700728f36da10568d1535304154139ab64fd88a4456d582449011963a",
+      "input_tokens": 76047,
+      "sentences": 94,
+      "source_hash": "c695b339a1ce0bcb8d61aaae72c5d2b93ff0c784d91aa7694bc0afa7c228a998",
+      "source_id": "round1-synthetic-058"
+    },
+    {
+      "cache_key": "ae3b212bed237343589c2814dbac2cca0cba68e1408479455e68c76604a858bb",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-059/ae3b212bed237343589c2814dbac2cca0cba68e1408479455e68c76604a858bb",
+      "input_tokens": 113556,
+      "sentences": 162,
+      "source_hash": "b7af67235b9ba8ab6335978e1f175a6c0e0e6a71c59d2571a8eeaa820e8f56cc",
+      "source_id": "round1-synthetic-059"
+    },
+    {
+      "cache_key": "7a69e6a7a38f5b389e7c3108f77deef75383dbadf28785ad35f05032c6179ddb",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-060/7a69e6a7a38f5b389e7c3108f77deef75383dbadf28785ad35f05032c6179ddb",
+      "input_tokens": 87978,
+      "sentences": 126,
+      "source_hash": "4d734b6c0b3429a7306653682ccd5090eab65ecd28050e6465d91175d1f19265",
+      "source_id": "round1-synthetic-060"
+    },
+    {
+      "cache_key": "4643f7beb37046a6248ce0ffa62a067695ac2bcc39405fa5681b9445fc08e70b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-061/4643f7beb37046a6248ce0ffa62a067695ac2bcc39405fa5681b9445fc08e70b",
+      "input_tokens": 96904,
+      "sentences": 139,
+      "source_hash": "d3cace5f68f4ea1a09fdd19f91b4666bbfc4cf17163c431135b64dc134e1e142",
+      "source_id": "round1-synthetic-061"
+    },
+    {
+      "cache_key": "8a388db93eb4808deafe62ed8cf7763657f6dd5ca427fa659473a26324538968",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-062/8a388db93eb4808deafe62ed8cf7763657f6dd5ca427fa659473a26324538968",
+      "input_tokens": 66244,
+      "sentences": 95,
+      "source_hash": "ee87f5709f45503ab07d111a4fafd627bbf4296355598d5d134368b9c33bcc89",
+      "source_id": "round1-synthetic-062"
+    },
+    {
+      "cache_key": "e2a144632f56d0a4eaba0b8216c12a1025402abbf5c642614247a1e7c3abb1a1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/round1-synthetic-063/e2a144632f56d0a4eaba0b8216c12a1025402abbf5c642614247a1e7c3abb1a1",
+      "input_tokens": 87019,
+      "sentences": 130,
+      "source_hash": "fa11c99dbb2332016ddd841d170d42ea65c3428e09c6a383ef50b52a0845d8b2",
+      "source_id": "round1-synthetic-063"
+    },
+    {
+      "cache_key": "f407a5828c3c886065588967dc7b0e8361cc6cfc5e8b924fe25a45fd608e3aa1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1705.10272/f407a5828c3c886065588967dc7b0e8361cc6cfc5e8b924fe25a45fd608e3aa1",
+      "input_tokens": 29296,
+      "sentences": 56,
+      "source_hash": "6c7b2388b5179e597eec792455dcd39085b638ad8dd68a574d2c62f97ddb517a",
+      "source_id": "qasper-1705.10272"
+    },
+    {
+      "cache_key": "3c90b20aeed302c9f53f5b428bfacf541a3efb31eac5e5c07346e05f580d3f79",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1912.11585/3c90b20aeed302c9f53f5b428bfacf541a3efb31eac5e5c07346e05f580d3f79",
+      "input_tokens": 71801,
+      "sentences": 103,
+      "source_hash": "7c7b023ab5afe1007fdf1409c041e54dab04370b1c3e59df035b9d5035d41701",
+      "source_id": "qasper-1912.11585"
+    },
+    {
+      "cache_key": "f4fea6ad1e043d96d233a0b2838ca42f1ec6703df65cc9a65484abda5d4ea152",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.04873/f4fea6ad1e043d96d233a0b2838ca42f1ec6703df65cc9a65484abda5d4ea152",
+      "input_tokens": 55563,
+      "sentences": 96,
+      "source_hash": "a83e4f8e01ebb4501da600cf5ab5ee00471c83229f046f46ad9feda6d2ee00a0",
+      "source_id": "qasper-1911.04873"
+    },
+    {
+      "cache_key": "4492c656669f4d82dc2b872293d8953ff3a712f6c733f1206bf9cc882fc6d4e2",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.00461/4492c656669f4d82dc2b872293d8953ff3a712f6c733f1206bf9cc882fc6d4e2",
+      "input_tokens": 36953,
+      "sentences": 62,
+      "source_hash": "6ca88bcef53ba6a2a9948db4603bdfd94d9bf2977b69f5a3cec842a537c0868e",
+      "source_id": "qasper-1911.00461"
+    },
+    {
+      "cache_key": "6345d158c650941528cbb03682d92b503538e2b3fc6a991c13819a41657009f7",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.03353/6345d158c650941528cbb03682d92b503538e2b3fc6a991c13819a41657009f7",
+      "input_tokens": 58719,
+      "sentences": 103,
+      "source_hash": "4eb16b7eb071dea6bbfb543e6d0979d1f5dbc908be67584e13395e49b24fd8ae",
+      "source_id": "qasper-1911.03353"
+    },
+    {
+      "cache_key": "24898004ce13b18ee2f2c13decf53f3fb48e05f1db7a761905d65ffc3d09659b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2002.04815/24898004ce13b18ee2f2c13decf53f3fb48e05f1db7a761905d65ffc3d09659b",
+      "input_tokens": 52015,
+      "sentences": 89,
+      "source_hash": "4592da5c16da8269305d5b6c5ac9c510fdd36a76f458ef7b95f8dde31b09a6ae",
+      "source_id": "qasper-2002.04815"
+    },
+    {
+      "cache_key": "9d4fd865d148894f831d04abf9d020369ef81b7e93e701bc1d877df8c57a8755",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1708.05521/9d4fd865d148894f831d04abf9d020369ef81b7e93e701bc1d877df8c57a8755",
+      "input_tokens": 52164,
+      "sentences": 90,
+      "source_hash": "61641aac65a63a0f80040063b0595e5cb3e2f1adf798f154b1e58fe97a4a2a83",
+      "source_id": "qasper-1708.05521"
+    },
+    {
+      "cache_key": "274643bf3a5c0a33ae96a4da4aacaed50360551fb40005bfddac143e3f9a2c22",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.03090/274643bf3a5c0a33ae96a4da4aacaed50360551fb40005bfddac143e3f9a2c22",
+      "input_tokens": 57551,
+      "sentences": 98,
+      "source_hash": "fbd4c525bc42b446e0ba842ac624a65986c07bf88d98c57f96ded11dc93c435b",
+      "source_id": "qasper-1911.03090"
+    },
+    {
+      "cache_key": "e7c6467ad59cf3cff3cbfcba4d1cb8e0f16573c378da17e222746fe7c7b5ab3e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2003.11687/e7c6467ad59cf3cff3cbfcba4d1cb8e0f16573c378da17e222746fe7c7b5ab3e",
+      "input_tokens": 56247,
+      "sentences": 98,
+      "source_hash": "dcf33ec21131fd5cf65f7d0e9197e4f8eb46a8c592cb9a4fbd0d94aa048c8b41",
+      "source_id": "qasper-2003.11687"
+    },
+    {
+      "cache_key": "875687e90409f758913aca66441aa7a27409a0c6da33642dfdf56d09bbedbda5",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1910.07154/875687e90409f758913aca66441aa7a27409a0c6da33642dfdf56d09bbedbda5",
+      "input_tokens": 65451,
+      "sentences": 114,
+      "source_hash": "21d3f92c5b187d2630b0a7c5cfc2dbd1cff2db0c6c3fdfbe8000882ba68d7ed1",
+      "source_id": "qasper-1910.07154"
+    },
+    {
+      "cache_key": "0b96d5bdba8f3604a29c61fcea88e48e6baf6a15fae521c9f1a33f3b53df3bc3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1909.08357/0b96d5bdba8f3604a29c61fcea88e48e6baf6a15fae521c9f1a33f3b53df3bc3",
+      "input_tokens": 57836,
+      "sentences": 96,
+      "source_hash": "66934b56d32092dc7f249bb268de5f9a66d4d686dfe9105e74be33156c3abaa1",
+      "source_id": "qasper-1909.08357"
+    },
+    {
+      "cache_key": "4eb78dbe4e28b7cffec68bc822ad34fd4e9a5d0d4efc2037fe7429b6422673d0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1910.07973/4eb78dbe4e28b7cffec68bc822ad34fd4e9a5d0d4efc2037fe7429b6422673d0",
+      "input_tokens": 58271,
+      "sentences": 103,
+      "source_hash": "b3669575634fff1f53e88f5c90825a67b0310d4644e0b91350d931f0ca83c2be",
+      "source_id": "qasper-1910.07973"
+    },
+    {
+      "cache_key": "e3eef280fb921150bde7a3cf50e7040951548f34bf63f679b35a352e60110756",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1804.08000/e3eef280fb921150bde7a3cf50e7040951548f34bf63f679b35a352e60110756",
+      "input_tokens": 58911,
+      "sentences": 100,
+      "source_hash": "e695ab87eff2f68c0ec4fce244ba16e3ba41334edc0c89497c942393f4bab0ad",
+      "source_id": "qasper-1804.08000"
+    },
+    {
+      "cache_key": "d527d820b5b75bb57c77df7007b275a42b976a642e59c20517c09c13d88c209f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1908.08788/d527d820b5b75bb57c77df7007b275a42b976a642e59c20517c09c13d88c209f",
+      "input_tokens": 57067,
+      "sentences": 105,
+      "source_hash": "3f297eaf670789c14a37ed6e5e7968cd02b84ea763d5a235f01d4b7f27ad3898",
+      "source_id": "qasper-1908.08788"
+    },
+    {
+      "cache_key": "52ecb1149b4b6db7c9a1a3c26fbf3d7aaa81edca53ee9c31bdec248dd9c7599d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1806.09652/52ecb1149b4b6db7c9a1a3c26fbf3d7aaa81edca53ee9c31bdec248dd9c7599d",
+      "input_tokens": 54244,
+      "sentences": 97,
+      "source_hash": "08fdfaf4f543548fbde7e98f0d7efaf3d663a4f09a4fc1d7965a3bdc0dd8e5d7",
+      "source_id": "qasper-1806.09652"
+    },
+    {
+      "cache_key": "f7616e668bdc10fb45454cf84149cd9930ac03736168c08e1d7e43fd7ec51ee9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2001.05540/f7616e668bdc10fb45454cf84149cd9930ac03736168c08e1d7e43fd7ec51ee9",
+      "input_tokens": 58130,
+      "sentences": 99,
+      "source_hash": "3a385df15d3b7da2e07702e1536af26b70ed44034f3bee276c7fe495b15b8559",
+      "source_id": "qasper-2001.05540"
+    },
+    {
+      "cache_key": "efebf8e1a265c085fc39a6f982ed3d1edf735982acb66f7965d995a26a21d0f1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1901.09381/efebf8e1a265c085fc39a6f982ed3d1edf735982acb66f7965d995a26a21d0f1",
+      "input_tokens": 71681,
+      "sentences": 111,
+      "source_hash": "b0b43f1c90f835cc0e34a3739c010812b5e5e517ce7bf4b0aa1bc496f4d995bc",
+      "source_id": "qasper-1901.09381"
+    },
+    {
+      "cache_key": "a364aa4ba6e25cf0737c941dabbe5627c0dc91f0e926820dedf73be75b83f154",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1808.07733/a364aa4ba6e25cf0737c941dabbe5627c0dc91f0e926820dedf73be75b83f154",
+      "input_tokens": 64637,
+      "sentences": 108,
+      "source_hash": "7b803cd34ada3d49daf222b76792eeba403cbcf2ee06a01dc2fd989dd12570c7",
+      "source_id": "qasper-1808.07733"
+    },
+    {
+      "cache_key": "3d9ff711b3d3a7856442b33c586d22acfe71d42685e589a4164897668ffe3af9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1805.09821/3d9ff711b3d3a7856442b33c586d22acfe71d42685e589a4164897668ffe3af9",
+      "input_tokens": 72437,
+      "sentences": 132,
+      "source_hash": "2b882998c000e227b96268ba6704e64aa7bf3d18c3f52dd4ad0d10890f412c97",
+      "source_id": "qasper-1805.09821"
+    },
+    {
+      "cache_key": "c552b02ad00e3877f16ba7da00a9724a2de619c4b043991c34063e3daba1cc46",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1806.06571/c552b02ad00e3877f16ba7da00a9724a2de619c4b043991c34063e3daba1cc46",
+      "input_tokens": 76253,
+      "sentences": 127,
+      "source_hash": "47c675924559bd5310b4371550e3b1ec67afe625e29011bb57efcdb5cc238aa4",
+      "source_id": "qasper-1806.06571"
+    },
+    {
+      "cache_key": "fae950a53158d2b9debbad17a8493951676e34af916f453b40ed4c1b196f791b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1808.07231/fae950a53158d2b9debbad17a8493951676e34af916f453b40ed4c1b196f791b",
+      "input_tokens": 70643,
+      "sentences": 123,
+      "source_hash": "ea2869a4b789a493b8d9f960f1e05a4147b43ee3c151c12d03c1b24cce36ce37",
+      "source_id": "qasper-1808.07231"
+    },
+    {
+      "cache_key": "0832c4777d9a6eb0bde95ec97cb5febd03d1eb7ea61444723b82f618051d77ab",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1908.05731/0832c4777d9a6eb0bde95ec97cb5febd03d1eb7ea61444723b82f618051d77ab",
+      "input_tokens": 71881,
+      "sentences": 120,
+      "source_hash": "c77acb3be8324eb8a59c7e9c372ce3a158a1ae07431995bbf7008947b40fc527",
+      "source_id": "qasper-1908.05731"
+    },
+    {
+      "cache_key": "642c9ffdf6501545ea18ddef840deab6c98834334ecdcaeda312ec58d2a689a3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1901.02780/642c9ffdf6501545ea18ddef840deab6c98834334ecdcaeda312ec58d2a689a3",
+      "input_tokens": 91957,
+      "sentences": 159,
+      "source_hash": "410b82db959590544d848f96a3997d625f371299212fb110721dd10a3454867a",
+      "source_id": "qasper-1901.02780"
+    },
+    {
+      "cache_key": "5a6767910d6c8ce1bbb5f6cdfebc8f62ff03abad5901b0001636a0720d5e4e0f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1908.09892/5a6767910d6c8ce1bbb5f6cdfebc8f62ff03abad5901b0001636a0720d5e4e0f",
+      "input_tokens": 90059,
+      "sentences": 155,
+      "source_hash": "4da6d736384e9ad53007a77086ab6c50f755da3b84536d81584b09cfbce64270",
+      "source_id": "qasper-1908.09892"
+    },
+    {
+      "cache_key": "8e5baa92d9c7fd593ecd8da1d456c878e47cd1d0a0aab6eecef2fe2499d5d469",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1910.13793/8e5baa92d9c7fd593ecd8da1d456c878e47cd1d0a0aab6eecef2fe2499d5d469",
+      "input_tokens": 92516,
+      "sentences": 155,
+      "source_hash": "dce022d826132708967245a0509d0e8947285c12a946bd4747d26733c0435d15",
+      "source_id": "qasper-1910.13793"
+    },
+    {
+      "cache_key": "3fe7fec6440657ebf43dd353a7363eb63e31c7b54d5922a0cbe5155b47a1e31c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1909.12079/3fe7fec6440657ebf43dd353a7363eb63e31c7b54d5922a0cbe5155b47a1e31c",
+      "input_tokens": 88135,
+      "sentences": 142,
+      "source_hash": "e816dac477dfb399138808cbeb6eaad916835779efb39f56d2d7bff5c42668ca",
+      "source_id": "qasper-1909.12079"
+    },
+    {
+      "cache_key": "7bb007beca4f510c7141acc2adcccb21b26397aeffe8bf96c7954ffc37daf37f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1707.02892/7bb007beca4f510c7141acc2adcccb21b26397aeffe8bf96c7954ffc37daf37f",
+      "input_tokens": 80674,
+      "sentences": 144,
+      "source_hash": "bea580d7a0bbfc69811c71b76bc62a08d78d9d97c28b8a461cca4685f1ac49b2",
+      "source_id": "qasper-1707.02892"
+    },
+    {
+      "cache_key": "3d8c8a7f8a1f73d7d41a14a30dc3e5331f97f00316694084d8494ee8c5aebb25",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1906.01010/3d8c8a7f8a1f73d7d41a14a30dc3e5331f97f00316694084d8494ee8c5aebb25",
+      "input_tokens": 74559,
+      "sentences": 129,
+      "source_hash": "4322c07c0b4d56b7ec17ffe1ffc7bc3afbe530622c98b2caacba872cf7395845",
+      "source_id": "qasper-1906.01010"
+    },
+    {
+      "cache_key": "6042b39f0076b122f83d868e07f1accfca389b70c394176865ee79cf8011c80c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1910.10762/6042b39f0076b122f83d868e07f1accfca389b70c394176865ee79cf8011c80c",
+      "input_tokens": 81598,
+      "sentences": 132,
+      "source_hash": "5fdfd71d9a680eacf01bb1b8ed264372abcce3799cd10672cb47f9cf707c70df",
+      "source_id": "qasper-1910.10762"
+    },
+    {
+      "cache_key": "69a40a4f8b5cd0bc05d5ecaa55dcb1fef916c9e369dee0758b14c87ab224960b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2003.11528/69a40a4f8b5cd0bc05d5ecaa55dcb1fef916c9e369dee0758b14c87ab224960b",
+      "input_tokens": 88039,
+      "sentences": 140,
+      "source_hash": "66758042d70bcffb7ca8a184cb2cb7dbf72f0390e250186847d4754735db088e",
+      "source_id": "qasper-2003.11528"
+    },
+    {
+      "cache_key": "f5e2f5ef94667dcb55997005c249327608d0eac29b080d3458793a6909d6c5f1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1908.05758/f5e2f5ef94667dcb55997005c249327608d0eac29b080d3458793a6909d6c5f1",
+      "input_tokens": 90623,
+      "sentences": 152,
+      "source_hash": "121d51015890b845fb4a3994928cb5fb167200d3b09e19e6746212abea6fd70d",
+      "source_id": "qasper-1908.05758"
+    },
+    {
+      "cache_key": "88db4d880b1747b981a49239925980dce7b3dc434f9cf8636821363120396309",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1610.07149/88db4d880b1747b981a49239925980dce7b3dc434f9cf8636821363120396309",
+      "input_tokens": 125685,
+      "sentences": 201,
+      "source_hash": "28f84b12c0a13eae39822e0bb98ccb7ec854769b77e585923b2040b367f51504",
+      "source_id": "qasper-1610.07149"
+    },
+    {
+      "cache_key": "ea3f368aee5a075825f62d6a5c23890fe1ea58296005242399f1b189acfe69ea",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2002.03056/ea3f368aee5a075825f62d6a5c23890fe1ea58296005242399f1b189acfe69ea",
+      "input_tokens": 85416,
+      "sentences": 140,
+      "source_hash": "bb272c2cb033e6b70f19a5da27b33b79f30a95ab8fdffbe1af248a8f607c89e5",
+      "source_id": "qasper-2002.03056"
+    },
+    {
+      "cache_key": "bce4cf4b57074b08d5a2a16925ef58512b24464ac430cac0fb200f90b6ba807f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1910.03943/bce4cf4b57074b08d5a2a16925ef58512b24464ac430cac0fb200f90b6ba807f",
+      "input_tokens": 120833,
+      "sentences": 208,
+      "source_hash": "79ae50ce926039253356f4c6723b5b07383128fdbc37faa8b03cb25b81a5d3f1",
+      "source_id": "qasper-1910.03943"
+    },
+    {
+      "cache_key": "b690c02e0868244cb475ba5cef111cdd17cb231b54f8accf6e931afcccbb2b07",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1910.09362/b690c02e0868244cb475ba5cef111cdd17cb231b54f8accf6e931afcccbb2b07",
+      "input_tokens": 115355,
+      "sentences": 177,
+      "source_hash": "c594af1663939163eb68eeae335f2d86d9e256604ccc60892dcea54ec06e4d4d",
+      "source_id": "qasper-1910.09362"
+    },
+    {
+      "cache_key": "35406583338f2b4452c541793402e678b9c524d1ab634b32ab5e28a3f019a465",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2004.02334/35406583338f2b4452c541793402e678b9c524d1ab634b32ab5e28a3f019a465",
+      "input_tokens": 121325,
+      "sentences": 195,
+      "source_hash": "743c4b7bee821c52c2bf1184f74bde2bcd17c584b01b44df529514f3c32afccf",
+      "source_id": "qasper-2004.02334"
+    },
+    {
+      "cache_key": "155116ccca5a5144b7ba6feb030ccb502feb708f928948575a161f12710614e6",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1909.00437/155116ccca5a5144b7ba6feb030ccb502feb708f928948575a161f12710614e6",
+      "input_tokens": 138968,
+      "sentences": 227,
+      "source_hash": "b974666fa114244613b135ac83db7e89be268bc557e619d39bd8e9362b71bff9",
+      "source_id": "qasper-1909.00437"
+    },
+    {
+      "cache_key": "848b0c73bc3c8286b1c2b5b67cc1e03b116b40c5f535d8745cc90020a6df3ffa",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1807.08089/848b0c73bc3c8286b1c2b5b67cc1e03b116b40c5f535d8745cc90020a6df3ffa",
+      "input_tokens": 111705,
+      "sentences": 178,
+      "source_hash": "301be68c9ba4aae2495af60709396c584fcad352fcfef9f787c15a855481b1e1",
+      "source_id": "qasper-1807.08089"
+    },
+    {
+      "cache_key": "b678dba9e496ef708035ce96be8069cdc3f0cdca842a82a83615c1f8b43a72d3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1912.06203/b678dba9e496ef708035ce96be8069cdc3f0cdca842a82a83615c1f8b43a72d3",
+      "input_tokens": 123538,
+      "sentences": 206,
+      "source_hash": "461787fdf20d8cb295930daa4134ef03642be02fc7ed0e23d1f16f699e3821e4",
+      "source_id": "qasper-1912.06203"
+    },
+    {
+      "cache_key": "3a3ffdc54fb379a240c16a33a02c7b5f8a30fa192cd6efd3a828fb00c8c767ad",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1909.08211/3a3ffdc54fb379a240c16a33a02c7b5f8a30fa192cd6efd3a828fb00c8c767ad",
+      "input_tokens": 121503,
+      "sentences": 197,
+      "source_hash": "8e2913ae2bbe078260b5618c69728793ca7b51806a4f5054874977de9db560cc",
+      "source_id": "qasper-1909.08211"
+    },
+    {
+      "cache_key": "0035b605bd7a830c1d75a74196f29d8dae39d4183ce118af921c0cd5c59a776a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1909.00871/0035b605bd7a830c1d75a74196f29d8dae39d4183ce118af921c0cd5c59a776a",
+      "input_tokens": 108177,
+      "sentences": 168,
+      "source_hash": "c6ed0b630203bbd6357c5fc68ad9028f88d06a7df6e225ed9eb975121a705321",
+      "source_id": "qasper-1909.00871"
+    },
+    {
+      "cache_key": "03710deaedba24c881b37c3193e0b3b92376418c6bb822d00d33c9dd262c05db",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1603.00957/03710deaedba24c881b37c3193e0b3b92376418c6bb822d00d33c9dd262c05db",
+      "input_tokens": 154013,
+      "sentences": 252,
+      "source_hash": "d99221a024a1ed5f2598bc4c7c39c923a3d695744c0e905afef820d4ce8a3c21",
+      "source_id": "qasper-1603.00957"
+    },
+    {
+      "cache_key": "7d6f65e931c7f107f1c9d6d53480e642f1ca94a3de3c6f1cce75d1a9ff83383e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2003.13016/7d6f65e931c7f107f1c9d6d53480e642f1ca94a3de3c6f1cce75d1a9ff83383e",
+      "input_tokens": 161122,
+      "sentences": 248,
+      "source_hash": "30fc02bb2aaff1581f25d988632bf8845aab4f3088d46b5d22b1c30293f16429",
+      "source_id": "qasper-2003.13016"
+    },
+    {
+      "cache_key": "8be0b540de2f855ac61fbb1df73e3d58bb088c117b3cec7f56e03a5bfb695ee4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2004.02105/8be0b540de2f855ac61fbb1df73e3d58bb088c117b3cec7f56e03a5bfb695ee4",
+      "input_tokens": 135850,
+      "sentences": 225,
+      "source_hash": "e97a05a82bb8b76e517ebda9086ef5d13905bae803ecab7cd2467a46e1fc5d77",
+      "source_id": "qasper-2004.02105"
+    },
+    {
+      "cache_key": "3a3ab3938792e382f899f193f8991c3b5f37ca3d1e424dbc04d2e9af863ead9e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.01214/3a3ab3938792e382f899f193f8991c3b5f37ca3d1e424dbc04d2e9af863ead9e",
+      "input_tokens": 154346,
+      "sentences": 262,
+      "source_hash": "06d08eab6a5e49f4d62b2d5b5ee7d7f965582c73a39c0d78102175cd876c65ee",
+      "source_id": "qasper-1911.01214"
+    },
+    {
+      "cache_key": "397f7c2c7c523fdd2b720e7c53d8e75f0d24b5a7e2b570194bcb1f44178a3520",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1912.07076/397f7c2c7c523fdd2b720e7c53d8e75f0d24b5a7e2b570194bcb1f44178a3520",
+      "input_tokens": 130488,
+      "sentences": 214,
+      "source_hash": "802b13556fea406a5a0ba099047d83935cc4dbfc881e642e40b068f155f53915",
+      "source_id": "qasper-1912.07076"
+    },
+    {
+      "cache_key": "9e512cdd41b5793d59626226fde5d0b7e309031b72779ad4679a9d4d65195462",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2003.04978/9e512cdd41b5793d59626226fde5d0b7e309031b72779ad4679a9d4d65195462",
+      "input_tokens": 132069,
+      "sentences": 217,
+      "source_hash": "ce1c0ae374ed970f44a081f641eb8d8d8b1ceb5530f037f939490dc39455c804",
+      "source_id": "qasper-2003.04978"
+    },
+    {
+      "cache_key": "49867a3b46880b9f0a29b1005ae5076d18d81f61c15b59d6306ea9596dc3dac1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2003.09244/49867a3b46880b9f0a29b1005ae5076d18d81f61c15b59d6306ea9596dc3dac1",
+      "input_tokens": 165893,
+      "sentences": 284,
+      "source_hash": "8ef6a7b3f301c3650b34d630f6ce8833c337d3718839adce0195983ceaf8ba30",
+      "source_id": "qasper-2003.09244"
+    },
+    {
+      "cache_key": "f2c338e272781f8e68e6da2ec7e55bf87dbeea6f417869cad5803f7ba22ffed1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1912.00342/f2c338e272781f8e68e6da2ec7e55bf87dbeea6f417869cad5803f7ba22ffed1",
+      "input_tokens": 144088,
+      "sentences": 236,
+      "source_hash": "f5c8cf57265291af90d24d4765ae7d8b35e4b52c2927b3e27c6fe3b629ad1aa0",
+      "source_id": "qasper-1912.00342"
+    },
+    {
+      "cache_key": "cf3873a4c3cad79a9ce3b36e404866eaa3658cc3100833b55c946eb8db64fe83",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1612.00866/cf3873a4c3cad79a9ce3b36e404866eaa3658cc3100833b55c946eb8db64fe83",
+      "input_tokens": 178538,
+      "sentences": 309,
+      "source_hash": "63e52f37940309638c080ebcf918a9e8ebd47ff55197695fcd94299bf48132fe",
+      "source_id": "qasper-1612.00866"
+    },
+    {
+      "cache_key": "d0f08bc22f8e7608e0aae12c3adea53bfbf3c9381c6c0609f5b62943a95791e8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1906.01615/d0f08bc22f8e7608e0aae12c3adea53bfbf3c9381c6c0609f5b62943a95791e8",
+      "input_tokens": 193926,
+      "sentences": 324,
+      "source_hash": "e23a01ce7db6a77a2f27528cca659b46ec88bafa4ba5c3a88b01f04f7420ebe6",
+      "source_id": "qasper-1906.01615"
+    },
+    {
+      "cache_key": "c46940bdcfc0abdb75fc935847bdb4bfec07b96a24e3c2c7acaf70acbeaf9a50",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.09241/c46940bdcfc0abdb75fc935847bdb4bfec07b96a24e3c2c7acaf70acbeaf9a50",
+      "input_tokens": 196920,
+      "sentences": 321,
+      "source_hash": "3a6961d5b85113f24609067da4a59b851918b2f124f6de75272cfe49991afeca",
+      "source_id": "qasper-1911.09241"
+    },
+    {
+      "cache_key": "42b4915500c92213d1e8840a342617c1688aa36bbc721fc30351d865705af344",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1803.05160/42b4915500c92213d1e8840a342617c1688aa36bbc721fc30351d865705af344",
+      "input_tokens": 207685,
+      "sentences": 357,
+      "source_hash": "a40d215fb552b484650b956517cf09a3965fa6995de42694f9ddf71a377b5cd6",
+      "source_id": "qasper-1803.05160"
+    },
+    {
+      "cache_key": "972d64ad42170d053d9002bf79b644b21ddb0c3127ec99c59083377d931c19df",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.12848/972d64ad42170d053d9002bf79b644b21ddb0c3127ec99c59083377d931c19df",
+      "input_tokens": 231565,
+      "sentences": 400,
+      "source_hash": "42bb6cac6e342c68e0dd8810784b34fd3f6ce4908dd8bbe925a470bcf081e2eb",
+      "source_id": "qasper-1911.12848"
+    },
+    {
+      "cache_key": "f683c267105b7234d0d6cc0abaa258206c0d21480dc7a5851a9bca36fce37b95",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1809.02208/f683c267105b7234d0d6cc0abaa258206c0d21480dc7a5851a9bca36fce37b95",
+      "input_tokens": 138537,
+      "sentences": 238,
+      "source_hash": "d96188cd77f969138da67df4e6979f59afe910070e59db513abdcb94b282993d",
+      "source_id": "qasper-1809.02208"
+    },
+    {
+      "cache_key": "599840b90a03c67121853d0d21862019cacedab34e80025d40eabd3b8a63ed6d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1706.02222/599840b90a03c67121853d0d21862019cacedab34e80025d40eabd3b8a63ed6d",
+      "input_tokens": 190058,
+      "sentences": 262,
+      "source_hash": "be9ba6f56ff626801033b813501227c984f6f3a347ba588cbc38be99ad05fd30",
+      "source_id": "qasper-1706.02222"
+    },
+    {
+      "cache_key": "5f69646ea494ab3df1455d2978c3dcffc9a5d118d85ffd4e701a6aa2f6fc8478",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1601.03313/5f69646ea494ab3df1455d2978c3dcffc9a5d118d85ffd4e701a6aa2f6fc8478",
+      "input_tokens": 230566,
+      "sentences": 408,
+      "source_hash": "9da78d7e56252c72d6845fd8e31d89935c4ea6705cb1651c0efd601c35b63fc5",
+      "source_id": "qasper-1601.03313"
+    },
+    {
+      "cache_key": "18f956b9ccf491e749e242dab85e191f1e61dcc52dfae599ac60cc0c8ceb8a0f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1709.06365/18f956b9ccf491e749e242dab85e191f1e61dcc52dfae599ac60cc0c8ceb8a0f",
+      "input_tokens": 187345,
+      "sentences": 293,
+      "source_hash": "f8ac64e18e9abd6e893a9217824aab84756a7f7dbbe0444694ac977c9d8fe94a",
+      "source_id": "qasper-1709.06365"
+    },
+    {
+      "cache_key": "3547621339968e58f71bb7496571c846c6be05e29a537a8cc0edbf2f78dfcca5",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1901.03253/3547621339968e58f71bb7496571c846c6be05e29a537a8cc0edbf2f78dfcca5",
+      "input_tokens": 179612,
+      "sentences": 286,
+      "source_hash": "c5b3eb4d105f9711f34abac0628f97954b1e8bffd65c576e45d1fc9610adf795",
+      "source_id": "qasper-1901.03253"
+    },
+    {
+      "cache_key": "dd74bc754253114f1ed0b5578dce2aa07e0b8bc9fb25143dfb7a93b0ffac31dc",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1804.01155/dd74bc754253114f1ed0b5578dce2aa07e0b8bc9fb25143dfb7a93b0ffac31dc",
+      "input_tokens": 169427,
+      "sentences": 283,
+      "source_hash": "09f2a13f3523a7dc4dc6327101160cbebfbebe67343a0ab42f27dc85ff00f752",
+      "source_id": "qasper-1804.01155"
+    },
+    {
+      "cache_key": "eee1befd31a8d78d45561318999b0d62803dc7590fa0c8ced32e21c3c85e6c48",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1902.08830/eee1befd31a8d78d45561318999b0d62803dc7590fa0c8ced32e21c3c85e6c48",
+      "input_tokens": 261970,
+      "sentences": 430,
+      "source_hash": "6d160de9a163d07393264b1dfdeb0dc938085f3815a9e50af9cea1baed3adfac",
+      "source_id": "qasper-1902.08830"
+    },
+    {
+      "cache_key": "87c3915d76ef30e7ac4a91dd2629e21f5ae345ff90ac1a69ccd2966d6f39e806",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1612.03762/87c3915d76ef30e7ac4a91dd2629e21f5ae345ff90ac1a69ccd2966d6f39e806",
+      "input_tokens": 285891,
+      "sentences": 466,
+      "source_hash": "82042c506e3a5d33a2a783005bdb0e0ea0dc2a8937b3a6d8f851b6c1092447b3",
+      "source_id": "qasper-1612.03762"
+    },
+    {
+      "cache_key": "5bbed2e2571f201952bcd6f430578ecd1c63eda3337bec9f2fcb09bd929de6af",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1811.00051/5bbed2e2571f201952bcd6f430578ecd1c63eda3337bec9f2fcb09bd929de6af",
+      "input_tokens": 454851,
+      "sentences": 686,
+      "source_hash": "9554ac4cb116c56457069184feac9b2e170d07274901bf101a22cff17481d846",
+      "source_id": "qasper-1811.00051"
+    },
+    {
+      "cache_key": "b8b6269ad9e19abf5afc2d412fbc135847e3a64bb234c70f1354ec9cff42722d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1810.13414/b8b6269ad9e19abf5afc2d412fbc135847e3a64bb234c70f1354ec9cff42722d",
+      "input_tokens": 564190,
+      "sentences": 897,
+      "source_hash": "3ce9ad481be8a4d53c9abf7a5b4061d7a17057da803ca0e0bc64e5beea7b6cea",
+      "source_id": "qasper-1810.13414"
+    },
+    {
+      "cache_key": "043fa9c4b809c5040bc2c7eb1d2f8c431e5ac66902a978c1818cf668473d9f9d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-efd3c94ac27f4998120b/043fa9c4b809c5040bc2c7eb1d2f8c431e5ac66902a978c1818cf668473d9f9d",
+      "input_tokens": 18752,
+      "sentences": 28,
+      "source_hash": "32803ae4446b96c9f40efab5df0c8ada2f1066f91d0fa94ec561cb3ce3e95a0b",
+      "source_id": "multifieldqa-efd3c94ac27f4998120b"
+    },
+    {
+      "cache_key": "56fcc91a79d81fac638d6ff7344d5d9aacfa69861cbd674c45d8f5175eeb5aa3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-c593805c49dbdea94cee/56fcc91a79d81fac638d6ff7344d5d9aacfa69861cbd674c45d8f5175eeb5aa3",
+      "input_tokens": 39595,
+      "sentences": 68,
+      "source_hash": "69cbed421dbc629d567554e572aeef91e4e8b251126565063d355b91a20b2d51",
+      "source_id": "multifieldqa-c593805c49dbdea94cee"
+    },
+    {
+      "cache_key": "745b691ee856b3dc8e32fdd205287859e92f6d072265daef4db634913f2930dc",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-5d1d1f59dd2e9ab249f6/745b691ee856b3dc8e32fdd205287859e92f6d072265daef4db634913f2930dc",
+      "input_tokens": 51353,
+      "sentences": 87,
+      "source_hash": "6f949e61ed0f3bf1dfee832d8bcfc2d5485365b7fde9981208b8bc70ebdceb98",
+      "source_id": "multifieldqa-5d1d1f59dd2e9ab249f6"
+    },
+    {
+      "cache_key": "bb864f9c3bacfc88115b4bd0e1afdb446859feb912efcc5f9561a28af5d8b96e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-3bfbda9911d6a2c03e36/bb864f9c3bacfc88115b4bd0e1afdb446859feb912efcc5f9561a28af5d8b96e",
+      "input_tokens": 52205,
+      "sentences": 88,
+      "source_hash": "30b435a737ac84b9f36ddfd334ba0a366cfd0ef4b94cb78fd1235ab5c96437fc",
+      "source_id": "multifieldqa-3bfbda9911d6a2c03e36"
+    },
+    {
+      "cache_key": "97eaeb896042827949bf79f0adcd763c7f2236d7b4c619a71f93184e39dd3a23",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-051aec49ce6abbd24bf9/97eaeb896042827949bf79f0adcd763c7f2236d7b4c619a71f93184e39dd3a23",
+      "input_tokens": 65175,
+      "sentences": 79,
+      "source_hash": "eb34d39cd6cea6abb224c987f1e2b2b278fc04e7921d8a6ad32dbe3ec9322fb1",
+      "source_id": "multifieldqa-051aec49ce6abbd24bf9"
+    },
+    {
+      "cache_key": "4ae460a346d6a538dbaace2f0300620e261bc1f95c0db9d4245de2e21e17b52e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-c84817e0a4ccf7f1754d/4ae460a346d6a538dbaace2f0300620e261bc1f95c0db9d4245de2e21e17b52e",
+      "input_tokens": 50688,
+      "sentences": 65,
+      "source_hash": "66e8732f3b429f475a6f8adf008c03f7d24ac5a20eaa1b1a82f54a5ba5aa6317",
+      "source_id": "multifieldqa-c84817e0a4ccf7f1754d"
+    },
+    {
+      "cache_key": "26ebf155f4c754170a7a3007505b84a85204cd2d8d043b1dee8cbe2b4cfaa717",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-8306460c8c35c219ebab/26ebf155f4c754170a7a3007505b84a85204cd2d8d043b1dee8cbe2b4cfaa717",
+      "input_tokens": 49538,
+      "sentences": 85,
+      "source_hash": "10e4370e2ec23a37b69d5769c42dfe050bda70aff91badfbc49bfe10b26d3dcc",
+      "source_id": "multifieldqa-8306460c8c35c219ebab"
+    },
+    {
+      "cache_key": "3be633fd8fa923e6a66b2169e9528b0b5329784625efcbfdf07f9d76e9166aae",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-7d03ad1a1d799574c603/3be633fd8fa923e6a66b2169e9528b0b5329784625efcbfdf07f9d76e9166aae",
+      "input_tokens": 50431,
+      "sentences": 86,
+      "source_hash": "e6dcaa6ad2381901c16f547e5fe206b598f0e818d04c914ebed19ae9c2fb5251",
+      "source_id": "multifieldqa-7d03ad1a1d799574c603"
+    },
+    {
+      "cache_key": "4e6a22e6359b52f2a636c12b11c4f452bc00952c799c2f6efe2802fedc76253f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-7621e32645f1c6120889/4e6a22e6359b52f2a636c12b11c4f452bc00952c799c2f6efe2802fedc76253f",
+      "input_tokens": 50441,
+      "sentences": 86,
+      "source_hash": "853d0440bb3c92e0b2feabedfc5e4645cafeccb8062a7eb6b50cbcfd3046b4d0",
+      "source_id": "multifieldqa-7621e32645f1c6120889"
+    },
+    {
+      "cache_key": "f873c8806a79c9b5137c4cff6cf29e57639de4c68fe1ba30b4b76b2234da9e1b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-3a511c076d89e2620369/f873c8806a79c9b5137c4cff6cf29e57639de4c68fe1ba30b4b76b2234da9e1b",
+      "input_tokens": 57889,
+      "sentences": 86,
+      "source_hash": "6d070bf6119689bf6c732e243e7fff188fea734175899f07f48c71482b9b8e8d",
+      "source_id": "multifieldqa-3a511c076d89e2620369"
+    },
+    {
+      "cache_key": "31218087bf0fd92e0215bdb0f9c7156713108dc673f4036ae762d3434478b014",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-b1adede6a1fe0558346c/31218087bf0fd92e0215bdb0f9c7156713108dc673f4036ae762d3434478b014",
+      "input_tokens": 57889,
+      "sentences": 86,
+      "source_hash": "2edd1513a6470299552dfab31911cafce6b3e8030eec8b12d733cf47b98bf611",
+      "source_id": "multifieldqa-b1adede6a1fe0558346c"
+    },
+    {
+      "cache_key": "3e571cf2769b1b0f2e1c24af827c9db4c473ec44d2c310bc7e520d6aede54222",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-482069c66ad77faec40c/3e571cf2769b1b0f2e1c24af827c9db4c473ec44d2c310bc7e520d6aede54222",
+      "input_tokens": 48062,
+      "sentences": 77,
+      "source_hash": "26d8cc1276f645dfaa6cad36f9b6b838ce44076e2e155ac543f801d4a86d9c27",
+      "source_id": "multifieldqa-482069c66ad77faec40c"
+    },
+    {
+      "cache_key": "7378a8f5cf2d335b85af8a49eee69565d91e2775eadfd399c163462dff81c10d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-375bc1084a9405cb30fe/7378a8f5cf2d335b85af8a49eee69565d91e2775eadfd399c163462dff81c10d",
+      "input_tokens": 73748,
+      "sentences": 130,
+      "source_hash": "b687daeb7be5b01974c254e3f2938150a64e5b2eb2a3d9a26b8220abde2ca9c1",
+      "source_id": "multifieldqa-375bc1084a9405cb30fe"
+    },
+    {
+      "cache_key": "c2eb913ee4c34cecb8b2b714e3926618b05733dcc3ba97a3c262ab525399f824",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-7ca29b5f6d323bedb67f/c2eb913ee4c34cecb8b2b714e3926618b05733dcc3ba97a3c262ab525399f824",
+      "input_tokens": 61461,
+      "sentences": 88,
+      "source_hash": "ab15241cfd23e17fd9c5ad18048d49d3be44d216482cfb4c55a2fb6390b4d011",
+      "source_id": "multifieldqa-7ca29b5f6d323bedb67f"
+    },
+    {
+      "cache_key": "437e28825e25a6d90d8534d5e5f095a4ac18d4338ad8489bf1e8a71ca3306426",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-e18de053c9645f2e1ad8/437e28825e25a6d90d8534d5e5f095a4ac18d4338ad8489bf1e8a71ca3306426",
+      "input_tokens": 61483,
+      "sentences": 88,
+      "source_hash": "518c655e20721bb24ba7dc2fc7b73866b24c739d40676722a81fc04580cf93b0",
+      "source_id": "multifieldqa-e18de053c9645f2e1ad8"
+    },
+    {
+      "cache_key": "f5f3276f28ec8d202affa83edb855aafbd3fca267fe739df7b0e929bbec263cf",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-838abaab05d168b86ec4/f5f3276f28ec8d202affa83edb855aafbd3fca267fe739df7b0e929bbec263cf",
+      "input_tokens": 40664,
+      "sentences": 57,
+      "source_hash": "9dd4bb83b7950453bec313e57b10b71ada27ef91a390b07a9cae0472302cc04a",
+      "source_id": "multifieldqa-838abaab05d168b86ec4"
+    },
+    {
+      "cache_key": "acd9ed774fba3e3d7533850fe0a0ef64c351bfa9e75c70c6fc4298e5b57eea01",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-dae4ce2cc89d034697cb/acd9ed774fba3e3d7533850fe0a0ef64c351bfa9e75c70c6fc4298e5b57eea01",
+      "input_tokens": 91703,
+      "sentences": 162,
+      "source_hash": "581e39a9534b745c5d3329666b8c10b7fedb95ccee381aaf5510d73dd12a373d",
+      "source_id": "multifieldqa-dae4ce2cc89d034697cb"
+    },
+    {
+      "cache_key": "13e0de7d4455fda631367c8722d47838128b622d330f6a68f9bfa277fdb064f0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-e25dc992b8fbe7bf3214/13e0de7d4455fda631367c8722d47838128b622d330f6a68f9bfa277fdb064f0",
+      "input_tokens": 77583,
+      "sentences": 136,
+      "source_hash": "19007c9b58d51a8b8e5573b48e233ca95d4c2b3568bd03cb4cdaefa08c00ebc8",
+      "source_id": "multifieldqa-e25dc992b8fbe7bf3214"
+    },
+    {
+      "cache_key": "44ff298ef32d9f3c6efd9c15e9d20d199af70a72e927bcc95cb44a8e43a525cf",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-8ba9e3c27334345e6ec5/44ff298ef32d9f3c6efd9c15e9d20d199af70a72e927bcc95cb44a8e43a525cf",
+      "input_tokens": 49546,
+      "sentences": 33,
+      "source_hash": "a5cb090d1e9bfa3c5b7679d4a82ee2143ff65e04e89404cf6cd3e5cac8850dc8",
+      "source_id": "multifieldqa-8ba9e3c27334345e6ec5"
+    },
+    {
+      "cache_key": "31d152b3f5b9fcfaed5584a05cceedc6030dd44969b34a6b1233f1e5cf64c47f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-22cc2644a543378a9bce/31d152b3f5b9fcfaed5584a05cceedc6030dd44969b34a6b1233f1e5cf64c47f",
+      "input_tokens": 91609,
+      "sentences": 147,
+      "source_hash": "6d7fea356d5b550fcf0a5cd79ea4888c8bbaf3ed67a63fba42cf8a849d3a78fd",
+      "source_id": "multifieldqa-22cc2644a543378a9bce"
+    },
+    {
+      "cache_key": "7580e6d6ed09460e9b2e7fa440140635eafa05cfd9e3b5169f6499e2fa21ecdf",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-b34bbf541acfbd52d829/7580e6d6ed09460e9b2e7fa440140635eafa05cfd9e3b5169f6499e2fa21ecdf",
+      "input_tokens": 95432,
+      "sentences": 157,
+      "source_hash": "7e14df744e6680c361e46777f08370b117779c26ca63e4d62b9b438cf1dcce25",
+      "source_id": "multifieldqa-b34bbf541acfbd52d829"
+    },
+    {
+      "cache_key": "bd744bbda3108c50f841d2c3ae2952e0a91f39d617a9bcd79c051d062bbd8c8d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-dbad8e6ddfb17caf8a12/bd744bbda3108c50f841d2c3ae2952e0a91f39d617a9bcd79c051d062bbd8c8d",
+      "input_tokens": 95448,
+      "sentences": 157,
+      "source_hash": "e2eb568c84175b9d893ac9022e0170544c82ddbea2392c2cd6bdea95ffbb69dc",
+      "source_id": "multifieldqa-dbad8e6ddfb17caf8a12"
+    },
+    {
+      "cache_key": "f1e05333237b35627c9d6609a914456878a0973236fa2c2216a516c713102077",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-49cb7bcece24d460c1ad/f1e05333237b35627c9d6609a914456878a0973236fa2c2216a516c713102077",
+      "input_tokens": 110901,
+      "sentences": 170,
+      "source_hash": "d30245e868c8c25d26302a34d250bdcf816c2186b58a9a2335c7d3e0f70a937b",
+      "source_id": "multifieldqa-49cb7bcece24d460c1ad"
+    },
+    {
+      "cache_key": "9e008b34b0d1d1dd49e6054d7c96322cfaf8b52510262526c6d6f7c9679b91f1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-4bd14793bb51aa334cfe/9e008b34b0d1d1dd49e6054d7c96322cfaf8b52510262526c6d6f7c9679b91f1",
+      "input_tokens": 125606,
+      "sentences": 202,
+      "source_hash": "734c8d8a56a520f3bd50795ea381804e88d3c79ccb10036e2261b8886bef80c2",
+      "source_id": "multifieldqa-4bd14793bb51aa334cfe"
+    },
+    {
+      "cache_key": "49ae19425c85500d931fc982e9fb417670802fab396a8f4cba00fe2898f874b0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-25caf411ceecd8676d68/49ae19425c85500d931fc982e9fb417670802fab396a8f4cba00fe2898f874b0",
+      "input_tokens": 108545,
+      "sentences": 168,
+      "source_hash": "e47a4d74063733dc34fd0f251dc308158e941a1c059c46fd51a0c3e9b91fe935",
+      "source_id": "multifieldqa-25caf411ceecd8676d68"
+    },
+    {
+      "cache_key": "d29e8a8c11696339b58b0b525db4f66f8042ca45c783a0fc74d3e4bd427b257d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-6d36463502bee6e0097a/d29e8a8c11696339b58b0b525db4f66f8042ca45c783a0fc74d3e4bd427b257d",
+      "input_tokens": 134490,
+      "sentences": 160,
+      "source_hash": "11a9c4c74f4f5b8dee62f56d450cb08eed6b6cc119c0d91b35aa56aee9cb85a6",
+      "source_id": "multifieldqa-6d36463502bee6e0097a"
+    },
+    {
+      "cache_key": "a8037b44c5cac256ba7610d504e3313da55af56c9bbabeec22650355b0a95b95",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-e645250d8b434b2bfe13/a8037b44c5cac256ba7610d504e3313da55af56c9bbabeec22650355b0a95b95",
+      "input_tokens": 105384,
+      "sentences": 188,
+      "source_hash": "d9327ea8c36689c790a7a6587a79ed9f7f99e1aa527af3088b4be5c1ddc7475d",
+      "source_id": "multifieldqa-e645250d8b434b2bfe13"
+    },
+    {
+      "cache_key": "3fa936f54e20d33d1e84d86e1a3f8ce1c1f76dcc870ad49e43532c7fc2106213",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-cbac30a4e572e1e97428/3fa936f54e20d33d1e84d86e1a3f8ce1c1f76dcc870ad49e43532c7fc2106213",
+      "input_tokens": 58673,
+      "sentences": 68,
+      "source_hash": "772dc54c4daca123e44a977457edf13b242839237d7ac8c5f057a430a85f6da3",
+      "source_id": "multifieldqa-cbac30a4e572e1e97428"
+    },
+    {
+      "cache_key": "47b753ef639950bb9900221d9fa629804f19c8744c49b437f809cb0d0b550685",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-4f9fdb51390d302c1ff1/47b753ef639950bb9900221d9fa629804f19c8744c49b437f809cb0d0b550685",
+      "input_tokens": 106634,
+      "sentences": 176,
+      "source_hash": "ded4172ba47405d18a5b01ea8805aa38f1ee24b5914a9f8fa25222b0aad78301",
+      "source_id": "multifieldqa-4f9fdb51390d302c1ff1"
+    },
+    {
+      "cache_key": "de7f7ea4037e5217efe12a56c3d7c0bc91f0996a0346890a48157f0d3682a4d4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-08c5dddd0a9fc4638558/de7f7ea4037e5217efe12a56c3d7c0bc91f0996a0346890a48157f0d3682a4d4",
+      "input_tokens": 107238,
+      "sentences": 177,
+      "source_hash": "2813d0060b8ec79c25980d68810e247e8a546724861590bb6c944bd922ca259a",
+      "source_id": "multifieldqa-08c5dddd0a9fc4638558"
+    },
+    {
+      "cache_key": "ac8f74048815ce66c1e948ab1114f3d45aff6bb9a4e5fd448c974d134ee06b6d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-3fdcfb34d91c05f0935a/ac8f74048815ce66c1e948ab1114f3d45aff6bb9a4e5fd448c974d134ee06b6d",
+      "input_tokens": 78706,
+      "sentences": 60,
+      "source_hash": "e15f4cec9f8d0b06d2b941c7c610f0fe34a2f6e9f10c2f8160b07bc50d625f6f",
+      "source_id": "multifieldqa-3fdcfb34d91c05f0935a"
+    },
+    {
+      "cache_key": "5b49a49e27c8bbd7d37418f90435a4812d7ed4884f64963e052e82bf39434e12",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-97fbae973671aa5152bc/5b49a49e27c8bbd7d37418f90435a4812d7ed4884f64963e052e82bf39434e12",
+      "input_tokens": 94549,
+      "sentences": 123,
+      "source_hash": "76b7f126d04d3b13124c33b821929b50a864e7cf9cd8f026fcc66a8b20fe6d1c",
+      "source_id": "multifieldqa-97fbae973671aa5152bc"
+    },
+    {
+      "cache_key": "9c9c980f04ce9a1394e3dec7e5f6c05e634bd70330e15e1efa0f8ab41175611f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-697eb967cae17420dfab/9c9c980f04ce9a1394e3dec7e5f6c05e634bd70330e15e1efa0f8ab41175611f",
+      "input_tokens": 128848,
+      "sentences": 223,
+      "source_hash": "ef37d29d22112598db912458273a29adeef92f87c105636021ff3c25c936df0f",
+      "source_id": "multifieldqa-697eb967cae17420dfab"
+    },
+    {
+      "cache_key": "cf2112059eabe43ab140316007537b3b3a418879e036a81edc2645f3fc1fcde6",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-3f8806f374ee25eb48f6/cf2112059eabe43ab140316007537b3b3a418879e036a81edc2645f3fc1fcde6",
+      "input_tokens": 122521,
+      "sentences": 209,
+      "source_hash": "b1c14a2684fb0b27f9ea7d82db71a34217fa0f39629caef34e49fca318ed7e0a",
+      "source_id": "multifieldqa-3f8806f374ee25eb48f6"
+    },
+    {
+      "cache_key": "a704f79d70d2f60302e583d126e724f083fb95d1171167d697eed976268b098b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-41b02226c9c7bf394108/a704f79d70d2f60302e583d126e724f083fb95d1171167d697eed976268b098b",
+      "input_tokens": 90349,
+      "sentences": 101,
+      "source_hash": "6560394a1d6ce729d1038ead2c6095f221042ee8c7537c87e1660387a117eda5",
+      "source_id": "multifieldqa-41b02226c9c7bf394108"
+    },
+    {
+      "cache_key": "c71c38c3d7169cdfd467da020de9a74ce935431bc131d1f96c15705e8c510883",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-cb288069a3746ae9b8e9/c71c38c3d7169cdfd467da020de9a74ce935431bc131d1f96c15705e8c510883",
+      "input_tokens": 154679,
+      "sentences": 261,
+      "source_hash": "cc6e7dad96ad1a2ed31426d54ab4b9c9f3428dc276eeea4e1dbfdc5d83f9366d",
+      "source_id": "multifieldqa-cb288069a3746ae9b8e9"
+    },
+    {
+      "cache_key": "c6c433cabc6fe87cd86ed8240fba9fb3cad68de9fc70c5026fb0b282f5891b7b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-fe7a227e5e3b11c73b6e/c6c433cabc6fe87cd86ed8240fba9fb3cad68de9fc70c5026fb0b282f5891b7b",
+      "input_tokens": 108043,
+      "sentences": 183,
+      "source_hash": "0ff2d707f6c05d662810262f1c9303ffd4f68eb9b50afe141f3a488042acef8d",
+      "source_id": "multifieldqa-fe7a227e5e3b11c73b6e"
+    },
+    {
+      "cache_key": "64a4028c789618a8a228a1081da225c7937fcbffcf660b11e160c8f7499c99ab",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-4f30068e4605b0a6e287/64a4028c789618a8a228a1081da225c7937fcbffcf660b11e160c8f7499c99ab",
+      "input_tokens": 143933,
+      "sentences": 227,
+      "source_hash": "adf2de189dbb844c8b07814b912e5bcfdf7d54d3327baa15571c9ba1ae663a9e",
+      "source_id": "multifieldqa-4f30068e4605b0a6e287"
+    },
+    {
+      "cache_key": "7b06b0e5f6e79a99b77710d266d69a6d17878ab6d3e8a95f51bccdcd5dd86a92",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-0aa7b0a931f7b86dd6f9/7b06b0e5f6e79a99b77710d266d69a6d17878ab6d3e8a95f51bccdcd5dd86a92",
+      "input_tokens": 150428,
+      "sentences": 228,
+      "source_hash": "6173dc1018c1d60a6a8a45969649140aab4f5b4f228e4bf852ca429b4156a5ea",
+      "source_id": "multifieldqa-0aa7b0a931f7b86dd6f9"
+    },
+    {
+      "cache_key": "0b6c889795e149e6949b0d3128fa67cb966fe53f44bb688a2dc931441fb1247f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-207b9c660bcab7a9b915/0b6c889795e149e6949b0d3128fa67cb966fe53f44bb688a2dc931441fb1247f",
+      "input_tokens": 152323,
+      "sentences": 256,
+      "source_hash": "f54bdc0d879dc4c51b1823b8d75f2d45ebe9a53d3155af83a01904c2bfbddf9d",
+      "source_id": "multifieldqa-207b9c660bcab7a9b915"
+    },
+    {
+      "cache_key": "c8a055b29c2ffdf2294b8a4e8bd7a28aeb41daac8c74226ac8c7d9d7567436cb",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-8a04ae666d000c6d88ef/c8a055b29c2ffdf2294b8a4e8bd7a28aeb41daac8c74226ac8c7d9d7567436cb",
+      "input_tokens": 93002,
+      "sentences": 126,
+      "source_hash": "bc5dfc7659e97ac0ddfe96054e09c4be3059c7d16b843ac8bc0e253b155e46bf",
+      "source_id": "multifieldqa-8a04ae666d000c6d88ef"
+    },
+    {
+      "cache_key": "df2ecd6a6f6bcb3ced67479e933cc96f64aa6fa2e71694c69a8ea31811284895",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-baf212ce780062b41e74/df2ecd6a6f6bcb3ced67479e933cc96f64aa6fa2e71694c69a8ea31811284895",
+      "input_tokens": 198759,
+      "sentences": 323,
+      "source_hash": "8f493f652fb16680515a6101af10f591353c977f8ac53a35208d750722e5fafc",
+      "source_id": "multifieldqa-baf212ce780062b41e74"
+    },
+    {
+      "cache_key": "8230f464b7a2698124743e699af937ce645276ee1adbb11b012bed4162e79f47",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-79ff752a3ad14501ce37/8230f464b7a2698124743e699af937ce645276ee1adbb11b012bed4162e79f47",
+      "input_tokens": 277698,
+      "sentences": 461,
+      "source_hash": "dda0a58399176fa3a78ec80b6cb9b277599c5b5c34fd9b3c9bcba9cdbb3499e5",
+      "source_id": "multifieldqa-79ff752a3ad14501ce37"
+    },
+    {
+      "cache_key": "16ec37871b1ec23c4492f6cb2b0d83fe2b91078c31dc023b6082f7574cbd9ddd",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-2449285a0a4b17e94915/16ec37871b1ec23c4492f6cb2b0d83fe2b91078c31dc023b6082f7574cbd9ddd",
+      "input_tokens": 74469,
+      "sentences": 79,
+      "source_hash": "db2210e07439108d62b7be59c5c0a7935fc8a1e538b6c761abbd2feb680f81f7",
+      "source_id": "multifieldqa-2449285a0a4b17e94915"
+    },
+    {
+      "cache_key": "a1bc8c9c7ca0b09135b4e07b3a8901bb2cf3a64bf1ab1b557d5d3e236c322812",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-d4258118aa8fed337ccd/a1bc8c9c7ca0b09135b4e07b3a8901bb2cf3a64bf1ab1b557d5d3e236c322812",
+      "input_tokens": 111582,
+      "sentences": 150,
+      "source_hash": "a79f3241b119d5f11bde7bae93e65b082c15da3c563f3f9a58462264b51bf309",
+      "source_id": "multifieldqa-d4258118aa8fed337ccd"
+    },
+    {
+      "cache_key": "d03cc2f35e8d67d0486652befcacbcf174bc4d3d60aad5aafce4944f7febff35",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-6e81ace636d221856d92/d03cc2f35e8d67d0486652befcacbcf174bc4d3d60aad5aafce4944f7febff35",
+      "input_tokens": 126861,
+      "sentences": 223,
+      "source_hash": "964fb5e4f90f29a637a90d0973deafa8ac4be1f2678e2a94a92bead15561c469",
+      "source_id": "multifieldqa-6e81ace636d221856d92"
+    },
+    {
+      "cache_key": "0c6ca80761713173c9a3ba8bb76f5f37f3576662f46dfe7b65c65a166885b4bc",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-69b67585e0ae38bbf3af/0c6ca80761713173c9a3ba8bb76f5f37f3576662f46dfe7b65c65a166885b4bc",
+      "input_tokens": 297043,
+      "sentences": 485,
+      "source_hash": "18045a2ac3151619f68e63fcf57556fc3a8dfde549336b64632addeba9bb70af",
+      "source_id": "multifieldqa-69b67585e0ae38bbf3af"
+    },
+    {
+      "cache_key": "7e87cc6adbebeed00277bead5943530d61cd5ae225dcea11b5ba36cbe19542cd",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-989845f282574f922b9c/7e87cc6adbebeed00277bead5943530d61cd5ae225dcea11b5ba36cbe19542cd",
+      "input_tokens": 116125,
+      "sentences": 122,
+      "source_hash": "e45e29c7d21b8bdedf489f16b4a8d834333f021e3181190ad37e9df517f2ae49",
+      "source_id": "multifieldqa-989845f282574f922b9c"
+    },
+    {
+      "cache_key": "2fd4905d7bc332d0a460b9a5f15a37c4b21efafcb9a51ff0e080b120f2c58960",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-b0f3bf8fcfb2e3f88df4/2fd4905d7bc332d0a460b9a5f15a37c4b21efafcb9a51ff0e080b120f2c58960",
+      "input_tokens": 113066,
+      "sentences": 155,
+      "source_hash": "4658cb7de1f3d3d9bbe023fd8143a2c991ba13c4e9dca533d150755e38b0bc1a",
+      "source_id": "multifieldqa-b0f3bf8fcfb2e3f88df4"
+    },
+    {
+      "cache_key": "736a6ce9fb7ddb05ebb56e065a7725f43f94a2a7446ac062a4024eb19cc14c73",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-ce8a91afea80b36dd327/736a6ce9fb7ddb05ebb56e065a7725f43f94a2a7446ac062a4024eb19cc14c73",
+      "input_tokens": 227653,
+      "sentences": 343,
+      "source_hash": "f292d65338aa055302336d93417b5431d2390c7a891ac5f95699de9808ed45bd",
+      "source_id": "multifieldqa-ce8a91afea80b36dd327"
+    },
+    {
+      "cache_key": "190f455280c5f7deb12aaf80eae01b3701fc96f50703e2282b9955f25c0df5d1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-6f6eb69e6da94f91e5b0/190f455280c5f7deb12aaf80eae01b3701fc96f50703e2282b9955f25c0df5d1",
+      "input_tokens": 222820,
+      "sentences": 356,
+      "source_hash": "99f0cb9d891f09d56ef2d39504a3361abb7ed539a50394635d96a689fd52c288",
+      "source_id": "multifieldqa-6f6eb69e6da94f91e5b0"
+    },
+    {
+      "cache_key": "ad0b9ec18302eaec1d0ba9e4e5868518f0195803ffb28d57a7f8a7571a4296f1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-075ea4a69a7929e81cb6/ad0b9ec18302eaec1d0ba9e4e5868518f0195803ffb28d57a7f8a7571a4296f1",
+      "input_tokens": 122610,
+      "sentences": 171,
+      "source_hash": "317403e2daf3b1b4e722ff24176f139ebcfe536799929feeed340e04e446e162",
+      "source_id": "multifieldqa-075ea4a69a7929e81cb6"
+    },
+    {
+      "cache_key": "10979df9cb1060d6a5142c1bb67d678f84a00c4ebedde58cfbccd48b8d8756d5",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-89db128533265ed70d42/10979df9cb1060d6a5142c1bb67d678f84a00c4ebedde58cfbccd48b8d8756d5",
+      "input_tokens": 154208,
+      "sentences": 247,
+      "source_hash": "bd9d4133a4f0a65c502854770362d913b59ead5d1c4e33d22866c41004f95bb9",
+      "source_id": "multifieldqa-89db128533265ed70d42"
+    },
+    {
+      "cache_key": "0e5047e245f373abef246212380c751ce0eec3edf95f48f6617fd9aaaa987914",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-5203fafd39c4914131c1/0e5047e245f373abef246212380c751ce0eec3edf95f48f6617fd9aaaa987914",
+      "input_tokens": 302415,
+      "sentences": 488,
+      "source_hash": "4b3ca122f5b124ccfcf81315e9346edabc1e20fe4704d3884e61ea00169e1bda",
+      "source_id": "multifieldqa-5203fafd39c4914131c1"
+    },
+    {
+      "cache_key": "2bc3be82117edd3703ec955f853bad465c30490eb045c54c1de39bcf35ab6e00",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-c8cd29cb27d7c1e50794/2bc3be82117edd3703ec955f853bad465c30490eb045c54c1de39bcf35ab6e00",
+      "input_tokens": 270690,
+      "sentences": 452,
+      "source_hash": "3709162201de07d134f20ad917fbbdc958c21ffd65f77a700a24510ad8f55e24",
+      "source_id": "multifieldqa-c8cd29cb27d7c1e50794"
+    },
+    {
+      "cache_key": "ed616680b5793201d83356632587cc0fa6d8f83ce510b398956c5d1efed87d1b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-814fd23e286dcde6f328/ed616680b5793201d83356632587cc0fa6d8f83ce510b398956c5d1efed87d1b",
+      "input_tokens": 160409,
+      "sentences": 201,
+      "source_hash": "75498c823026b5c9b95cfeb27a8d22d3d3d755336fb233d689eb24f42d7b2465",
+      "source_id": "multifieldqa-814fd23e286dcde6f328"
+    },
+    {
+      "cache_key": "f7c89962523bb914ce3176d171cb4e1fcd25b47368065b46bbe677bf848e2af9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-af7fea83094ed6a6c02a/f7c89962523bb914ce3176d171cb4e1fcd25b47368065b46bbe677bf848e2af9",
+      "input_tokens": 241740,
+      "sentences": 397,
+      "source_hash": "109764bff991e265f099a202addbeab2c7db974513e621b2af3a7af92262a940",
+      "source_id": "multifieldqa-af7fea83094ed6a6c02a"
+    },
+    {
+      "cache_key": "dd5a10daf6700cb7cb58fee35aa7cf150ea704241b430c191b2050aadef91474",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-0ec941e2dace7ed488d9/dd5a10daf6700cb7cb58fee35aa7cf150ea704241b430c191b2050aadef91474",
+      "input_tokens": 435639,
+      "sentences": 703,
+      "source_hash": "6916394acebff4df5f0f602e3295c351e979fe880e7456920dfb42f612bf2dcf",
+      "source_id": "multifieldqa-0ec941e2dace7ed488d9"
+    },
+    {
+      "cache_key": "d98ad882c3596cea47c52f55f04ce2ce040380276ee72dbd470844e68b087fcb",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-b0c7243c52e5dfa9e49a/d98ad882c3596cea47c52f55f04ce2ce040380276ee72dbd470844e68b087fcb",
+      "input_tokens": 175277,
+      "sentences": 231,
+      "source_hash": "11850133158569d36704996d2da2e40e02b3951918f6d55afaf9d19ebbcd6c25",
+      "source_id": "multifieldqa-b0c7243c52e5dfa9e49a"
+    },
+    {
+      "cache_key": "18149aca86754bfe072aecffd83575c28e5d18ce6423fd6f5f9dcf6fc495db49",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-0b141e9f331a3822f063/18149aca86754bfe072aecffd83575c28e5d18ce6423fd6f5f9dcf6fc495db49",
+      "input_tokens": 285691,
+      "sentences": 464,
+      "source_hash": "6789dafdea11cb9a91f717c4ffe753d55017064a49906c28ad3cc7f7646c4400",
+      "source_id": "multifieldqa-0b141e9f331a3822f063"
+    },
+    {
+      "cache_key": "87a2ceba5fd83318369c1024144c573b59cc92f0c73d9ca2c1e0c404deeeeabf",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-68b824d9e75058250856/87a2ceba5fd83318369c1024144c573b59cc92f0c73d9ca2c1e0c404deeeeabf",
+      "input_tokens": 211871,
+      "sentences": 356,
+      "source_hash": "a925de18dddbd265f335eea8390766532fcbb6c9f735e198de90155026070e97",
+      "source_id": "multifieldqa-68b824d9e75058250856"
+    },
+    {
+      "cache_key": "02476d8669811544422405048bc382f2ed9a7a177183f9f221fcd15cf579ef2f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-3efe98848c08c0fade8a/02476d8669811544422405048bc382f2ed9a7a177183f9f221fcd15cf579ef2f",
+      "input_tokens": 226481,
+      "sentences": 264,
+      "source_hash": "a5e4c17962854994fb4ff9324eeeda6a98659aa6bd31beec7c46266e6f9b7111",
+      "source_id": "multifieldqa-3efe98848c08c0fade8a"
+    },
+    {
+      "cache_key": "d96ea06c10965a887fc465b8161e5560cea3422851b94e82d7635d9e049ec307",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-a98b64250a60bb7e6186/d96ea06c10965a887fc465b8161e5560cea3422851b94e82d7635d9e049ec307",
+      "input_tokens": 507689,
+      "sentences": 557,
+      "source_hash": "20753996cf2c4973f7ccb1b7ae0c738aba39a7842a605de76d63b4a1a4eda183",
+      "source_id": "multifieldqa-a98b64250a60bb7e6186"
+    },
+    {
+      "cache_key": "ed76beb21937f77f79652af19bf3e1144c1798489335a747374053af2a5b365b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/multifieldqa-1461a92edbba67bb8317/ed76beb21937f77f79652af19bf3e1144c1798489335a747374053af2a5b365b",
+      "input_tokens": 226926,
+      "sentences": 282,
+      "source_hash": "981cca9d4dcc79b29ba3fc8e4411c5907f7457465aa382aaa68ea4a6331b4086",
+      "source_id": "multifieldqa-1461a92edbba67bb8317"
+    }
+  ]
+}

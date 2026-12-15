@@ -1,0 +1,17 @@
+{
+  "checked_shards": {
+    "derived": 289,
+    "factload": 336
+  },
+  "checks": [
+    "manifest hashes",
+    "different-document wrong adapters",
+    "identical retrieval/hybrid evidence and input tokens",
+    "writer-source schema excludes QA",
+    "no disabled scientific condition",
+    "explicit unavailable long reads",
+    "complete target text retained"
+  ],
+  "semantic_validation": "separate; automatic annotations and adjudications require human review",
+  "status": "ok"
+}

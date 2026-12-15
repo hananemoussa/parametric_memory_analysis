@@ -1,0 +1,87 @@
+{
+  "completed": [
+    {
+      "run_id": "4cc5d14752eb8a26298a",
+      "scope": "derived",
+      "shard": 9,
+      "source_ids": [
+        "qasper-2002.04815--six-edit3"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "131f310c8b4f56cf33e4",
+      "scope": "derived",
+      "shard": 58,
+      "source_ids": [
+        "qasper-1909.00871--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "4d2dddf58edf2aba0e77",
+      "scope": "derived",
+      "shard": 90,
+      "source_ids": [
+        "multifieldqa-5d1d1f59dd2e9ab249f6--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "ffba9f96366ada1067fa",
+      "scope": "derived",
+      "shard": 119,
+      "source_ids": [
+        "multifieldqa-e25dc992b8fbe7bf3214--six-edit2"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "48bb087f69523efa9278",
+      "scope": "derived",
+      "shard": 141,
+      "source_ids": [
+        "multifieldqa-08c5dddd0a9fc4638558--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "b2dbfd5bc6c2e0fb1c32",
+      "scope": "derived",
+      "shard": 172,
+      "source_ids": [
+        "multifieldqa-69b67585e0ae38bbf3af--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "53c29376c68009493e6e",
+      "scope": "derived",
+      "shard": 214,
+      "source_ids": [
+        "rf-fictionalqa-event_024_style_news_num_000--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "ffc21778be3e884deec8",
+      "scope": "derived",
+      "shard": 235,
+      "source_ids": [
+        "rf-fictionalqa-event_037_style_corporate_num_000--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "72125ac034c40d12640c",
+      "scope": "derived",
+      "shard": 260,
+      "source_ids": [
+        "rf-fictionalqa-event_022_style_social_num_001--six-irrelevant"
+      ],
+      "status": "ok"
+    }
+  ],
+  "job_id": "8676730",
+  "selection": "20261120T011701Z"
+}

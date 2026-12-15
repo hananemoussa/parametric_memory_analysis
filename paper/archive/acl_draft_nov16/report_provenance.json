@@ -1,0 +1,45 @@
+{
+  "generated_utc": "2026-11-17T04:46:55.865468+00:00",
+  "official_acl_template": {
+    "url": "https://github.com/acl-org/acl-style-files",
+    "revision": "d5adc823ff0f80f98c80405ca0ab66c68e684409"
+  },
+  "files": {
+    "main.tex": "e6aed7e7589a67a2bb2588a0ea08a380133e3d2ee10e49751c59c6f16b78dd25",
+    "references.bib": "1a9643b6b564a00486252bd25957ec8329136a6526c0ab02d039cca12767a45c",
+    "acl.sty": "19dfeddc2c0e448f3926a0bef048a9db3f3611b46265b760caabd7ada4f361de",
+    "acl_natbib.bst": "6fbb306202290f4b68e74ac1460a8b27398500cb6dfeb4492e74c457eae7cd1e",
+    "parametric_memory_analysis_report.pdf": "5d8191d3b9f550fbda04e8fba1bd480f59236037066662cce6ddf31c418917fa",
+    "README.txt": "b5e189a0fe37b14e8243567a59109fcddd902b4d6375a8135b115760f059e6c1",
+    "build_assets.py": "57e9d74d28d43c97c25797f3424c97888c30989c39eb9d9422fbf5b8b87aee5a",
+    "generated/granularity.tex": "0b620b07b380006980aa98bfd58ce6ac04b8eed4f9003eaef4d1137fc94b064f",
+    "generated/preservation.tex": "a64a5dc2d4aa3f96ea16cb380b3cb59152000d5e2e20a9980ea50aa2ace2242f",
+    "generated/babilong.tex": "f4b3bd15826f858756d045a80908797e74c080becd4cea1c959a16281ebb5af0",
+    "generated/sensitivity.tex": "b32f895915a8847afeb9df93d8ecc6bfea9af09dd09693997e17e35403dccfa1",
+    "generated/natural_strata.tex": "7311e68c80023cdf9796ebce6250517ff23d365531b5d425410c5d30a11790ba",
+    "generated/read_cost.tex": "e0243cafb4028cdf5061173070df2f9521ca72ffbac8c49b1e4d19bcd2ab70cf",
+    "generated/primary.tex": "713e6a7f46a3898ac54cffb9fd83e3c666ffec5c77f77bd1c23ea73e950c7976"
+  },
+  "additional_diagnostic_inputs": {
+    "manifests/analysis_round1/variants/construction.jsonl": "03ffe45db43b6256f29c3791dd438cb65d0b495136b3f3594e7eb18a3ddf7fe3",
+    "reports/analysis_round1/lift_supervision_coverage.jsonl": "316ea2bde4281bbf0d75fff93f1e1e43d5580c1ccddd87abdbd575e8dd115e1c",
+    "configs/implementation_registry.json": "95cefaa31d7b5d974dc3e89ff6a53542abc0bd1b2147c7d18ca92de64bc79261",
+    "configs/analysis_code.lock.json": "566547a6760f6954928029f961fb891d26481e65c60e1f914a5de402644c1c36"
+  },
+  "pdf_checks": {
+    "pages": 13,
+    "undefined_references": 0,
+    "undefined_citations": 0,
+    "overfull_boxes": 0,
+    "visual_review_pages": [
+      1,
+      4,
+      5,
+      7,
+      11,
+      13
+    ],
+    "fonts_embedded": true
+  },
+  "scientific_status": "47/47 registered cells processed, retaining scientific failures; full plan analysis deliverables remain."
+}

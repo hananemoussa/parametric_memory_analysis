@@ -1,0 +1,87 @@
+{
+  "completed": [
+    {
+      "run_id": "c862170928298e18917d",
+      "scope": "derived",
+      "shard": 27,
+      "source_ids": [
+        "qasper-1804.08000--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "1ec0d190f6da1ce5b79f",
+      "scope": "derived",
+      "shard": 66,
+      "source_ids": [
+        "qasper-2003.09244--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "0a4723193a11f9e785cf",
+      "scope": "derived",
+      "shard": 98,
+      "source_ids": [
+        "multifieldqa-8306460c8c35c219ebab--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "3dc6b03e5bc1387d44f3",
+      "scope": "derived",
+      "shard": 121,
+      "source_ids": [
+        "multifieldqa-e25dc992b8fbe7bf3214--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "cae67d51ee96981072fc",
+      "scope": "derived",
+      "shard": 148,
+      "source_ids": [
+        "multifieldqa-697eb967cae17420dfab--six-edit3"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "d8c9c826b31593f34aa8",
+      "scope": "derived",
+      "shard": 179,
+      "source_ids": [
+        "multifieldqa-89db128533265ed70d42--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "51e80dffa0881a25b885",
+      "scope": "derived",
+      "shard": 221,
+      "source_ids": [
+        "rf-fictionalqa-event_039_style_encyclopedia_num_001--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "63ce1feb05b1cfb43a07",
+      "scope": "derived",
+      "shard": 241,
+      "source_ids": [
+        "rf-fictionalqa-event_060_style_blog_num_001--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "187e6363b08c938f2a49",
+      "scope": "derived",
+      "shard": 271,
+      "source_ids": [
+        "rf-fictionalqa-event_002_style_encyclopedia_num_000--six-irrelevant"
+      ],
+      "status": "ok"
+    }
+  ],
+  "job_id": "8676852",
+  "selection": "20261120T011701Z"
+}

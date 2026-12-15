@@ -1,0 +1,42 @@
+{
+  "EntiGraph code": {
+    "path": "third_party/entigraph",
+    "revision": "d56a84e2da0b1de2680c2e7aaf7d60f699563ab5"
+  },
+  "GA code": {
+    "path": "third_party/ga",
+    "revision": "1fb05e310418c361a855250a55cd0aa628980417"
+  },
+  "IFEval": {
+    "path": "third_party/ifeval",
+    "revision": "4b61cfbcd56b19e80ed5d95a80bac58f5ea70217"
+  },
+  "LIFT code": {
+    "path": "third_party/lift",
+    "revision": "31fd7bc7d8e62fe9e2ec90936766ce7b5c96224b"
+  },
+  "LongBench": {
+    "path": "third_party/longbench",
+    "revision": "2e00731f8d0bff23dc4325161044d0ed8af94c1e"
+  },
+  "MMLU-Pro": {
+    "path": "third_party/mmlu_pro",
+    "revision": "f418b116db00b065c2aea046518d8fcf74d39872"
+  },
+  "QuALITY": {
+    "path": "third_party/quality",
+    "revision": "f84977c40dbfef70c9cab48037b7becfc8e45f73"
+  },
+  "TIES": {
+    "path": "third_party/ties",
+    "revision": "44e7891fc84f3de7e4caa52664cd864ca3715e91"
+  },
+  "lm-eval": {
+    "path": "third_party/lm_eval",
+    "revision": "d6de81643928d653435c431bae19945d41d32520"
+  },
+  "rank_bm25": {
+    "path": "third_party/rank_bm25",
+    "revision": "47aa3ddf8dc1ebeb7ef4e65f2b4536af44594099"
+  }
+}

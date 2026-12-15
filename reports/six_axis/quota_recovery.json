@@ -1,0 +1,31 @@
+{
+  "source": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/manifests/six_axis",
+  "scratch": "/fs/scratch/PAS2836/hananemoussa/parametric_memory_analysis/cache/six_axis_manifests_v1",
+  "files_verified": 1593,
+  "reason": "ESS group inode quota 500000/500000; all contents SHA256 verified before replacing with a scratch symlink",
+  "persistent_archive": "reports/six_axis/stage_archives/prepare-ga-8659132.tar.gz",
+  "completed_results_archive": "reports/six_axis/completed_results_archive.json",
+  "completed_results_entries_reclaimed": 13182,
+  "observed_after_recovery": {
+    "inodes_used": 484993,
+    "inode_limit": 500000,
+    "inodes_free": 15007,
+    "observed_utc": "2026-11-18T23:21:51.243538+00:00"
+  },
+  "scope": "Only hananemoussa-owned project files; other users files untouched",
+  "preparation_validation": "reports/six_axis/validation.json",
+  "preparation_status": "completed successfully",
+  "other_project_archive": {
+    "archive": "/fs/ess/PAS2836/hananemoussa/harp-pretraining/checkpoints/qwen35-r128-full-snapshots-v1.zip",
+    "source": "/fs/ess/PAS2836/hananemoussa/harp-pretraining/checkpoints/qwen35-r128-full-snapshots-v1",
+    "status": "verified_archive_originals_removed",
+    "files": 15,
+    "filesystem_entries_removed": 21,
+    "source_bytes": 36193186779,
+    "archive_bytes": 33543557636,
+    "verification": "Every archived member read back and SHA256 matched; source size/mtime unchanged before removal",
+    "seconds": 1455.6481971740723
+  },
+  "final_df_inodes": "Filesystem     Inodes  IUsed IFree IUse% Mounted on\ness            500000 484984 15016   97% /fs/ess\n",
+  "finished_utc": "2026-11-18T23:27:48.274836+00:00"
+}

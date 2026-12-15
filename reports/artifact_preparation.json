@@ -1,0 +1,661 @@
+{
+  "models": {
+    "reader": {
+      "resolved_revision": "63a8b081895390a26e140280378bc85ec8bce07a",
+      "gated": false,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1519
+        },
+        {
+          "path": "README.md",
+          "size": 5540
+        },
+        {
+          "path": "config.json",
+          "size": 596
+        },
+        {
+          "path": "generation_config.json",
+          "size": 111
+        },
+        {
+          "path": "model-00001-of-00003.safetensors",
+          "size": 4943162336
+        },
+        {
+          "path": "model-00002-of-00003.safetensors",
+          "size": 4999819336
+        },
+        {
+          "path": "model-00003-of-00003.safetensors",
+          "size": 4540516344
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 25125
+        },
+        {
+          "path": "pytorch_model-00001-of-00003.bin",
+          "size": 4943184288
+        },
+        {
+          "path": "pytorch_model-00002-of-00003.bin",
+          "size": 4999843272
+        },
+        {
+          "path": "pytorch_model-00003-of-00003.bin",
+          "size": 5064824210
+        },
+        {
+          "path": "pytorch_model.bin.index.json",
+          "size": 23950
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 414
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 1795188
+        },
+        {
+          "path": "tokenizer.model",
+          "size": 493443
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 2103
+        }
+      ],
+      "status": "downloaded",
+      "local_path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--mistralai--Mistral-7B-Instruct-v0.2/snapshots/63a8b081895390a26e140280378bc85ec8bce07a"
+    },
+    "ga": {
+      "resolved_revision": "dd44e9ee7d0831c0e5553a71268bb286e542e256",
+      "gated": false,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1519
+        },
+        {
+          "path": "README.md",
+          "size": 5108
+        },
+        {
+          "path": "adapter_config.json",
+          "size": 823
+        },
+        {
+          "path": "adapter_model.safetensors",
+          "size": 1074029200
+        },
+        {
+          "path": "model_args.json",
+          "size": 1565
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 551
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 1795188
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 2131
+        },
+        {
+          "path": "trainer_state.json",
+          "size": 598638
+        },
+        {
+          "path": "training_args.bin",
+          "size": 7544
+        }
+      ],
+      "status": "downloaded",
+      "local_path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--generative-adaptor--Generative-Adapter-Mistral-7B-Instruct-v0.2/snapshots/dd44e9ee7d0831c0e5553a71268bb286e542e256"
+    },
+    "d2l": {
+      "resolved_revision": "7514da3cf18439265aef805f2a00170199e44456",
+      "gated": false,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1519
+        },
+        {
+          "path": "gemma_2b_d2l/args.yaml",
+          "size": 5645
+        },
+        {
+          "path": "gemma_2b_d2l/checkpoint-20000/pytorch_model.bin",
+          "size": 1261017534
+        },
+        {
+          "path": "gemma_demo/args.yaml",
+          "size": 5408
+        },
+        {
+          "path": "gemma_demo/checkpoint-80000/pytorch_model.bin",
+          "size": 1261017534
+        },
+        {
+          "path": "mistral_7b_d2l/args.yaml",
+          "size": 5612
+        },
+        {
+          "path": "mistral_7b_d2l/checkpoint-20000/pytorch_model.bin",
+          "size": 2296925054
+        },
+        {
+          "path": "qwen_4b_d2l/args.yaml",
+          "size": 5610
+        },
+        {
+          "path": "qwen_4b_d2l/checkpoint-20000/pytorch_model.bin",
+          "size": 1684073598
+        }
+      ],
+      "status": "config_only",
+      "local_path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--SakanaAI--doc-to-lora/snapshots/7514da3cf18439265aef805f2a00170199e44456"
+    },
+    "lift_teacher": {
+      "resolved_revision": "495f39366efef23836d0cfae4fbe635880d2be31",
+      "gated": false,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1519
+        },
+        {
+          "path": "LICENSE",
+          "size": 6962
+        },
+        {
+          "path": "README.md",
+          "size": 6259
+        },
+        {
+          "path": "config.json",
+          "size": 663
+        },
+        {
+          "path": "generation_config.json",
+          "size": 242
+        },
+        {
+          "path": "merges.txt",
+          "size": 1671839
+        },
+        {
+          "path": "model-00001-of-00037.safetensors",
+          "size": 3762345336
+        },
+        {
+          "path": "model-00002-of-00037.safetensors",
+          "size": 3995200440
+        },
+        {
+          "path": "model-00003-of-00037.safetensors",
+          "size": 3812769392
+        },
+        {
+          "path": "model-00004-of-00037.safetensors",
+          "size": 3995183944
+        },
+        {
+          "path": "model-00005-of-00037.safetensors",
+          "size": 3995183944
+        },
+        {
+          "path": "model-00006-of-00037.safetensors",
+          "size": 3995200456
+        },
+        {
+          "path": "model-00007-of-00037.safetensors",
+          "size": 3812769424
+        },
+        {
+          "path": "model-00008-of-00037.safetensors",
+          "size": 3995183968
+        },
+        {
+          "path": "model-00009-of-00037.safetensors",
+          "size": 3995183968
+        },
+        {
+          "path": "model-00010-of-00037.safetensors",
+          "size": 3995200464
+        },
+        {
+          "path": "model-00011-of-00037.safetensors",
+          "size": 3812769424
+        },
+        {
+          "path": "model-00012-of-00037.safetensors",
+          "size": 3995183968
+        },
+        {
+          "path": "model-00013-of-00037.safetensors",
+          "size": 3995183968
+        },
+        {
+          "path": "model-00014-of-00037.safetensors",
+          "size": 3995200464
+        },
+        {
+          "path": "model-00015-of-00037.safetensors",
+          "size": 3812769424
+        },
+        {
+          "path": "model-00016-of-00037.safetensors",
+          "size": 3995183968
+        },
+        {
+          "path": "model-00017-of-00037.safetensors",
+          "size": 3995183968
+        },
+        {
+          "path": "model-00018-of-00037.safetensors",
+          "size": 3995200464
+        },
+        {
+          "path": "model-00019-of-00037.safetensors",
+          "size": 3812769424
+        },
+        {
+          "path": "model-00020-of-00037.safetensors",
+          "size": 3995183968
+        },
+        {
+          "path": "model-00021-of-00037.safetensors",
+          "size": 3995183968
+        },
+        {
+          "path": "model-00022-of-00037.safetensors",
+          "size": 3995200464
+        },
+        {
+          "path": "model-00023-of-00037.safetensors",
+          "size": 3812769424
+        },
+        {
+          "path": "model-00024-of-00037.safetensors",
+          "size": 3995183968
+        },
+        {
+          "path": "model-00025-of-00037.safetensors",
+          "size": 3995183968
+        },
+        {
+          "path": "model-00026-of-00037.safetensors",
+          "size": 3995200464
+        },
+        {
+          "path": "model-00027-of-00037.safetensors",
+          "size": 3812769424
+        },
+        {
+          "path": "model-00028-of-00037.safetensors",
+          "size": 3995183968
+        },
+        {
+          "path": "model-00029-of-00037.safetensors",
+          "size": 3995183968
+        },
+        {
+          "path": "model-00030-of-00037.safetensors",
+          "size": 3995200464
+        },
+        {
+          "path": "model-00031-of-00037.safetensors",
+          "size": 3812769424
+        },
+        {
+          "path": "model-00032-of-00037.safetensors",
+          "size": 3995183968
+        },
+        {
+          "path": "model-00033-of-00037.safetensors",
+          "size": 3995183968
+        },
+        {
+          "path": "model-00034-of-00037.safetensors",
+          "size": 3995200464
+        },
+        {
+          "path": "model-00035-of-00037.safetensors",
+          "size": 3812769424
+        },
+        {
+          "path": "model-00036-of-00037.safetensors",
+          "size": 3995183968
+        },
+        {
+          "path": "model-00037-of-00037.safetensors",
+          "size": 3460317640
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 79025
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 7031645
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 7305
+        },
+        {
+          "path": "vocab.json",
+          "size": 2776833
+        }
+      ],
+      "status": "metadata_ok"
+    },
+    "entigraph": {
+      "resolved_revision": "05e25760dd3dc1d7390be869ebaacd284a3ae776",
+      "gated": false,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1519
+        },
+        {
+          "path": "README.md",
+          "size": 2875
+        },
+        {
+          "path": "config.json",
+          "size": 809
+        },
+        {
+          "path": "generation_config.json",
+          "size": 172
+        },
+        {
+          "path": "model-00001-of-00007.safetensors",
+          "size": 4886466168
+        },
+        {
+          "path": "model-00002-of-00007.safetensors",
+          "size": 4832007448
+        },
+        {
+          "path": "model-00003-of-00007.safetensors",
+          "size": 4999813112
+        },
+        {
+          "path": "model-00004-of-00007.safetensors",
+          "size": 4999813128
+        },
+        {
+          "path": "model-00005-of-00007.safetensors",
+          "size": 4832007496
+        },
+        {
+          "path": "model-00006-of-00007.safetensors",
+          "size": 4999813120
+        },
+        {
+          "path": "model-00007-of-00007.safetensors",
+          "size": 2571158184
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 23950
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 301
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 9085698
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 50566
+        }
+      ],
+      "status": "metadata_ok"
+    },
+    "entigraph_base": {
+      "resolved_revision": "8cde5ca8380496c9a6cc7ef3a8b46a0372a1d920",
+      "gated": "manual",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1519
+        },
+        {
+          "path": "LICENSE",
+          "size": 7801
+        },
+        {
+          "path": "README.md",
+          "size": 36584
+        },
+        {
+          "path": "USE_POLICY.md",
+          "size": 4696
+        },
+        {
+          "path": "config.json",
+          "size": 654
+        },
+        {
+          "path": "generation_config.json",
+          "size": 177
+        },
+        {
+          "path": "model-00001-of-00004.safetensors",
+          "size": 4976698672
+        },
+        {
+          "path": "model-00002-of-00004.safetensors",
+          "size": 4999802720
+        },
+        {
+          "path": "model-00003-of-00004.safetensors",
+          "size": 4915916176
+        },
+        {
+          "path": "model-00004-of-00004.safetensors",
+          "size": 1168138808
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 23950
+        },
+        {
+          "path": "original/consolidated.00.pth",
+          "size": 16060617592
+        },
+        {
+          "path": "original/params.json",
+          "size": 211
+        },
+        {
+          "path": "original/tokenizer.model",
+          "size": 2183982
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 73
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 9085698
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 50566
+        }
+      ],
+      "status": "metadata_ok",
+      "config_access": "401 Client Error. (Request ID: Root=1-6af67e7b-56245a534a0810d551e18574;189f4ebe-028b-41c1-a147-74b4f521a057)\n\nCannot access gated repo for url https://huggingface.co/meta-llama/Meta-Llama-3-8B/resolve/8cde5ca8380496c9a6cc7ef3a8b46a0372a1d920/config.json.\nAccess to model meta-llama/Meta-Llama-3-8B is restricted. You must have access to it and be authenticated to access it. Please log in."
+    }
+  },
+  "datasets": {
+    "pg19": {
+      "repo_id": "deepmind/pg19",
+      "revision": "4d28bd77e66947ad3835cf78ed7aaeb4dd87ad8b",
+      "status": "resolved_not_downloaded"
+    },
+    "qasper": {
+      "repo_id": "allenai/qasper",
+      "revision": "fdc9d8214fbab5dd782958601db4d678e6934a54",
+      "status": "resolved_not_downloaded"
+    },
+    "longbench": {
+      "repo_id": "THUDM/LongBench",
+      "revision": "5e628be450b7e67fb7ae6e201bd6d8f7056f7672",
+      "status": "resolved_not_downloaded"
+    }
+  },
+  "files": [
+    {
+      "role": "reader",
+      "file": "config.json",
+      "path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--mistralai--Mistral-7B-Instruct-v0.2/snapshots/63a8b081895390a26e140280378bc85ec8bce07a/config.json",
+      "sha256": "2e97da1b1d2b7e7669f0991c186904538c27d4ea56c4fc74e89215e2b2013922",
+      "bytes": 596
+    },
+    {
+      "role": "reader",
+      "file": "generation_config.json",
+      "path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--mistralai--Mistral-7B-Instruct-v0.2/snapshots/63a8b081895390a26e140280378bc85ec8bce07a/generation_config.json",
+      "sha256": "104f69e9625993a0839aff79b17f7a0aa73b0954ef8f7e7665aa50b5ef1d4454",
+      "bytes": 111
+    },
+    {
+      "role": "reader",
+      "file": "model-00001-of-00003.safetensors",
+      "path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--mistralai--Mistral-7B-Instruct-v0.2/snapshots/63a8b081895390a26e140280378bc85ec8bce07a/model-00001-of-00003.safetensors",
+      "sha256": "63654d601820b88b1fa8b4a98df5714f700fbc5b3df2cc4ecbabdced35096d31",
+      "bytes": 4943162336
+    },
+    {
+      "role": "reader",
+      "file": "model-00002-of-00003.safetensors",
+      "path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--mistralai--Mistral-7B-Instruct-v0.2/snapshots/63a8b081895390a26e140280378bc85ec8bce07a/model-00002-of-00003.safetensors",
+      "sha256": "a42716540ecb2385d371f2109835921ff535406cac8fe8ff28f2f0b5fc7895bd",
+      "bytes": 4999819336
+    },
+    {
+      "role": "reader",
+      "file": "model-00003-of-00003.safetensors",
+      "path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--mistralai--Mistral-7B-Instruct-v0.2/snapshots/63a8b081895390a26e140280378bc85ec8bce07a/model-00003-of-00003.safetensors",
+      "sha256": "5f86e15cb3ed9078e30ae6e72445e109d0e337d9cde59b9aeea4ce8e44e54a5d",
+      "bytes": 4540516344
+    },
+    {
+      "role": "reader",
+      "file": "model.safetensors.index.json",
+      "path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--mistralai--Mistral-7B-Instruct-v0.2/snapshots/63a8b081895390a26e140280378bc85ec8bce07a/model.safetensors.index.json",
+      "sha256": "6d32424091caba25230b09cbae985a5f9252ecce3a722b03b88df17ad05be459",
+      "bytes": 25125
+    },
+    {
+      "role": "reader",
+      "file": "pytorch_model.bin.index.json",
+      "path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--mistralai--Mistral-7B-Instruct-v0.2/snapshots/63a8b081895390a26e140280378bc85ec8bce07a/pytorch_model.bin.index.json",
+      "sha256": "5fc5f5d86e6a6cea0356e34224ce999c5c3c955a1717ef450579fd161ac8d103",
+      "bytes": 23950
+    },
+    {
+      "role": "reader",
+      "file": "special_tokens_map.json",
+      "path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--mistralai--Mistral-7B-Instruct-v0.2/snapshots/63a8b081895390a26e140280378bc85ec8bce07a/special_tokens_map.json",
+      "sha256": "6fa06efa2785e450051989a6f8fb4416b10149ded485ddd3f127a40734f5cfd0",
+      "bytes": 414
+    },
+    {
+      "role": "reader",
+      "file": "tokenizer.json",
+      "path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--mistralai--Mistral-7B-Instruct-v0.2/snapshots/63a8b081895390a26e140280378bc85ec8bce07a/tokenizer.json",
+      "sha256": "11c08db21487c885d8c792180f0be237f6a261b89a46f128a6a80a3aa4bd1720",
+      "bytes": 1795188
+    },
+    {
+      "role": "reader",
+      "file": "tokenizer.model",
+      "path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--mistralai--Mistral-7B-Instruct-v0.2/snapshots/63a8b081895390a26e140280378bc85ec8bce07a/tokenizer.model",
+      "sha256": "dadfd56d766715c61d2ef780a525ab43b8e6da4de6865bda3d95fdef5e134055",
+      "bytes": 493443
+    },
+    {
+      "role": "reader",
+      "file": "tokenizer_config.json",
+      "path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--mistralai--Mistral-7B-Instruct-v0.2/snapshots/63a8b081895390a26e140280378bc85ec8bce07a/tokenizer_config.json",
+      "sha256": "475361439e5c012de9dffdedc416a66a50f1a29f7aa80b375ba014fb13d6bb8a",
+      "bytes": 2103
+    },
+    {
+      "role": "ga",
+      "file": "adapter_config.json",
+      "path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--generative-adaptor--Generative-Adapter-Mistral-7B-Instruct-v0.2/snapshots/dd44e9ee7d0831c0e5553a71268bb286e542e256/adapter_config.json",
+      "sha256": "ee8950f424eb6d41f848f64e59329ea2b1c2cb631455ca3282bdfe9ca89f292a",
+      "bytes": 823
+    },
+    {
+      "role": "ga",
+      "file": "adapter_model.safetensors",
+      "path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--generative-adaptor--Generative-Adapter-Mistral-7B-Instruct-v0.2/snapshots/dd44e9ee7d0831c0e5553a71268bb286e542e256/adapter_model.safetensors",
+      "sha256": "6a4ea5c69f326732780d5b1d617dba9809798c2245af92ccf18a2753cd7403de",
+      "bytes": 1074029200
+    },
+    {
+      "role": "ga",
+      "file": "model_args.json",
+      "path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--generative-adaptor--Generative-Adapter-Mistral-7B-Instruct-v0.2/snapshots/dd44e9ee7d0831c0e5553a71268bb286e542e256/model_args.json",
+      "sha256": "9d0698c578761ff05487a21f524aabf0f5ba0daeb8779909cc5f4f2c5bec29b0",
+      "bytes": 1565
+    },
+    {
+      "role": "ga",
+      "file": "special_tokens_map.json",
+      "path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--generative-adaptor--Generative-Adapter-Mistral-7B-Instruct-v0.2/snapshots/dd44e9ee7d0831c0e5553a71268bb286e542e256/special_tokens_map.json",
+      "sha256": "82d96d7a9e6ced037f12394b7ea6a5b02e6ca87e0d11edaa8d60d9be857ce7db",
+      "bytes": 551
+    },
+    {
+      "role": "ga",
+      "file": "tokenizer.json",
+      "path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--generative-adaptor--Generative-Adapter-Mistral-7B-Instruct-v0.2/snapshots/dd44e9ee7d0831c0e5553a71268bb286e542e256/tokenizer.json",
+      "sha256": "11c08db21487c885d8c792180f0be237f6a261b89a46f128a6a80a3aa4bd1720",
+      "bytes": 1795188
+    },
+    {
+      "role": "ga",
+      "file": "tokenizer_config.json",
+      "path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--generative-adaptor--Generative-Adapter-Mistral-7B-Instruct-v0.2/snapshots/dd44e9ee7d0831c0e5553a71268bb286e542e256/tokenizer_config.json",
+      "sha256": "f1486813771d07769a9ca304805eb2f06d3ac3221551d51e9b0ab77cf2d36a41",
+      "bytes": 2131
+    },
+    {
+      "role": "ga",
+      "file": "trainer_state.json",
+      "path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--generative-adaptor--Generative-Adapter-Mistral-7B-Instruct-v0.2/snapshots/dd44e9ee7d0831c0e5553a71268bb286e542e256/trainer_state.json",
+      "sha256": "a2934e18db421cb0bd198a693f02a89dec5dde1b5eabeca4a696da1ecdda84c9",
+      "bytes": 598638
+    },
+    {
+      "role": "d2l",
+      "file": "mistral_7b_d2l/args.yaml",
+      "path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--SakanaAI--doc-to-lora/snapshots/7514da3cf18439265aef805f2a00170199e44456/mistral_7b_d2l/args.yaml",
+      "sha256": "ee0775a15de9ce3760c7b918736c4c3ecb7ca6df8b849ec45ff91a887823ef21",
+      "bytes": 5612
+    }
+  ],
+  "errors": [],
+  "started": 1794539118.5182517,
+  "ended": 1794539131.5131154
+}

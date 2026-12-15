@@ -1,0 +1,15 @@
+#!/bin/bash
+#SBATCH --account=PAS2836
+#SBATCH --partition=preemptible-quad
+#SBATCH --job-name=pma-shard-recovery
+#SBATCH --cpus-per-task=24
+#SBATCH --mem=90G
+#SBATCH --gres=gpu:1
+#SBATCH --time=06:00:00
+#SBATCH --output=/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/%x-%A_%a.log
+set -euo pipefail
+cd /fs/ess/PAS2836/hananemoussa/parametric_memory_analysis
+export PYTHONPATH="$PWD/.cache/benchmark_site:$PWD/src:$PWD/third_party/babilong:$PWD/third_party/repoqa:$PWD/third_party/gsm8k:$PWD/third_party/ifeval:$PWD/third_party/d2l/src:$PWD/third_party/ga"
+export PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1 HF_HOME="$PWD/.cache/huggingface" HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 OMP_NUM_THREADS=8 NLTK_DATA="$PWD/.cache/nltk_data"
+export TRITON_CACHE_DIR="$PWD/.cache/triton/recovery-${SLURM_JOB_ID}"
+.venvs/ga/bin/python scripts/retry_controlled_lift.py --shard "$SLURM_ARRAY_TASK_ID"

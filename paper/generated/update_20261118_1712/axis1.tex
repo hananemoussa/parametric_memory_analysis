@@ -1,0 +1,173 @@
+
+\clearpage
+\section*{Axis 1 --- Complete released-benchmark retention}
+\textbf{New} --- \textit{Results added November 18, 2026. Earlier material is retained.}
+\setup BioCite uses the unchanged authors' release, with 259 questions across 64 short contexts (17--98 tokens); this is distinct from the 384-question edit experiment. FictionalQA uses all 320 questions. These are question-weighted scores. ``MC normalized is the authors' secondary answer-length-normalized likelihood metric; unnormalized MC remains primary.
+\result
+All three methods have completed both released benchmarks. Scores are percentages; F1 is multiplied by 100. Columns distinguish the plain reader, disabled adapter, matching adapter, wrong-document adapter, and full source text.
+
+\textbf{FictionalQA: 64 documents /320 questions}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Metric} & \shortstack{No memory} & \shortstack{Disabled} & \shortstack{Matching} & \shortstack{Wrong} & \shortstack{Full text}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Metric} & \shortstack{No memory} & \shortstack{Disabled} & \shortstack{Matching} & \shortstack{Wrong} & \shortstack{Full text}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & MC & 30.3 & 30.3 & 70.3 & 30.6 & 84.4\\
+GA & MC normalized & 25.6 & 25.6 & 66.6 & 28.7 & 77.2\\
+GA & Exact match & 0.0 & 0.0 & 18.8 & 0.3 & 1.9\\
+GA & F1 & 1.8 & 1.8 & 36.5 & 3.5 & 21.4\\
+D2L & MC & 30.6 & 30.6 & 67.2 & 29.4 & 84.4\\
+D2L & MC normalized & 25.9 & 25.9 & 61.3 & 28.4 & 77.2\\
+D2L & Exact match & 0.0 & 0.0 & 3.1 & 0.0 & 2.2\\
+D2L & F1 & 1.8 & 1.8 & 22.2 & 3.0 & 21.6\\
+LIFT & MC & 30.6 & 30.6 & 70.0 & 30.3 & 84.4\\
+LIFT & MC normalized & 25.9 & 25.9 & 62.8 & 27.2 & 77.2\\
+LIFT & Exact match & 0.0 & 0.0 & 23.4 & 0.6 & 2.2\\
+LIFT & F1 & 1.8 & 1.8 & 40.2 & 5.5 & 21.6\\
+\end{longtable}}
+
+\textbf{BioCite: 64 contexts /259 questions}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Metric} & \shortstack{No memory} & \shortstack{Disabled} & \shortstack{Matching} & \shortstack{Wrong} & \shortstack{Full text}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Metric} & \shortstack{No memory} & \shortstack{Disabled} & \shortstack{Matching} & \shortstack{Wrong} & \shortstack{Full text}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & Exact match & 0.0 & 0.0 & 8.9 & 0.0 & 0.4\\
+GA & F1 & 2.3 & 2.3 & 38.4 & 9.6 & 51.1\\
+D2L & Exact match & 0.0 & 0.0 & 0.4 & 0.0 & 0.4\\
+D2L & F1 & 2.3 & 2.3 & 42.6 & 7.4 & 51.2\\
+LIFT & Exact match & 0.0 & 0.0 & 84.9 & 0.0 & 0.4\\
+LIFT & F1 & 2.3 & 2.3 & 90.8 & 11.7 & 51.2\\
+\end{longtable}}
+
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Documents} & \shortstack{Questions} & \shortstack{No-memory MC} & \shortstack{Memory MC} & \shortstack{Full-text MC}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Documents} & \shortstack{Questions} & \shortstack{No-memory MC} & \shortstack{Memory MC} & \shortstack{Full-text MC}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 63 & 170 & 30.0 & 65.3 & 85.3\\
+D2L & 63 & 170 & 30.6 & 68.8 & 85.3\\
+LIFT & 63 & 170 & 30.6 & 68.2 & 85.3\\
+\end{longtable}}
+
+The final table is the authors' released blind-score subset (170 questions on 63 documents), shown only as a secondary result. The primary analysis above retains all 320 questions.
+
+\comment The completed LIFT result joins the earlier GA/D2L findings. Recognition accuracy can be high while generated-answer exact match is low. The short BioCite full-text EM scores also show why an exact-match floor cannot by itself establish a memory failure. No method-correct subset was selected.
+
+\clearpage
+\section*{Axis 1 --- Prompt and answer-format controls}
+\textbf{New} --- \textit{Results added November 18, 2026. Earlier material is retained.}
+\setup Three fixed prompts are crossed with generation and multiple-choice scoring. The released prompt, the document-title prompt used by the common reader, and a short-answer instruction are reported separately; none is selected after looking at results. Values below are percentages.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Prompt} & \shortstack{Memory MC} & \shortstack{Memory EM} & \shortstack{Memory F1} & \shortstack{Text EM} & \shortstack{Text F1}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Prompt} & \shortstack{Memory MC} & \shortstack{Memory EM} & \shortstack{Memory F1} & \shortstack{Text EM} & \shortstack{Text F1}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & Released & 70.3 & 18.1 & 35.6 & 2.8 & 22.4\\
+GA & Title & 70.9 & 18.8 & 36.5 & 1.9 & 21.4\\
+GA & Concise & 70.0 & 19.7 & 36.7 & 5.6 & 31.8\\
+D2L & Released & 67.2 & 2.5 & 21.2 & 2.8 & 22.4\\
+D2L & Title & 68.1 & 3.1 & 22.2 & 2.2 & 21.6\\
+D2L & Concise & 69.4 & 5.6 & 25.3 & 5.9 & 32.0\\
+LIFT & Released & 70.0 & 21.9 & 39.5 & 2.8 & 22.4\\
+LIFT & Title & 70.6 & 23.4 & 40.2 & 2.2 & 21.6\\
+LIFT & Concise & 71.2 & 23.4 & 40.9 & 5.9 & 32.0\\
+\end{longtable}}
+
+The same input tokens are used for both generation and candidate scoring within each prompt/condition. All 64 documents and 320 questions are included for every row. EM means exact match.
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Prompt} & \shortstack{No memory} & \shortstack{Disabled} & \shortstack{Matching} & \shortstack{Wrong} & \shortstack{Full text}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Prompt} & \shortstack{No memory} & \shortstack{Disabled} & \shortstack{Matching} & \shortstack{Wrong} & \shortstack{Full text}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & Released & 30.3 & 30.3 & 70.3 & 30.6 & 84.4\\
+GA & Title & 25.9 & 25.9 & 70.9 & 30.3 & 83.1\\
+GA & Concise & 29.4 & 29.4 & 70.0 & 30.3 & 85.6\\
+D2L & Released & 30.6 & 30.6 & 67.2 & 28.4 & 84.4\\
+D2L & Title & 25.9 & 25.9 & 68.1 & 29.1 & 83.1\\
+D2L & Concise & 29.4 & 29.4 & 69.4 & 30.0 & 86.2\\
+LIFT & Released & 30.6 & 30.6 & 70.0 & 29.4 & 84.4\\
+LIFT & Title & 25.9 & 25.9 & 70.6 & 29.1 & 83.1\\
+LIFT & Concise & 29.4 & 29.4 & 71.2 & 28.8 & 86.2\\
+\end{longtable}}
+
+\comment The recognition--generation difference persists after matching prompts. For example, D2L scores 67.2\% MC accuracy but 2.5\% generated-answer EM with the released prompt. This excludes prompt mismatch as the sole explanation. Candidate scoring supplies possible answers, and exact match penalizes wording and verbosity, so the difference is not a direct measure of how many facts are stored.
+
+\clearpage
+\section*{Axis 1 --- Paired prompt differences and scoring checks}
+\textbf{New} --- \textit{Results added November 18, 2026. Earlier material is retained.}
+\setup Keep the same 64 documents and 320 questions paired across prompts. Positive changes mean a larger memory benefit than with the released prompt. Generation uses a 64-token output allowance.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lllrr}
+\toprule
+\shortstack{Method} & \shortstack{Prompt vs\\{}released} & \shortstack{Score} & \shortstack{Documents} & \shortstack{Change in memory\\{}benefit (pp)}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Prompt vs\\{}released} & \shortstack{Score} & \shortstack{Documents} & \shortstack{Change in memory\\{}benefit (pp)}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & Title & Generation F1 & 64 & 0.6 [-1.5, 2.6]\\
+GA & Concise & Generation F1 & 64 & -1.0 [-3.5, 1.4]\\
+GA & Title & MC & 64 & 5.0 [0.3, 10.3]\\
+GA & Concise & MC & 64 & 0.6 [-4.7, 6.6]\\
+D2L & Title & Generation F1 & 64 & 0.8 [-0.7, 2.2]\\
+D2L & Concise & Generation F1 & 64 & 1.9 [0.1, 3.9]\\
+D2L & Title & MC & 64 & 5.6 [0.6, 11.2]\\
+D2L & Concise & MC & 64 & 3.4 [-1.9, 8.4]\\
+LIFT & Title & Generation F1 & 64 & 0.5 [-0.7, 1.8]\\
+LIFT & Concise & Generation F1 & 64 & -0.7 [-2.2, 0.9]\\
+LIFT & Title & MC & 64 & 5.3 [0.9, 10.0]\\
+LIFT & Concise & MC & 64 & 2.5 [-1.9, 6.9]\\
+\end{longtable}}
+
+Memory benefit is matching-adapter score minus no-memory score on the same question. Each row subtracts that benefit under the released prompt. Intervals are paired document-bootstrap 95\% intervals, not simultaneous significance tests.
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrr}
+\toprule
+\shortstack{Method} & \shortstack{Prompt} & \shortstack{Memory MC\\{}normalized (\%)} & \shortstack{Generation\\{}reached limit\\{}(\%)}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Prompt} & \shortstack{Memory MC\\{}normalized (\%)} & \shortstack{Generation\\{}reached limit\\{}(\%)}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & Released & 66.6 & 0.3\\
+GA & Title & 65.0 & 0.0\\
+GA & Concise & 64.4 & 0.0\\
+D2L & Released & 61.3 & 13.8\\
+D2L & Title & 61.6 & 8.1\\
+D2L & Concise & 61.6 & 1.6\\
+LIFT & Released & 62.8 & 0.3\\
+LIFT & Title & 62.8 & 0.0\\
+LIFT & Concise & 62.2 & 0.0\\
+\end{longtable}}
+
+\comment Report the full prompt spread instead of choosing a favorable prompt. Output-limit rates and normalized MC scores provide diagnostics; they do not replace the primary MC and generation metrics. All estimates here are exploratory.

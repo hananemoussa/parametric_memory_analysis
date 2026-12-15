@@ -1,0 +1,6 @@
+{
+  "job_id": "8659188_7",
+  "reason": "Its single GPU was the only GPU allocation on a0003; releasing it makes a 4-GPU node available for the prioritized annotation server.",
+  "completed_outputs_preserved": true,
+  "utc": "2026-11-20T06:52:52.745718+00:00"
+}

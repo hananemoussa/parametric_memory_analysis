@@ -1,0 +1,105 @@
+{
+  "generated_utc": "2026-11-15T01:13:47.631533+00:00",
+  "scope": "Development cost fixtures only",
+  "comparisons": [
+    {
+      "role": "entigraph_base",
+      "batch": 1,
+      "condition": "bm25",
+      "generated_tokens_equal": true,
+      "initial_logit_max_abs": 0.171875,
+      "quality_equivalence_claim_permitted": "fixture only; no general guarantee"
+    },
+    {
+      "role": "entigraph_base",
+      "batch": 4,
+      "condition": "bm25",
+      "generated_tokens_equal": false,
+      "initial_logit_max_abs": 0.1875,
+      "quality_equivalence_claim_permitted": false
+    },
+    {
+      "role": "entigraph_base",
+      "batch": 1,
+      "condition": "dense",
+      "generated_tokens_equal": true,
+      "initial_logit_max_abs": 0.125,
+      "quality_equivalence_claim_permitted": "fixture only; no general guarantee"
+    },
+    {
+      "role": "entigraph_base",
+      "batch": 4,
+      "condition": "dense",
+      "generated_tokens_equal": true,
+      "initial_logit_max_abs": 0.15625,
+      "quality_equivalence_claim_permitted": "fixture only; no general guarantee"
+    },
+    {
+      "role": "entigraph_base",
+      "batch": 1,
+      "condition": "full_source",
+      "generated_tokens_equal": true,
+      "initial_logit_max_abs": 0.21875,
+      "quality_equivalence_claim_permitted": "fixture only; no general guarantee"
+    },
+    {
+      "role": "entigraph_base",
+      "batch": 4,
+      "condition": "full_source",
+      "generated_tokens_equal": true,
+      "initial_logit_max_abs": 0.125,
+      "quality_equivalence_claim_permitted": "fixture only; no general guarantee"
+    },
+    {
+      "role": "entigraph",
+      "batch": 1,
+      "condition": "bm25",
+      "generated_tokens_equal": false,
+      "initial_logit_max_abs": 0.125,
+      "quality_equivalence_claim_permitted": false
+    },
+    {
+      "role": "entigraph",
+      "batch": 4,
+      "condition": "bm25",
+      "generated_tokens_equal": true,
+      "initial_logit_max_abs": 0.15625,
+      "quality_equivalence_claim_permitted": "fixture only; no general guarantee"
+    },
+    {
+      "role": "entigraph",
+      "batch": 1,
+      "condition": "dense",
+      "generated_tokens_equal": true,
+      "initial_logit_max_abs": 0.140625,
+      "quality_equivalence_claim_permitted": "fixture only; no general guarantee"
+    },
+    {
+      "role": "entigraph",
+      "batch": 4,
+      "condition": "dense",
+      "generated_tokens_equal": true,
+      "initial_logit_max_abs": 0.125,
+      "quality_equivalence_claim_permitted": "fixture only; no general guarantee"
+    },
+    {
+      "role": "entigraph",
+      "batch": 1,
+      "condition": "full_source",
+      "generated_tokens_equal": true,
+      "initial_logit_max_abs": 0.1875,
+      "quality_equivalence_claim_permitted": "fixture only; no general guarantee"
+    },
+    {
+      "role": "entigraph",
+      "batch": 4,
+      "condition": "full_source",
+      "generated_tokens_equal": true,
+      "initial_logit_max_abs": 0.1484375,
+      "quality_equivalence_claim_permitted": "fixture only; no general guarantee"
+    }
+  ],
+  "changed_greedy_outputs": 2,
+  "comparisons_checked": 12,
+  "interpretation": "Prefix/KV timing is a distinct execution condition. Two BF16 SDPA prefix-cache fixtures changed greedy output; do not present those timings as an exact quality-preserving optimization or attach uncached accuracy to them. Even matching fixtures do not establish equality for all questions. Native vLLM test scoring remains unchanged."
+}

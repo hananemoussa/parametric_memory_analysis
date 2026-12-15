@@ -1,0 +1,519 @@
+{
+  "checks": [
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 33,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "db1d5a6eb1b84d7b903bde51093f81ec9f9dca42eaf92fa727b9a953145e81b0",
+      "source_id": "rf-fictionalqa-event_061_style_blog_num_000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "e4ac658f72bb91e4c854e052d4bbece4795bdeaad65aa76535fedd870a07184c",
+      "source_id": "rf-fictionalqa-event_031_style_corporate_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "9a6e92cbd0e53293e001ce1281e19a0a8dc65639f565f6137664f9dbd2be18d1",
+      "source_id": "rf-fictionalqa-event_090_style_encyclopedia_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "7fdc0d59406763ad218ef91fb39a310db89f79b4c1fb52b2b843a1fa8bce3b37",
+      "source_id": "rf-fictionalqa-event_089_style_news_num_004--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "29d049ba0b509888f176840ca4627b3a4116406771941627b6cb039b888bdeb4",
+      "source_id": "rf-fictionalqa-event_073_style_social_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "6dd56fddd8510011758482785eca4f947b117257b6ea5fb82b7f6f3ade6cc747",
+      "source_id": "rf-fictionalqa-event_062_style_blog_num_000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "9f59ca353557242d1f872cfad57a8742d233b9393fc926fb1dc69b113be5a981",
+      "source_id": "rf-fictionalqa-event_093_style_corporate_num_002--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "da681adf2d696f9e491c563c7ac405ad3bf5f0427e5cd120a8a2ef01156cc3c3",
+      "source_id": "rf-fictionalqa-event_069_style_encyclopedia_num_000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "3fa37d50cc335695ad4ca00c8848c20b6a9845e20e0817141be1cad283b40bd9",
+      "source_id": "rf-fictionalqa-event_013_style_news_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "610e9464698bbf1e581d7c9040f1d1adc05ed7f2a011f64e0f8d95ff532e3ed4",
+      "source_id": "rf-fictionalqa-event_091_style_social_num_002--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "b59e30525bf8dc1ed7955920322856b4815bcd5142f4f467f063b76e2280c587",
+      "source_id": "rf-fictionalqa-event_015_style_blog_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "31869ab71d50e21ae3cb6cbd2742c3c2c15668cccf0f069d980262847a0c24ef",
+      "source_id": "rf-fictionalqa-event_028_style_corporate_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "6435d503d7b6d469953ffe84d4c543b54a1b8a5dd18ce230b13115907ebde3a0",
+      "source_id": "rf-fictionalqa-event_097_style_encyclopedia_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "7510044c95bfaecffc961f6d75eda2dfe33856c29c6f6057cf2d681c65d10ce4",
+      "source_id": "rf-fictionalqa-event_024_style_news_num_000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "92c4f0c1a468cd1a0dac2283e7d7a6b01d8a558cfde74b82c55ec133621500f1",
+      "source_id": "rf-fictionalqa-event_029_style_social_num_002--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "8034b04a07a9970ea36df1757bb5117e0c96c895d0ac19a3d0076c35c17737d1",
+      "source_id": "rf-fictionalqa-event_007_style_blog_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "856c4aef5f1470c703b8f761a6d013224ef98137f204cfad16bfd29b16357988",
+      "source_id": "rf-fictionalqa-event_055_style_corporate_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "af34386d5f3681cf5f1489e399f4c69f37cfb885899a324a9b432cd3ed6581d6",
+      "source_id": "rf-fictionalqa-event_039_style_encyclopedia_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "e071cd724f5d4316e75c200a87f3b1b1b1b4eb48ac9c58cf256f90b3802bf824",
+      "source_id": "rf-fictionalqa-event_008_style_news_num_003--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "64ca4762e1148829a2fea7746714160eb8a96072e3ad068bd5739321b1309b43",
+      "source_id": "rf-fictionalqa-event_079_style_social_num_002--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "e9945adb29701d620019c547a4ef029f4134c6a75a0532404740d9fb07ac6c52",
+      "source_id": "rf-fictionalqa-event_082_style_blog_num_000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "c36a1d698eaf70a8e3e154cacd2c1ec6fda5434de9b932706b791cc1fc48951c",
+      "source_id": "rf-fictionalqa-event_020_style_corporate_num_000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "e287bbc2138a54e17158f28b43d49853fad2c6640d84013cf7727acea1f75d56",
+      "source_id": "rf-fictionalqa-event_046_style_encyclopedia_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "e3ef073ad26f27f298b43fdff21da9e4276e35931240be70743d8b84c1d4112d",
+      "source_id": "rf-fictionalqa-event_041_style_news_num_003--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "60cf3de67a6a904f6fd73dde93d8125c8826b7f0b816636389c8e0973003741c",
+      "source_id": "rf-fictionalqa-event_049_style_social_num_002--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "4dcf5586cfbb4c27b43ca7e7847bcd3b86be33fd29717edc8dde10a014fb1e23",
+      "source_id": "rf-fictionalqa-event_032_style_blog_num_000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "3f9514b3235ddba6ba15e9c2f63328ff1adb83257667f96281496f52a0218aff",
+      "source_id": "rf-fictionalqa-event_037_style_corporate_num_000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "c58c1b779af2c6eefc77404809b4f65e8f30a6735b0e45d716b16f8761e1bc52",
+      "source_id": "rf-fictionalqa-event_054_style_encyclopedia_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "1eab5d0e4798b7f50697f46edefb3977921b513d327173620ecf4a043769f05d",
+      "source_id": "rf-fictionalqa-event_035_style_news_num_003--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "951b502193bebc281c62cfee3244b717d747621db561279c9d9fc5152ac23569",
+      "source_id": "rf-fictionalqa-event_064_style_social_num_000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "b4618e387ee3a3bc5b728f2945aaebc90643028f18d1b18dae1184c770abcc3d",
+      "source_id": "rf-fictionalqa-event_060_style_blog_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "f343ddfe4732c732604cb4e4958e4f8c9cc4ea0abe7b358f393751c2cf307d7a",
+      "source_id": "rf-fictionalqa-event_011_style_corporate_num_000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "97d8d45289f234c73b450582baf3ad59a9990da28b2df835211a827986bdea9c",
+      "source_id": "rf-fictionalqa-event_009_style_encyclopedia_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "1a53ede5b23083a203fc58833ffc906a98723cbe1ca8c910645528ead7ee1daa",
+      "source_id": "rf-fictionalqa-event_094_style_news_num_000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "0b996c03f7f4348beb05227fef7afd209e1dbf145cc55a052901cd1ffbfa2fa8",
+      "source_id": "rf-fictionalqa-event_096_style_social_num_000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "7203ec9c0d0e2a7cd6ae6f1074ff45c67b90e7a9e665658bf964c0b7bfea9a0d",
+      "source_id": "rf-fictionalqa-event_080_style_blog_num_000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "8af261ecfe0b176f7761955be0a339edb71009ba2741fa7c34df4907d0818fb5",
+      "source_id": "rf-fictionalqa-event_059_style_corporate_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "bfa73dfa000cb31c6560d1ab9280a96e6c0d2e8710678a072a541d780f940eb4",
+      "source_id": "rf-fictionalqa-event_012_style_encyclopedia_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "7c975b04286315288b95acdd5f978f42ca534ac797f1aceb9aa1f7e9b05c068f",
+      "source_id": "rf-fictionalqa-event_075_style_news_num_002--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "946c726e6bbcaca45be6e1c86415d871fbe0488b12b3e66336b24c80eac04310",
+      "source_id": "rf-fictionalqa-event_050_style_social_num_002--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "4089771a08591cbe8e4eb7657be254c9369abe5daca67380586df6cbc8f2b1a5",
+      "source_id": "rf-fictionalqa-event_057_style_blog_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "2fcd0b109fcaf806d8e4ed3ccae68f148db326863caa0a2f030a2624e79dc82f",
+      "source_id": "rf-fictionalqa-event_044_style_corporate_num_002--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "3f149571595dc7dc4775eb2fb0aae4758244c8c83e015216e9db2a3ff13a1996",
+      "source_id": "rf-fictionalqa-event_018_style_encyclopedia_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "e07403ec3245dbcd0b4216c4bbd9701dfc943e89aa4aada489c82f16a6dc41f6",
+      "source_id": "rf-fictionalqa-event_056_style_news_num_002--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "995e10db20761da48c36c65d78e3f57eca71324e43d1282f0cba19571b3a42c7",
+      "source_id": "rf-fictionalqa-event_022_style_social_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "0ec4a4bca27e552851153048da76199ce8b14b82db5f1f5db037020ecc73c858",
+      "source_id": "rf-fictionalqa-event_001_style_blog_num_000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "715b206f98af5a2eb8593407f69cabf4ebe96c4da54aa13639a4733ae9b5ef06",
+      "source_id": "rf-fictionalqa-event_083_style_corporate_num_000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "c6aebf45e2f9a47038b7e1425ff262c05bbc7214b1a927c38db4cb8882301e65",
+      "source_id": "rf-fictionalqa-event_072_style_encyclopedia_num_000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "5e867adae3aca7ad061d74a88d4f8e60cca5c1287debe02e2bdde99352058ba2",
+      "source_id": "rf-fictionalqa-event_003_style_news_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "9f6d000bdb10040f648221f0e1493c5b176ddf53b1acf20207634363a5f36301",
+      "source_id": "rf-fictionalqa-event_095_style_social_num_002--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "6cb9097273bd681e72b71bbe1b05db7016861c1f224d85993d296317063e049a",
+      "source_id": "rf-fictionalqa-event_070_style_blog_num_000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "5826c2297d1949239f3106a8083b34c637ea88cf71686a304aa1790154e55780",
+      "source_id": "rf-fictionalqa-event_042_style_corporate_num_002--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "242dd08755411cf93be3dc5bc7f58a18e354c85bb08642b79850d82c269d03ff",
+      "source_id": "rf-fictionalqa-event_002_style_encyclopedia_num_000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "ec13d42c504b4e8bf08ab8620082e21354fd465271a225772fcb57ff3e8a8087",
+      "source_id": "rf-fictionalqa-event_026_style_news_num_003--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "e2a29ac83986973d50943b1a4ebdc72f1dbcffa3383d0ff8d8f2e67a122ddcdf",
+      "source_id": "rf-fictionalqa-event_033_style_social_num_000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "71b1b9a38cbd10e93b64420b4d3e6f6cf75139f52d5778773a8185d53bbfd29e",
+      "source_id": "rf-fictionalqa-event_077_style_blog_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "6bfe7e66c44a3d2c9ac00e6fb7fc22f9ca81929a072f349949b2e41e9541ff52",
+      "source_id": "rf-fictionalqa-event_000_style_corporate_num_000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "1094625983bc109fd3238609c1791808c7617d9bc27c9628d8fcecd43ee63244",
+      "source_id": "rf-fictionalqa-event_065_style_encyclopedia_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "b2b3ef06a33360ffb6c8cf7fec1b5ca259aaa81122a8232cbbc4397a74b78200",
+      "source_id": "rf-fictionalqa-event_016_style_news_num_004--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "b651171764655852a7b1533bf8eba2e14933068b42b1505aada5435ca784070c",
+      "source_id": "rf-fictionalqa-event_085_style_social_num_002--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "9a2037c528b4e1d02db5177ad6f482002a8d1215575fdaa82242f32f63bfd8e8",
+      "source_id": "rf-fictionalqa-event_038_style_blog_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "fb0fb39e0c1572a11e2cf64e18f94453bdad6124db18477a9f8ee0af1298e5be",
+      "source_id": "rf-fictionalqa-event_098_style_corporate_num_001--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "386325b36ff8905fdcd9f1f2ecde511db8c0ee3cdd100079b1ec86bc65e9149b",
+      "source_id": "rf-fictionalqa-event_086_style_encyclopedia_num_000--length16384"
+    },
+    {
+      "d2l_all_tokens_covered_once": true,
+      "d2l_chunks": 34,
+      "ga_all_tokens_covered_once": true,
+      "ga_chunks": 17,
+      "source_hash": "9c506d41cb44c4543793994f77cd2d772fb51b02223b0509df944283bde7034b",
+      "source_id": "rf-fictionalqa-event_048_style_news_num_002--length16384"
+    }
+  ],
+  "families": 64,
+  "intervention_sha256": "f72857c2be16ee98efc536d71c7001855454b27cea1d2bc55bef38da136e9b5e",
+  "status": "ok"
+}

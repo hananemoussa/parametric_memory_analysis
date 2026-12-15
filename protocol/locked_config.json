@@ -1,0 +1,18 @@
+{
+  "seed": 2027,
+  "context": 32768,
+  "read_precision": "bfloat16",
+  "decode": {"do_sample": false, "num_beams": 1},
+  "base": {"repo": "mistralai/Mistral-7B-Instruct-v0.2", "revision": "63a8b081895390a26e140280378bc85ec8bce07a"},
+  "ga": {"repo": "generative-adaptor/Generative-Adapter-Mistral-7B-Instruct-v0.2", "revision": "dd44e9ee7d0831c0e5553a71268bb286e542e256", "code": "1fb05e310418c361a855250a55cd0aa628980417"},
+  "teacher": {"repo": "Qwen/Qwen3.6-27B", "revision": "1cda14dd71a3f47115850eb790f416f165da1cb5", "enable_thinking": false},
+  "lift": {"rank": 128, "alpha": 128, "epochs": 5, "batch": 16, "lr": 0.00005, "max_tokens": 2048},
+  "entigraph": {"epochs": 2, "batch": 16, "peak_lr": 0.000005, "pack": 2048, "replay_every": 9, "replay_repo": "togethercomputer/RedPajama-Data-1T-Sample",
+    "replay_archive": {"repo": "ZengXiangyu/RedPajama-Data-1T-Sample", "revision": "4b6d76ca56b821e4f2110204943b7a67927b565c", "builder": "6ea3bc8ec2e84ec6d2df1930942e9028ace8c5b9d9143823cf911c50bbd92039", "train_rows": 930514}},
+  "longbench": {"repo": "THUDM/LongBench", "revision": "5e628be450b7e67fb7ae6e201bd6d8f7056f7672", "counts": {"multifieldqa_en": 150, "qasper": 200}},
+  "fictionalqa": {"repo": "jwkirchenbauer/fictionalqa", "revision": "131cb74fdc3e601b5e896ed768ad9852ea35a8f9"},
+  "platinum": {"repo": "madrylab/gsm8k-platinum", "revision": "e762492455a1cf7967de89f05b6bef72fc713b66", "count": 1209},
+  "mmlu_pro": {"repo": "TIGER-Lab/MMLU-Pro", "revision": "b189ec765aa7ed75c8acfea42df31fdae71f97be", "count": 12032},
+  "e5": {"repo": "intfloat/e5-base-v2", "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd", "budget": 1024},
+  "evaluator": {"provider": "OpenAI", "endpoint": "https://api.openai.com/v1", "EVAL_MODEL_FAMILY": "GPT-6", "EVAL_MODEL_ID": "gpt-6-astra", "EVAL_MODEL_REVISION": "gpt-6-astra", "revision_is_alias": true, "reasoning_effort": "low", "max_output_tokens": 2048}
+}

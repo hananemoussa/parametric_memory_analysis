@@ -1,0 +1,34 @@
+{
+  "scope": "64 unchanged FictionalQA document memories; 290 frozen official task probes",
+  "jobs": {
+    "ga": {
+      "job_id": "8646063",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "slurm/natural_preservation.sbatch",
+        "ga"
+      ]
+    },
+    "d2l": {
+      "job_id": "8646064",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "slurm/natural_preservation.sbatch",
+        "d2l"
+      ]
+    },
+    "lift": {
+      "job_id": "8646065",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterok:8645386",
+        "slurm/natural_preservation.sbatch",
+        "lift"
+      ]
+    }
+  },
+  "created_utc": "2026-11-18T05:43:36.199502+00:00"
+}

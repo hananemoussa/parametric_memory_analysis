@@ -1,0 +1,7 @@
+answer_type,condition,contrast,dataset,estimate.ci95,estimate.families,estimate.mean,estimate.resamples,method,probe_variant,retrieval_budget,retriever,scope,source_variant
+category,P,P-M0,synthetic,"[0.0, 0.0]",64,0.0,10000,d2l,generation,,,incremental,original
+value,P,P-M0,synthetic,"[0.0, 0.0]",64,0.0,10000,d2l,generation,,,incremental,original
+category,P,P-M0,synthetic,"[0.0, 0.0]",64,0.0,10000,ga,generation,,,incremental,original
+value,P,P-M0,synthetic,"[0.0, 0.0]",64,0.0,10000,ga,generation,,,incremental,original
+category,P,P-M0,synthetic,"[0.0033482142857142855, 0.01897321428571428]",64,0.010044642857142856,10000,lift,generation,,,incremental,original
+value,P,P-M0,synthetic,"[0.16741071428571438, 0.25]",64,0.20758928571428564,10000,lift,generation,,,incremental,original

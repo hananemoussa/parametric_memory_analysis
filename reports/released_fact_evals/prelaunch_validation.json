@@ -1,0 +1,8 @@
+{
+  "checks": 4,
+  "original_plan_sha256": "e015260e885a2c5e5df80502b7ef21677621cac86c93f61d535a6ed0929e0b41",
+  "source_unchanged_validation": "loader verified official source/question/answer mappings before sealing",
+  "status": "passed",
+  "syntax_checks": "all six new runner/preparation/scoring scripts and four launcher scripts passed",
+  "test_file": "tests/test_released_fact_evals.py"
+}

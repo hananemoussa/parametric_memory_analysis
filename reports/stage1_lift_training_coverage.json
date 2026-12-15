@@ -1,0 +1,362 @@
+{
+  "coverage": [
+    {
+      "answer_matches": [
+        16,
+        19
+      ],
+      "identifier_and_value_same_pair": true,
+      "linked_matches": [
+        16,
+        19
+      ],
+      "question_id": "synthetic-dev-00-r1-value",
+      "record_index": 1,
+      "source_id": "synthetic-dev-00",
+      "value_in_answer": true
+    },
+    {
+      "answer_matches": [
+        59
+      ],
+      "identifier_and_value_same_pair": true,
+      "linked_matches": [
+        59
+      ],
+      "question_id": "synthetic-dev-00-r5-value",
+      "record_index": 5,
+      "source_id": "synthetic-dev-00",
+      "value_in_answer": true
+    },
+    {
+      "answer_matches": [
+        90
+      ],
+      "identifier_and_value_same_pair": true,
+      "linked_matches": [
+        90
+      ],
+      "question_id": "synthetic-dev-00-r9-value",
+      "record_index": 9,
+      "source_id": "synthetic-dev-00",
+      "value_in_answer": true
+    },
+    {
+      "answer_matches": [
+        94
+      ],
+      "identifier_and_value_same_pair": true,
+      "linked_matches": [
+        94
+      ],
+      "question_id": "synthetic-dev-00-r13-value",
+      "record_index": 13,
+      "source_id": "synthetic-dev-00",
+      "value_in_answer": true
+    },
+    {
+      "answer_matches": [
+        117
+      ],
+      "identifier_and_value_same_pair": false,
+      "linked_matches": [],
+      "question_id": "synthetic-dev-00-r17-value",
+      "record_index": 17,
+      "source_id": "synthetic-dev-00",
+      "value_in_answer": true
+    },
+    {
+      "answer_matches": [],
+      "identifier_and_value_same_pair": false,
+      "linked_matches": [],
+      "question_id": "synthetic-dev-00-r21-value",
+      "record_index": 21,
+      "source_id": "synthetic-dev-00",
+      "value_in_answer": false
+    },
+    {
+      "answer_matches": [],
+      "identifier_and_value_same_pair": false,
+      "linked_matches": [],
+      "question_id": "synthetic-dev-00-r25-value",
+      "record_index": 25,
+      "source_id": "synthetic-dev-00",
+      "value_in_answer": false
+    },
+    {
+      "answer_matches": [],
+      "identifier_and_value_same_pair": false,
+      "linked_matches": [],
+      "question_id": "synthetic-dev-00-r29-value",
+      "record_index": 29,
+      "source_id": "synthetic-dev-00",
+      "value_in_answer": false
+    },
+    {
+      "answer_matches": [
+        31
+      ],
+      "identifier_and_value_same_pair": true,
+      "linked_matches": [
+        31
+      ],
+      "question_id": "synthetic-dev-01-r1-value",
+      "record_index": 1,
+      "source_id": "synthetic-dev-01",
+      "value_in_answer": true
+    },
+    {
+      "answer_matches": [
+        75
+      ],
+      "identifier_and_value_same_pair": true,
+      "linked_matches": [
+        75
+      ],
+      "question_id": "synthetic-dev-01-r5-value",
+      "record_index": 5,
+      "source_id": "synthetic-dev-01",
+      "value_in_answer": true
+    },
+    {
+      "answer_matches": [],
+      "identifier_and_value_same_pair": false,
+      "linked_matches": [],
+      "question_id": "synthetic-dev-01-r9-value",
+      "record_index": 9,
+      "source_id": "synthetic-dev-01",
+      "value_in_answer": false
+    },
+    {
+      "answer_matches": [],
+      "identifier_and_value_same_pair": false,
+      "linked_matches": [],
+      "question_id": "synthetic-dev-01-r13-value",
+      "record_index": 13,
+      "source_id": "synthetic-dev-01",
+      "value_in_answer": false
+    },
+    {
+      "answer_matches": [],
+      "identifier_and_value_same_pair": false,
+      "linked_matches": [],
+      "question_id": "synthetic-dev-01-r17-value",
+      "record_index": 17,
+      "source_id": "synthetic-dev-01",
+      "value_in_answer": false
+    },
+    {
+      "answer_matches": [],
+      "identifier_and_value_same_pair": false,
+      "linked_matches": [],
+      "question_id": "synthetic-dev-01-r21-value",
+      "record_index": 21,
+      "source_id": "synthetic-dev-01",
+      "value_in_answer": false
+    },
+    {
+      "answer_matches": [
+        423
+      ],
+      "identifier_and_value_same_pair": false,
+      "linked_matches": [],
+      "question_id": "synthetic-dev-01-r25-value",
+      "record_index": 25,
+      "source_id": "synthetic-dev-01",
+      "value_in_answer": true
+    },
+    {
+      "answer_matches": [],
+      "identifier_and_value_same_pair": false,
+      "linked_matches": [],
+      "question_id": "synthetic-dev-01-r29-value",
+      "record_index": 29,
+      "source_id": "synthetic-dev-01",
+      "value_in_answer": false
+    },
+    {
+      "answer_matches": [
+        69
+      ],
+      "identifier_and_value_same_pair": true,
+      "linked_matches": [
+        69
+      ],
+      "question_id": "synthetic-dev-02-r1-value",
+      "record_index": 1,
+      "source_id": "synthetic-dev-02",
+      "value_in_answer": true
+    },
+    {
+      "answer_matches": [],
+      "identifier_and_value_same_pair": false,
+      "linked_matches": [],
+      "question_id": "synthetic-dev-02-r5-value",
+      "record_index": 5,
+      "source_id": "synthetic-dev-02",
+      "value_in_answer": false
+    },
+    {
+      "answer_matches": [
+        180,
+        181,
+        182
+      ],
+      "identifier_and_value_same_pair": true,
+      "linked_matches": [
+        180,
+        181,
+        182
+      ],
+      "question_id": "synthetic-dev-02-r9-value",
+      "record_index": 9,
+      "source_id": "synthetic-dev-02",
+      "value_in_answer": true
+    },
+    {
+      "answer_matches": [
+        232
+      ],
+      "identifier_and_value_same_pair": true,
+      "linked_matches": [
+        232
+      ],
+      "question_id": "synthetic-dev-02-r13-value",
+      "record_index": 13,
+      "source_id": "synthetic-dev-02",
+      "value_in_answer": true
+    },
+    {
+      "answer_matches": [],
+      "identifier_and_value_same_pair": false,
+      "linked_matches": [],
+      "question_id": "synthetic-dev-02-r17-value",
+      "record_index": 17,
+      "source_id": "synthetic-dev-02",
+      "value_in_answer": false
+    },
+    {
+      "answer_matches": [],
+      "identifier_and_value_same_pair": false,
+      "linked_matches": [],
+      "question_id": "synthetic-dev-02-r21-value",
+      "record_index": 21,
+      "source_id": "synthetic-dev-02",
+      "value_in_answer": false
+    },
+    {
+      "answer_matches": [
+        379
+      ],
+      "identifier_and_value_same_pair": false,
+      "linked_matches": [],
+      "question_id": "synthetic-dev-02-r25-value",
+      "record_index": 25,
+      "source_id": "synthetic-dev-02",
+      "value_in_answer": true
+    },
+    {
+      "answer_matches": [],
+      "identifier_and_value_same_pair": false,
+      "linked_matches": [],
+      "question_id": "synthetic-dev-02-r29-value",
+      "record_index": 29,
+      "source_id": "synthetic-dev-02",
+      "value_in_answer": false
+    },
+    {
+      "answer_matches": [
+        26
+      ],
+      "identifier_and_value_same_pair": true,
+      "linked_matches": [
+        26
+      ],
+      "question_id": "synthetic-dev-03-r1-value",
+      "record_index": 1,
+      "source_id": "synthetic-dev-03",
+      "value_in_answer": true
+    },
+    {
+      "answer_matches": [],
+      "identifier_and_value_same_pair": false,
+      "linked_matches": [],
+      "question_id": "synthetic-dev-03-r5-value",
+      "record_index": 5,
+      "source_id": "synthetic-dev-03",
+      "value_in_answer": false
+    },
+    {
+      "answer_matches": [],
+      "identifier_and_value_same_pair": false,
+      "linked_matches": [],
+      "question_id": "synthetic-dev-03-r9-value",
+      "record_index": 9,
+      "source_id": "synthetic-dev-03",
+      "value_in_answer": false
+    },
+    {
+      "answer_matches": [
+        206
+      ],
+      "identifier_and_value_same_pair": true,
+      "linked_matches": [
+        206
+      ],
+      "question_id": "synthetic-dev-03-r13-value",
+      "record_index": 13,
+      "source_id": "synthetic-dev-03",
+      "value_in_answer": true
+    },
+    {
+      "answer_matches": [],
+      "identifier_and_value_same_pair": false,
+      "linked_matches": [],
+      "question_id": "synthetic-dev-03-r17-value",
+      "record_index": 17,
+      "source_id": "synthetic-dev-03",
+      "value_in_answer": false
+    },
+    {
+      "answer_matches": [
+        339
+      ],
+      "identifier_and_value_same_pair": true,
+      "linked_matches": [
+        339
+      ],
+      "question_id": "synthetic-dev-03-r21-value",
+      "record_index": 21,
+      "source_id": "synthetic-dev-03",
+      "value_in_answer": true
+    },
+    {
+      "answer_matches": [
+        372
+      ],
+      "identifier_and_value_same_pair": true,
+      "linked_matches": [
+        372
+      ],
+      "question_id": "synthetic-dev-03-r25-value",
+      "record_index": 25,
+      "source_id": "synthetic-dev-03",
+      "value_in_answer": true
+    },
+    {
+      "answer_matches": [
+        404
+      ],
+      "identifier_and_value_same_pair": true,
+      "linked_matches": [
+        404
+      ],
+      "question_id": "synthetic-dev-03-r29-value",
+      "record_index": 29,
+      "source_id": "synthetic-dev-03",
+      "value_in_answer": true
+    }
+  ],
+  "interpretation": "Literal occurrence diagnostics; linked pairs require semantic inspection. No QA filtering or regeneration; unconditional performance remains primary.",
+  "post_hoc": true
+}

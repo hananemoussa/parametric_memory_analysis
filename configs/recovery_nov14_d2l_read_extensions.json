@@ -1,0 +1,54 @@
+{
+  "created_utc": "2026-11-14T16:39:34.533065+00:00",
+  "tasks": [
+    {
+      "method": "d2l",
+      "scope": "read_extensions",
+      "shard": 0,
+      "runner": "run_read_extension_shard.py",
+      "analyzer": "analyze_read_extension_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "read_extensions",
+      "shard": 3,
+      "runner": "run_read_extension_shard.py",
+      "analyzer": "analyze_read_extension_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "read_extensions",
+      "shard": 5,
+      "runner": "run_read_extension_shard.py",
+      "analyzer": "analyze_read_extension_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "read_extensions",
+      "shard": 9,
+      "runner": "run_read_extension_shard.py",
+      "analyzer": "analyze_read_extension_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "read_extensions",
+      "shard": 10,
+      "runner": "run_read_extension_shard.py",
+      "analyzer": "analyze_read_extension_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "read_extensions",
+      "shard": 13,
+      "runner": "run_read_extension_shard.py",
+      "analyzer": "analyze_read_extension_shard.py",
+      "retry_partial": false
+    }
+  ],
+  "scientific_settings_unchanged": true
+}

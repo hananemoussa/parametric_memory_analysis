@@ -1,0 +1,4232 @@
+{
+  "coverage": [
+    {
+      "method": "ga",
+      "states": {
+        "not_started": 50,
+        "ok": 11,
+        "running": 3
+      }
+    },
+    {
+      "method": "d2l",
+      "states": {
+        "not_started": 53,
+        "ok": 7,
+        "running": 4
+      }
+    },
+    {
+      "method": "lift",
+      "states": {
+        "not_started": 64
+      }
+    }
+  ],
+  "notes": [
+    "Native adapters and the FP32 effective-operator/official PEFT port need not be numerically identical. Native-to-singleton loss must be separated from additional merge loss.",
+    "Equal rank across methods is not equal storage: adapted modules and shapes differ. factor_bytes describes deployed FP32 factors, excluding base model, hypernetwork, temporary TIES vectors and serialization overhead.",
+    "Primary comparisons are paired within method on the same five questions per target document.",
+    "Only valid native/ported pairs contribute to numerical-equivalence diagnostics; unconditional merge quality separately retains failed reads.",
+    "Pointwise descriptive intervals; results conditional on fixed shared background collection."
+  ],
+  "table": [
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        0.29090909090909095,
+        0.5818181818181818
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 8,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.43636363636363645,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        -0.36363636363636365,
+        -0.09090909090909091
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 8,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": -0.21818181818181817,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        0.43636363636363645,
+        0.6909090909090909
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 32,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.5636363636363636,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        -0.2,
+        0.0
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 32,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": -0.09090909090909091,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        0.5636363636363636,
+        0.7454545454545454
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 128,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.6545454545454544,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 128,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.0,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        1073741824
+      ],
+      "ci95": [
+        0.5636363636363636,
+        0.7454545454545454
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": null,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.6545454545454544,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        1073741824
+      ],
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": null,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.0,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        1073741824
+      ],
+      "ci95": [
+        0.5636363636363636,
+        0.7454545454545454
+      ],
+      "config": {
+        "block_index": 0,
+        "blocks": 1,
+        "density": null,
+        "rank": null,
+        "rule": "singleton",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.6545454545454544,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        1073741824
+      ],
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "config": {
+        "block_index": 0,
+        "blocks": 1,
+        "density": null,
+        "rank": null,
+        "rule": "singleton",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.0,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [],
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "config": "singleton",
+      "contexts": 11,
+      "mean": 0.0,
+      "method": "ga",
+      "metric": "port_vs_native_prediction_disagreement",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [],
+      "ci95": [
+        0.09483378843827682,
+        0.11655941833149303
+      ],
+      "config": "singleton",
+      "contexts": 11,
+      "mean": 0.10609498457475142,
+      "method": "ga",
+      "metric": "port_vs_native_max_abs_candidate_LL_difference",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        0.12727272727272726,
+        0.30909090909090914
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 8,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.21818181818181817,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        -0.5272727272727273,
+        -0.34545454545454546
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 8,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.43636363636363645,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        0.29090909090909095,
+        0.490909090909091
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 32,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.3818181818181819,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        -0.4,
+        -0.14545454545454545
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 32,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.2727272727272727,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        0.2727272727272727,
+        0.5272727272727272
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 128,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.4,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        -0.43636363636363634,
+        -0.09090909090909091
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 128,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.2545454545454546,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        1073741824
+      ],
+      "ci95": [
+        0.2727272727272727,
+        0.5272727272727272
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": null,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.4,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        1073741824
+      ],
+      "ci95": [
+        -0.43636363636363634,
+        -0.09090909090909091
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": null,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.2545454545454546,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        0.12727272727272726,
+        0.30909090909090914
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 8,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.21818181818181817,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        -0.5272727272727273,
+        -0.34545454545454546
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 8,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.43636363636363645,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        0.29090909090909095,
+        0.490909090909091
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 32,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.3818181818181819,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        -0.4,
+        -0.14545454545454545
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 32,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.2727272727272727,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        0.2727272727272727,
+        0.5272727272727272
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 128,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.4,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        -0.43636363636363634,
+        -0.09090909090909091
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 128,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.2545454545454546,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        1073741824
+      ],
+      "ci95": [
+        0.2727272727272727,
+        0.5272727272727272
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": null,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.4,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        1073741824
+      ],
+      "ci95": [
+        -0.43636363636363634,
+        -0.09090909090909091
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": null,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.2545454545454546,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        0.27272727272727276,
+        0.5272727272727272
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 8,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.4,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        -0.4,
+        -0.1272727272727273
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 8,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": -0.2545454545454546,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        0.38181818181818183,
+        0.6181818181818183
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 32,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.49090909090909096,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        -0.27272727272727276,
+        -0.03636363636363637
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 32,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": -0.16363636363636366,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        0.4181818181818182,
+        0.6727272727272727
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 128,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.5454545454545454,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        -0.20000000000000007,
+        0.0
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 128,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": -0.10909090909090911,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        2147483648
+      ],
+      "ci95": [
+        0.4181818181818182,
+        0.6727272727272727
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": null,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.5454545454545454,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        2147483648
+      ],
+      "ci95": [
+        -0.20000000000000007,
+        0.0
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": null,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": -0.10909090909090911,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        0.07272727272727274,
+        0.29090909090909095
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 8,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.18181818181818182,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        -0.6181818181818182,
+        -0.3090909090909091
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 8,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.4727272727272727,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        0.10909090909090909,
+        0.3090909090909091
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 32,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.19999999999999998,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        -0.6,
+        -0.29090909090909095
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 32,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.45454545454545453,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        0.09090909090909091,
+        0.30909090909090914
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 128,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.2,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        -0.6181818181818182,
+        -0.2727272727272727
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 128,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.45454545454545453,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        2147483648
+      ],
+      "ci95": [
+        0.07272727272727274,
+        0.29090909090909095
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": null,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.18181818181818182,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        2147483648
+      ],
+      "ci95": [
+        -0.6545454545454544,
+        -0.2904545454545479
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": null,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.4727272727272727,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        0.07272727272727274,
+        0.29090909090909095
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 8,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.18181818181818182,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        -0.6181818181818182,
+        -0.3090909090909091
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 8,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.4727272727272727,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        0.10909090909090909,
+        0.3090909090909091
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 32,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.19999999999999998,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        -0.6,
+        -0.29090909090909095
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 32,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.45454545454545453,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        0.09090909090909091,
+        0.30909090909090914
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 128,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.2,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        -0.6181818181818182,
+        -0.2727272727272727
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 128,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.45454545454545453,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        2147483648
+      ],
+      "ci95": [
+        0.07272727272727274,
+        0.29090909090909095
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": null,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.18181818181818182,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        2147483648
+      ],
+      "ci95": [
+        -0.6545454545454544,
+        -0.2904545454545479
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": null,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.4727272727272727,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        0.21818181818181823,
+        0.43636363636363645
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 8,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.3272727272727273,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        -0.45454545454545453,
+        -0.2
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 8,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": -0.32727272727272727,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        0.29090909090909095,
+        0.5090909090909093
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 32,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.39999999999999997,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        -0.4,
+        -0.12727272727272726
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 32,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": -0.2545454545454546,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        0.36363636363636365,
+        0.5818181818181819
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 128,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.4727272727272727,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        -0.30909090909090914,
+        -0.05454545454545456
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 128,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": -0.18181818181818182,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        4294967296
+      ],
+      "ci95": [
+        0.36363636363636365,
+        0.5818181818181819
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": null,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.4727272727272727,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        4294967296
+      ],
+      "ci95": [
+        -0.30909090909090914,
+        -0.05454545454545456
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": null,
+        "rule": "mean",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": -0.18181818181818182,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        0.07272727272727274,
+        0.2545454545454546
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 8,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.1636363636363636,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        -0.6363636363636362,
+        -0.3272727272727273
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 8,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.49090909090909096,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        0.07272727272727274,
+        0.29090909090909095
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 32,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.1818181818181818,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        -0.6181818181818182,
+        -0.30909090909090914
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 32,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.4727272727272727,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        0.07272727272727274,
+        0.2727272727272727
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 128,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.16363636363636364,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        -0.6363636363636362,
+        -0.34545454545454546
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 128,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.49090909090909085,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        4294967296
+      ],
+      "ci95": [
+        0.07272727272727274,
+        0.2727272727272727
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": null,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.16363636363636364,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        4294967296
+      ],
+      "ci95": [
+        -0.6363636363636362,
+        -0.34545454545454546
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": null,
+        "rule": "sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.49090909090909085,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        0.07272727272727274,
+        0.2545454545454546
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 8,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.1636363636363636,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        -0.6363636363636362,
+        -0.3272727272727273
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 8,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.49090909090909096,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        0.07272727272727274,
+        0.29090909090909095
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 32,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.1818181818181818,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        -0.6181818181818182,
+        -0.30909090909090914
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 32,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.4727272727272727,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        0.07272727272727274,
+        0.2727272727272727
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 128,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.16363636363636364,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        -0.6363636363636362,
+        -0.34545454545454546
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 128,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.49090909090909085,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        4294967296
+      ],
+      "ci95": [
+        0.07272727272727274,
+        0.2727272727272727
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": null,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": 0.16363636363636364,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        4294967296
+      ],
+      "ci95": [
+        -0.6363636363636362,
+        -0.34545454545454546
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": null,
+        "rule": "svd_sum",
+        "strength": 2.0
+      },
+      "contexts": 11,
+      "mean": -0.49090909090909085,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        0.29090909090909095,
+        0.5818181818181818
+      ],
+      "config": {
+        "blocks": 1,
+        "density": 0.5,
+        "rank": 8,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.43636363636363645,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        -0.36363636363636365,
+        -0.09090909090909091
+      ],
+      "config": {
+        "blocks": 1,
+        "density": 0.5,
+        "rank": 8,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": -0.21818181818181817,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        0.4727272727272727,
+        0.7090909090909091
+      ],
+      "config": {
+        "blocks": 1,
+        "density": 0.5,
+        "rank": 32,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.5818181818181818,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        -0.16363636363636364,
+        0.018181818181818184
+      ],
+      "config": {
+        "blocks": 1,
+        "density": 0.5,
+        "rank": 32,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": -0.07272727272727274,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        0.5636363636363636,
+        0.7454545454545454
+      ],
+      "config": {
+        "blocks": 1,
+        "density": 0.5,
+        "rank": 128,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.6545454545454544,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "config": {
+        "blocks": 1,
+        "density": 0.5,
+        "rank": 128,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.0,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        4294967296
+      ],
+      "ci95": [
+        0.5636363636363636,
+        0.7454545454545454
+      ],
+      "config": {
+        "blocks": 1,
+        "density": 0.5,
+        "rank": null,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.6545454545454544,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        4294967296
+      ],
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "config": {
+        "blocks": 1,
+        "density": 0.5,
+        "rank": null,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.0,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        0.29090909090909095,
+        0.5454545454545454
+      ],
+      "config": {
+        "blocks": 2,
+        "density": 0.5,
+        "rank": 8,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.4181818181818182,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        -0.38181818181818183,
+        -0.10909090909090909
+      ],
+      "config": {
+        "blocks": 2,
+        "density": 0.5,
+        "rank": 8,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": -0.23636363636363636,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        0.39999999999999997,
+        0.6000000000000001
+      ],
+      "config": {
+        "blocks": 2,
+        "density": 0.5,
+        "rank": 32,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.49090909090909096,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        -0.2727272727272727,
+        -0.05454545454545456
+      ],
+      "config": {
+        "blocks": 2,
+        "density": 0.5,
+        "rank": 32,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": -0.16363636363636366,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        0.4181818181818182,
+        0.6727272727272727
+      ],
+      "config": {
+        "blocks": 2,
+        "density": 0.5,
+        "rank": 128,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.5454545454545454,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        -0.20000000000000007,
+        0.0
+      ],
+      "config": {
+        "blocks": 2,
+        "density": 0.5,
+        "rank": 128,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": -0.10909090909090911,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        4294967296
+      ],
+      "ci95": [
+        0.4181818181818182,
+        0.6727272727272727
+      ],
+      "config": {
+        "blocks": 2,
+        "density": 0.5,
+        "rank": null,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.5454545454545454,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        4294967296
+      ],
+      "ci95": [
+        -0.20000000000000007,
+        0.0
+      ],
+      "config": {
+        "blocks": 2,
+        "density": 0.5,
+        "rank": null,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": -0.10909090909090911,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        0.2545454545454545,
+        0.45454545454545453
+      ],
+      "config": {
+        "blocks": 4,
+        "density": 0.5,
+        "rank": 8,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.3454545454545455,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        8388608
+      ],
+      "ci95": [
+        -0.45454545454545453,
+        -0.16363636363636364
+      ],
+      "config": {
+        "blocks": 4,
+        "density": 0.5,
+        "rank": 8,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": -0.30909090909090914,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        0.36363636363636365,
+        0.5272727272727273
+      ],
+      "config": {
+        "blocks": 4,
+        "density": 0.5,
+        "rank": 32,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.43636363636363634,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        33554432
+      ],
+      "ci95": [
+        -0.32727272727272727,
+        -0.10909090909090911
+      ],
+      "config": {
+        "blocks": 4,
+        "density": 0.5,
+        "rank": 32,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": -0.21818181818181817,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        0.38181818181818183,
+        0.618181818181818
+      ],
+      "config": {
+        "blocks": 4,
+        "density": 0.5,
+        "rank": 128,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.49090909090909096,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        134217728
+      ],
+      "ci95": [
+        -0.2727272727272727,
+        -0.05454545454545456
+      ],
+      "config": {
+        "blocks": 4,
+        "density": 0.5,
+        "rank": 128,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": -0.16363636363636366,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        4294967296
+      ],
+      "ci95": [
+        0.41818181818181815,
+        0.6545454545454545
+      ],
+      "config": {
+        "blocks": 4,
+        "density": 0.5,
+        "rank": null,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": 0.5272727272727272,
+      "method": "ga",
+      "metric": "accuracy",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        4294967296
+      ],
+      "ci95": [
+        -0.23636363636363636,
+        -0.018181818181818184
+      ],
+      "config": {
+        "blocks": 4,
+        "density": 0.5,
+        "rank": null,
+        "rule": "ties",
+        "strength": 1.0
+      },
+      "contexts": 11,
+      "mean": -0.1272727272727273,
+      "method": "ga",
+      "metric": "minus_singleton",
+      "observations": 55
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        0.6,
+        0.8
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 8,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.6857142857142857,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        -0.17142857142857146,
+        0.17142857142857146
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 8,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.0,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        56623104
+      ],
+      "ci95": [
+        0.5714285714285714,
+        0.8285714285714285
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 32,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.7142857142857143,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        56623104
+      ],
+      "ci95": [
+        0.0,
+        0.08571428571428573
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 32,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.028571428571428574,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        56623104
+      ],
+      "ci95": [
+        0.5714285714285714,
+        0.8285714285714285
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 128,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.7142857142857143,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        56623104
+      ],
+      "ci95": [
+        0.0,
+        0.08571428571428573
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 128,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.028571428571428574,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        56623104
+      ],
+      "ci95": [
+        0.5714285714285714,
+        0.8285714285714285
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": null,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.7142857142857143,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        56623104
+      ],
+      "ci95": [
+        0.0,
+        0.08571428571428573
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": null,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.028571428571428574,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        56623104
+      ],
+      "ci95": [
+        0.5428571428571428,
+        0.8285714285714285
+      ],
+      "config": {
+        "block_index": 0,
+        "blocks": 1,
+        "density": null,
+        "rank": null,
+        "rule": "singleton",
+        "strength": 1.0
+      },
+      "contexts": 7,
+      "mean": 0.6857142857142857,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        56623104
+      ],
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "config": {
+        "block_index": 0,
+        "blocks": 1,
+        "density": null,
+        "rank": null,
+        "rule": "singleton",
+        "strength": 1.0
+      },
+      "contexts": 7,
+      "mean": 0.0,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [],
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "config": "singleton",
+      "contexts": 7,
+      "mean": 0.0,
+      "method": "d2l",
+      "metric": "port_vs_native_prediction_disagreement",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [],
+      "ci95": [
+        0.09247281483241489,
+        0.15841369628906252
+      ],
+      "config": "singleton",
+      "contexts": 7,
+      "mean": 0.12492501395089285,
+      "method": "d2l",
+      "metric": "port_vs_native_max_abs_candidate_LL_difference",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        0.2571428571428571,
+        0.4571428571428572
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 8,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.3428571428571429,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        -0.5428571428571429,
+        -0.14285714285714285
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 8,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": -0.34285714285714286,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        56623104
+      ],
+      "ci95": [
+        0.5714285714285714,
+        0.8285714285714284
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 32,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.6857142857142857,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        56623104
+      ],
+      "ci95": [
+        -0.1142857142857143,
+        0.1142857142857143
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 32,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.0,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        56623104
+      ],
+      "ci95": [
+        0.5714285714285714,
+        0.8285714285714284
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 128,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.6857142857142857,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        56623104
+      ],
+      "ci95": [
+        -0.1142857142857143,
+        0.1142857142857143
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 128,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.0,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        56623104
+      ],
+      "ci95": [
+        0.5714285714285714,
+        0.8285714285714284
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": null,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.6857142857142857,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        56623104
+      ],
+      "ci95": [
+        -0.1142857142857143,
+        0.1142857142857143
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": null,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.0,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        0.2571428571428571,
+        0.4571428571428572
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 8,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.3428571428571429,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        -0.5428571428571429,
+        -0.14285714285714285
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 8,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": -0.34285714285714286,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        56623104
+      ],
+      "ci95": [
+        0.5714285714285714,
+        0.8285714285714284
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 32,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.6857142857142857,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        56623104
+      ],
+      "ci95": [
+        -0.1142857142857143,
+        0.1142857142857143
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 32,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.0,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        56623104
+      ],
+      "ci95": [
+        0.5714285714285714,
+        0.8285714285714284
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 128,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.6857142857142857,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        56623104
+      ],
+      "ci95": [
+        -0.1142857142857143,
+        0.1142857142857143
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": 128,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.0,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        56623104
+      ],
+      "ci95": [
+        0.5714285714285714,
+        0.8285714285714284
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": null,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.6857142857142857,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        56623104
+      ],
+      "ci95": [
+        -0.1142857142857143,
+        0.1142857142857143
+      ],
+      "config": {
+        "blocks": 1,
+        "density": null,
+        "rank": null,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.0,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        0.42857142857142855,
+        0.7142857142857143
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 8,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.5714285714285714,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        -0.2571428571428572,
+        0.028571428571428574
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 8,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": -0.1142857142857143,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        75497472
+      ],
+      "ci95": [
+        0.42857142857142866,
+        0.7428571428571429
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 32,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.6,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        75497472
+      ],
+      "ci95": [
+        -0.2,
+        0.028571428571428574
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 32,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": -0.08571428571428573,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        94371840,
+        113246208
+      ],
+      "ci95": [
+        0.42857142857142866,
+        0.7428571428571429
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 128,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.6,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        94371840,
+        113246208
+      ],
+      "ci95": [
+        -0.2,
+        0.028571428571428574
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 128,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": -0.08571428571428573,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        94371840,
+        113246208
+      ],
+      "ci95": [
+        0.42857142857142866,
+        0.7428571428571429
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": null,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.6,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        94371840,
+        113246208
+      ],
+      "ci95": [
+        -0.2,
+        0.028571428571428574
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": null,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": -0.08571428571428573,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        0.3714285714285714,
+        0.6857142857142857
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 8,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.5142857142857143,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        -0.31428571428571433,
+        -0.028571428571428574
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 8,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": -0.17142857142857143,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        75497472
+      ],
+      "ci95": [
+        0.5142857142857142,
+        0.7428571428571429
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 32,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.6285714285714287,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        75497472
+      ],
+      "ci95": [
+        -0.19999999999999998,
+        0.05714285714285715
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 32,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": -0.057142857142857155,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        94371840,
+        113246208
+      ],
+      "ci95": [
+        0.5142857142857142,
+        0.7428571428571429
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 128,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.6285714285714287,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        94371840,
+        113246208
+      ],
+      "ci95": [
+        -0.19999999999999998,
+        0.05714285714285715
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 128,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": -0.057142857142857155,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        94371840,
+        113246208
+      ],
+      "ci95": [
+        0.5142857142857142,
+        0.7428571428571429
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": null,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.6285714285714287,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        94371840,
+        113246208
+      ],
+      "ci95": [
+        -0.19999999999999998,
+        0.05714285714285715
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": null,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": -0.057142857142857155,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        0.3714285714285714,
+        0.6857142857142857
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 8,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.5142857142857143,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        -0.31428571428571433,
+        -0.028571428571428574
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 8,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": -0.17142857142857143,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        75497472
+      ],
+      "ci95": [
+        0.5142857142857142,
+        0.7428571428571429
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 32,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.6285714285714287,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        75497472
+      ],
+      "ci95": [
+        -0.19999999999999998,
+        0.05714285714285715
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 32,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": -0.057142857142857155,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        94371840,
+        113246208
+      ],
+      "ci95": [
+        0.5142857142857142,
+        0.7428571428571429
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 128,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.6285714285714287,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        94371840,
+        113246208
+      ],
+      "ci95": [
+        -0.19999999999999998,
+        0.05714285714285715
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": 128,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": -0.057142857142857155,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        94371840,
+        113246208
+      ],
+      "ci95": [
+        0.5142857142857142,
+        0.7428571428571429
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": null,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.6285714285714287,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        94371840,
+        113246208
+      ],
+      "ci95": [
+        -0.19999999999999998,
+        0.05714285714285715
+      ],
+      "config": {
+        "blocks": 2,
+        "density": null,
+        "rank": null,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": -0.057142857142857155,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        0.2857142857142857,
+        0.6
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 8,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.42857142857142855,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        -0.4,
+        -0.1142857142857143
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 8,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": -0.2571428571428571,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        75497472
+      ],
+      "ci95": [
+        0.3428571428571429,
+        0.8
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 32,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.5714285714285714,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        75497472
+      ],
+      "ci95": [
+        -0.37142857142857144,
+        0.08571428571428573
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 32,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": -0.1142857142857143,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        169869312,
+        207618048
+      ],
+      "ci95": [
+        0.3428571428571429,
+        0.8
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 128,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.5714285714285714,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        169869312,
+        207618048
+      ],
+      "ci95": [
+        -0.37142857142857144,
+        0.08571428571428573
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 128,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": -0.1142857142857143,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        169869312,
+        207618048
+      ],
+      "ci95": [
+        0.3428571428571429,
+        0.8
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": null,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.5714285714285714,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        169869312,
+        207618048
+      ],
+      "ci95": [
+        -0.37142857142857144,
+        0.08571428571428573
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": null,
+        "rule": "mean",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": -0.1142857142857143,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        0.2857142857142857,
+        0.6
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 8,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.42857142857142855,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        -0.4,
+        -0.1142857142857143
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 8,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": -0.2571428571428571,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        75497472
+      ],
+      "ci95": [
+        0.3428571428571429,
+        0.8
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 32,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.5714285714285714,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        75497472
+      ],
+      "ci95": [
+        -0.37142857142857144,
+        0.08571428571428573
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 32,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": -0.1142857142857143,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        169869312,
+        207618048
+      ],
+      "ci95": [
+        0.3428571428571429,
+        0.8
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 128,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.5714285714285714,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        169869312,
+        207618048
+      ],
+      "ci95": [
+        -0.37142857142857144,
+        0.08571428571428573
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 128,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": -0.1142857142857143,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        169869312,
+        207618048
+      ],
+      "ci95": [
+        0.3428571428571429,
+        0.8
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": null,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.5714285714285714,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        169869312,
+        207618048
+      ],
+      "ci95": [
+        -0.37142857142857144,
+        0.08571428571428573
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": null,
+        "rule": "sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": -0.1142857142857143,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        0.2857142857142857,
+        0.6
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 8,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.42857142857142855,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        -0.4,
+        -0.1142857142857143
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 8,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": -0.2571428571428571,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        75497472
+      ],
+      "ci95": [
+        0.3428571428571429,
+        0.8
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 32,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.5714285714285714,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        75497472
+      ],
+      "ci95": [
+        -0.37142857142857144,
+        0.08571428571428573
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 32,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": -0.1142857142857143,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        169869312,
+        207618048
+      ],
+      "ci95": [
+        0.3428571428571429,
+        0.8
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 128,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.5714285714285714,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        169869312,
+        207618048
+      ],
+      "ci95": [
+        -0.37142857142857144,
+        0.08571428571428573
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": 128,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": -0.1142857142857143,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        169869312,
+        207618048
+      ],
+      "ci95": [
+        0.3428571428571429,
+        0.8
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": null,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": 0.5714285714285714,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        169869312,
+        207618048
+      ],
+      "ci95": [
+        -0.37142857142857144,
+        0.08571428571428573
+      ],
+      "config": {
+        "blocks": 4,
+        "density": null,
+        "rank": null,
+        "rule": "svd_sum",
+        "strength": 0.5
+      },
+      "contexts": 7,
+      "mean": -0.1142857142857143,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        0.6,
+        0.8
+      ],
+      "config": {
+        "blocks": 1,
+        "density": 0.2,
+        "rank": 8,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.6857142857142857,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        -0.17142857142857146,
+        0.17142857142857146
+      ],
+      "config": {
+        "blocks": 1,
+        "density": 0.2,
+        "rank": 8,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.0,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        75497472
+      ],
+      "ci95": [
+        0.5714285714285714,
+        0.8285714285714285
+      ],
+      "config": {
+        "blocks": 1,
+        "density": 0.2,
+        "rank": 32,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.7142857142857143,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        75497472
+      ],
+      "ci95": [
+        0.0,
+        0.08571428571428573
+      ],
+      "config": {
+        "blocks": 1,
+        "density": 0.2,
+        "rank": 32,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.028571428571428574,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        301989888
+      ],
+      "ci95": [
+        0.5428571428571429,
+        0.8285714285714285
+      ],
+      "config": {
+        "blocks": 1,
+        "density": 0.2,
+        "rank": 128,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.6857142857142857,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        301989888
+      ],
+      "ci95": [
+        -0.08571428571428573,
+        0.08571428571428573
+      ],
+      "config": {
+        "blocks": 1,
+        "density": 0.2,
+        "rank": 128,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.0,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        9663676416
+      ],
+      "ci95": [
+        0.5428571428571429,
+        0.8285714285714285
+      ],
+      "config": {
+        "blocks": 1,
+        "density": 0.2,
+        "rank": null,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.6857142857142857,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        9663676416
+      ],
+      "ci95": [
+        -0.08571428571428573,
+        0.08571428571428573
+      ],
+      "config": {
+        "blocks": 1,
+        "density": 0.2,
+        "rank": null,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.0,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        0.45714285714285713,
+        0.6857142857142858
+      ],
+      "config": {
+        "blocks": 2,
+        "density": 0.2,
+        "rank": 8,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.5714285714285714,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        -0.2285714285714286,
+        -0.028571428571428574
+      ],
+      "config": {
+        "blocks": 2,
+        "density": 0.2,
+        "rank": 8,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": -0.1142857142857143,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        75497472
+      ],
+      "ci95": [
+        0.4857142857142857,
+        0.7142857142857143
+      ],
+      "config": {
+        "blocks": 2,
+        "density": 0.2,
+        "rank": 32,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.6,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        75497472
+      ],
+      "ci95": [
+        -0.2857142857142857,
+        0.05714285714285715
+      ],
+      "config": {
+        "blocks": 2,
+        "density": 0.2,
+        "rank": 32,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": -0.08571428571428573,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        301989888
+      ],
+      "ci95": [
+        0.5428571428571429,
+        0.7428571428571429
+      ],
+      "config": {
+        "blocks": 2,
+        "density": 0.2,
+        "rank": 128,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.6571428571428571,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        301989888
+      ],
+      "ci95": [
+        -0.17214285714285713,
+        0.14285714285714285
+      ],
+      "config": {
+        "blocks": 2,
+        "density": 0.2,
+        "rank": 128,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": -0.02857142857142858,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        9663676416
+      ],
+      "ci95": [
+        0.45642857142857146,
+        0.7428571428571429
+      ],
+      "config": {
+        "blocks": 2,
+        "density": 0.2,
+        "rank": null,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.6,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        9663676416
+      ],
+      "ci95": [
+        -0.3428571428571429,
+        0.14285714285714285
+      ],
+      "config": {
+        "blocks": 2,
+        "density": 0.2,
+        "rank": null,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": -0.08571428571428572,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        0.2857142857142857,
+        0.6571428571428571
+      ],
+      "config": {
+        "blocks": 4,
+        "density": 0.2,
+        "rank": 8,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.45714285714285724,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        18874368
+      ],
+      "ci95": [
+        -0.34285714285714286,
+        -0.08571428571428573
+      ],
+      "config": {
+        "blocks": 4,
+        "density": 0.2,
+        "rank": 8,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": -0.2285714285714286,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        75497472
+      ],
+      "ci95": [
+        0.39999999999999997,
+        0.7714285714285715
+      ],
+      "config": {
+        "blocks": 4,
+        "density": 0.2,
+        "rank": 32,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.5714285714285714,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        75497472
+      ],
+      "ci95": [
+        -0.2857142857142857,
+        0.029285714285710404
+      ],
+      "config": {
+        "blocks": 4,
+        "density": 0.2,
+        "rank": 32,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": -0.1142857142857143,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        301989888
+      ],
+      "ci95": [
+        0.39999999999999997,
+        0.7714285714285715
+      ],
+      "config": {
+        "blocks": 4,
+        "density": 0.2,
+        "rank": 128,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.5714285714285714,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        301989888
+      ],
+      "ci95": [
+        -0.2857142857142857,
+        0.029285714285710404
+      ],
+      "config": {
+        "blocks": 4,
+        "density": 0.2,
+        "rank": 128,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": -0.1142857142857143,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        9663676416
+      ],
+      "ci95": [
+        0.37142857142857144,
+        0.7428571428571429
+      ],
+      "config": {
+        "blocks": 4,
+        "density": 0.2,
+        "rank": null,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": 0.5428571428571428,
+      "method": "d2l",
+      "metric": "accuracy",
+      "observations": 35
+    },
+    {
+      "FP32_adapter_factor_bytes": [
+        9663676416
+      ],
+      "ci95": [
+        -0.31428571428571433,
+        0.028571428571428574
+      ],
+      "config": {
+        "blocks": 4,
+        "density": 0.2,
+        "rank": null,
+        "rule": "ties",
+        "strength": 2.0
+      },
+      "contexts": 7,
+      "mean": -0.14285714285714285,
+      "method": "d2l",
+      "metric": "minus_singleton",
+      "observations": 35
+    }
+  ],
+  "updated_utc": "2026-11-18T22:44:55.721406+00:00"
+}

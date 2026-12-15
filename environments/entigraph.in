@@ -1,0 +1,2 @@
+# Native upstream requirements preserved in third_party/entigraph/requirements.txt
+-r ../third_party/entigraph/requirements.txt

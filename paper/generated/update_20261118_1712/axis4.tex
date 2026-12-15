@@ -1,0 +1,201 @@
+
+\clearpage
+\section*{Axis 4 --- Concatenation, native append and replacement}
+\textbf{New} --- \textit{Results added November 18, 2026. Earlier material is retained.}
+\setup Compare a writer applied to concatenated source documents with a separate native fixed-block procedure. Offline rebuilds the memory from cached component statistics/factors; online appends or replaces a background component. Both read the same five target questions. These are distinct from effective-operator sum/mean/SVD/TIES merging.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Source documents} & \shortstack{Contexts} & \shortstack{No memory} & \shortstack{Memory MC} & \shortstack{Full text}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Source documents} & \shortstack{Contexts} & \shortstack{No memory} & \shortstack{Memory MC} & \shortstack{Full text}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 1 document & 64 & 30.3 & 70.3 & 84.4\\
+GA & 2 concatenated & 64 & 30.3 & 64.1 & 83.1\\
+GA & 4 concatenated & 64 & 30.3 & 58.1 & 82.8\\
+GA & 4, one replaced & 64 & 30.3 & 58.1 & 84.4\\
+D2L & 1 document & 64 & 30.6 & 67.2 & 84.4\\
+D2L & 2 concatenated & 64 & 30.6 & 56.9 & 83.1\\
+D2L & 4 concatenated & 64 & 30.6 & 39.4 & 82.8\\
+D2L & 4, one replaced & 64 & 30.6 & 41.2 & 84.1\\
+LIFT & 1 document & 64 & 30.6 & 70.0 & 84.4\\
+LIFT & 2 concatenated & 0 & -- & -- & --\\
+LIFT & 4 concatenated & 0 & -- & -- & --\\
+LIFT & 4, one replaced & 0 & -- & -- & --\\
+\end{longtable}}
+
+\textbf{Native fixed-block updates:64 contexts /320 target questions per row.}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Operation} & \shortstack{Offline MC} & \shortstack{Online MC} & \shortstack{Online minus\\{}offline [CI]} & \shortstack{Answers differ\\{}(\%)}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Operation} & \shortstack{Offline MC} & \shortstack{Online MC} & \shortstack{Online minus\\{}offline [CI]} & \shortstack{Answers differ\\{}(\%)}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & Append 1 & 70.3 & 70.3 & 0.0 [0.0, 0.0] & 0.0\\
+GA & Append 2 & 65.6 & 65.6 & 0.0 [0.0, 0.0] & 0.0\\
+GA & Append 4 & 58.1 & 58.4 & 0.3 [0.0, 0.9] & 0.3\\
+GA & Replace in 4 & 56.9 & 56.9 & 0.0 [-0.9, 0.9] & 0.6\\
+D2L & Append 1 & 67.2 & 67.2 & 0.0 [0.0, 0.0] & 0.0\\
+D2L & Append 2 & 58.8 & 58.8 & 0.0 [0.0, 0.0] & 0.0\\
+D2L & Append 4 & 35.9 & 35.9 & 0.0 [0.0, 0.0] & 0.0\\
+D2L & Replace in 4 & 38.1 & 38.1 & 0.0 [0.0, 0.0] & 0.0\\
+\end{longtable}}
+
+\comment D2L offline/online predictions match on these cases. GA has small prediction differences at four blocks, so numerical identity is not assumed even when mean accuracy is unchanged. Replacing a background document does not edit the target facts. This is not a test of forgetting the removed document because its questions are not scored here.
+
+\clearpage
+\section*{Axis 4 --- Boundary sensitivity and merger-selection status}
+\textbf{New} --- \textit{Results added November 18, 2026. Earlier material is retained.}
+\setup Shift the native writing boundaries by half a window while keeping exactly the same 16K-token source text and 320 question prompts. LIFT has no equivalent externally supplied block-boundary condition. Merger hyperparameters are chosen on eight reserved development events with a separate background collection.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Contexts} & \shortstack{Questions} & \shortstack{Native MC} & \shortstack{Shifted MC} & \shortstack{Change (pp) [95\%\\{}CI]}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Contexts} & \shortstack{Questions} & \shortstack{Native MC} & \shortstack{Shifted MC} & \shortstack{Change (pp) [95\%\\{}CI]}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 64 & 320 & 43.4 & 43.1 & -0.3 [-3.1, 2.8]\\
+D2L & 64 & 320 & 28.4 & 29.1 & 0.6 [-1.9, 3.1]\\
+\end{longtable}}
+
+\textbf{Development-only merger selection; not held-out test results.}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Rule} & \shortstack{Dev documents} & \shortstack{Rank} & \shortstack{Strength} & \shortstack{TIES density} & \shortstack{Dev MC (\%)}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Rule} & \shortstack{Dev documents} & \shortstack{Rank} & \shortstack{Strength} & \shortstack{TIES density} & \shortstack{Dev MC (\%)}\\
+\midrule\endhead
+\bottomrule\endfoot
+D2L & mean & 8 & 128 & 2.00 & -- & 52.5\\
+D2L & sum & 8 & 128 & 0.50 & -- & 52.5\\
+D2L & svd\_sum & 8 & 128 & 0.50 & -- & 52.5\\
+D2L & ties & 8 & 128 & 2.00 & 0.20 & 55.0\\
+GA & mean & 8 & 128 & 1.00 & -- & 30.0\\
+GA & sum & 8 & 128 & 2.00 & -- & 32.5\\
+GA & svd\_sum & 8 & 128 & 2.00 & -- & 32.5\\
+GA & ties & 8 & 128 & 1.00 & 0.50 & 37.5\\
+\end{longtable}}
+
+GA/D2L held-out merger tests have 0/64 scored target documents at this snapshot. LIFT development/test results are pending. The native-to-singleton deployment audit has no held-out rows yet; there is no new test-set merger ranking.
+
+\comment The measured boundary changes are small relative to their intervals, but D2L is already close to its no-memory baseline here. This is not evidence of universally robust chunking. Development accuracy is shown for transparency only; it cannot establish the best merger on the 64 held-out documents. Equal rank is not equal byte budget.
+
+\clearpage
+\section*{Axis 4 --- MuSiQue main and constituent questions}
+\textbf{New} --- \textit{Results added November 18, 2026. Earlier material is retained.}
+\setup Use 64 author-released main questions:32 two-hop,16 three-hop and 16 four-hop. Each source preserves all 20 paragraphs. The 176 constituent questions use the released decomposition, with previous gold answers substituted at read time only. Main-answer and constituent scores below are on answerable contexts; no unanswerable row is scored as ordinary answer quality. Constituent scores average within each context and then across 64 contexts.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lllrrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Prompt} & \shortstack{Score} & \shortstack{No mem.} & \shortstack{Disabled} & \shortstack{Matching} & \shortstack{Wrong} & \shortstack{Full text} & \shortstack{Support}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Prompt} & \shortstack{Score} & \shortstack{No mem.} & \shortstack{Disabled} & \shortstack{Matching} & \shortstack{Wrong} & \shortstack{Full text} & \shortstack{Support}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & LongBench & F1 & 5.0 & 5.0 & 17.1 & 6.8 & 25.0 & 35.5\\
+GA & LongBench & EM & 1.6 & 1.6 & 9.4 & 3.1 & 12.5 & 15.6\\
+GA & Title & F1 & 2.1 & 2.1 & 18.1 & 8.7 & 11.8 & 13.2\\
+GA & Title & EM & 0.0 & 0.0 & 9.4 & 3.1 & 1.6 & 1.6\\
+D2L & LongBench & F1 & 5.0 & 5.0 & 5.6 & 2.1 & 25.4 & 35.2\\
+D2L & LongBench & EM & 1.6 & 1.6 & 0.0 & 0.0 & 12.5 & 15.6\\
+D2L & Title & F1 & 2.2 & 2.2 & 4.9 & 1.6 & 11.9 & 12.6\\
+D2L & Title & EM & 0.0 & 0.0 & 0.0 & 0.0 & 1.6 & 1.6\\
+LIFT & LongBench & F1 & 5.0 & 5.0 & 18.1 & 9.5 & 25.4 & 35.2\\
+LIFT & LongBench & EM & 1.6 & 1.6 & 9.4 & 3.1 & 12.5 & 15.6\\
+LIFT & Title & F1 & 2.2 & 2.2 & 16.0 & 8.7 & 11.9 & 12.6\\
+LIFT & Title & EM & 0.0 & 0.0 & 7.8 & 3.1 & 1.6 & 1.6\\
+\end{longtable}}
+
+\textbf{Constituent questions:176 questions from the same 64 answerable contexts.}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Prompt} & \shortstack{Base F1} & \shortstack{Memory F1} & \shortstack{Full-text F1} & \shortstack{Support F1} & \shortstack{Memory EM}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Prompt} & \shortstack{Base F1} & \shortstack{Memory F1} & \shortstack{Full-text F1} & \shortstack{Support F1} & \shortstack{Memory EM}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & LongBench & 20.2 & 37.6 & 46.2 & 56.9 & 26.4\\
+GA & Title & 4.6 & 39.1 & 22.1 & 18.4 & 25.7\\
+D2L & LongBench & 21.1 & 13.9 & 46.3 & 56.7 & 5.1\\
+D2L & Title & 4.4 & 9.0 & 22.2 & 18.5 & 2.2\\
+LIFT & LongBench & 21.1 & 41.4 & 46.3 & 56.7 & 31.5\\
+LIFT & Title & 4.4 & 39.9 & 22.2 & 18.5 & 30.7\\
+\end{longtable}}
+
+\comment GA and LIFT improve main-answer F1 over the roughly 5-point no-memory baseline; D2L shows little gain with the LongBench prompt. Full-context and support-oracle results remain well below perfect, so reader limitations are substantial. The two prompts are reported separately, not selected by their test scores.
+
+\clearpage
+\section*{Axis 4 --- Reasoning conditional on successful recall}
+\textbf{New} --- \textit{Results added November 18, 2026. Earlier material is retained.}
+\setup For each main question, first require every constituent answer to be exactly correct. The gap is the fraction of those eligible cases with an incorrect main answer. All scores use the full 64-question selection before this separately labelled diagnostic. An empty denominator is undefined.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lllrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Prompt} & \shortstack{Condition} & \shortstack{Groups} & \shortstack{All constituents\\{}correct} & \shortstack{Main wrong} & \shortstack{Gap (\%)} & \shortstack{95\% interval}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Prompt} & \shortstack{Condition} & \shortstack{Groups} & \shortstack{All constituents\\{}correct} & \shortstack{Main wrong} & \shortstack{Gap (\%)} & \shortstack{95\% interval}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & LongBench & No memory & 64 & 0 & 0 & -- & --\\
+GA & Title & No memory & 64 & 0 & 0 & -- & --\\
+GA & LongBench & Disabled & 64 & 0 & 0 & -- & --\\
+GA & Title & Disabled & 64 & 0 & 0 & -- & --\\
+GA & LongBench & Matching & 64 & 0 & 0 & -- & --\\
+GA & Title & Matching & 64 & 0 & 0 & -- & --\\
+GA & LongBench & Wrong & 64 & 1 & 0 & 0.0 & [0.0, 0.0]\\
+GA & Title & Wrong & 64 & 0 & 0 & -- & --\\
+GA & LongBench & Full text & 64 & 4 & 2 & 50.0 & [0.0, 100.0]\\
+GA & Title & Full text & 64 & 0 & 0 & -- & --\\
+GA & LongBench & Support oracle & 64 & 7 & 2 & 28.6 & [0.0, 66.7]\\
+GA & Title & Support oracle & 64 & 0 & 0 & -- & --\\
+D2L & LongBench & No memory & 64 & 0 & 0 & -- & --\\
+D2L & Title & No memory & 64 & 0 & 0 & -- & --\\
+D2L & LongBench & Disabled & 64 & 0 & 0 & -- & --\\
+D2L & Title & Disabled & 64 & 0 & 0 & -- & --\\
+D2L & LongBench & Matching & 64 & 0 & 0 & -- & --\\
+D2L & Title & Matching & 64 & 0 & 0 & -- & --\\
+D2L & LongBench & Wrong & 64 & 0 & 0 & -- & --\\
+D2L & Title & Wrong & 64 & 0 & 0 & -- & --\\
+D2L & LongBench & Full text & 64 & 4 & 2 & 50.0 & [0.0, 100.0]\\
+D2L & Title & Full text & 64 & 0 & 0 & -- & --\\
+D2L & LongBench & Support oracle & 64 & 7 & 2 & 28.6 & [0.0, 66.7]\\
+D2L & Title & Support oracle & 64 & 0 & 0 & -- & --\\
+LIFT & LongBench & No memory & 64 & 0 & 0 & -- & --\\
+LIFT & Title & No memory & 64 & 0 & 0 & -- & --\\
+LIFT & LongBench & Disabled & 64 & 0 & 0 & -- & --\\
+LIFT & Title & Disabled & 64 & 0 & 0 & -- & --\\
+LIFT & LongBench & Matching & 64 & 5 & 1 & 20.0 & [0.0, 66.7]\\
+LIFT & Title & Matching & 64 & 5 & 2 & 40.0 & [0.0, 100.0]\\
+LIFT & LongBench & Wrong & 64 & 0 & 0 & -- & --\\
+LIFT & Title & Wrong & 64 & 0 & 0 & -- & --\\
+LIFT & LongBench & Full text & 64 & 4 & 2 & 50.0 & [0.0, 100.0]\\
+LIFT & Title & Full text & 64 & 0 & 0 & -- & --\\
+LIFT & LongBench & Support oracle & 64 & 7 & 2 & 28.6 & [0.0, 66.7]\\
+LIFT & Title & Support oracle & 64 & 0 & 0 & -- & --\\
+\end{longtable}}
+
+\comment With the LongBench prompt, GA/D2L have no adapter-only cases with every constituent answer correct; LIFT has five, with one main-answer failure. These tiny, method-specific subsets do not support a reliable cross-method reasoning ranking. Strict constituent EM can reject equivalent answer forms. Bootstrap ratios recompute the denominator on each draw; intervals with few eligible cases are unstable.

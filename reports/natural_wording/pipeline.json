@@ -1,0 +1,34 @@
+{
+  "scope": "182 author-released alternate questions on61 documents, with matched original questions;64 unchanged FictionalQA memories",
+  "jobs": {
+    "ga": {
+      "job_id": "8646107",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "slurm/natural_wording.sbatch",
+        "ga"
+      ]
+    },
+    "d2l": {
+      "job_id": "8646108",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "slurm/natural_wording.sbatch",
+        "d2l"
+      ]
+    },
+    "lift": {
+      "job_id": "8646109",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterok:8645386",
+        "slurm/natural_wording.sbatch",
+        "lift"
+      ]
+    }
+  },
+  "created_utc": "2026-11-18T05:47:09.402596+00:00"
+}

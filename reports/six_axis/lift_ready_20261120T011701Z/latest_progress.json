@@ -1,0 +1,53 @@
+{
+  "checked_utc": "2026-11-20T04:32:46.581907+00:00",
+  "finished_adapters": 1019,
+  "planned_adapters": 1155,
+  "completed_batches": 732,
+  "successful_predictions": 11477,
+  "unsupported_predictions": 45,
+  "scopes": {
+    "derived": {
+      "adapters": 72,
+      "batches": 72,
+      "reads": 1188,
+      "resource_status": {
+        "ok": 1188
+      }
+    },
+    "scaling": {
+      "adapters": 389,
+      "batches": 216,
+      "reads": 5208,
+      "resource_status": {
+        "ok": 5206,
+        "unsupported": 2
+      }
+    },
+    "factload": {
+      "adapters": 171,
+      "batches": 171,
+      "reads": 1188,
+      "resource_status": {
+        "ok": 1188
+      }
+    },
+    "pieces": {
+      "adapters": 262,
+      "batches": 148,
+      "reads": 3393,
+      "resource_status": {
+        "ok": 3350,
+        "unsupported": 43
+      }
+    },
+    "coldwrite": {
+      "adapters": 125,
+      "batches": 125,
+      "reads": 545,
+      "resource_status": {
+        "ok": 545
+      }
+    }
+  },
+  "composition_cases_completed": 4
+}

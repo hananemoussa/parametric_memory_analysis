@@ -1,0 +1,5 @@
+{
+  "errors": [],
+  "model_native_checks": "See GPU compatibility report; CPU validation does not establish parity.",
+  "status": "ok"
+}

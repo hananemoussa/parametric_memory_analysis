@@ -1,0 +1,19 @@
+{
+  "all_rows": 72,
+  "conditions": [
+    "B",
+    "P",
+    "W",
+    "C",
+    "R",
+    "H"
+  ],
+  "evaluation_manifest_hash": "036f32f4e6b7d52a8a13e4da31799845ae33b124ebc781207b04582bf1cc98ae",
+  "reads_manifest_hash": "2d0e3d4d53b448a7d58abf51e68715dd4e758b1126d2d507557eae9da720e41a",
+  "scheduled_reads": 72,
+  "scope": "six_axis_core",
+  "shard": 0,
+  "source_count": 4,
+  "source_manifest_hash": "5908264aae4cc585a6a8cc5c0daf9c369cc025e7cf70b1ae0958588346aed8d3",
+  "wrong_sources_hash": "df4537d326698f9b19499c5c2e8cb1c90558d951723d88f238df63a123b3dcf8"
+}

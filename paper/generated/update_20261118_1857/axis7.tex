@@ -1,0 +1,64 @@
+
+\clearpage
+\section*{Axis 7 --- Additional LIFT writing measurements}
+\textbf{New --- November 18, 2026, 18:57 UTC results.}\par
+\textbf{What we test.} How does the cost of writing change with source length?
+\setup These cost records were refreshed at 18:58 UTC. Original-document measurements cover all 64 FictionalQA documents; 4K measurements cover the first 12 completed context memories. The 4K inputs preserve the target document and add surrounding PG-19 text. All times are mean seconds.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrr}
+\toprule
+\shortstack{Source} & \shortstack{Contexts} & \shortstack{Cached-QA\\{}training} & \shortstack{Load + training} & \shortstack{Teacher record} & \shortstack{Adapter MiB}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Source} & \shortstack{Contexts} & \shortstack{Cached-QA\\{}training} & \shortstack{Load + training} & \shortstack{Teacher record} & \shortstack{Adapter MiB}\\
+\midrule\endhead
+\bottomrule\endfoot
+Original document & 64 & 38.72 & 73.97 & 17.38 & 1,280.1\\
+4K context & 12 & 141.00 & 178.33 & 30.56 & 1,280.1\\
+\end{longtable}}
+
+\comment Cached-QA training averages 38.7 seconds for original documents and 141.0 seconds for the available 4K contexts. The 4K sample is partial and selected by completion order; this is not a paired estimate of the length effect. Teacher record time can include concurrent requests and cache reuse. The timers overlap and must not be added; these are components, not end-to-end writing costs.
+
+\clearpage
+\section*{Axis 7 --- Latest scored coverage}
+\textbf{New --- November 18, 2026, 18:57 UTC results.}\par
+\textbf{What we test.} Which results are complete, and which remain partial?
+\setup Results were refreshed at 18:57 UTC on November 18. Counts are scored read evaluations across conditions, not unique questions. A job can finish after the score scan; the numeric tables use only the scored sample recorded here.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrr}
+\toprule
+\shortstack{Evaluation} & \shortstack{Method} & \shortstack{Scored reads} & \shortstack{Planned reads}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Evaluation} & \shortstack{Method} & \shortstack{Scored reads} & \shortstack{Planned reads}\\
+\midrule\endhead
+\bottomrule\endfoot
+Natural contexts & GA & 20560 & 20560\\
+Natural contexts & D2L & 20560 & 20560\\
+Natural contexts & LIFT & 2240 & 20560\\
+Alternate wording & GA & 2008 & 2008\\
+Alternate wording & D2L & 2008 & 2008\\
+Alternate wording & LIFT & 2008 & 2008\\
+Preservation & GA & 55680 & 55680\\
+Preservation & D2L & 55680 & 55680\\
+Preservation & LIFT & 41760 & 55680\\
+Prompt + MuSiQue & ga & 13824 & 13824\\
+Prompt + MuSiQue & d2l & 13824 & 13824\\
+Prompt + MuSiQue & lift & 13824 & 13824\\
+Prompt + MuSiQue & LIFT seed 43 & 9600 & 9600\\
+Prompt + MuSiQue & LIFT seed 44 & 9600 & 9600\\
+All-document recall & ga & 16640 & 26880\\
+All-document recall & d2l & 3200 & 26880\\
+All-document recall & lift & 0 & 26880\\
+BioCite edits & GA seed 42 & 9216 & 9216\\
+BioCite edits & D2L seed 42 & 9216 & 9216\\
+BioCite edits & LIFT seed 42 & 9216 & 9216\\
+BioCite edits & LIFT seed 43 & 1152 & 1152\\
+BioCite edits & LIFT seed 44 & 1152 & 1152\\
+\end{longtable}}
+
+\comment All BioCite edits and extra FictionalQA training seeds are complete. LIFT context scaling, LIFT preservation, all-document recall and held-out merger comparisons remain incomplete. No completed held-out merger document was available at this snapshot: GA has four documents in progress, D2L test jobs are queued, and LIFT development is queued. Pending values are not zeros. Earlier results remain in the report; these dated additions supersede earlier partial counts.

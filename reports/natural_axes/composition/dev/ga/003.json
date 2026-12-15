@@ -1,0 +1,11 @@
+{
+  "completed_configs": 24,
+  "family_id": "na-event_053",
+  "job_id": "8650673",
+  "method": "ga",
+  "planned_configs": 24,
+  "processed_rows": 120,
+  "run_id": "0cc5cd9d4a059b6c5767",
+  "split": "dev",
+  "status": "ok"
+}

@@ -1,0 +1,12 @@
+{
+  "created_utc": "20261118T224925Z",
+  "directory": "data/six_axis_20261118T224925Z",
+  "files": {
+    "composition.json": "ce1362ef913df27e88262183d38c708c97a5949a81559c70d58e40cdd135a702",
+    "natural.json": "a02c86e9dc24ec8bf2c7851ee165539480f8ed1bada13bf889ce6b5d9e072616",
+    "boundary_cost.json": "a605ca2dc8d48d39c0fd045dd18c8a15d5a1b052354b361f402ab4014f5ad925",
+    "robust.json": "22d871b1dd0d67274fec347abef8c2f9cb9cf94747970887a39d327f7f0d9375",
+    "edits.json": "dcf1c11ff32b8b8b799a2076b7339dd73dd9804899bad77ceb7dd879aee063f7"
+  },
+  "original_report_unchanged": true
+}

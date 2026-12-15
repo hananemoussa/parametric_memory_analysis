@@ -1,0 +1,9 @@
+{
+  "audited_predictions": 24219,
+  "saved_score_mismatches": 0,
+  "gold_references_changed_by_official_extractor": 0,
+  "gold_containment_lost_by_prediction_extractor": 0,
+  "official_results_unchanged": true,
+  "no_gpu_jobs_launched": true,
+  "containment_is_diagnostic_not_accuracy": true
+}

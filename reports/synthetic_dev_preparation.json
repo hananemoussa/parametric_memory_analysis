@@ -1,0 +1,50 @@
+{
+  "config_hash": "37b0ac201d4615bb037501bd8f31e8538b37918b61a520e9eb1b8edb8fef2de0",
+  "distinct_books": 8,
+  "excluded_by_length": [
+    {
+      "filename": "validation/1022.txt",
+      "reason": "source-only eligibility: insufficient length for reserved later variants",
+      "sha256": "008528d5f55bce57538fa475e8cbe504d48424f1b4a702c6d7de5e5935e6cc5b",
+      "tokens": 17654
+    },
+    {
+      "filename": "validation/23956.txt",
+      "reason": "source-only eligibility: insufficient length for reserved later variants",
+      "sha256": "58ef898123bccb98fc4c8a228f1d456b294a89c510c94264e551736ce1fd1922",
+      "tokens": 44833
+    },
+    {
+      "filename": "validation/49091.txt",
+      "reason": "source-only eligibility: insufficient length for reserved later variants",
+      "sha256": "80110648e98998d7807305ddbfb8eab3c811b4bdc7cc82ca87a279d2a42cd924",
+      "tokens": 46391
+    },
+    {
+      "filename": "validation/54098.txt",
+      "reason": "source-only eligibility: insufficient length for reserved later variants",
+      "sha256": "f9704c7d8b774a835367ae94493ab4f8dba8c87e7ba9aa71d29ba44e20a1b8f5",
+      "tokens": 39941
+    }
+  ],
+  "manifest_hashes": {
+    "synthetic_dev_construction.jsonl": "472f70b3c2e09bb5aa35d13254679cf0c0fc69d58280736ca22af60442876860",
+    "synthetic_dev_evaluation.jsonl": "7887158d5d355a32d4174ff27b7d82146d2bc524868e67a0e21308731d6f5e7c",
+    "synthetic_dev_sources.jsonl": "6b8dcfbc5efe8af2cff3415d9fc050610c60952a682d12a1ebdb7eccb4ceae02"
+  },
+  "pending": [
+    "forced-choice evaluation objects",
+    "joint natural-source selection/exposure checks",
+    "five-band anchor counterbalancing for the frozen test construction",
+    "paired length/load variants"
+  ],
+  "pg19_revision": "4d28bd77e66947ad3835cf78ed7aaeb4dd87ad8b",
+  "questions": 128,
+  "records_per_source": 32,
+  "scope": "development_data_only_no_model_results",
+  "source_families": 8,
+  "source_tokens_each": 4096,
+  "stage1_synthetic_sources": 4,
+  "status": "ok",
+  "validation_list_sha256": "e66d9f76a39a7a73a62270e98395c9532d306ecd2b7a10ae4098dcdd133d179b"
+}

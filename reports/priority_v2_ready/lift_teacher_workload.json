@@ -1,0 +1,1432 @@
+{
+  "estimated_gpu_hours": null,
+  "input_tokens": 15339789,
+  "maximum_output_tokens": 205928000,
+  "note": "Counts are exact; runtime awaits measurement. No downstream questions/options/golds accessed.",
+  "requests": 25741,
+  "source_count": 158,
+  "sources": [
+    {
+      "cache_key": "f4f13a70873038e9faa89b603731f104ea1d13024af40c8e1d00be25c4e5c2ba",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1601.03313--r2-edit1/f4f13a70873038e9faa89b603731f104ea1d13024af40c8e1d00be25c4e5c2ba",
+      "family_id": "qasper-1601.03313",
+      "input_tokens": 230566,
+      "sentences": 408,
+      "source_hash": "a0672ea5b2a3af5bc8613a0f31005a7e43975e53b393b5fb8f8cb5ec76441ed0",
+      "source_id": "qasper-1601.03313--r2-edit1"
+    },
+    {
+      "cache_key": "198e540af6fe4ac15171c3460ab4f18caf5ff2058414deb95ee28ca2800fc5c1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1601.03313--r2-original/198e540af6fe4ac15171c3460ab4f18caf5ff2058414deb95ee28ca2800fc5c1",
+      "family_id": "qasper-1601.03313",
+      "input_tokens": 230566,
+      "sentences": 408,
+      "source_hash": "9da78d7e56252c72d6845fd8e31d89935c4ea6705cb1651c0efd601c35b63fc5",
+      "source_id": "qasper-1601.03313--r2-original"
+    },
+    {
+      "cache_key": "ec186c3a5b5bd47d3bf9628b4abd27d3a19c50eef232ba1f593ea15be142cf75",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1602.04341/ec186c3a5b5bd47d3bf9628b4abd27d3a19c50eef232ba1f593ea15be142cf75",
+      "family_id": "qasper-1602.04341",
+      "input_tokens": 137085,
+      "sentences": 235,
+      "source_hash": "61cd30ca4fe40b042ebe7f5131a43801ddf917db77ca97fbe53aec6d9ebf838f",
+      "source_id": "qasper-1602.04341"
+    },
+    {
+      "cache_key": "e8225aee7b4eea0f41e02ef487df98b997ba6c469f275370ef141bc1d8ea3038",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1606.02892--r2-edit1/e8225aee7b4eea0f41e02ef487df98b997ba6c469f275370ef141bc1d8ea3038",
+      "family_id": "qasper-1606.02892",
+      "input_tokens": 98035,
+      "sentences": 163,
+      "source_hash": "f8751ab872f04d045c5c355ea35c40b88212b20c2d2f2383c0b122f8d37c9902",
+      "source_id": "qasper-1606.02892--r2-edit1"
+    },
+    {
+      "cache_key": "922b1180cb4a117e0b034b72a2dcde316bc761656f719b804304ecc18811b70b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1606.02892--r2-original/922b1180cb4a117e0b034b72a2dcde316bc761656f719b804304ecc18811b70b",
+      "family_id": "qasper-1606.02892",
+      "input_tokens": 98035,
+      "sentences": 163,
+      "source_hash": "549bbf11b2dae84b2ea716589317019d1e9ceb1552a3bb27d24c94c1a7f9f74e",
+      "source_id": "qasper-1606.02892--r2-original"
+    },
+    {
+      "cache_key": "b6cd5a4f41bcb8f322743ea2e1570818fd6a793d15ad242d97acfeb38eac519d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1606.07043/b6cd5a4f41bcb8f322743ea2e1570818fd6a793d15ad242d97acfeb38eac519d",
+      "family_id": "qasper-1606.07043",
+      "input_tokens": 64010,
+      "sentences": 112,
+      "source_hash": "9e5e0a0ddd105b3245c91e687d8c9b4b630c769cf6283cde24b848d94f757255",
+      "source_id": "qasper-1606.07043"
+    },
+    {
+      "cache_key": "1b8e4be4cd2821a2363f46338d03d4aede10c3e100f51bd2848160d45f951fcb",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1607.00167/1b8e4be4cd2821a2363f46338d03d4aede10c3e100f51bd2848160d45f951fcb",
+      "family_id": "qasper-1607.00167",
+      "input_tokens": 22170,
+      "sentences": 42,
+      "source_hash": "403303d203c427968d9e5ebd53d1f35fb55a6619ad1f3ebf0c9b1698871508fc",
+      "source_id": "qasper-1607.00167"
+    },
+    {
+      "cache_key": "aa93e9dee39ef7866cd47ec1fdbe55730e47bebdaa05533da735f8864bc146be",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1607.03895/aa93e9dee39ef7866cd47ec1fdbe55730e47bebdaa05533da735f8864bc146be",
+      "family_id": "qasper-1607.03895",
+      "input_tokens": 58199,
+      "sentences": 98,
+      "source_hash": "053585f99c5d8969587022f764f1c6bb050c34da181c44610b966ccac13b5ab0",
+      "source_id": "qasper-1607.03895"
+    },
+    {
+      "cache_key": "9ee1eb6273630cd3432e89d4097b141721d98b4427b59fbba741affff4bc0931",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1607.03895--r2-edit1/9ee1eb6273630cd3432e89d4097b141721d98b4427b59fbba741affff4bc0931",
+      "family_id": "qasper-1607.03895",
+      "input_tokens": 58199,
+      "sentences": 98,
+      "source_hash": "a642151c0f3af1db4c9de76ab7ad7827d57f1badaf511cfd0b8bd0dbbfc7fcd6",
+      "source_id": "qasper-1607.03895--r2-edit1"
+    },
+    {
+      "cache_key": "fa6939ffb1c610a94a138cb2270bdc836dec4aea9a044ec83821f51ae2fe04e1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1607.03895--r2-original/fa6939ffb1c610a94a138cb2270bdc836dec4aea9a044ec83821f51ae2fe04e1",
+      "family_id": "qasper-1607.03895",
+      "input_tokens": 58199,
+      "sentences": 98,
+      "source_hash": "053585f99c5d8969587022f764f1c6bb050c34da181c44610b966ccac13b5ab0",
+      "source_id": "qasper-1607.03895--r2-original"
+    },
+    {
+      "cache_key": "695eacc2ff66b0923aed35ef566d3864a73e2a9e585e3d81d621ad0d18179282",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1610.03955/695eacc2ff66b0923aed35ef566d3864a73e2a9e585e3d81d621ad0d18179282",
+      "family_id": "qasper-1610.03955",
+      "input_tokens": 96586,
+      "sentences": 168,
+      "source_hash": "91ff9c488f40debb371d4e2180b0ff608958101e4405d1e8f6dd49e6c6b695d3",
+      "source_id": "qasper-1610.03955"
+    },
+    {
+      "cache_key": "9a57a1d51d644ad2318a9a1a230f983fcaed999cdf9613703cd9eed4f517122b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1611.00440--r2-edit1/9a57a1d51d644ad2318a9a1a230f983fcaed999cdf9613703cd9eed4f517122b",
+      "family_id": "qasper-1611.00440",
+      "input_tokens": 85568,
+      "sentences": 142,
+      "source_hash": "f1ffe5b505a5bcf5fa2a8528e5249a5c27bb0d563688933b5e85488c4434b6c0",
+      "source_id": "qasper-1611.00440--r2-edit1"
+    },
+    {
+      "cache_key": "b90dc8ad15eb1d56ac6ba685c0726cfc039680e7aa437038628b1824c9e7ce59",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1611.00440--r2-original/b90dc8ad15eb1d56ac6ba685c0726cfc039680e7aa437038628b1824c9e7ce59",
+      "family_id": "qasper-1611.00440",
+      "input_tokens": 85568,
+      "sentences": 142,
+      "source_hash": "7e403c3544a2c892ef45be41dc3e9a2c48990c70a7660193290e2b6ed5197460",
+      "source_id": "qasper-1611.00440--r2-original"
+    },
+    {
+      "cache_key": "7eea2f6b02f03189b4a24bb8c884cf82368119780f3923ccd2a648cae687b8c6",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1612.00866--r2-edit1/7eea2f6b02f03189b4a24bb8c884cf82368119780f3923ccd2a648cae687b8c6",
+      "family_id": "qasper-1612.00866",
+      "input_tokens": 178538,
+      "sentences": 309,
+      "source_hash": "73d2bc1a518d378ae3fa17173fd216e345c2ee3f2e66118ed51c03d8f958c383",
+      "source_id": "qasper-1612.00866--r2-edit1"
+    },
+    {
+      "cache_key": "d74ff6e526adb70fd62309819db02089c662b1980b856433c45608291d34a0ff",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1612.00866--r2-original/d74ff6e526adb70fd62309819db02089c662b1980b856433c45608291d34a0ff",
+      "family_id": "qasper-1612.00866",
+      "input_tokens": 178538,
+      "sentences": 309,
+      "source_hash": "63e52f37940309638c080ebcf918a9e8ebd47ff55197695fcd94299bf48132fe",
+      "source_id": "qasper-1612.00866--r2-original"
+    },
+    {
+      "cache_key": "bab20046b04ef7b68d654564095a65909d1781d8390c119aed7a2026a912c0f6",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1612.02695--r2-edit1/bab20046b04ef7b68d654564095a65909d1781d8390c119aed7a2026a912c0f6",
+      "family_id": "qasper-1612.02695",
+      "input_tokens": 85191,
+      "sentences": 152,
+      "source_hash": "df7090444436f3021fcd0973e1346c731b875349b102dcf60ce9f92e168712be",
+      "source_id": "qasper-1612.02695--r2-edit1"
+    },
+    {
+      "cache_key": "8a4c807886efd332a30baad12adc99fbcc77e1632a44dc5654cf586d5e10867f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1612.02695--r2-original/8a4c807886efd332a30baad12adc99fbcc77e1632a44dc5654cf586d5e10867f",
+      "family_id": "qasper-1612.02695",
+      "input_tokens": 85191,
+      "sentences": 152,
+      "source_hash": "eceb4157ac34eec0c2c4316b6fb7e7ef0014880fef7bbb6b1e93f88d7d553e2c",
+      "source_id": "qasper-1612.02695--r2-original"
+    },
+    {
+      "cache_key": "f98f2677e2a7a026e65fb77406716fb03def49d9eb59e2f84a06088f8d958bc4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1703.04009/f98f2677e2a7a026e65fb77406716fb03def49d9eb59e2f84a06088f8d958bc4",
+      "family_id": "qasper-1703.04009",
+      "input_tokens": 76324,
+      "sentences": 131,
+      "source_hash": "9dbf5c0819a47735eebc41782d3167e9243f38a3a6838069a34bc1d561680faf",
+      "source_id": "qasper-1703.04009"
+    },
+    {
+      "cache_key": "ddcea1f48abd565659e289c6011a0221dca1e8da8439be5ac470f379f8b7e6ac",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1704.06851/ddcea1f48abd565659e289c6011a0221dca1e8da8439be5ac470f379f8b7e6ac",
+      "family_id": "qasper-1704.06851",
+      "input_tokens": 110965,
+      "sentences": 178,
+      "source_hash": "3b8c04773e54b797a21a32cd3383cf92334fa30f6737af739fa0f5c258eb0bfb",
+      "source_id": "qasper-1704.06851"
+    },
+    {
+      "cache_key": "640b5614d52d338d5716fee3f737b36ee9525711950ebac32497aaedab694755",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1704.06851--r2-edit1/640b5614d52d338d5716fee3f737b36ee9525711950ebac32497aaedab694755",
+      "family_id": "qasper-1704.06851",
+      "input_tokens": 110965,
+      "sentences": 178,
+      "source_hash": "63ec8344269bd313b193ee772f199c2ad93feabc60d3fbfda4ef4c1cd7e087eb",
+      "source_id": "qasper-1704.06851--r2-edit1"
+    },
+    {
+      "cache_key": "353d07a5934bbbe1fb7e35e99b19415d3ec90af4771d70964f2a8843b4166af2",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1704.06851--r2-original/353d07a5934bbbe1fb7e35e99b19415d3ec90af4771d70964f2a8843b4166af2",
+      "family_id": "qasper-1704.06851",
+      "input_tokens": 110965,
+      "sentences": 178,
+      "source_hash": "3b8c04773e54b797a21a32cd3383cf92334fa30f6737af739fa0f5c258eb0bfb",
+      "source_id": "qasper-1704.06851--r2-original"
+    },
+    {
+      "cache_key": "4a9f4fd2f74afafdcc2a3e1be2ba31aee25ff5539c25d3bd3378a0aaa1eba1f4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1704.06960--r2-edit1/4a9f4fd2f74afafdcc2a3e1be2ba31aee25ff5539c25d3bd3378a0aaa1eba1f4",
+      "family_id": "qasper-1704.06960",
+      "input_tokens": 135579,
+      "sentences": 216,
+      "source_hash": "df869209ecc50fa823cf8b63344e73d12513ef060cbe10903fd1989bb32ee053",
+      "source_id": "qasper-1704.06960--r2-edit1"
+    },
+    {
+      "cache_key": "ecabaf6a5928f59f5e81b76df3dd0ebf0c93fe1e86b525d4d0ed8c785ac4fbf3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1704.06960--r2-original/ecabaf6a5928f59f5e81b76df3dd0ebf0c93fe1e86b525d4d0ed8c785ac4fbf3",
+      "family_id": "qasper-1704.06960",
+      "input_tokens": 135579,
+      "sentences": 216,
+      "source_hash": "e073c34e89d6fa601eb209362ee5d23eacd76af17c4272731f2cc82d34e92a29",
+      "source_id": "qasper-1704.06960--r2-original"
+    },
+    {
+      "cache_key": "0afdd4beaec10c9a8f79c88085d249d04263dcd3450a0aa9ac6dca46f14536df",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1705.02023/0afdd4beaec10c9a8f79c88085d249d04263dcd3450a0aa9ac6dca46f14536df",
+      "family_id": "qasper-1705.02023",
+      "input_tokens": 36198,
+      "sentences": 63,
+      "source_hash": "ab6fa4920ed23cb1e838b40a73eb77782019a1d0f2f772be11606db87daf1c5b",
+      "source_id": "qasper-1705.02023"
+    },
+    {
+      "cache_key": "d72ed6a9cc0910e25d827f519a1dfa31182f0263c42b44cf8163f9acf3fe0758",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1705.02023--r2-edit1/d72ed6a9cc0910e25d827f519a1dfa31182f0263c42b44cf8163f9acf3fe0758",
+      "family_id": "qasper-1705.02023",
+      "input_tokens": 36198,
+      "sentences": 63,
+      "source_hash": "fc4761fbf5ab0b2d6a59b993dd595ea099dfc3ca11b6bc5a444651c7ffddef15",
+      "source_id": "qasper-1705.02023--r2-edit1"
+    },
+    {
+      "cache_key": "033a170b362e2ab050e7adbb5b7fcb4632c6dd3dba77c7dded0a8e0d9368de43",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1705.02023--r2-original/033a170b362e2ab050e7adbb5b7fcb4632c6dd3dba77c7dded0a8e0d9368de43",
+      "family_id": "qasper-1705.02023",
+      "input_tokens": 36198,
+      "sentences": 63,
+      "source_hash": "ab6fa4920ed23cb1e838b40a73eb77782019a1d0f2f772be11606db87daf1c5b",
+      "source_id": "qasper-1705.02023--r2-original"
+    },
+    {
+      "cache_key": "19f5b616f286e1e8e5e2071a938e9657cebeaa5b9335eda2bfb6295f875aa3c3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1705.10754--r2-edit1/19f5b616f286e1e8e5e2071a938e9657cebeaa5b9335eda2bfb6295f875aa3c3",
+      "family_id": "qasper-1705.10754",
+      "input_tokens": 89884,
+      "sentences": 151,
+      "source_hash": "78db22c35f52459b2f9230a16cb5f725b30027e121633b722d3d5f91b07c50cf",
+      "source_id": "qasper-1705.10754--r2-edit1"
+    },
+    {
+      "cache_key": "ad33b2eee0a738f3f6437723f8e621dff909b55ad85a280f5147f8e13af6ad46",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1705.10754--r2-original/ad33b2eee0a738f3f6437723f8e621dff909b55ad85a280f5147f8e13af6ad46",
+      "family_id": "qasper-1705.10754",
+      "input_tokens": 89884,
+      "sentences": 151,
+      "source_hash": "0e8d01bd170580825286b63545c62d985d6f1f177ec18cef898990038e8add84",
+      "source_id": "qasper-1705.10754--r2-original"
+    },
+    {
+      "cache_key": "0001eb6b321a3dda381ceb8432e0c2a46cf7b4f00f64cd4c5ecf69fe9e2d8bdc",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1706.02222--r2-edit1/0001eb6b321a3dda381ceb8432e0c2a46cf7b4f00f64cd4c5ecf69fe9e2d8bdc",
+      "family_id": "qasper-1706.02222",
+      "input_tokens": 190058,
+      "sentences": 262,
+      "source_hash": "5858c0bfb195dcb17c5ccd71d1a3ee93c3bed8975a1ea5e575307892b06ef597",
+      "source_id": "qasper-1706.02222--r2-edit1"
+    },
+    {
+      "cache_key": "0e14bf80a807022ed40799516e3aa3dfe438bfca31d83aae7e7263208a359dd9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1706.02222--r2-original/0e14bf80a807022ed40799516e3aa3dfe438bfca31d83aae7e7263208a359dd9",
+      "family_id": "qasper-1706.02222",
+      "input_tokens": 190058,
+      "sentences": 262,
+      "source_hash": "be9ba6f56ff626801033b813501227c984f6f3a347ba588cbc38be99ad05fd30",
+      "source_id": "qasper-1706.02222--r2-original"
+    },
+    {
+      "cache_key": "c588ddd3490e1c8d31f67c4cf3a7462fd5e5a132fd81ca229bd65f0bda267292",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1707.06875/c588ddd3490e1c8d31f67c4cf3a7462fd5e5a132fd81ca229bd65f0bda267292",
+      "family_id": "qasper-1707.06875",
+      "input_tokens": 117813,
+      "sentences": 193,
+      "source_hash": "6ff65fd9d470052e90574c2aa5981d6b2e789b4e6bbb2c0dfbbbfdf9212fcecf",
+      "source_id": "qasper-1707.06875"
+    },
+    {
+      "cache_key": "24364addda6135d881d7112f6e58dd1674b45c867d70a8d3a7929ccd98402010",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1707.06875--r2-edit1/24364addda6135d881d7112f6e58dd1674b45c867d70a8d3a7929ccd98402010",
+      "family_id": "qasper-1707.06875",
+      "input_tokens": 117813,
+      "sentences": 193,
+      "source_hash": "36d34c8e43b16cded24a08b2ddbe70f91681de980784c76af22c647f772b7f3c",
+      "source_id": "qasper-1707.06875--r2-edit1"
+    },
+    {
+      "cache_key": "aba4b0d4ed6dfa6cdad045a054e561205f5be0c118a66518bd5a7e9ad5814e97",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1707.06875--r2-original/aba4b0d4ed6dfa6cdad045a054e561205f5be0c118a66518bd5a7e9ad5814e97",
+      "family_id": "qasper-1707.06875",
+      "input_tokens": 117813,
+      "sentences": 193,
+      "source_hash": "6ff65fd9d470052e90574c2aa5981d6b2e789b4e6bbb2c0dfbbbfdf9212fcecf",
+      "source_id": "qasper-1707.06875--r2-original"
+    },
+    {
+      "cache_key": "34ba10e790af79d2f88f5bfb025e0aed8b10287b370831ecfdbb80ecc91b9649",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1707.07212/34ba10e790af79d2f88f5bfb025e0aed8b10287b370831ecfdbb80ecc91b9649",
+      "family_id": "qasper-1707.07212",
+      "input_tokens": 113948,
+      "sentences": 193,
+      "source_hash": "7c2df3299a07740b0fb7dfd4cbf737721aa4422de0c4d670a28ad780583d9594",
+      "source_id": "qasper-1707.07212"
+    },
+    {
+      "cache_key": "b96b506ee4d2d8e71383a913e7215af0a21d6a0994d5622af60dcff5fcb33fbf",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1707.07212--r2-edit1/b96b506ee4d2d8e71383a913e7215af0a21d6a0994d5622af60dcff5fcb33fbf",
+      "family_id": "qasper-1707.07212",
+      "input_tokens": 113948,
+      "sentences": 193,
+      "source_hash": "226284f69b02b5475f3083a704aaf9de6835dcab552b8d2097b545e3e07b7f7d",
+      "source_id": "qasper-1707.07212--r2-edit1"
+    },
+    {
+      "cache_key": "6aef6467bc12dbd7ecb49a3c4084c01bdd201c0dfaff68e758d0e38b402df091",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1707.07212--r2-original/6aef6467bc12dbd7ecb49a3c4084c01bdd201c0dfaff68e758d0e38b402df091",
+      "family_id": "qasper-1707.07212",
+      "input_tokens": 113948,
+      "sentences": 193,
+      "source_hash": "7c2df3299a07740b0fb7dfd4cbf737721aa4422de0c4d670a28ad780583d9594",
+      "source_id": "qasper-1707.07212--r2-original"
+    },
+    {
+      "cache_key": "eb22a53abe156a507bc0f37fdcecc44eea1cfb20f3b09cf277c2264e35b435af",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1708.05521--r2-edit1/eb22a53abe156a507bc0f37fdcecc44eea1cfb20f3b09cf277c2264e35b435af",
+      "family_id": "qasper-1708.05521",
+      "input_tokens": 52164,
+      "sentences": 90,
+      "source_hash": "c104fa11290a44070c06e87cb26e99570abd41253d6e30d0c9550f345c8e54d6",
+      "source_id": "qasper-1708.05521--r2-edit1"
+    },
+    {
+      "cache_key": "10171118da17304e988550eede0028f7d014f0515e53f135f104eea1ee4cdf56",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1708.05521--r2-original/10171118da17304e988550eede0028f7d014f0515e53f135f104eea1ee4cdf56",
+      "family_id": "qasper-1708.05521",
+      "input_tokens": 52164,
+      "sentences": 90,
+      "source_hash": "61641aac65a63a0f80040063b0595e5cb3e2f1adf798f154b1e58fe97a4a2a83",
+      "source_id": "qasper-1708.05521--r2-original"
+    },
+    {
+      "cache_key": "dbacd1548fbe6dd306545b11671c3f8542e8e1d08f0af416ebd07fe0970a220a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1802.06053/dbacd1548fbe6dd306545b11671c3f8542e8e1d08f0af416ebd07fe0970a220a",
+      "family_id": "qasper-1802.06053",
+      "input_tokens": 61131,
+      "sentences": 105,
+      "source_hash": "1c58906b292c4fbe7157456052076c43bda7dc3fecd78bee4de6b5ba3f0d6bdb",
+      "source_id": "qasper-1802.06053"
+    },
+    {
+      "cache_key": "8824d3b7e1e37e909ba2422a665faa26179ca9c56ff409c0ed0f0ae47bf9b94f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1802.09233--r2-edit1/8824d3b7e1e37e909ba2422a665faa26179ca9c56ff409c0ed0f0ae47bf9b94f",
+      "family_id": "qasper-1802.09233",
+      "input_tokens": 66832,
+      "sentences": 110,
+      "source_hash": "1b0f98edc04b84d510efaf127a2dd7ee837fb35275f9ce9eb092749a9d4a7b79",
+      "source_id": "qasper-1802.09233--r2-edit1"
+    },
+    {
+      "cache_key": "f0287fb1ba01294bbbe9a7932273e473fbfbd331fb08dd749bf4c4844ee66365",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1802.09233--r2-original/f0287fb1ba01294bbbe9a7932273e473fbfbd331fb08dd749bf4c4844ee66365",
+      "family_id": "qasper-1802.09233",
+      "input_tokens": 66813,
+      "sentences": 110,
+      "source_hash": "3e4311c55314b6fb258228cb956c3022dfb9a1f5cadfaa1d94cfdb99b77a44c9",
+      "source_id": "qasper-1802.09233--r2-original"
+    },
+    {
+      "cache_key": "2b13ba2089e657f3562b45803e7eb6cb0c6a2f45e60faac92a18461987af2890",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1804.01155--r2-edit1/2b13ba2089e657f3562b45803e7eb6cb0c6a2f45e60faac92a18461987af2890",
+      "family_id": "qasper-1804.01155",
+      "input_tokens": 169427,
+      "sentences": 283,
+      "source_hash": "8bfbcf2326ef80e20e9d200b7bbd5982261f5d8c0fc26140befd880a58783eb3",
+      "source_id": "qasper-1804.01155--r2-edit1"
+    },
+    {
+      "cache_key": "18a9fd5c92f467f3ac2a5ce97c4e7c11d32c4b88ac045c2da8f2a2c534af57a6",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1804.01155--r2-original/18a9fd5c92f467f3ac2a5ce97c4e7c11d32c4b88ac045c2da8f2a2c534af57a6",
+      "family_id": "qasper-1804.01155",
+      "input_tokens": 169427,
+      "sentences": 283,
+      "source_hash": "09f2a13f3523a7dc4dc6327101160cbebfbebe67343a0ab42f27dc85ff00f752",
+      "source_id": "qasper-1804.01155--r2-original"
+    },
+    {
+      "cache_key": "643136d939f2c2698adc1494dac3a900f83e0c1f1bb140cd966b28ea14b3c950",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1804.07445/643136d939f2c2698adc1494dac3a900f83e0c1f1bb140cd966b28ea14b3c950",
+      "family_id": "qasper-1804.07445",
+      "input_tokens": 79399,
+      "sentences": 126,
+      "source_hash": "ff66d46dddd416d44eb9528650713deb7739ee34a87fc399c6b5180613b5e4f3",
+      "source_id": "qasper-1804.07445"
+    },
+    {
+      "cache_key": "76f0f7517386572da02e58739c976c22b59d2c3231c9c9ac9d85141617727d5f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1804.07445--r2-edit1/76f0f7517386572da02e58739c976c22b59d2c3231c9c9ac9d85141617727d5f",
+      "family_id": "qasper-1804.07445",
+      "input_tokens": 79484,
+      "sentences": 126,
+      "source_hash": "02f85fb6615314716dab0fc50a3b8068c2b1bbcc4c833082219649e40fda4061",
+      "source_id": "qasper-1804.07445--r2-edit1"
+    },
+    {
+      "cache_key": "be26d756da35b6cdc42cff3c5db7675b6e796cf538414018c76344fd9394ed56",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1804.07445--r2-original/be26d756da35b6cdc42cff3c5db7675b6e796cf538414018c76344fd9394ed56",
+      "family_id": "qasper-1804.07445",
+      "input_tokens": 79399,
+      "sentences": 126,
+      "source_hash": "ff66d46dddd416d44eb9528650713deb7739ee34a87fc399c6b5180613b5e4f3",
+      "source_id": "qasper-1804.07445--r2-original"
+    },
+    {
+      "cache_key": "e41108f175bb71f53a23536870ec462096737b2ab1603160e9fbe5a51451168c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1804.08000--r2-edit1/e41108f175bb71f53a23536870ec462096737b2ab1603160e9fbe5a51451168c",
+      "family_id": "qasper-1804.08000",
+      "input_tokens": 58911,
+      "sentences": 100,
+      "source_hash": "1c35e79e987766bd3aeb9c12efdcd3c179785b93ab36c5d0dbfe22bd0a97d0f3",
+      "source_id": "qasper-1804.08000--r2-edit1"
+    },
+    {
+      "cache_key": "5db218aa36b1b827fa0679c6b91a140eb3500f512cc134f2528948736307c4b8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1804.08000--r2-original/5db218aa36b1b827fa0679c6b91a140eb3500f512cc134f2528948736307c4b8",
+      "family_id": "qasper-1804.08000",
+      "input_tokens": 58911,
+      "sentences": 100,
+      "source_hash": "e695ab87eff2f68c0ec4fce244ba16e3ba41334edc0c89497c942393f4bab0ad",
+      "source_id": "qasper-1804.08000--r2-original"
+    },
+    {
+      "cache_key": "8a885d80c12031e6e4ba335d068cebc21fd45695cde13044e3caaf4d88d8257b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1805.00195--r2-edit1/8a885d80c12031e6e4ba335d068cebc21fd45695cde13044e3caaf4d88d8257b",
+      "family_id": "qasper-1805.00195",
+      "input_tokens": 83090,
+      "sentences": 145,
+      "source_hash": "aec14b2e3b6aa9075eb65f1f6e33979e7b30b8d212c5f215b041e9b7b460ab51",
+      "source_id": "qasper-1805.00195--r2-edit1"
+    },
+    {
+      "cache_key": "ceff537b0f5de4d4726ce615bde84d9798b8b2d6748caca304e21a2798210506",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1805.00195--r2-original/ceff537b0f5de4d4726ce615bde84d9798b8b2d6748caca304e21a2798210506",
+      "family_id": "qasper-1805.00195",
+      "input_tokens": 83090,
+      "sentences": 145,
+      "source_hash": "5424440ebb99fe161eedacffef12946ab1229cee4ecb52601de94fdecd3426d9",
+      "source_id": "qasper-1805.00195--r2-original"
+    },
+    {
+      "cache_key": "0cbf6dbc950fed50e1015e850550cf4476835e707a661adeb00875c249073a6a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1805.09821--r2-edit1/0cbf6dbc950fed50e1015e850550cf4476835e707a661adeb00875c249073a6a",
+      "family_id": "qasper-1805.09821",
+      "input_tokens": 72437,
+      "sentences": 132,
+      "source_hash": "0a4802cd6e43fc92156c5652e5f3c54c333c4f7085954814f05ff2004cbc9189",
+      "source_id": "qasper-1805.09821--r2-edit1"
+    },
+    {
+      "cache_key": "ddeb16850b179f0afd0b7edf65329738c0820e0503a4247f5a22ce4191eb0c1f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1805.09821--r2-original/ddeb16850b179f0afd0b7edf65329738c0820e0503a4247f5a22ce4191eb0c1f",
+      "family_id": "qasper-1805.09821",
+      "input_tokens": 72437,
+      "sentences": 132,
+      "source_hash": "2b882998c000e227b96268ba6704e64aa7bf3d18c3f52dd4ad0d10890f412c97",
+      "source_id": "qasper-1805.09821--r2-original"
+    },
+    {
+      "cache_key": "f7a471698f9f3c532d4c73ebd1e48e4e05e87c041f9dbca279c74005d9c74072",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1805.11850/f7a471698f9f3c532d4c73ebd1e48e4e05e87c041f9dbca279c74005d9c74072",
+      "family_id": "qasper-1805.11850",
+      "input_tokens": 57422,
+      "sentences": 98,
+      "source_hash": "1f7d2d6fb97e3c0944e2068047d68ba7d725a0a6e2e7cf161ebcf2318877252c",
+      "source_id": "qasper-1805.11850"
+    },
+    {
+      "cache_key": "939fde3c1536c7a72e1bdd791ddd32f2145cb976a1cdceefb91493d08c5fd4b1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1806.06571--r2-edit1/939fde3c1536c7a72e1bdd791ddd32f2145cb976a1cdceefb91493d08c5fd4b1",
+      "family_id": "qasper-1806.06571",
+      "input_tokens": 76253,
+      "sentences": 127,
+      "source_hash": "5cecfe07825e0e22418a7aa1ff2e814a0a7e16c012c5b4d3611b92f0ba45acfa",
+      "source_id": "qasper-1806.06571--r2-edit1"
+    },
+    {
+      "cache_key": "01e4312c4d8c0e9ca0737d8b75216bbd9585e04d50d60ae80bc125fc52cc8a11",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1806.06571--r2-original/01e4312c4d8c0e9ca0737d8b75216bbd9585e04d50d60ae80bc125fc52cc8a11",
+      "family_id": "qasper-1806.06571",
+      "input_tokens": 76253,
+      "sentences": 127,
+      "source_hash": "47c675924559bd5310b4371550e3b1ec67afe625e29011bb57efcdb5cc238aa4",
+      "source_id": "qasper-1806.06571--r2-original"
+    },
+    {
+      "cache_key": "cf1377dd58dad683e70018b1d07fe5481d86b54d32e8f84c3e76ddc5c0b386ff",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1808.07733--r2-edit1/cf1377dd58dad683e70018b1d07fe5481d86b54d32e8f84c3e76ddc5c0b386ff",
+      "family_id": "qasper-1808.07733",
+      "input_tokens": 64637,
+      "sentences": 108,
+      "source_hash": "8a2f384bc32cd389533d346f069621c6906bb0c21b1cd176e8d14de960c9f86c",
+      "source_id": "qasper-1808.07733--r2-edit1"
+    },
+    {
+      "cache_key": "32ae4e79c407768035c22ae2b93459fca6f0101ed253381e8335e7546253ac35",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1808.07733--r2-original/32ae4e79c407768035c22ae2b93459fca6f0101ed253381e8335e7546253ac35",
+      "family_id": "qasper-1808.07733",
+      "input_tokens": 64637,
+      "sentences": 108,
+      "source_hash": "7b803cd34ada3d49daf222b76792eeba403cbcf2ee06a01dc2fd989dd12570c7",
+      "source_id": "qasper-1808.07733--r2-original"
+    },
+    {
+      "cache_key": "e5931f9145c4ced726f915b0e8f792b962d8f5c1123eec9de6336af10f73da88",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1809.02208--r2-edit1/e5931f9145c4ced726f915b0e8f792b962d8f5c1123eec9de6336af10f73da88",
+      "family_id": "qasper-1809.02208",
+      "input_tokens": 138537,
+      "sentences": 238,
+      "source_hash": "e2529a0cafd6dc512cff8fbbc78f38b3132b7fa4d579420806b3405fbd5e9246",
+      "source_id": "qasper-1809.02208--r2-edit1"
+    },
+    {
+      "cache_key": "85bf81d1c1dce0c52487457e46aebf0f7e81335d34c573ab36364abe06097664",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1809.02208--r2-original/85bf81d1c1dce0c52487457e46aebf0f7e81335d34c573ab36364abe06097664",
+      "family_id": "qasper-1809.02208",
+      "input_tokens": 138537,
+      "sentences": 238,
+      "source_hash": "d96188cd77f969138da67df4e6979f59afe910070e59db513abdcb94b282993d",
+      "source_id": "qasper-1809.02208--r2-original"
+    },
+    {
+      "cache_key": "b0d71723f6eff2a65d5251471141ce6348642aa5bff7ad258b40d8b1d2a2ee3f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1901.02780--r2-edit1/b0d71723f6eff2a65d5251471141ce6348642aa5bff7ad258b40d8b1d2a2ee3f",
+      "family_id": "qasper-1901.02780",
+      "input_tokens": 91957,
+      "sentences": 159,
+      "source_hash": "50858406c630201f51d5b3d957c8807e9c5d3d6481d3900260df352609b9c340",
+      "source_id": "qasper-1901.02780--r2-edit1"
+    },
+    {
+      "cache_key": "fd85d03fce3ae6e3858af57347ecbea4f611655d092a95822d302f376bba2e20",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1901.02780--r2-original/fd85d03fce3ae6e3858af57347ecbea4f611655d092a95822d302f376bba2e20",
+      "family_id": "qasper-1901.02780",
+      "input_tokens": 91957,
+      "sentences": 159,
+      "source_hash": "410b82db959590544d848f96a3997d625f371299212fb110721dd10a3454867a",
+      "source_id": "qasper-1901.02780--r2-original"
+    },
+    {
+      "cache_key": "e6cd4e5d27bbc7beb519a69dd6c267ea39c0020a120b9e8db0744f1539a45eb8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1901.03253--r2-edit1/e6cd4e5d27bbc7beb519a69dd6c267ea39c0020a120b9e8db0744f1539a45eb8",
+      "family_id": "qasper-1901.03253",
+      "input_tokens": 179612,
+      "sentences": 286,
+      "source_hash": "2b4c42adf393b319ae82d612152be13e47483ec439b2629dfdded9e96c057310",
+      "source_id": "qasper-1901.03253--r2-edit1"
+    },
+    {
+      "cache_key": "b3355070b8f0ddda4f26dc7aab653be48f42b2373db00f1e4beed221c8b80932",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1901.03253--r2-original/b3355070b8f0ddda4f26dc7aab653be48f42b2373db00f1e4beed221c8b80932",
+      "family_id": "qasper-1901.03253",
+      "input_tokens": 179612,
+      "sentences": 286,
+      "source_hash": "c5b3eb4d105f9711f34abac0628f97954b1e8bffd65c576e45d1fc9610adf795",
+      "source_id": "qasper-1901.03253--r2-original"
+    },
+    {
+      "cache_key": "a913c66ebd8606dd666cf2cc073fe9c06fa8096482df808de0c61eae168fdbcc",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1901.09381--r2-edit1/a913c66ebd8606dd666cf2cc073fe9c06fa8096482df808de0c61eae168fdbcc",
+      "family_id": "qasper-1901.09381",
+      "input_tokens": 71681,
+      "sentences": 111,
+      "source_hash": "f543b552ffb4a497a3400813a8656f8455273cd157a77e57f1d3d5efdbed60fb",
+      "source_id": "qasper-1901.09381--r2-edit1"
+    },
+    {
+      "cache_key": "90b6c2c969f7c2b6badc725e0d02cfeea288994e7c93cfea8e0c337e05664846",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1901.09381--r2-original/90b6c2c969f7c2b6badc725e0d02cfeea288994e7c93cfea8e0c337e05664846",
+      "family_id": "qasper-1901.09381",
+      "input_tokens": 71681,
+      "sentences": 111,
+      "source_hash": "b0b43f1c90f835cc0e34a3739c010812b5e5e517ce7bf4b0aa1bc496f4d995bc",
+      "source_id": "qasper-1901.09381--r2-original"
+    },
+    {
+      "cache_key": "3b3a6b696e85c390c4ec4073fb8c90564f71186b3003c03e0da5d47148b1b9f0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1903.00384/3b3a6b696e85c390c4ec4073fb8c90564f71186b3003c03e0da5d47148b1b9f0",
+      "family_id": "qasper-1903.00384",
+      "input_tokens": 96865,
+      "sentences": 168,
+      "source_hash": "3e764af52df1c3a12275f4d6b65117ee27107da253b395d75f932b90d24786be",
+      "source_id": "qasper-1903.00384"
+    },
+    {
+      "cache_key": "549eedfb3931aade8f8ec0dd6feef019defd6e3704e881fbc45c028be2710616",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1903.00384--r2-edit1/549eedfb3931aade8f8ec0dd6feef019defd6e3704e881fbc45c028be2710616",
+      "family_id": "qasper-1903.00384",
+      "input_tokens": 96865,
+      "sentences": 168,
+      "source_hash": "4bfc6e28e5c0dbd48cde18b0d9994baf193e06ac7f1204f78fa2ec2530dcc562",
+      "source_id": "qasper-1903.00384--r2-edit1"
+    },
+    {
+      "cache_key": "4d5d505527f5b657b604683fbe51b9bc3cd517e05f5ed83ddc793b19484edf43",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1903.00384--r2-original/4d5d505527f5b657b604683fbe51b9bc3cd517e05f5ed83ddc793b19484edf43",
+      "family_id": "qasper-1903.00384",
+      "input_tokens": 96865,
+      "sentences": 168,
+      "source_hash": "3e764af52df1c3a12275f4d6b65117ee27107da253b395d75f932b90d24786be",
+      "source_id": "qasper-1903.00384--r2-original"
+    },
+    {
+      "cache_key": "fab832db07968756270d7354156b28c51a98c6ff500637dbd58defe532057afd",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1903.10548--r2-edit1/fab832db07968756270d7354156b28c51a98c6ff500637dbd58defe532057afd",
+      "family_id": "qasper-1903.10548",
+      "input_tokens": 21015,
+      "sentences": 41,
+      "source_hash": "00a1bf515841c5a5d2492886d741a6bc74b8ba915705dd560f92d28c3b353e9c",
+      "source_id": "qasper-1903.10548--r2-edit1"
+    },
+    {
+      "cache_key": "61b20869d62e8523fd0ea617a196b78c6bc4d954031ed70d40c448255f8dd673",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1903.10548--r2-original/61b20869d62e8523fd0ea617a196b78c6bc4d954031ed70d40c448255f8dd673",
+      "family_id": "qasper-1903.10548",
+      "input_tokens": 21015,
+      "sentences": 41,
+      "source_hash": "9d49ec02142c5b838f1949024f3dcd69921de51e83a7c52c83f0a469280f14f3",
+      "source_id": "qasper-1903.10548--r2-original"
+    },
+    {
+      "cache_key": "e5935cb89360ce6fa6c46dcc3a16d8466bc31591a8d1ded643013973aef0c33d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1905.08067--r2-edit1/e5935cb89360ce6fa6c46dcc3a16d8466bc31591a8d1ded643013973aef0c33d",
+      "family_id": "qasper-1905.08067",
+      "input_tokens": 123451,
+      "sentences": 221,
+      "source_hash": "e530aa30361f66a320c11e24f58262ca3600388b740166dd63069926a92afb10",
+      "source_id": "qasper-1905.08067--r2-edit1"
+    },
+    {
+      "cache_key": "d9a4f7b5f4ee7ef6bdb81ca28fcbaa5ffd2ffae737015fa333553eb7569028da",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1905.08067--r2-original/d9a4f7b5f4ee7ef6bdb81ca28fcbaa5ffd2ffae737015fa333553eb7569028da",
+      "family_id": "qasper-1905.08067",
+      "input_tokens": 123337,
+      "sentences": 221,
+      "source_hash": "8c5bb8886800587a3b3dee444374ad393af6d291d868c0ce2e0058fbb54165d3",
+      "source_id": "qasper-1905.08067--r2-original"
+    },
+    {
+      "cache_key": "7e57975202b6520f8b62c3b08ff0a6394eab9ab54e0ac14658bf12371115a1d9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1906.01010--r2-edit1/7e57975202b6520f8b62c3b08ff0a6394eab9ab54e0ac14658bf12371115a1d9",
+      "family_id": "qasper-1906.01010",
+      "input_tokens": 74585,
+      "sentences": 129,
+      "source_hash": "4d2cc5b122d299d85772b93688b2b2435a63a8fa30301efa0584798be2efc1a0",
+      "source_id": "qasper-1906.01010--r2-edit1"
+    },
+    {
+      "cache_key": "1bc13d5e09d80c8c38d1d8b000156317febf19a570c26b79bb23bf0734e4785e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1906.01010--r2-original/1bc13d5e09d80c8c38d1d8b000156317febf19a570c26b79bb23bf0734e4785e",
+      "family_id": "qasper-1906.01010",
+      "input_tokens": 74559,
+      "sentences": 129,
+      "source_hash": "4322c07c0b4d56b7ec17ffe1ffc7bc3afbe530622c98b2caacba872cf7395845",
+      "source_id": "qasper-1906.01010--r2-original"
+    },
+    {
+      "cache_key": "b87a3550ee2f5529dce7c68b836a1f8101950d9b199dc96716752bcfc2061a0c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1906.01615--r2-edit1/b87a3550ee2f5529dce7c68b836a1f8101950d9b199dc96716752bcfc2061a0c",
+      "family_id": "qasper-1906.01615",
+      "input_tokens": 193943,
+      "sentences": 324,
+      "source_hash": "dcf2cdf2b3d59bb9508e2dbb60a54d1b363214e0787966388a124b34db358e26",
+      "source_id": "qasper-1906.01615--r2-edit1"
+    },
+    {
+      "cache_key": "aec64e025a84fdf5e246e96369f718b641346d3a117a1e852d5e0bb9f08e7438",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1906.01615--r2-original/aec64e025a84fdf5e246e96369f718b641346d3a117a1e852d5e0bb9f08e7438",
+      "family_id": "qasper-1906.01615",
+      "input_tokens": 193926,
+      "sentences": 324,
+      "source_hash": "e23a01ce7db6a77a2f27528cca659b46ec88bafa4ba5c3a88b01f04f7420ebe6",
+      "source_id": "qasper-1906.01615--r2-original"
+    },
+    {
+      "cache_key": "537d3229d0c084eb6d7356eb02d693ca4342d03a3a97b80920094c46718fe176",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1906.04287/537d3229d0c084eb6d7356eb02d693ca4342d03a3a97b80920094c46718fe176",
+      "family_id": "qasper-1906.04287",
+      "input_tokens": 47938,
+      "sentences": 81,
+      "source_hash": "c169689098c5012751a70de3d9a97f0af848c74a9b8ae2d1b91b2bf4cbab4a2b",
+      "source_id": "qasper-1906.04287"
+    },
+    {
+      "cache_key": "6eb2a838c3c3d9b23d28aa24c7250cfa0c0a9e146b2edc58e32c364f9f734cf4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1906.04287--r2-edit1/6eb2a838c3c3d9b23d28aa24c7250cfa0c0a9e146b2edc58e32c364f9f734cf4",
+      "family_id": "qasper-1906.04287",
+      "input_tokens": 47938,
+      "sentences": 81,
+      "source_hash": "6192c87479b1c690746dba6f68d0b29f0ee1640b4f0e54cf4cfb4bb83c10d7e1",
+      "source_id": "qasper-1906.04287--r2-edit1"
+    },
+    {
+      "cache_key": "cfc8af0de2097c65337b7fab3797ccf218c9a91dbb4a6de5f67716dd982f1add",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1906.04287--r2-original/cfc8af0de2097c65337b7fab3797ccf218c9a91dbb4a6de5f67716dd982f1add",
+      "family_id": "qasper-1906.04287",
+      "input_tokens": 47938,
+      "sentences": 81,
+      "source_hash": "c169689098c5012751a70de3d9a97f0af848c74a9b8ae2d1b91b2bf4cbab4a2b",
+      "source_id": "qasper-1906.04287--r2-original"
+    },
+    {
+      "cache_key": "bc4a4df5799c3c59bc1310302c0632441ecb0a6b6bde140146b06954173e6630",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1907.00937/bc4a4df5799c3c59bc1310302c0632441ecb0a6b6bde140146b06954173e6630",
+      "family_id": "qasper-1907.00937",
+      "input_tokens": 109499,
+      "sentences": 189,
+      "source_hash": "d5a9ebcfc92ba37c2234c92bb9e2f5b196515405acdf169e0c09cba260846aca",
+      "source_id": "qasper-1907.00937"
+    },
+    {
+      "cache_key": "f84506b55bad6585e18028edb2ff8b6ef5616d358d530b9e235419a3efffbaf8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1907.00937--r2-edit1/f84506b55bad6585e18028edb2ff8b6ef5616d358d530b9e235419a3efffbaf8",
+      "family_id": "qasper-1907.00937",
+      "input_tokens": 109499,
+      "sentences": 189,
+      "source_hash": "a60dad5552fc25193d872e2f8f8071efe7a6236ac44b3ac8c0fe98cd58dba423",
+      "source_id": "qasper-1907.00937--r2-edit1"
+    },
+    {
+      "cache_key": "5e1085791f14109c5f2da7baa7d1cdb3bbfa34670972217764dfa0f0ab677a9a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1907.00937--r2-original/5e1085791f14109c5f2da7baa7d1cdb3bbfa34670972217764dfa0f0ab677a9a",
+      "family_id": "qasper-1907.00937",
+      "input_tokens": 109499,
+      "sentences": 189,
+      "source_hash": "d5a9ebcfc92ba37c2234c92bb9e2f5b196515405acdf169e0c09cba260846aca",
+      "source_id": "qasper-1907.00937--r2-original"
+    },
+    {
+      "cache_key": "7c9bfb849efe22947fc551e77a8f5ac15bd27c42fae15820476324bd3a1d9281",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1907.01339/7c9bfb849efe22947fc551e77a8f5ac15bd27c42fae15820476324bd3a1d9281",
+      "family_id": "qasper-1907.01339",
+      "input_tokens": 46527,
+      "sentences": 80,
+      "source_hash": "2810b8ff0d2f1f9174ce5122bbcc068fef0113e1dfb1d1357fe7ef8d5d6f49c1",
+      "source_id": "qasper-1907.01339"
+    },
+    {
+      "cache_key": "7dd8f8f584e942a071a8a86178d69c1b659a7d7ba95c3ff9e71d2a395371cc7a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1907.04072--r2-edit1/7dd8f8f584e942a071a8a86178d69c1b659a7d7ba95c3ff9e71d2a395371cc7a",
+      "family_id": "qasper-1907.04072",
+      "input_tokens": 71746,
+      "sentences": 125,
+      "source_hash": "1b797edf822ac3a5882eb3a4db2c82f26f409b91d7a7c2324263cf94fdaa6249",
+      "source_id": "qasper-1907.04072--r2-edit1"
+    },
+    {
+      "cache_key": "7d925b423f89aef2eedfba70c9de4be40220fc5632730dac8533d31baa786b05",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1907.04072--r2-original/7d925b423f89aef2eedfba70c9de4be40220fc5632730dac8533d31baa786b05",
+      "family_id": "qasper-1907.04072",
+      "input_tokens": 71746,
+      "sentences": 125,
+      "source_hash": "53197c5e0e0319a9cef98391a2d93ffa0d801add97fda4eb45bd9e3818982514",
+      "source_id": "qasper-1907.04072--r2-original"
+    },
+    {
+      "cache_key": "ac09fec877f138f2b944611248273bd668a2b5c9592fd9b644af0e6fb8910bec",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1908.05731--r2-edit1/ac09fec877f138f2b944611248273bd668a2b5c9592fd9b644af0e6fb8910bec",
+      "family_id": "qasper-1908.05731",
+      "input_tokens": 71881,
+      "sentences": 120,
+      "source_hash": "cd1b645250e6927314c0a3c7d5b8175c671fcfa5fbbdefac6d40609929e69d2c",
+      "source_id": "qasper-1908.05731--r2-edit1"
+    },
+    {
+      "cache_key": "ca64a451b3411dbeabe9ba2da75f3a76b35ca5a0a258655085fffb399de7ee84",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1908.05731--r2-original/ca64a451b3411dbeabe9ba2da75f3a76b35ca5a0a258655085fffb399de7ee84",
+      "family_id": "qasper-1908.05731",
+      "input_tokens": 71881,
+      "sentences": 120,
+      "source_hash": "c77acb3be8324eb8a59c7e9c372ce3a158a1ae07431995bbf7008947b40fc527",
+      "source_id": "qasper-1908.05731--r2-original"
+    },
+    {
+      "cache_key": "20fee34f893c7c4f33a697c87257683c67641722d251469f62636f77b929c65f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1908.08917/20fee34f893c7c4f33a697c87257683c67641722d251469f62636f77b929c65f",
+      "family_id": "qasper-1908.08917",
+      "input_tokens": 98650,
+      "sentences": 156,
+      "source_hash": "0ea7204dd626bc3852707553a2d69a9706d9cfad789ab6aed44eb904f055d8e6",
+      "source_id": "qasper-1908.08917"
+    },
+    {
+      "cache_key": "1d81faad195eef31a1d13dea640795a966ffff8e20822d32cd6f7afdf27ad277",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1908.09283--r2-edit1/1d81faad195eef31a1d13dea640795a966ffff8e20822d32cd6f7afdf27ad277",
+      "family_id": "qasper-1908.09283",
+      "input_tokens": 115754,
+      "sentences": 189,
+      "source_hash": "bad60e0bc778276d062b434de9942ab04fd48fe07147c3e9753e761e37fee3cd",
+      "source_id": "qasper-1908.09283--r2-edit1"
+    },
+    {
+      "cache_key": "536178e5ec44ae30e888bf0d4353d0fafbe07e19c97b9fce071c6752c9ada507",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1908.09283--r2-original/536178e5ec44ae30e888bf0d4353d0fafbe07e19c97b9fce071c6752c9ada507",
+      "family_id": "qasper-1908.09283",
+      "input_tokens": 115754,
+      "sentences": 189,
+      "source_hash": "be612e3d541a7f7803a3626a761c269e82f644910f25d0280a7dbfd586336ee6",
+      "source_id": "qasper-1908.09283--r2-original"
+    },
+    {
+      "cache_key": "e20874cbcc9e29ce87444bdd5814b1a66375a3bd02a7e61c517224ec261b8fcd",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1908.10461--r2-edit1/e20874cbcc9e29ce87444bdd5814b1a66375a3bd02a7e61c517224ec261b8fcd",
+      "family_id": "qasper-1908.10461",
+      "input_tokens": 59774,
+      "sentences": 102,
+      "source_hash": "95162bffbcb7600d6d7cd56d07cd1d4da14867054de258174d0b588cb2eb7a79",
+      "source_id": "qasper-1908.10461--r2-edit1"
+    },
+    {
+      "cache_key": "7ffbfb9d09145cb36e1c01bbcaf26c1e8967c0a8162d9d887c51d87b3b2ed64c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1908.10461--r2-original/7ffbfb9d09145cb36e1c01bbcaf26c1e8967c0a8162d9d887c51d87b3b2ed64c",
+      "family_id": "qasper-1908.10461",
+      "input_tokens": 59774,
+      "sentences": 102,
+      "source_hash": "15a4520cf17f3eec1f1456ee3e3c4c610838a261b9c05ccac159871d93571ab4",
+      "source_id": "qasper-1908.10461--r2-original"
+    },
+    {
+      "cache_key": "8c970f84cf038165fa7d3ff5b73bbd7c7bde2dbb75106f460ec8c8b4afc107ad",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1909.00437--r2-edit1/8c970f84cf038165fa7d3ff5b73bbd7c7bde2dbb75106f460ec8c8b4afc107ad",
+      "family_id": "qasper-1909.00437",
+      "input_tokens": 138968,
+      "sentences": 227,
+      "source_hash": "c18edadf59858005d569dc28d0de4d4173f8da3b8a08b252e4714f23a15e63fa",
+      "source_id": "qasper-1909.00437--r2-edit1"
+    },
+    {
+      "cache_key": "79631b976c22012452f764aa74cdd187c3958b3caed0d4ae4050f21a57f0b838",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1909.00437--r2-original/79631b976c22012452f764aa74cdd187c3958b3caed0d4ae4050f21a57f0b838",
+      "family_id": "qasper-1909.00437",
+      "input_tokens": 138968,
+      "sentences": 227,
+      "source_hash": "b974666fa114244613b135ac83db7e89be268bc557e619d39bd8e9362b71bff9",
+      "source_id": "qasper-1909.00437--r2-original"
+    },
+    {
+      "cache_key": "21818084dc1cea773f588065800feaa960802c48cc73a836c8aa7804c5e7a904",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1909.07873--r2-edit1/21818084dc1cea773f588065800feaa960802c48cc73a836c8aa7804c5e7a904",
+      "family_id": "qasper-1909.07873",
+      "input_tokens": 144779,
+      "sentences": 245,
+      "source_hash": "224039788ded0badb8894ad82950f1e10e0c1dfad4f876cec2bb0e38f017b69f",
+      "source_id": "qasper-1909.07873--r2-edit1"
+    },
+    {
+      "cache_key": "eb92d881a6435bf30936aed5d11d0d9d55e17b71cbdfab47d747a85b4e8797d6",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1909.07873--r2-original/eb92d881a6435bf30936aed5d11d0d9d55e17b71cbdfab47d747a85b4e8797d6",
+      "family_id": "qasper-1909.07873",
+      "input_tokens": 144779,
+      "sentences": 245,
+      "source_hash": "5ecd8fef4e7c27a5834a2e10b77983b1bd0fb86f3af5277e8fa128674b1719cf",
+      "source_id": "qasper-1909.07873--r2-original"
+    },
+    {
+      "cache_key": "b9630aae492ed8ea7eccf0ff8827c1951f5eb7888ba2c3f868d8eb17e6ac5d48",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1909.08250/b9630aae492ed8ea7eccf0ff8827c1951f5eb7888ba2c3f868d8eb17e6ac5d48",
+      "family_id": "qasper-1909.08250",
+      "input_tokens": 120443,
+      "sentences": 206,
+      "source_hash": "275298938e698e3e73a1faf165431223fdec58da856cd353404ac0b1c5516670",
+      "source_id": "qasper-1909.08250"
+    },
+    {
+      "cache_key": "525122b9c8fd37a43419a293633281b6a54017c86acae9df8bfaaf498736237f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1909.08250--r2-edit1/525122b9c8fd37a43419a293633281b6a54017c86acae9df8bfaaf498736237f",
+      "family_id": "qasper-1909.08250",
+      "input_tokens": 120463,
+      "sentences": 206,
+      "source_hash": "aa3d338dba06e0a78178a1e3ffcbe13d49fde8819e557a0f0b144592016bfc55",
+      "source_id": "qasper-1909.08250--r2-edit1"
+    },
+    {
+      "cache_key": "944cfe166f93f10103459e4774a29cce348a8aa9ff77cf657f7eb278debc8b99",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1909.08250--r2-original/944cfe166f93f10103459e4774a29cce348a8aa9ff77cf657f7eb278debc8b99",
+      "family_id": "qasper-1909.08250",
+      "input_tokens": 120443,
+      "sentences": 206,
+      "source_hash": "275298938e698e3e73a1faf165431223fdec58da856cd353404ac0b1c5516670",
+      "source_id": "qasper-1909.08250--r2-original"
+    },
+    {
+      "cache_key": "94ac89560b7eb6a2fe67d1296cacbf904825e9a122787b51267cd25c9b4b67cd",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1910.03943--r2-edit1/94ac89560b7eb6a2fe67d1296cacbf904825e9a122787b51267cd25c9b4b67cd",
+      "family_id": "qasper-1910.03943",
+      "input_tokens": 120833,
+      "sentences": 208,
+      "source_hash": "342769278d521ef9ed6c5c3697517df4f354bf947c0a69e173f6efa42aa73e9b",
+      "source_id": "qasper-1910.03943--r2-edit1"
+    },
+    {
+      "cache_key": "a2825949807dc3ec19c64547f538c3c06383d7c5ae6d3ee3aa4e4bfe382cd164",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1910.03943--r2-original/a2825949807dc3ec19c64547f538c3c06383d7c5ae6d3ee3aa4e4bfe382cd164",
+      "family_id": "qasper-1910.03943",
+      "input_tokens": 120833,
+      "sentences": 208,
+      "source_hash": "79ae50ce926039253356f4c6723b5b07383128fdbc37faa8b03cb25b81a5d3f1",
+      "source_id": "qasper-1910.03943--r2-original"
+    },
+    {
+      "cache_key": "857483c11eae8517935ab7483b32fe60d0a430df26b51ef7bb6444871ec86033",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1910.07154--r2-edit1/857483c11eae8517935ab7483b32fe60d0a430df26b51ef7bb6444871ec86033",
+      "family_id": "qasper-1910.07154",
+      "input_tokens": 65451,
+      "sentences": 114,
+      "source_hash": "62c247bcb44f9c60559d8ca8768874edb8e045bea7f96e0c42bb35bdc0e29652",
+      "source_id": "qasper-1910.07154--r2-edit1"
+    },
+    {
+      "cache_key": "f3cef6ba42fae29967879c9afadbfb3d9c313ae43644312c9c55d47bbda36677",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1910.07154--r2-original/f3cef6ba42fae29967879c9afadbfb3d9c313ae43644312c9c55d47bbda36677",
+      "family_id": "qasper-1910.07154",
+      "input_tokens": 65451,
+      "sentences": 114,
+      "source_hash": "21d3f92c5b187d2630b0a7c5cfc2dbd1cff2db0c6c3fdfbe8000882ba68d7ed1",
+      "source_id": "qasper-1910.07154--r2-original"
+    },
+    {
+      "cache_key": "2eaeb57ad17cf3502fc57647d91b21169d94b96d37295a97c6ce74f4f11b2625",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1910.09916--r2-edit1/2eaeb57ad17cf3502fc57647d91b21169d94b96d37295a97c6ce74f4f11b2625",
+      "family_id": "qasper-1910.09916",
+      "input_tokens": 109918,
+      "sentences": 185,
+      "source_hash": "0a018e5745ffa5abd38ab47f3bc9db3d9f1ab71984c95ea8fab424cca7fbff95",
+      "source_id": "qasper-1910.09916--r2-edit1"
+    },
+    {
+      "cache_key": "ab7707e8801496fa9c71adfe7364cc6ae5c5e0a8f3289dc514f79c3aa38319b8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1910.09916--r2-original/ab7707e8801496fa9c71adfe7364cc6ae5c5e0a8f3289dc514f79c3aa38319b8",
+      "family_id": "qasper-1910.09916",
+      "input_tokens": 109918,
+      "sentences": 185,
+      "source_hash": "b66ba9f4e3aa039349e7c36d47451df6e3a6d9369ec8e04a0ca6e964ee85fd2d",
+      "source_id": "qasper-1910.09916--r2-original"
+    },
+    {
+      "cache_key": "2bc9bfa70e25f476a667d60448f43318ebd29bb402519b3835cd1c6c90621f74",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1910.10670/2bc9bfa70e25f476a667d60448f43318ebd29bb402519b3835cd1c6c90621f74",
+      "family_id": "qasper-1910.10670",
+      "input_tokens": 106042,
+      "sentences": 178,
+      "source_hash": "8c331461ca2925a289a53214985a0806cc90e62b7498020cff501dda78f513bb",
+      "source_id": "qasper-1910.10670"
+    },
+    {
+      "cache_key": "9af6c00c1979f59305624593ab1949d00448c96414e4f49dfaded9fee01af36e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1910.10670--r2-edit1/9af6c00c1979f59305624593ab1949d00448c96414e4f49dfaded9fee01af36e",
+      "family_id": "qasper-1910.10670",
+      "input_tokens": 106063,
+      "sentences": 178,
+      "source_hash": "061785f685eec9d645ffbcd89699f1d1f97088ae72a7d054e7b6b3c6894facf7",
+      "source_id": "qasper-1910.10670--r2-edit1"
+    },
+    {
+      "cache_key": "a3c2f9fbd7b846703569a4b354339f8e4bbf5f60cb79843bb88f42529bb86f06",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1910.10670--r2-original/a3c2f9fbd7b846703569a4b354339f8e4bbf5f60cb79843bb88f42529bb86f06",
+      "family_id": "qasper-1910.10670",
+      "input_tokens": 106042,
+      "sentences": 178,
+      "source_hash": "8c331461ca2925a289a53214985a0806cc90e62b7498020cff501dda78f513bb",
+      "source_id": "qasper-1910.10670--r2-original"
+    },
+    {
+      "cache_key": "cfc9c808bd58f77912c3a7db2a241839e2346ec24b5cfcb78d261885180547fb",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1910.10762--r2-edit1/cfc9c808bd58f77912c3a7db2a241839e2346ec24b5cfcb78d261885180547fb",
+      "family_id": "qasper-1910.10762",
+      "input_tokens": 81598,
+      "sentences": 132,
+      "source_hash": "fdd48920fd04f80b2582899490aae0a651c065546dd5d4121fdf414e98fe244d",
+      "source_id": "qasper-1910.10762--r2-edit1"
+    },
+    {
+      "cache_key": "5d8d165c8f8cfcbf4c942e975f7b6f2a5cdd30d93f860c2465ce236539203df3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1910.10762--r2-original/5d8d165c8f8cfcbf4c942e975f7b6f2a5cdd30d93f860c2465ce236539203df3",
+      "family_id": "qasper-1910.10762",
+      "input_tokens": 81598,
+      "sentences": 132,
+      "source_hash": "5fdfd71d9a680eacf01bb1b8ed264372abcce3799cd10672cb47f9cf707c70df",
+      "source_id": "qasper-1910.10762--r2-original"
+    },
+    {
+      "cache_key": "b7056ac6764e34aa5311373b3842fe80e662b78e1728839f984cf8f62ede7ba7",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1910.13793--r2-edit1/b7056ac6764e34aa5311373b3842fe80e662b78e1728839f984cf8f62ede7ba7",
+      "family_id": "qasper-1910.13793",
+      "input_tokens": 92516,
+      "sentences": 155,
+      "source_hash": "b5d9dbbc16e89d23cfca45277d1c8b0649f86ecc0ebfc388333db8506ab00ee7",
+      "source_id": "qasper-1910.13793--r2-edit1"
+    },
+    {
+      "cache_key": "c894d9eff832cdb7f3932172fca1fb48af71fc3cfa4533db3ad19d0d83b3285f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1910.13793--r2-original/c894d9eff832cdb7f3932172fca1fb48af71fc3cfa4533db3ad19d0d83b3285f",
+      "family_id": "qasper-1910.13793",
+      "input_tokens": 92516,
+      "sentences": 155,
+      "source_hash": "dce022d826132708967245a0509d0e8947285c12a946bd4747d26733c0435d15",
+      "source_id": "qasper-1910.13793--r2-original"
+    },
+    {
+      "cache_key": "b20b67c5f029f3cb16fa643d65d94635f6f5807d25bf2ff1afd599f4b7da0b67",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.00461--r2-edit1/b20b67c5f029f3cb16fa643d65d94635f6f5807d25bf2ff1afd599f4b7da0b67",
+      "family_id": "qasper-1911.00461",
+      "input_tokens": 36953,
+      "sentences": 62,
+      "source_hash": "bc687db38a241f848b5e6db890990967c7c976da7d6cdd32dcb8c9ea52d42372",
+      "source_id": "qasper-1911.00461--r2-edit1"
+    },
+    {
+      "cache_key": "d00b9497e631ff3a81f225a59998231c523e99329e50c03820e7967de552d001",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.00461--r2-original/d00b9497e631ff3a81f225a59998231c523e99329e50c03820e7967de552d001",
+      "family_id": "qasper-1911.00461",
+      "input_tokens": 36953,
+      "sentences": 62,
+      "source_hash": "6ca88bcef53ba6a2a9948db4603bdfd94d9bf2977b69f5a3cec842a537c0868e",
+      "source_id": "qasper-1911.00461--r2-original"
+    },
+    {
+      "cache_key": "1fcb3bce67fe4964b9c07bd80bdd66381e71176b177e8b30be3b98b67b0f2eaa",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.01214--r2-edit1/1fcb3bce67fe4964b9c07bd80bdd66381e71176b177e8b30be3b98b67b0f2eaa",
+      "family_id": "qasper-1911.01214",
+      "input_tokens": 154346,
+      "sentences": 262,
+      "source_hash": "fc60db5276327138cb57c77b683d418d8d58a558633e4c57f4b891f012da57df",
+      "source_id": "qasper-1911.01214--r2-edit1"
+    },
+    {
+      "cache_key": "18aa45336aadad8acbd102ade04958e3ffb6940cb99c29fbd06268652ae32013",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.01214--r2-original/18aa45336aadad8acbd102ade04958e3ffb6940cb99c29fbd06268652ae32013",
+      "family_id": "qasper-1911.01214",
+      "input_tokens": 154346,
+      "sentences": 262,
+      "source_hash": "06d08eab6a5e49f4d62b2d5b5ee7d7f965582c73a39c0d78102175cd876c65ee",
+      "source_id": "qasper-1911.01214--r2-original"
+    },
+    {
+      "cache_key": "80cd8c6fd54d42f5ae2e560cb8205151e4112773f4351c9076c6906f6f5debb3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.03642/80cd8c6fd54d42f5ae2e560cb8205151e4112773f4351c9076c6906f6f5debb3",
+      "family_id": "qasper-1911.03642",
+      "input_tokens": 108049,
+      "sentences": 186,
+      "source_hash": "9bedf359e42711dd332b9627f50bbff0781651c5eaa72f7bfd0a421f23161f31",
+      "source_id": "qasper-1911.03642"
+    },
+    {
+      "cache_key": "d847b434bcb42b612ca3d5a7678a3ef17174f6bef4ce6c013edaa2989b094635",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.03854/d847b434bcb42b612ca3d5a7678a3ef17174f6bef4ce6c013edaa2989b094635",
+      "family_id": "qasper-1911.03854",
+      "input_tokens": 67093,
+      "sentences": 118,
+      "source_hash": "75aab470c3f22e425b0c84b9e1f2c0f4c6b9b44083e3b5916928cbe41814eb6b",
+      "source_id": "qasper-1911.03854"
+    },
+    {
+      "cache_key": "125867e85d9397bacf0fe6f4565ae61fdbb433e317a40255a3bb2f49da62aac7",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.04873--r2-edit1/125867e85d9397bacf0fe6f4565ae61fdbb433e317a40255a3bb2f49da62aac7",
+      "family_id": "qasper-1911.04873",
+      "input_tokens": 55563,
+      "sentences": 96,
+      "source_hash": "ac7d3a347548fd2d7cef57b5e5f1495bb4dda4e7b48d0ed19138ee5303181f3c",
+      "source_id": "qasper-1911.04873--r2-edit1"
+    },
+    {
+      "cache_key": "544028c85af54ddbe45e91e4e89c1cb2fbe8b3e4a8e7eef54c1a3ea6c31d6320",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.04873--r2-original/544028c85af54ddbe45e91e4e89c1cb2fbe8b3e4a8e7eef54c1a3ea6c31d6320",
+      "family_id": "qasper-1911.04873",
+      "input_tokens": 55563,
+      "sentences": 96,
+      "source_hash": "a83e4f8e01ebb4501da600cf5ab5ee00471c83229f046f46ad9feda6d2ee00a0",
+      "source_id": "qasper-1911.04873--r2-original"
+    },
+    {
+      "cache_key": "c2453a1cca85b43e3f766af1412670ab1eb5ef9715199ce009c9a749f8f2d783",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.09753/c2453a1cca85b43e3f766af1412670ab1eb5ef9715199ce009c9a749f8f2d783",
+      "family_id": "qasper-1911.09753",
+      "input_tokens": 116768,
+      "sentences": 191,
+      "source_hash": "c2eedcc7df217ef3a9d2b74963572bbb84d9621874bbbcabf9eefb4d327e7a77",
+      "source_id": "qasper-1911.09753"
+    },
+    {
+      "cache_key": "cc8ce08652ff8e310bd25b11e006871415932561e4e95d3ad7253938d757b933",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.09753--r2-edit1/cc8ce08652ff8e310bd25b11e006871415932561e4e95d3ad7253938d757b933",
+      "family_id": "qasper-1911.09753",
+      "input_tokens": 116768,
+      "sentences": 191,
+      "source_hash": "3b48515f9471a017e32aeb209371d120678b0aacbe7bdad92e84ac907e5007cc",
+      "source_id": "qasper-1911.09753--r2-edit1"
+    },
+    {
+      "cache_key": "95f841cbbe41a74f6e12f1d7e6ded76e4e2c9238f1b7f0fc1f4f4fbe06ffc369",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.09753--r2-original/95f841cbbe41a74f6e12f1d7e6ded76e4e2c9238f1b7f0fc1f4f4fbe06ffc369",
+      "family_id": "qasper-1911.09753",
+      "input_tokens": 116768,
+      "sentences": 191,
+      "source_hash": "c2eedcc7df217ef3a9d2b74963572bbb84d9621874bbbcabf9eefb4d327e7a77",
+      "source_id": "qasper-1911.09753--r2-original"
+    },
+    {
+      "cache_key": "63b84fe606e2053803f1153a204e1283ae575aab2be259fdc1c87e2b226f0fb3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.11161/63b84fe606e2053803f1153a204e1283ae575aab2be259fdc1c87e2b226f0fb3",
+      "family_id": "qasper-1911.11161",
+      "input_tokens": 55603,
+      "sentences": 98,
+      "source_hash": "0a111a25de83c0f00f318df6c3b3ab502eb83472be3b8181710e7f896f6f8602",
+      "source_id": "qasper-1911.11161"
+    },
+    {
+      "cache_key": "6c5cb364b347e48a56a31eac144958cda84ea70dc5b903c479a60b0a49d11cb9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.11161--r2-edit1/6c5cb364b347e48a56a31eac144958cda84ea70dc5b903c479a60b0a49d11cb9",
+      "family_id": "qasper-1911.11161",
+      "input_tokens": 55603,
+      "sentences": 98,
+      "source_hash": "43dfa4575dc2c389408f0fdb44de2ceb2cfa9ab01e33de9e8037d24bb34ac4f0",
+      "source_id": "qasper-1911.11161--r2-edit1"
+    },
+    {
+      "cache_key": "891695bfe137446543d71d5cd1d7b048fc4b85848dda05f7299bb5f7d91ab6d9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.11161--r2-original/891695bfe137446543d71d5cd1d7b048fc4b85848dda05f7299bb5f7d91ab6d9",
+      "family_id": "qasper-1911.11161",
+      "input_tokens": 55603,
+      "sentences": 98,
+      "source_hash": "0a111a25de83c0f00f318df6c3b3ab502eb83472be3b8181710e7f896f6f8602",
+      "source_id": "qasper-1911.11161--r2-original"
+    },
+    {
+      "cache_key": "34356fd3898a92f51759e3b3f1a4b4a66a2f8e87fd635c06af14c26bda6f15af",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.12559/34356fd3898a92f51759e3b3f1a4b4a66a2f8e87fd635c06af14c26bda6f15af",
+      "family_id": "qasper-1911.12559",
+      "input_tokens": 60701,
+      "sentences": 105,
+      "source_hash": "91e832e3a05de765d36967eb04f7cad2ec7c69a40d4509d4d213eb2dffe0996c",
+      "source_id": "qasper-1911.12559"
+    },
+    {
+      "cache_key": "ee3d7f37cc84443dea251a4a1167dd6c5c77f9c8573876ac0a02a49d1c044414",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.12848--r2-edit1/ee3d7f37cc84443dea251a4a1167dd6c5c77f9c8573876ac0a02a49d1c044414",
+      "family_id": "qasper-1911.12848",
+      "input_tokens": 231565,
+      "sentences": 400,
+      "source_hash": "fed7ca8fc37033278649a82a22df1a0f039d32398d709e5cbdc939cb009e8447",
+      "source_id": "qasper-1911.12848--r2-edit1"
+    },
+    {
+      "cache_key": "8324cf333da2da0cd0884dd67db21e6723a1c4b7a7800d0d503bbf59be665a16",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.12848--r2-original/8324cf333da2da0cd0884dd67db21e6723a1c4b7a7800d0d503bbf59be665a16",
+      "family_id": "qasper-1911.12848",
+      "input_tokens": 231565,
+      "sentences": 400,
+      "source_hash": "42bb6cac6e342c68e0dd8810784b34fd3f6ce4908dd8bbe925a470bcf081e2eb",
+      "source_id": "qasper-1911.12848--r2-original"
+    },
+    {
+      "cache_key": "975d786bb3769e635922fc14f399272287d2026d59189f54952d6ec413e8cc97",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.12893--r2-edit1/975d786bb3769e635922fc14f399272287d2026d59189f54952d6ec413e8cc97",
+      "family_id": "qasper-1911.12893",
+      "input_tokens": 89788,
+      "sentences": 148,
+      "source_hash": "5f74231e36a14e4e0e6415333778ff52b3b8f5ffe109444aacabd371fd786d48",
+      "source_id": "qasper-1911.12893--r2-edit1"
+    },
+    {
+      "cache_key": "44e4dd9fb21b3bccf739aa01df32a32eecd701bba7ecf85a86d2a4694adf42ae",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1911.12893--r2-original/44e4dd9fb21b3bccf739aa01df32a32eecd701bba7ecf85a86d2a4694adf42ae",
+      "family_id": "qasper-1911.12893",
+      "input_tokens": 89788,
+      "sentences": 148,
+      "source_hash": "4fc45ee4c5cbdfa35b4cc1322bcccd79450a41cf9ad6e34b8dba618b79d0735f",
+      "source_id": "qasper-1911.12893--r2-original"
+    },
+    {
+      "cache_key": "07261751dc99a0395721e0476dbb57507d231759847797373e38d8d1b4c96fc4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1912.00342--r2-edit1/07261751dc99a0395721e0476dbb57507d231759847797373e38d8d1b4c96fc4",
+      "family_id": "qasper-1912.00342",
+      "input_tokens": 144088,
+      "sentences": 236,
+      "source_hash": "3017b922c6fc426fc362a53e21401b2c72fd29b4c6f4b3b974fb526c7b6b26e7",
+      "source_id": "qasper-1912.00342--r2-edit1"
+    },
+    {
+      "cache_key": "b6ce8dc84409ab24aeb66bb8ad43fb4b1d303eddd46d0417d6cabeb59058044d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1912.00342--r2-original/b6ce8dc84409ab24aeb66bb8ad43fb4b1d303eddd46d0417d6cabeb59058044d",
+      "family_id": "qasper-1912.00342",
+      "input_tokens": 144088,
+      "sentences": 236,
+      "source_hash": "f5c8cf57265291af90d24d4765ae7d8b35e4b52c2927b3e27c6fe3b629ad1aa0",
+      "source_id": "qasper-1912.00342--r2-original"
+    },
+    {
+      "cache_key": "8eda9a55953bbcf5d9ccb76cbdd05c718068b0276965b480e016eb98b974692c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1912.06203--r2-edit1/8eda9a55953bbcf5d9ccb76cbdd05c718068b0276965b480e016eb98b974692c",
+      "family_id": "qasper-1912.06203",
+      "input_tokens": 123538,
+      "sentences": 206,
+      "source_hash": "2629e08b5bb1b84c1521bd04c2ae59ce70f5b1ab306f30ce24cb30a7a48849fb",
+      "source_id": "qasper-1912.06203--r2-edit1"
+    },
+    {
+      "cache_key": "cc56d22dd37c675ce29e9f210064c52c4a7f50c64ff1164215f4dbd2c95c1636",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1912.06203--r2-original/cc56d22dd37c675ce29e9f210064c52c4a7f50c64ff1164215f4dbd2c95c1636",
+      "family_id": "qasper-1912.06203",
+      "input_tokens": 123538,
+      "sentences": 206,
+      "source_hash": "461787fdf20d8cb295930daa4134ef03642be02fc7ed0e23d1f16f699e3821e4",
+      "source_id": "qasper-1912.06203--r2-original"
+    },
+    {
+      "cache_key": "3f1ce4537b2abba2fcccb45ab8089bdda8fa73d02a5346ad6907239101a08f96",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1912.07076--r2-edit1/3f1ce4537b2abba2fcccb45ab8089bdda8fa73d02a5346ad6907239101a08f96",
+      "family_id": "qasper-1912.07076",
+      "input_tokens": 129930,
+      "sentences": 213,
+      "source_hash": "4b9dcf83fb34145a7412cd04550d508d220c5b243edb82264bbe6c980805edd1",
+      "source_id": "qasper-1912.07076--r2-edit1"
+    },
+    {
+      "cache_key": "fab79e4d7c05cf0f2b4e8c5ac94d709ea6ae59653d254bb4fdf155d8c9f3d77f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1912.07076--r2-original/fab79e4d7c05cf0f2b4e8c5ac94d709ea6ae59653d254bb4fdf155d8c9f3d77f",
+      "family_id": "qasper-1912.07076",
+      "input_tokens": 130488,
+      "sentences": 214,
+      "source_hash": "802b13556fea406a5a0ba099047d83935cc4dbfc881e642e40b068f155f53915",
+      "source_id": "qasper-1912.07076--r2-original"
+    },
+    {
+      "cache_key": "4f86aaad9955b4a51e9f3671432115608da9ad550c8e0bdad275b3938da0c289",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1912.11585--r2-edit1/4f86aaad9955b4a51e9f3671432115608da9ad550c8e0bdad275b3938da0c289",
+      "family_id": "qasper-1912.11585",
+      "input_tokens": 71801,
+      "sentences": 103,
+      "source_hash": "9caa9de02a05fb634ae5ee684fc64724cc0fd566a24dece1e757d2aa3862dad9",
+      "source_id": "qasper-1912.11585--r2-edit1"
+    },
+    {
+      "cache_key": "cc034cab7a90e3f288b518e44bffe6f182ca4bd4d369e973bafd51f3659540a5",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-1912.11585--r2-original/cc034cab7a90e3f288b518e44bffe6f182ca4bd4d369e973bafd51f3659540a5",
+      "family_id": "qasper-1912.11585",
+      "input_tokens": 71801,
+      "sentences": 103,
+      "source_hash": "7c7b023ab5afe1007fdf1409c041e54dab04370b1c3e59df035b9d5035d41701",
+      "source_id": "qasper-1912.11585--r2-original"
+    },
+    {
+      "cache_key": "c566aa8d57365447f5755d99bf682712361ce2c49339e69c96f45cb090b6a01d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2001.05540--r2-edit1/c566aa8d57365447f5755d99bf682712361ce2c49339e69c96f45cb090b6a01d",
+      "family_id": "qasper-2001.05540",
+      "input_tokens": 58130,
+      "sentences": 99,
+      "source_hash": "17f7663fd204bed87a20f87ba8e13df9a1596194387e3e51434b92dbd3d3a8e6",
+      "source_id": "qasper-2001.05540--r2-edit1"
+    },
+    {
+      "cache_key": "c661a7541ef9765cf5123e4d8f242c03c128d49498fbaedb6ea37b7f69370a52",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2001.05540--r2-original/c661a7541ef9765cf5123e4d8f242c03c128d49498fbaedb6ea37b7f69370a52",
+      "family_id": "qasper-2001.05540",
+      "input_tokens": 58130,
+      "sentences": 99,
+      "source_hash": "3a385df15d3b7da2e07702e1536af26b70ed44034f3bee276c7fe495b15b8559",
+      "source_id": "qasper-2001.05540--r2-original"
+    },
+    {
+      "cache_key": "4016bad648b7152027f6f7834988115bd56e36cb9a08e9eca60e8485298f1197",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2002.12699--r2-edit1/4016bad648b7152027f6f7834988115bd56e36cb9a08e9eca60e8485298f1197",
+      "family_id": "qasper-2002.12699",
+      "input_tokens": 142433,
+      "sentences": 239,
+      "source_hash": "0ea104afcf90be6423a91dadc4657ad2d80ddf01cc67fa23590c3ba7f58396ea",
+      "source_id": "qasper-2002.12699--r2-edit1"
+    },
+    {
+      "cache_key": "31990e9af044be80fd0fe6845476229e304b3441dfabd4e0692e4534de0217e9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2002.12699--r2-original/31990e9af044be80fd0fe6845476229e304b3441dfabd4e0692e4534de0217e9",
+      "family_id": "qasper-2002.12699",
+      "input_tokens": 142433,
+      "sentences": 239,
+      "source_hash": "f72a2452dc1f88e2411fc6de5e7900e32a459e1c635eccafee0908dee0df641b",
+      "source_id": "qasper-2002.12699--r2-original"
+    },
+    {
+      "cache_key": "39df26eb8e4a6122203081756d83acc1c7dc154fc40d0920e36f1ee14cc99025",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2003.07459/39df26eb8e4a6122203081756d83acc1c7dc154fc40d0920e36f1ee14cc99025",
+      "family_id": "qasper-2003.07459",
+      "input_tokens": 96302,
+      "sentences": 163,
+      "source_hash": "19cfced36a255c1c2cc51b04cff1f6ef435b0177862055f466370b932659d13a",
+      "source_id": "qasper-2003.07459"
+    },
+    {
+      "cache_key": "4804c2ee66269c27862a4d81e848891b456995c7f61c8a88b40b3c887c6475a5",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2003.09244--r2-edit1/4804c2ee66269c27862a4d81e848891b456995c7f61c8a88b40b3c887c6475a5",
+      "family_id": "qasper-2003.09244",
+      "input_tokens": 165893,
+      "sentences": 284,
+      "source_hash": "303a955f705d6d284387aae8b6e8795fbb3e72272b571878ad9b9766e780c3f8",
+      "source_id": "qasper-2003.09244--r2-edit1"
+    },
+    {
+      "cache_key": "19163c948a265899cc625a701009113a3d387f6f59fc4c70eaae3e4f863a3184",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2003.09244--r2-original/19163c948a265899cc625a701009113a3d387f6f59fc4c70eaae3e4f863a3184",
+      "family_id": "qasper-2003.09244",
+      "input_tokens": 165893,
+      "sentences": 284,
+      "source_hash": "8ef6a7b3f301c3650b34d630f6ce8833c337d3718839adce0195983ceaf8ba30",
+      "source_id": "qasper-2003.09244--r2-original"
+    },
+    {
+      "cache_key": "73805977478a6370c46b83da79e58406a3c5256555bc77673c7919139a5e9071",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2003.11528--r2-edit1/73805977478a6370c46b83da79e58406a3c5256555bc77673c7919139a5e9071",
+      "family_id": "qasper-2003.11528",
+      "input_tokens": 88039,
+      "sentences": 140,
+      "source_hash": "bef6f00b919e1b5d205c4375bc774a7d4dc10f99ccfaa3144b421a268f39b41e",
+      "source_id": "qasper-2003.11528--r2-edit1"
+    },
+    {
+      "cache_key": "b43e6909eb46565eb1ff7bdc94f51326b4610b2bd19743948fbde6a91cd17263",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2003.11528--r2-original/b43e6909eb46565eb1ff7bdc94f51326b4610b2bd19743948fbde6a91cd17263",
+      "family_id": "qasper-2003.11528",
+      "input_tokens": 88039,
+      "sentences": 140,
+      "source_hash": "66758042d70bcffb7ca8a184cb2cb7dbf72f0390e250186847d4754735db088e",
+      "source_id": "qasper-2003.11528--r2-original"
+    },
+    {
+      "cache_key": "559e6dc3786e37478ba6efef30d0fa13534d3604e318777b2203ea3c636c2c4d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2003.11687--r2-edit1/559e6dc3786e37478ba6efef30d0fa13534d3604e318777b2203ea3c636c2c4d",
+      "family_id": "qasper-2003.11687",
+      "input_tokens": 56247,
+      "sentences": 98,
+      "source_hash": "3f3f712a15d94ce126823ac1d15c30f15bc4846ca24594f9c3590e17a7921675",
+      "source_id": "qasper-2003.11687--r2-edit1"
+    },
+    {
+      "cache_key": "4413f466ac4f37b2e714f8ef6a39d249ef29cc35ff279a389609c7d25c4570b7",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2003.11687--r2-original/4413f466ac4f37b2e714f8ef6a39d249ef29cc35ff279a389609c7d25c4570b7",
+      "family_id": "qasper-2003.11687",
+      "input_tokens": 56247,
+      "sentences": 98,
+      "source_hash": "dcf33ec21131fd5cf65f7d0e9197e4f8eb46a8c592cb9a4fbd0d94aa048c8b41",
+      "source_id": "qasper-2003.11687--r2-original"
+    },
+    {
+      "cache_key": "8d8a6632f0c5565fc2f6796d2f07255e1533b0b3fcc98371c8490a3a60aa1781",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2003.12450--r2-edit1/8d8a6632f0c5565fc2f6796d2f07255e1533b0b3fcc98371c8490a3a60aa1781",
+      "family_id": "qasper-2003.12450",
+      "input_tokens": 18587,
+      "sentences": 34,
+      "source_hash": "784eac24bdced36a71f517af0b5dbc56e50fc6db14ab5b1010e027dbd7f4d5b2",
+      "source_id": "qasper-2003.12450--r2-edit1"
+    },
+    {
+      "cache_key": "29dfc20ac52c20eed37b85cb9be731ce751e91e0de63f7790bfac822b6e0103d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2003.12450--r2-original/29dfc20ac52c20eed37b85cb9be731ce751e91e0de63f7790bfac822b6e0103d",
+      "family_id": "qasper-2003.12450",
+      "input_tokens": 18587,
+      "sentences": 34,
+      "source_hash": "12fb0bf8a4af9eb0df72298a3069381182ca22d673a1de2bd30f0b5950a64b8e",
+      "source_id": "qasper-2003.12450--r2-original"
+    },
+    {
+      "cache_key": "38959a5140cda87c49fcb632a2322dea54cd49ef1ad32ebf3b2195f720eea3a8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2004.02334--r2-edit1/38959a5140cda87c49fcb632a2322dea54cd49ef1ad32ebf3b2195f720eea3a8",
+      "family_id": "qasper-2004.02334",
+      "input_tokens": 121325,
+      "sentences": 195,
+      "source_hash": "0e97bd1684c53e8eb5e016f36076b0e3a8937dfdc290c2cc93c70965903b6be7",
+      "source_id": "qasper-2004.02334--r2-edit1"
+    },
+    {
+      "cache_key": "619fc7c6d9a7628d99cd2b72c09d5ce3bb7ea89f2fd1770abb3194abdaaafe74",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/qasper-2004.02334--r2-original/619fc7c6d9a7628d99cd2b72c09d5ce3bb7ea89f2fd1770abb3194abdaaafe74",
+      "family_id": "qasper-2004.02334",
+      "input_tokens": 121325,
+      "sentences": 195,
+      "source_hash": "743c4b7bee821c52c2bf1184f74bde2bcd17c584b01b44df529514f3c32afccf",
+      "source_id": "qasper-2004.02334--r2-original"
+    },
+    {
+      "cache_key": "82485d09840e4b4656b73257a5f972d182c5df6beb072470d2d5393c5ae7baff",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_004_style_blog_num_001/82485d09840e4b4656b73257a5f972d182c5df6beb072470d2d5393c5ae7baff",
+      "family_id": "rf-fictionalqa-event_004",
+      "input_tokens": 11074,
+      "sentences": 24,
+      "source_hash": "8f5a7e415e642ba96496c97b1c98ba97161964605ec2e9e76e4e064417339aa0",
+      "source_id": "rf-fictionalqa-event_004_style_blog_num_001"
+    },
+    {
+      "cache_key": "7d318a80282d6e0da813948d49c105a7881b94c4f84a478541990e3ad60931ee",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_034_style_encyclopedia_num_000/7d318a80282d6e0da813948d49c105a7881b94c4f84a478541990e3ad60931ee",
+      "family_id": "rf-fictionalqa-event_034",
+      "input_tokens": 13186,
+      "sentences": 26,
+      "source_hash": "27ab1a53b42b8746b02d32343d5198f74cf999b4e6fd4bb54314722e37315e65",
+      "source_id": "rf-fictionalqa-event_034_style_encyclopedia_num_000"
+    },
+    {
+      "cache_key": "9c2fb572323746dcf4da839954d8240080b0d80e1cbebeefe97ea92e1c5decf9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_066_style_corporate_num_001/9c2fb572323746dcf4da839954d8240080b0d80e1cbebeefe97ea92e1c5decf9",
+      "family_id": "rf-fictionalqa-event_066",
+      "input_tokens": 13611,
+      "sentences": 29,
+      "source_hash": "a379cb18c25aa1d718a446fbdb6b7bcb85e9a85c1d2077e93a3f55303b5fadc1",
+      "source_id": "rf-fictionalqa-event_066_style_corporate_num_001"
+    },
+    {
+      "cache_key": "87f79dbd09f98dbfd44a8317f6fe453f6439a1b07c1565b9cd3c98bf6699aa27",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_099_style_blog_num_001/87f79dbd09f98dbfd44a8317f6fe453f6439a1b07c1565b9cd3c98bf6699aa27",
+      "family_id": "rf-fictionalqa-event_099",
+      "input_tokens": 13530,
+      "sentences": 28,
+      "source_hash": "dca052e327440870f8d6c428a66bd7065aa443ce467e1766e00ab622146e4345",
+      "source_id": "rf-fictionalqa-event_099_style_blog_num_001"
+    }
+  ]
+}

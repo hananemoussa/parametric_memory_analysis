@@ -1,0 +1,20 @@
+{
+  "code_sha256": "8fbc2c307baac1d27fa492949248bc5e149632e71ee1dfaab7c4a96bc4218336",
+  "completed_questions": 144,
+  "config_sha256": "7619089733339c0ef02701a3bba195aa12e95217d39ad66a999037043f4ddb66",
+  "outputs": {
+    "dev": {
+      "path": "manifests/entigraph_extensions/dev_part-06.jsonl.gz",
+      "rows": 203,
+      "sha256": "0241e7fe542c88dc36e9ce6ecbc1be9f54b867a3bcdb4c1ee9008a688d14642f"
+    },
+    "test": {
+      "path": "manifests/entigraph_extensions/test_part-06.jsonl.gz",
+      "rows": 805,
+      "sha256": "4c37178cffb8c51307cb48e9ff95e76a5c7096ee4d995efbed0efebabf057e4a"
+    }
+  },
+  "part": 6,
+  "questions": 144,
+  "status": "ok"
+}

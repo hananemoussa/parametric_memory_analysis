@@ -1,0 +1,10 @@
+{
+  "audit_sha256": "fd2662f3a3b9d6f41ad0b283965c0aa7a0fab2a1472dece7e275a08b5a52583e",
+  "exception": "",
+  "job_id": "8585744",
+  "native16k_factors_bit_equal": false,
+  "port_sha256": "8f7727c458352e169908d8a1a8aa231b3b99ade1cdd1faec392f5ed67d7ed6a3",
+  "source": "Artificial development shape fixtures; no test questions or scores",
+  "status": "failed",
+  "traceback": "Traceback (most recent call last):\n  File \"/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/scripts/check_ga_memory_execution.py\", line 20, in <module>\n    report['native16k_factors_bit_equal']=weights_hash(actual)==expected;assert report['native16k_factors_bit_equal'];del actual,stats,rng;restore(changed);writer.restore_source_free_state();gc.collect();torch.cuda.empty_cache();write_json(path,report)\nAssertionError\n"
+}

@@ -1,0 +1,48 @@
+Progress check — 2026-11-18 16:45 UTC
+
+Completed
+- GA and D2L: all 265 natural-data evaluation shards each, 20,560 successful reads each. This covers the base documents, length, position, document load, identical/irrelevant-context controls, and concatenated/replaced documents.
+- All three methods: released BioCite/FictionalQA retention, released alternate-wording evaluation, and all 24 matched-prompt/MuSiQue shards each (13,824 reads per method).
+- GA and D2L: unrelated-task preservation on 64 document adapters and 290 unique probes, 55,680 reads each; crossed document/probe intervals are available.
+- GA and D2L: 64 natural boundary contexts/320 questions and 64 native append/replacement contexts each.
+- GA and D2L: BioCite 0/1/2/3 edits and merger development selection. Held-out merger tests are queued, so no merger ranking is reported.
+
+Still running or queued
+- LIFT natural scaling:24/265 scored shards; full teacher jobs and remaining training/read jobs continue.
+- LIFT preservation:9/32 scored shards at summary refresh; additional reads are running.
+- LIFT BioCite edits:17/32 scored shards at summary refresh.
+- LIFT extra optimization seeds:32/64 documents scored for each extra seed; training continues.
+- All-stored-document recall: GA16/24 scored shards, four running; D2L queued; LIFT waits for the corresponding memories.
+- Held-out merger tests: GA/D2L ready and queued for priority; LIFT waits for remaining document adapters and development selection.
+
+Results worth examining
+1. Matched official prompt, 320 FictionalQA questions on 64 documents:
+   Method    MC accuracy    Generated-answer exact match
+   GA          70.3%                  18.1%
+   D2L         67.2%                   2.5%
+   LIFT        70.0%                  21.9%
+   The recognition/generation difference persists with identical input prompts. It is not explained solely by the earlier prompt mismatch. Exact match remains sensitive to answer wording/verbosity, and candidate-scoring differs from free generation; this is not proof of an equal-sized difference in stored information.
+
+2. Same 320 FictionalQA target questions with surrounding PG-19 text:
+   Method    Original document    4K tokens    16K tokens    128K tokens
+   GA             70.3%             66.3%        43.4%          33.4%
+   D2L            67.2%             35.3%        28.4%          29.7%
+   Scores are adapter-only MC accuracy. Recall falls as unrelated text grows. Original documents are 706–1,379 tokens. These data do not support treating flat long-context scores near baseline as successful retention.
+
+3. MuSiQue, 64 answerable main questions, official LongBench prompt:
+   Method    No-memory F1    Adapter-only F1    Full-context F1
+   GA            5.0              17.1               25.1
+   D2L           5.0               5.6               25.4
+   LIFT          5.0              18.1               25.4
+   F1 is on a 0–100 scale. Conditional reasoning-gap denominators remain small: 0 groups for GA/D2L and 5 for LIFT where every constituent question is correct. Do not interpret those conditional scores as a reliable ranking of reasoning ability.
+
+4. Activating natural-document adapters reduces unrelated-task performance in the completed GA/D2L tests. On GSM8K the average change is −30.2 percentage points for GA and−29.2 for D2L versus the unadapted reader. This measures behavior with the adapter active, not permanent damage to the base model. Other task scores and crossed intervals are in robust_evals/summary.json; LIFT is partial.
+
+Operations
+Queue at this check: {'PENDING': 367, 'RUNNING': 22} (Slurm tasks, not independent experiments).
+No failed jobs or unsatisfiable dependencies found. Remaining delays are ordinary scheduler priority, array concurrency limits, and genuine upstream teacher/training dependencies. No retries or recipe changes were necessary.
+
+Current coverage: reports/analysis_plan_coverage.md
+Full live numbers: reports/robust_evals/summary.json and reports/natural_replacement_summary.json
+Dated snapshot: reports/progress/20261118T164552Z
+The PDF remains the earlier reviewed snapshot; this progress note and live summaries contain the newly completed results.

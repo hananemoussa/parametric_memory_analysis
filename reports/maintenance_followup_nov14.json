@@ -1,0 +1,36 @@
+{
+  "created_utc": "2026-11-15T01:10:27.016189+00:00",
+  "jobs": {
+    "lift_variant11_train_read": 8592924,
+    "lift_variant6_full_continuation": 8592925,
+    "lift_variant7_full_continuation": 8592926,
+    "lift_variant8_full_continuation": 8592927,
+    "lift_variant9_full_continuation": 8592928,
+    "controlled_read_oom_recovery": 8592929,
+    "controlled_worker1_continuation": 8592930,
+    "controlled_worker2_continuation": 8592931,
+    "controlled_worker3_continuation": 8592932,
+    "ga_readable_sft_exposure": 8592933
+  },
+  "reasons": [
+    "LIFT variant11 training OOM on40GB needs full80GBtraining continuation",
+    "Controlled LIFT read OOM rows need archived80GBretry",
+    "GA readable SFT audit must distinguish tokenized torch archives mislabeled .jsonl"
+  ],
+  "lift_variant_barrier_dependencies": [
+    8590736,
+    8590737,
+    8591134,
+    8591135,
+    8591136,
+    8591137,
+    8591138,
+    8591139,
+    8592924,
+    8592925,
+    8592926,
+    8592927,
+    8592928
+  ],
+  "controlled_recovery_policy": "Archive only OOM rows and original consolidated results; reuse valid rows with original timing provenance; retain genuine native teacher failures. Active worker continuations run once after originals."
+}

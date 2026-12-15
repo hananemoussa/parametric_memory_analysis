@@ -1,0 +1,841 @@
+{
+  "construction_audits": [
+    {
+      "dependent_preparation_held_until_audit_passes": true,
+      "job": 8569164,
+      "model_results_used": false,
+      "reason": "Initial four-block layout moved anchor25 across its predeclared relative-position band",
+      "resolution": "Preserve unused variant construction as variants_draft_v1; rebuild independent4K blocks and dependent16K/position sources; verify every anchor band at all lengths"
+    }
+  ],
+  "controlled_qa1_user_decision": {
+    "families": 31,
+    "model_results_used_for_selection": false,
+    "ordinary_qa1_families": 64,
+    "qa2_qa3_families": 64,
+    "structural_search_exclusions": 61
+  },
+  "data_construction_repairs": [
+    {
+      "job": "8570384_1",
+      "reason": "Single-support sentence targeting must account for preceding relocated facts and both native framing offsets. Retained initial unusedqa1construction asdraft; no controlled model jobs ran."
+    },
+    {
+      "job": "8570384_1",
+      "reason": "Before any model evaluation, improve deterministic single-sentence placement search: include boundary endpoints and vary non-support placements to satisfy exact total token length. Prior search-exhaustion records retained; successful byte-preserving constructions reused."
+    }
+  ],
+  "entigraph_access": "Unblocked: both pinned checkpoints downloaded and hashed; all submitted jobs released",
+  "failure_isolation_repairs": [
+    {
+      "original_teacher_shard": "8568210_12",
+      "policy": "Reuse five successful sources, retain exhausted native failure without retry, process two unreached sources; native recipe unchanged",
+      "primary_training_dependency_updated": "8568286_12",
+      "recovery": 8572857,
+      "seed_dependency_barrier": 8572859,
+      "source_id": "qasper-1807.08089",
+      "status": "writer_error"
+    }
+  ],
+  "infrastructure_incidents": [
+    {
+      "action": "One bounded Slurm requeue of same jobs, resume exact cached predictions",
+      "affected_jobs": [
+        "8568008_0",
+        "8568008_2"
+      ],
+      "cause": "New full evaluation-harness checkout exceeded500000-file project limit",
+      "dependent_retry": "Retrieval GA elements0/2 were cancelled by Slurm when upstream quota jobs failed; requeued once and dependencies refreshed after upstream requeue.",
+      "kind": "ESS inode quota",
+      "resolution": "Sparse checkout of required official task directories; approximately16000 inodes recovered; no source or result deletion",
+      "scientific_classification": "infrastructure interruption, not a model failure"
+    },
+    {
+      "kind": "GA128K native merge OOM on80GB",
+      "affected_shards": [
+        2,
+        4,
+        5
+      ],
+      "affected_sources": 6,
+      "resolution_pending": "Feature-tiled calls to unchanged native BF16 merge; CPUexact tests passed; GPUgate required",
+      "gate": 8574990,
+      "recovery": 8574991,
+      "successful_memory_and_read_reuse": "Unchanged recipe caches; valid reads reused only with identical manifests,prompt hash,memory hash",
+      "no_source_or_question_changes": true
+    }
+  ],
+  "jobs": {
+    "babilong_support_mapping": 8569535,
+    "babilong_test_support_mapping": 8569584,
+    "benchmark_d2l": 8572721,
+    "benchmark_data": 8568492,
+    "benchmark_ga": 8568602,
+    "benchmark_lift_requests": 8568698,
+    "benchmark_lift_train_read": 8568704,
+    "benchmark_runtime": 8568458,
+    "benchmark_teacher": 8568703,
+    "composition_deployment_gate": 8570163,
+    "composition_dev_d2l": 8572722,
+    "composition_dev_data": 8569560,
+    "composition_dev_ga": 8569567,
+    "composition_dev_lift_requests": 8569569,
+    "composition_dev_lift_train_read": 8569812,
+    "composition_dev_sweep_d2l": 8585804,
+    "composition_dev_sweep_ga": 8570170,
+    "composition_dev_sweep_lift": 8570176,
+    "composition_dev_teacher": 8569585,
+    "composition_selection_d2l": 8585805,
+    "composition_selection_ga": 8570171,
+    "composition_selection_lift": 8570177,
+    "composition_test_d2l": 8585806,
+    "composition_test_ga": 8585808,
+    "composition_test_lift": 8570554,
+    "controlled_babilong_d2l": 8572874,
+    "controlled_babilong_data": 8570384,
+    "controlled_babilong_ga": 8572873,
+    "controlled_babilong_lift_requests": 8572876,
+    "controlled_babilong_lift_train_read": 8572878,
+    "controlled_babilong_qa1_approved_rebuild": 8572706,
+    "controlled_babilong_seal": 8572872,
+    "controlled_babilong_teacher": 8572877,
+    "cost_base": 8569400,
+    "cost_d2l": 8572725,
+    "cost_ga": 8569401,
+    "cost_lift": 8569403,
+    "d2l_execution_gate": 8572687,
+    "dense_index": 8572798,
+    "entigraph_adapted_development": 8585843,
+    "entigraph_base_development": 8585842,
+    "entigraph_development_gate": 8585844,
+    "entigraph_paired_summary": 8585846,
+    "entigraph_paired_test": 8585845,
+    "incremental_d2l": 8572724,
+    "incremental_data": 8570256,
+    "incremental_ga": 8570265,
+    "incremental_lift_requests": 8570273,
+    "incremental_lift_train_read": 8570275,
+    "incremental_teacher": 8570274,
+    "native_lift_check": 8572688,
+    "native_maintenance_d2l": 8585807,
+    "native_maintenance_ga": 8585809,
+    "packing_parity": 8568761,
+    "paired_variant_data": 8568402,
+    "partition_coverage": 8569811,
+    "partition_d2l": 8572723,
+    "partition_data": 8569807,
+    "partition_ga": 8570001,
+    "pg19_train_extension": 8568285,
+    "preservation_d2l": 8572727,
+    "preservation_data": 8569022,
+    "preservation_ga": 8572733,
+    "preservation_lift": 8570553,
+    "primary_d2l": 8572719,
+    "primary_data": 8567919,
+    "primary_ga": 8568008,
+    "primary_lift_requests": 8568148,
+    "primary_lift_train_read": 8568286,
+    "primary_reads": 8567982,
+    "primary_teacher": 8568210,
+    "primary_teacher_completion": 8572859,
+    "primary_teacher_shard12_recovery": 8572857,
+    "read_extensions_d2l": 8572726,
+    "read_extensions_ga": 8568939,
+    "read_extensions_lift": 8568941,
+    "read_extensions_prepare": 8568905,
+    "retrieval_d2l": 8572811,
+    "retrieval_ga": 8572800,
+    "retrieval_lift": 8572812,
+    "retrieval_reads": 8572799,
+    "seed_data": 8569457,
+    "seed_lift_train_read": 8570552,
+    "variant_d2l": 8572720,
+    "variant_ga": 8568605,
+    "variant_layout_audit": 8569164,
+    "variant_lift_requests": 8570549,
+    "variant_lift_train_read": 8570551,
+    "variant_reads": 8568418,
+    "variant_teacher": 8570550,
+    "writeup_nov16": 8569333,
+    "writeup_nov17": 8569334,
+    "ga_128k_execution_gate": 8585782,
+    "ga_variant_128k_recovery": 8574991,
+    "d2l_cache_execution_gate": 8585745,
+    "nov14_recovery_d2l_primary": 8585783,
+    "nov14_recovery_d2l_variants": 8585784,
+    "nov14_recovery_d2l_benchmarks": 8585785,
+    "nov14_recovery_d2l_retrieval": 8585795,
+    "nov14_recovery_d2l_read_extensions": 8585796,
+    "nov14_recovery_d2l_preservation": 8585797,
+    "nov14_recovery_d2l_partitions": 8585798,
+    "nov14_recovery_d2l_incremental": 8585799,
+    "nov14_recovery_d2l_controlled_babilong": 8585800,
+    "nov14_recovery_d2l_composition_dev": 8585801,
+    "nov14_recovery_ga_variants": 8585802,
+    "nov14_recovery_ga_preservation": 8585803
+  },
+  "known_current_blockers": [
+    "Schedulerpriority/resources: no running jobs at latestcheck",
+    "GA128K memoryexecution compatibility gate8574990 pending; recovery8574991 and remainingvariants depend on it",
+    "NativeQwen3LIFT corrected norm reload check8572688 pending",
+    "DenseGPUindex8572798 pending",
+    "PrimaryLIFTteacher exhaustedsource retained; unreachedsource recovery8572857 pending",
+    "EntiGraph development8573013/8573014 queued; test remains behind development gate"
+  ],
+  "project_root": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis",
+  "resource_policy_update": {
+    "jobs": [
+      8568605,
+      8568631,
+      8568602,
+      8568704,
+      8568286,
+      8569536,
+      8569812,
+      8569069,
+      8569071,
+      8568826,
+      8568828,
+      8568939,
+      8568941,
+      8569567,
+      8570001
+    ],
+    "reason": "Long sources, simultaneous plain/wrapped readers, and resident source adapters exceed40GB. Use80GBquad for memory-heavy evaluation; originalGAprimary already running retained."
+  },
+  "scheduling": "One-GPU arrays on preemptible-nextgen,preemptible-quad; native72B teacher4GPU arrays on preemptible-quad; no automatic retry loop",
+  "scientific_scope": "All requested axes remain in scope with execution/analysis paths. Completed scored testshards60; queued pipelines and validation gates are not completed experiments.",
+  "superseded_jobs": [
+    {
+      "job": 8568328,
+      "reason": "Cancelled preparation before seal to hold anchor positions fixed across load and length changes"
+    },
+    {
+      "job": 8568479,
+      "reason": "Cancelled benchmark preparation before seal to reserve entire development repositories"
+    },
+    {
+      "job": 8568485,
+      "reason": "Missing official scorer dependency nltk; installed in isolated benchmark_site"
+    },
+    {
+      "job": 8568604,
+      "reason": "Native RepoQA teacher request plus8000 output exceeded16K context; explicit32K serving window now used"
+    },
+    {
+      "job": 8568632,
+      "reason": "Pending teacher replaced so submitted Slurm command uses32K window"
+    },
+    {
+      "job": 8568643,
+      "reason": "Replaced dependency after teacher resubmission"
+    },
+    {
+      "job": 8568019,
+      "reason": "All24 shards failed writing on40GB A100. Retry uses official iterative mode, local chunk microbatch1, native CPU merge,80GB quad; development parity gate required; old failures preserved."
+    },
+    {
+      "job": 8568827,
+      "reason": "Dependency cancelled after40GB primaryD2L OOM; replaced by gated recovery."
+    },
+    {
+      "job": 8568940,
+      "reason": "Dependency cancelled after40GB primaryD2L OOM; replaced by gated recovery."
+    },
+    {
+      "job": 8569070,
+      "reason": "Dependency cancelled after40GB primaryD2L OOM; replaced by gated recovery."
+    },
+    {
+      "job": 8570172,
+      "reason": "Pending64-task array grouped into16tasks\u00d74families to respect per-user submission limit; all64families retained."
+    },
+    {
+      "job": 8570175,
+      "reason": "Pending64-task array grouped into16tasks\u00d74families to respect per-user submission limit; all64families retained."
+    },
+    {
+      "job": 8570178,
+      "reason": "Pending64-task array grouped into16tasks\u00d74families to respect per-user submission limit; all64families retained."
+    },
+    {
+      "job": 8568553,
+      "reason": "NativeQwen3training completed; export equality failed. RemoveAccelerate training autocast wrapper for matched inference and record full diagnostic logits."
+    },
+    {
+      "job": 8568419,
+      "pipeline_key": "variant_lift_requests",
+      "reason": "Variant nativePG19teacher request exceeded16K. Explicit32Kserving update; preserve sentence/output policy and rebuild dependent jobs."
+    },
+    {
+      "job": 8568607,
+      "pipeline_key": "variant_teacher",
+      "reason": "Variant nativePG19teacher request exceeded16K. Explicit32Kserving update; preserve sentence/output policy and rebuild dependent jobs."
+    },
+    {
+      "job": 8568631,
+      "pipeline_key": "variant_lift_train_read",
+      "reason": "Variant nativePG19teacher request exceeded16K. Explicit32Kserving update; preserve sentence/output policy and rebuild dependent jobs."
+    },
+    {
+      "job": 8569536,
+      "pipeline_key": "seed_lift_train_read",
+      "reason": "Variant nativePG19teacher request exceeded16K. Explicit32Kserving update; preserve sentence/output policy and rebuild dependent jobs."
+    },
+    {
+      "job": 8569071,
+      "pipeline_key": "preservation_lift",
+      "reason": "Variant nativePG19teacher request exceeded16K. Explicit32Kserving update; preserve sentence/output policy and rebuild dependent jobs."
+    },
+    {
+      "job": 8570271,
+      "pipeline_key": "composition_test_lift",
+      "reason": "Variant nativePG19teacher request exceeded16K. Explicit32Kserving update; preserve sentence/output policy and rebuild dependent jobs."
+    },
+    {
+      "job": 8570060,
+      "reason": "JSON settings argument fixed in validation script; previous failure retained."
+    },
+    {
+      "job": 8570080,
+      "pipeline_key": "primary_d2l",
+      "reason": "Restored after D2L validation-script JSON serialization error; scientific settings/source manifests unchanged."
+    },
+    {
+      "job": 8568606,
+      "pipeline_key": "variant_d2l",
+      "reason": "Restored after D2L validation-script JSON serialization error; scientific settings/source manifests unchanged."
+    },
+    {
+      "job": 8568603,
+      "pipeline_key": "benchmark_d2l",
+      "reason": "Restored after D2L validation-script JSON serialization error; scientific settings/source manifests unchanged."
+    },
+    {
+      "job": 8569568,
+      "pipeline_key": "composition_dev_d2l",
+      "reason": "Restored after D2L validation-script JSON serialization error; scientific settings/source manifests unchanged."
+    },
+    {
+      "job": 8570104,
+      "pipeline_key": "partition_d2l",
+      "reason": "Restored after D2L validation-script JSON serialization error; scientific settings/source manifests unchanged."
+    },
+    {
+      "job": 8570272,
+      "pipeline_key": "incremental_d2l",
+      "reason": "Restored after D2L validation-script JSON serialization error; scientific settings/source manifests unchanged."
+    },
+    {
+      "job": 8569402,
+      "pipeline_key": "cost_d2l",
+      "reason": "Restored after D2L validation-script JSON serialization error; scientific settings/source manifests unchanged."
+    },
+    {
+      "job": 8570082,
+      "pipeline_key": "read_extensions_d2l",
+      "reason": "Restored after D2L validation-script JSON serialization error; scientific settings/source manifests unchanged."
+    },
+    {
+      "job": 8570083,
+      "pipeline_key": "preservation_d2l",
+      "reason": "Restored after D2L validation-script JSON serialization error; scientific settings/source manifests unchanged."
+    },
+    {
+      "job": 8570173,
+      "pipeline_key": "composition_dev_sweep_d2l",
+      "reason": "Restored after D2L validation-script JSON serialization error; scientific settings/source manifests unchanged."
+    },
+    {
+      "job": 8572728,
+      "reason": "Replaced immediately while pending to include method and split CLI arguments"
+    },
+    {
+      "job": 8570174,
+      "pipeline_key": "composition_selection_d2l",
+      "reason": "Restored after D2L validation-script JSON serialization error; scientific settings/source manifests unchanged."
+    },
+    {
+      "job": 8570270,
+      "pipeline_key": "composition_test_d2l",
+      "reason": "Restored after D2L validation-script JSON serialization error; scientific settings/source manifests unchanged."
+    },
+    {
+      "job": 8570400,
+      "pipeline_key": "native_maintenance_d2l",
+      "reason": "Restored after D2L validation-script JSON serialization error; scientific settings/source manifests unchanged."
+    },
+    {
+      "job": 8569069,
+      "pipeline_key": "preservation_ga",
+      "reason": "Restored after D2L validation-script JSON serialization error; scientific settings/source manifests unchanged."
+    },
+    {
+      "job": 8568776,
+      "pipeline_key": "dense_index",
+      "reason": "Bounded recovery: missing pinned dense weights or approved controlledqa1 structural sample."
+    },
+    {
+      "job": 8568822,
+      "pipeline_key": "retrieval_reads",
+      "reason": "Bounded recovery: missing pinned dense weights or approved controlledqa1 structural sample."
+    },
+    {
+      "job": 8568826,
+      "pipeline_key": "retrieval_ga",
+      "reason": "Bounded recovery: missing pinned dense weights or approved controlledqa1 structural sample."
+    },
+    {
+      "job": 8570081,
+      "pipeline_key": "retrieval_d2l",
+      "reason": "Bounded recovery: missing pinned dense weights or approved controlledqa1 structural sample."
+    },
+    {
+      "job": 8568828,
+      "pipeline_key": "retrieval_lift",
+      "reason": "Bounded recovery: missing pinned dense weights or approved controlledqa1 structural sample."
+    },
+    {
+      "job": 8570412,
+      "pipeline_key": "controlled_babilong_seal",
+      "reason": "Bounded recovery: missing pinned dense weights or approved controlledqa1 structural sample."
+    },
+    {
+      "job": 8570413,
+      "pipeline_key": "controlled_babilong_ga",
+      "reason": "Bounded recovery: missing pinned dense weights or approved controlledqa1 structural sample."
+    },
+    {
+      "job": 8570414,
+      "pipeline_key": "controlled_babilong_d2l",
+      "reason": "Bounded recovery: missing pinned dense weights or approved controlledqa1 structural sample."
+    },
+    {
+      "job": 8570415,
+      "pipeline_key": "controlled_babilong_lift_requests",
+      "reason": "Bounded recovery: missing pinned dense weights or approved controlledqa1 structural sample."
+    },
+    {
+      "job": 8570416,
+      "pipeline_key": "controlled_babilong_teacher",
+      "reason": "Bounded recovery: missing pinned dense weights or approved controlledqa1 structural sample."
+    },
+    {
+      "job": 8570417,
+      "pipeline_key": "controlled_babilong_lift_train_read",
+      "reason": "Bounded recovery: missing pinned dense weights or approved controlledqa1 structural sample."
+    },
+    {
+      "job": 8572813,
+      "pipeline_key": "controlled_babilong_seal",
+      "reason": "Controlled-data audit corrected to use original atom separator lengths; all318sources independently byte-verified, data unchanged."
+    },
+    {
+      "job": 8572814,
+      "pipeline_key": "controlled_babilong_ga",
+      "reason": "Controlled-data audit corrected to use original atom separator lengths; all318sources independently byte-verified, data unchanged."
+    },
+    {
+      "job": 8572815,
+      "pipeline_key": "controlled_babilong_d2l",
+      "reason": "Controlled-data audit corrected to use original atom separator lengths; all318sources independently byte-verified, data unchanged."
+    },
+    {
+      "job": 8572816,
+      "pipeline_key": "controlled_babilong_lift_requests",
+      "reason": "Controlled-data audit corrected to use original atom separator lengths; all318sources independently byte-verified, data unchanged."
+    },
+    {
+      "job": 8572837,
+      "pipeline_key": "controlled_babilong_teacher",
+      "reason": "Controlled-data audit corrected to use original atom separator lengths; all318sources independently byte-verified, data unchanged."
+    },
+    {
+      "job": 8572838,
+      "pipeline_key": "controlled_babilong_lift_train_read",
+      "reason": "Controlled-data audit corrected to use original atom separator lengths; all318sources independently byte-verified, data unchanged."
+    },
+    {
+      "pipeline_key": "ga_128k_execution_gate",
+      "job": 8574990,
+      "reason": "Additional source-only output memory reduction forGA; exact same-execution cache reference forD2L"
+    },
+    {
+      "pipeline_key": "d2l_cache_execution_gate",
+      "job": null,
+      "reason": "Additional source-only output memory reduction forGA; exact same-execution cache reference forD2L"
+    },
+    {
+      "job": 8585744,
+      "reason": "MLPtiling rejected by exactGPUfactorcheck. Remove it; retain nativeMLP and omit only unused source-writing logits/KV outputs."
+    }
+  ],
+  "updated_utc": "2026-11-17T04:45:57.686386+00:00",
+  "validated_cpu_tests": 61,
+  "variant_teacher_requests_sealed": 744543,
+  "completed_validation_updates": {
+    "d2l_execution_gate": "passed; native cached generation tokens equal",
+    "controlled_babilong": "all318sources passed full independent native token/byte audit",
+    "ga_composition_development": "8/8 merger-development sweeps complete and selection frozen; test depends on variant recovery",
+    "ga_128k_execution": "passed; native16K factors bit-identical, full128K coverage,62.5GB allocated peak",
+    "d2l_cache_execution": "passed; fresh same-policy factors and read tokens exact on3development sources; full-batch quantized identity not claimed",
+    "native_qwen_lift": "passed export/reload equality",
+    "dense_retrieval": "GPU index and complete GA/LIFT retrieval results passed",
+    "entigraph": "600-token development completion gate passed; native compatibility completed; full paired test running"
+  },
+  "observed_progress": {
+    "snapshot_utc": "2026-11-17T04:20:54.272521+00:00",
+    "processed_cells": 47,
+    "registered_cells": 47,
+    "lift_merger_families": 64,
+    "unresolved_infrastructure_failures": 0,
+    "scientific_jobs_active": 0,
+    "remaining_summary_job": 8569334,
+    "paper": "paper/parametric_memory_analysis_report.pdf",
+    "full_plan_complete": false,
+    "remaining_deliverable_audit": "reports/plan_deliverable_audit.json"
+  },
+  "nov14_recovery": {
+    "created_utc": "2026-11-14T16:39:34.533065+00:00",
+    "jobs": {
+      "d2l_primary": 8585783,
+      "d2l_variants": 8585784,
+      "d2l_benchmarks": 8585785,
+      "d2l_retrieval": 8585795,
+      "d2l_read_extensions": 8585796,
+      "d2l_preservation": 8585797,
+      "d2l_partitions": 8585798,
+      "d2l_incremental": 8585799,
+      "d2l_controlled_babilong": 8585800,
+      "d2l_composition_dev": 8585801,
+      "ga_variants": 8585802,
+      "ga_preservation": 8585803
+    },
+    "policy": "Preserve successful results; exact-source-cache reuse; restore failed/missing tasks after explicit GPU gates"
+  },
+  "nov14_controlled_lift_continuation": {
+    "jobs": [
+      {
+        "job": 8585965,
+        "task": 0,
+        "dependency": "afterany:8572878_0"
+      },
+      {
+        "job": 8585966,
+        "task": 1,
+        "dependency": "afterany:8572878_1"
+      },
+      {
+        "job": 8585967,
+        "task": 2,
+        "dependency": "afterany:8572878_2"
+      }
+    ],
+    "reason": "Running worker time-limit extension rejected by Slurm. One bounded 24h continuation per active worker, skips completed scored shards and reuses sealed memories; unchanged five-epoch training recipe. Pending workers3/4 extended to24h.",
+    "created_utc": "2026-11-14T16:49:14.624893+00:00"
+  },
+  "quota_recovery_nov14": {
+    "created_utc": "2026-11-14T21:56:52.000499+00:00",
+    "cause": "ESS disk quota exceeded; all scientific jobs stopped. Invalid persistent JSON scan found0 corrupted records.",
+    "jobs": {
+      "ga_variants": 8590731,
+      "d2l_variants": 8590732,
+      "ga_preservation": 8590733,
+      "d2l_preservation": 8590734,
+      "variant_teacher": 8590735,
+      "variant_lift_ready": 8590736,
+      "variant_lift_waiting": 8590737,
+      "lift_preservation": 8590738,
+      "benchmark_lift": 8590739,
+      "controlled_lift": 8590740,
+      "seed_lift": 8590741,
+      "composition_test_ga": 8590742,
+      "native_maintenance_ga": 8590743,
+      "composition_dev_d2l": 8590744,
+      "composition_select_d2l": 8590745,
+      "composition_test_d2l": 8590746,
+      "native_maintenance_d2l": 8590747,
+      "composition_dev_lift": 8590748,
+      "composition_select_lift": 8590749,
+      "composition_test_lift": 8590750,
+      "cost_d2l": 8590751,
+      "ga_source_exposure_audit": 8591021
+    },
+    "tasks": {
+      "ga_variants": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "d2l_variants": [
+        13,
+        14,
+        16,
+        17,
+        20,
+        21,
+        22
+      ],
+      "ga_preservation": [
+        0,
+        1,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "d2l_preservation": [
+        2,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "lift_preservation": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    "completed_results_preserved": true,
+    "followup_repairs": {
+      "created_utc": "2026-11-14T22:21:32.595406+00:00",
+      "jobs": {
+        "lift_variant_failed_4_5": 8591134,
+        "lift_variant_read_after_8590736_11": 8591135,
+        "lift_variant_read_after_8590736_6": 8591136,
+        "lift_variant_read_after_8590736_7": 8591137,
+        "lift_variant_read_after_8590736_8": 8591138,
+        "lift_variant_read_after_8590736_9": 8591139,
+        "lift_benchmark29_serialization": 8591140,
+        "d2l_cost_json_metadata": 8591141
+      },
+      "routing": [
+        "8590737_23",
+        "8590737_24",
+        "8590737_25",
+        "8590737_26",
+        "8590737_27",
+        "8590737_28",
+        "8590737_29",
+        "8590737_30",
+        "8590737_31",
+        "8590736_12",
+        "8590736_13",
+        "8590736_14",
+        "8590736_15",
+        "8590736_16",
+        "8590736_17",
+        "8590736_18",
+        "8590736_19",
+        "8590736_20",
+        "8590736_21",
+        "8590736_22"
+      ],
+      "dependent_jobs_to_restore": {
+        "lift_preservation_old": 8590738,
+        "composition_test_lift_old": 8590750
+      }
+    },
+    "early_axis_release": {
+      "lift_variant_completion": 8591150,
+      "lift_preservation_ready": 8591151,
+      "lift_preservation_waiting": 8591152,
+      "composition_ga_ready": 8591153,
+      "composition_ga_waiting": 8591154,
+      "maintenance_ga_ready": 8591155,
+      "maintenance_ga_waiting": 8591156,
+      "composition_d2l_ready": 8591157,
+      "maintenance_d2l_ready": 8591158,
+      "composition_lift_ready": 8591159,
+      "composition_lift_waiting": 8591160
+    }
+  },
+  "entigraph_extensions": {
+    "created_utc": "2026-11-14T22:04:11.685220+00:00",
+    "jobs": {
+      "paired_preservation": 8590858,
+      "whole_corpus_index": 8591068,
+      "parallel_evidence_packing": 8591069,
+      "read_manifest_seal": 8591070,
+      "paired_retrieval_development": 8591071,
+      "retrieval_development_gate": 8591072,
+      "paired_retrieval_test": 8591073,
+      "paired_cost": 8591074,
+      "paired_extension_summary": 8591075
+    },
+    "status": "index_and_parallel_packing_submitted_preservation_running",
+    "technical_tests_passed": 4,
+    "scope": [
+      "whole_corpus_bm25_dense_R_H",
+      "eligible_full_context",
+      "paired_capability_preservation",
+      "isolated_read_time_storage_costs"
+    ],
+    "settings_fixed_before_extension_test": true,
+    "superseded_jobs": [
+      {
+        "jobs": {
+          "whole_corpus_index_and_reads": 8590854,
+          "paired_retrieval_development": 8590855,
+          "retrieval_development_gate": 8590856,
+          "paired_retrieval_test": 8590857,
+          "paired_cost": 8590859,
+          "paired_extension_summary": 8590860
+        },
+        "reason": "Source-only index finished; serial exact token-prefix packing was too slow. Parallel CPU packing uses unchanged packer and resumable per-question caches. No extension test reads started."
+      }
+    ],
+    "updated_utc": "2026-11-14T22:17:58.805540+00:00"
+  },
+  "maintenance_followup_nov14": {
+    "created_utc": "2026-11-15T01:10:27.016189+00:00",
+    "jobs": {
+      "lift_variant11_train_read": 8592924,
+      "lift_variant6_full_continuation": 8592925,
+      "lift_variant7_full_continuation": 8592926,
+      "lift_variant8_full_continuation": 8592927,
+      "lift_variant9_full_continuation": 8592928,
+      "controlled_read_oom_recovery": 8592929,
+      "controlled_worker1_continuation": 8592930,
+      "controlled_worker2_continuation": 8592931,
+      "controlled_worker3_continuation": 8592932,
+      "ga_readable_sft_exposure": 8592933
+    },
+    "reasons": [
+      "LIFT variant11 training OOM on40GB needs full80GBtraining continuation",
+      "Controlled LIFT read OOM rows need archived80GBretry",
+      "GA readable SFT audit must distinguish tokenized torch archives mislabeled .jsonl"
+    ],
+    "lift_variant_barrier_dependencies": [
+      8590736,
+      8590737,
+      8591134,
+      8591135,
+      8591136,
+      8591137,
+      8591138,
+      8591139,
+      8592924,
+      8592925,
+      8592926,
+      8592927,
+      8592928
+    ],
+    "controlled_recovery_policy": "Archive only OOM rows and original consolidated results; reuse valid rows with original timing provenance; retain genuine native teacher failures. Active worker continuations run once after originals."
+  },
+  "maintenance_nov15": {
+    "ledger": "reports/maintenance_nov15.json",
+    "released_verified_ready_tasks": 19,
+    "controlled_oom_retry_job": 8595538,
+    "scientific_settings_unchanged": true
+  },
+  "maintenance_nov15_followup": {
+    "ledger": "reports/maintenance_nov15_followup.json",
+    "released_composition_families": 28,
+    "released_preservation_shards": 16,
+    "merger_concurrency_per_method": 4
+  },
+  "maintenance_nov15_evening": {
+    "ledger": "reports/maintenance_nov15_evening.json",
+    "released_composition_families": 8,
+    "released_preservation_shards": 4,
+    "all_preservation_batches_released": true,
+    "merger_dependencies": "reports/dependency_refinements_nov15_evening.json"
+  },
+  "aggregation_correction_nov16": "reports/aggregation_correction_nov16.json",
+  "plan_deliverable_audit": "reports/plan_deliverable_audit.json"
+}

@@ -1,0 +1,25 @@
+{
+  "dataset_lock_sha256": "b3674cad6b348cafd4014dd12affaaa79ab51bc69544ea35da38e2e0236648a1",
+  "evaluation_manifest_sha256": "a8d9329edd078b71ee5370ba83c9c9859f5b4e59ec466d10a1c70fbafca804bc",
+  "files": {
+    "scripts/analyze_natural_axes_shard.py": "4f35458e86c530b394922d6b30fa7bf375728ff86b78fabd1c82dc9c66994096",
+    "scripts/generate_natural_axes_lift_qa.py": "0bae12b74eceaca3d8e01351468be6bbdb51989c7202c701f7f9cfe8c40571b0",
+    "scripts/prepare_natural_axes.py": "135feab6b3de2942847761b9995249664b9385d45454bb5f7df4de8eac8ce60f",
+    "scripts/prepare_natural_axes_lift_requests.py": "d59a7c5d26c89b67368a4ec9af4891bdc9d60677fcc687f616fed163f52cd0a3",
+    "scripts/run_natural_axes_shard.py": "44d0504fb82557969215c4bdc488a2b2afc6e9928f4684245d29ae4ceac532f5",
+    "scripts/run_natural_composition.py": "09e8903daa06aa1801504bb5c323eebf2c2bc11d8008773e120052223b839bd8",
+    "scripts/run_natural_maintenance.py": "70eb177077ecea2046b346293eeed8f2cc53331ee9c483be31b2e1b2d6b7e4bd",
+    "scripts/select_natural_composition.py": "0bb55658656818daf06ba5ada9cf2794e70c2a5597cf35d10d991ca2ed5acaca",
+    "scripts/submit_natural_axes.py": "e1ac5c32c0dd5eabdffa120fbe129e661f269355073c053950af9cd8037161a5",
+    "scripts/train_natural_axes_lift_source.py": "6b2353785597dea75dff5d0fd4711c1b5ebcdc72e31c7ad295dc6c3977b2d3bb",
+    "slurm/natural_axes_eval.sbatch": "248baae8f8c229239a6933ca66b434c50ac92de071f205918623c4168733636f",
+    "slurm/natural_axes_lift_prepare.sbatch": "402386b7147268bb1458ce19fe4c1459026591c595a97fd3e69b31c2b45c163e",
+    "slurm/natural_axes_lift_train_eval.sbatch": "b2dc122352a9a2626a5a5eb7277d8880bc41371ddce20dc46ae23b73f6c408b6",
+    "slurm/natural_axes_teacher.sbatch": "a715ad3a4c8e27b17e3f8727c318310ba28eb82bf5eb7fdb83195a40d8f53f84",
+    "slurm/natural_composition.sbatch": "12c85f1a86ff28ef51a9bce8853d987bdfc3c6b82beaafce2ef54630022e7d1c",
+    "slurm/natural_composition_select.sbatch": "07312aadb0594fc9df3a3dadd37799fde5067e257918d6ceed289272ac17202a",
+    "slurm/natural_maintenance.sbatch": "c5e400cf98cb8a33b22481ca8a8e3b47b1de98e7cfb99abae8bafb4cb56fba4a"
+  },
+  "source_manifest_sha256": "52e52824215926edacd4de6f98ed544312fda1aebb8a827f4de57945b1ee0559",
+  "validation_sha256": "fc3063b7519b8445af473021d806505b6d57ff0a8b03df9a2199b628f08b142c"
+}

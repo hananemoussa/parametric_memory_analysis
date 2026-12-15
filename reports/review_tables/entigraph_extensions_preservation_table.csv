@@ -1,0 +1,7 @@
+accuracy,dataset,output_limit,questions,role
+0.4895833333333333,gsm8k,4,96,entigraph_base
+0.07291666666666667,ifeval,39,96,entigraph_base
+0.35714285714285715,mmlu_pro,0,98,entigraph_base
+0.3958333333333333,gsm8k,2,96,entigraph
+0.03125,ifeval,41,96,entigraph
+0.336734693877551,mmlu_pro,0,98,entigraph

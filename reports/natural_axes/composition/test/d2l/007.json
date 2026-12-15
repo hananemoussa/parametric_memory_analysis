@@ -1,0 +1,11 @@
+{
+  "completed_configs": 45,
+  "family_id": "rf-fictionalqa-event_069",
+  "job_id": "8658254",
+  "method": "d2l",
+  "planned_configs": 49,
+  "processed_rows": 225,
+  "run_id": "08cfd43c81f5126ce4b9",
+  "split": "test",
+  "status": "running"
+}

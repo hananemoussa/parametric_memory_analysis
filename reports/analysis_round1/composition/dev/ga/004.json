@@ -1,0 +1,11 @@
+{
+  "completed_configs": 24,
+  "family_id": "synthetic-dev-04",
+  "job_id": "8570183",
+  "method": "ga",
+  "planned_configs": 24,
+  "processed_rows": 384,
+  "run_id": "3b92649f049a5e8b53e5",
+  "split": "dev",
+  "status": "ok"
+}

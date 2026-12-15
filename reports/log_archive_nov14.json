@@ -1,0 +1,1213 @@
+[
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_12.log",
+    "sha256": "c129391d1f82a28fc46a1bdcae40f18bbb93695d566c26cfd3a6f107bf14eca5",
+    "bytes": 1783076,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_12.log.gz",
+    "archive_bytes": 240720
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8568210.log",
+    "sha256": "584872a7f04d6bc08e10b4241b4578375267de0e1af74a4b0fe2e256aa8cffc9",
+    "bytes": 15165743,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8568210.log.gz",
+    "archive_bytes": 545225
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_5.log",
+    "sha256": "28968867b8510dfa8731bf90bc7259ebfda2dc6a40d2562560e1f5145acfa0dc",
+    "bytes": 1600376,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_5.log.gz",
+    "archive_bytes": 208298
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8578488.log",
+    "sha256": "996306bbf31d1c1a05200c5370427e8edacde5871fb82f59bef4cee40a4aa34e",
+    "bytes": 61853491,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8578488.log.gz",
+    "archive_bytes": 2362046
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575626.log",
+    "sha256": "e3d689bfe4dbe9271ce2e88f526f305b0701bcb226a5a1298051d6ceaba543c1",
+    "bytes": 3775768,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575626.log.gz",
+    "archive_bytes": 153079
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576835.log",
+    "sha256": "48790ed65945f7f06312a23a3d41aff5df29160897c4e060e1c9fa549ba62a37",
+    "bytes": 74882442,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576835.log.gz",
+    "archive_bytes": 3057213
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-variant-lift-8570551_6.log",
+    "sha256": "d2a273b61882fc4d54e777f203dff2fa2feca202411c0a732d06d876d31840e5",
+    "bytes": 3225541,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-variant-lift-8570551_6.log.gz",
+    "archive_bytes": 400049
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576142.log",
+    "sha256": "a321894486c1165408e9f35157d1261e9baad245eabc05a6957c8185a37c0368",
+    "bytes": 15684875,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576142.log.gz",
+    "archive_bytes": 582529
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576111.log",
+    "sha256": "661c375dc57eef915c9d36523c0598db686a97bcba6ee9cf7ee9556858faa3ac",
+    "bytes": 3413834,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576111.log.gz",
+    "archive_bytes": 149273
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575777.log",
+    "sha256": "448d7c157f54673f2e7ee14b1accb1d69a06fb0dbde1087cf074ce235684838d",
+    "bytes": 18896282,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575777.log.gz",
+    "archive_bytes": 661059
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8571192.log",
+    "sha256": "7650286dde59f1e7d7b01471cf5211957cdd1485f39eae9e1237c93ca9d5c318",
+    "bytes": 4910166,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8571192.log.gz",
+    "archive_bytes": 176263
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-variant-lift-8570551_7.log",
+    "sha256": "f0897e573858c3c0fe9299e9a5f00aa7fba312e594c5a541bf34c760fc6bf113",
+    "bytes": 3089819,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-variant-lift-8570551_7.log.gz",
+    "archive_bytes": 390326
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575986.log",
+    "sha256": "2caa9b2d96eedb24c25d7880331f7518298795ec66c732efde99be99351f6e0f",
+    "bytes": 4800005,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575986.log.gz",
+    "archive_bytes": 183773
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576069.log",
+    "sha256": "989fa840d02c0e734248a49717bafdbf13c50cb1d9ec654e76d47be62f6e2271",
+    "bytes": 3733518,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576069.log.gz",
+    "archive_bytes": 155204
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8579240.log",
+    "sha256": "3e76e49042399bc827ec501f55e5460ba21afe8a3f843cfd3138a9b37c073da8",
+    "bytes": 5856354,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8579240.log.gz",
+    "archive_bytes": 241356
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575861.log",
+    "sha256": "29eb2a5f35a29559fcaada179a8c345e4f32176a3769a10a89c0a436275ea931",
+    "bytes": 3361213,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575861.log.gz",
+    "archive_bytes": 125623
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-controlled-babilong-lift-8572878_1.log",
+    "sha256": "4e19d3d407a3c24feb4df28cf4efe4a31f65971c93ee6f1fad1b0dfb5744d006",
+    "bytes": 9371950,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-controlled-babilong-lift-8572878_1.log.gz",
+    "archive_bytes": 1223495
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576014.log",
+    "sha256": "79bedb5eef33d239228631077e3ec0c9b17071f2e16ff8b4458df75b46368ac8",
+    "bytes": 19474145,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576014.log.gz",
+    "archive_bytes": 652443
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8583405.log",
+    "sha256": "00ce629c851d136aa26b16a27874a198e0330f0423a23a3c08f740812da8af3c",
+    "bytes": 60050093,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8583405.log.gz",
+    "archive_bytes": 2327386
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8570842.log",
+    "sha256": "c70ce3570c928726baecd0d194f6e5f6e206aa21fc9059c43ff79130dc7130ec",
+    "bytes": 4217422,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8570842.log.gz",
+    "archive_bytes": 146800
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_17.log",
+    "sha256": "deb33861519cdc5a44e5075605e49dfae929943981bc8063aff4413ff9ae95b5",
+    "bytes": 1944014,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_17.log.gz",
+    "archive_bytes": 252688
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_4.log",
+    "sha256": "47e66db4fcbf69407813d16269640d93d6e7c41c2e8644b7ba0667fd49487158",
+    "bytes": 1759706,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_4.log.gz",
+    "archive_bytes": 228110
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8588266.log",
+    "sha256": "7f28a18927925870512150946dd18911b8eb944d8b71c378f5b650865d1376cc",
+    "bytes": 37509300,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8588266.log.gz",
+    "archive_bytes": 1301641
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575854.log",
+    "sha256": "44aefad2ff4bcd2d5be7fb83b9cb20efa34827eb3141dcbaec34d08147985fdb",
+    "bytes": 18172430,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575854.log.gz",
+    "archive_bytes": 633605
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8580483.log",
+    "sha256": "17a556c46e16fa9db61f319bf6b169a1a5f2c8f69f0df437d88538e11b94e7de",
+    "bytes": 10883014,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8580483.log.gz",
+    "archive_bytes": 381648
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576607.log",
+    "sha256": "aa76373b4aa49c76880ca5f8f7dcb8badc28e012eb5f184660baa6ed445396a4",
+    "bytes": 5930719,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576607.log.gz",
+    "archive_bytes": 204882
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575361.log",
+    "sha256": "84ec31da13e72e966c6bf4798b45fc3e849159005f006a6de418c0203e2c7ae2",
+    "bytes": 1376362,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575361.log.gz",
+    "archive_bytes": 79092
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-round-lift-8568286_23.log",
+    "sha256": "a79cd87d30852d8ed2a7825a8e230e654b9e99c4cef81b7d58e00050f8957862",
+    "bytes": 1077069,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-round-lift-8568286_23.log.gz",
+    "archive_bytes": 160889
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575821.log",
+    "sha256": "5386be796c482173bc2dec143d5c565e6b6f16c0ef5180bc16471aaa92952946",
+    "bytes": 3161155,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575821.log.gz",
+    "archive_bytes": 139321
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575744.log",
+    "sha256": "54ca24f573a9ca7c5368c27a00bc3e41403ac96545bcc3f23574a182d138e3be",
+    "bytes": 3688129,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575744.log.gz",
+    "archive_bytes": 150442
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8580869.log",
+    "sha256": "5be3125ba40e7ca6b21b1608de920fc5b0d6d258805cd58f2de3f25f849e1853",
+    "bytes": 63225037,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8580869.log.gz",
+    "archive_bytes": 2456827
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575916.log",
+    "sha256": "24c4f046508a919bb760662801835c80985d736d657341bbd352fe00cf2c5347",
+    "bytes": 3905625,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575916.log.gz",
+    "archive_bytes": 161287
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8577774.log",
+    "sha256": "36a892ef0c1627b83988e03d492e940fa287a3e12676d09d7fb44ac9328e5e5c",
+    "bytes": 74529079,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8577774.log.gz",
+    "archive_bytes": 2592462
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_35.log",
+    "sha256": "3cc40b9621b2253e3c1a6efedb890deb61d7f8e81c2d2140e58b984f6c8967a2",
+    "bytes": 1338339,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_35.log.gz",
+    "archive_bytes": 195347
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575547.log",
+    "sha256": "633a14b443ed11bd4aa8c32aef91caf36cb3ec20ee06d70f9f1cb8877c56c373",
+    "bytes": 4104951,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575547.log.gz",
+    "archive_bytes": 163041
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8571333.log",
+    "sha256": "7fa419c2b8a9777e9ca323436c2316f066febefbd97c3190b5200a0da7d5a390",
+    "bytes": 3064786,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8571333.log.gz",
+    "archive_bytes": 119652
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-controlled-babilong-lift-8572878_2.log",
+    "sha256": "942bc82f7c94920c1bff170ab23ed18cf3b4b755018da780ae3464e9b4e95102",
+    "bytes": 8411129,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-controlled-babilong-lift-8572878_2.log.gz",
+    "archive_bytes": 1101005
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_16.log",
+    "sha256": "20eaaaf449250bd3284d939123b32dca6bd48f996632443daa6276314867bb89",
+    "bytes": 1777535,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_16.log.gz",
+    "archive_bytes": 223953
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-variant-lift-8570551_4.log",
+    "sha256": "cb98ae542e87a191a561f1255cb6976051ebf4f1a3d4c00bbea2346a6c2115c7",
+    "bytes": 9509160,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-variant-lift-8570551_4.log.gz",
+    "archive_bytes": 1187003
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8578051.log",
+    "sha256": "e29f20bc1706fd4e0d2189acfd5060bba502a18a725d071220e68516e6b25ecb",
+    "bytes": 20587486,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8578051.log.gz",
+    "archive_bytes": 711300
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575343.log",
+    "sha256": "62e437af7ebd0ff33df2e181f944e9ba73aaa0d51b0348ed52333f3a9cc26c35",
+    "bytes": 15870100,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575343.log.gz",
+    "archive_bytes": 596528
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_14.log",
+    "sha256": "9a3e683e62f415ea163ad53a94b4bad2d12ba0f7e509f332b960cc95c5425be6",
+    "bytes": 1675226,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_14.log.gz",
+    "archive_bytes": 218732
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8571179.log",
+    "sha256": "09d5ab2ca2a3fe0e2acf6a2a4010058c3e4d75d21cfa5f0e1c357bfde91842b1",
+    "bytes": 4322951,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8571179.log.gz",
+    "archive_bytes": 169107
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575358.log",
+    "sha256": "cf121af4f7b23a61416c6dbc5acdf5e8b40060990ec223ae6acb874761dbdab5",
+    "bytes": 17219618,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575358.log.gz",
+    "archive_bytes": 626470
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8581741.log",
+    "sha256": "536b9bd94970fff5c8c80fef122d200899dc2e45019d95770e1d32694b798ae6",
+    "bytes": 85635974,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8581741.log.gz",
+    "archive_bytes": 2791364
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8580253.log",
+    "sha256": "6663310a02ff40bc257390eedd8e47e1f28d2a2ce102b73631903050c17c7c3b",
+    "bytes": 10119151,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8580253.log.gz",
+    "archive_bytes": 340142
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_22.log",
+    "sha256": "70d43f215b177356692b5c88188bc1ad6322c4db395a0ecfa457df39f4f6e568",
+    "bytes": 1705010,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_22.log.gz",
+    "archive_bytes": 215829
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_8.log",
+    "sha256": "97f3eec761f0f0ab2db9383fac00319baf8ed1845ef2649f47854f201b9747cd",
+    "bytes": 1557858,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_8.log.gz",
+    "archive_bytes": 208894
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575334.log",
+    "sha256": "1233ed765ea4f732dbcf33754dc7ab5498f87aba032097fdb4e09afbe3e84b30",
+    "bytes": 9009748,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575334.log.gz",
+    "archive_bytes": 322121
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8570729.log",
+    "sha256": "06c88327f1a1dfcf858730b0f1439a4d84e37da7c7833cb0ca5f1c513cadd70b",
+    "bytes": 3689474,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8570729.log.gz",
+    "archive_bytes": 150018
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575520.log",
+    "sha256": "144c8b1dd94f090b0602c4d3ecaec3396842a84b369efa173285a634c1e44cb7",
+    "bytes": 18628528,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575520.log.gz",
+    "archive_bytes": 664202
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8584133.log",
+    "sha256": "263cdb0646272f7f3341adfca9c19570094fd065083721349ef9644006a0c688",
+    "bytes": 53502377,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8584133.log.gz",
+    "archive_bytes": 2194107
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_19.log",
+    "sha256": "c7fed4c82ea6e28d64424717503923d1278bcdff2b409773dbec0ebbc184f634",
+    "bytes": 1602148,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_19.log.gz",
+    "archive_bytes": 218821
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575602.log",
+    "sha256": "862e9d712fd550876fe158b3191b8636f511e946ad0a3eae54dc57f63fcc2bae",
+    "bytes": 1873020,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575602.log.gz",
+    "archive_bytes": 89877
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576117.log",
+    "sha256": "ac915716ce9f9a96e1cf24c774396ee56fbb2a9de50334b15d2a0bde5599b103",
+    "bytes": 62686575,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576117.log.gz",
+    "archive_bytes": 2386477
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_10.log",
+    "sha256": "2c699b61f1e7ae36129a7005d3d0c70d4a977275216d0e4c35b702e77c6ff8d5",
+    "bytes": 1821287,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_10.log.gz",
+    "archive_bytes": 235880
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8570274.log",
+    "sha256": "d5284c4b85cc964b11f611b3306aea8a8a0b43d7624f31910531314876b77774",
+    "bytes": 5395604,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8570274.log.gz",
+    "archive_bytes": 193838
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575415.log",
+    "sha256": "8494ac5f93020c22e69983b64f30200e094dbbf09539af13390de8f32cd21a7d",
+    "bytes": 2369938,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575415.log.gz",
+    "archive_bytes": 105860
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8560851.log",
+    "sha256": "bd2329b5c302a97ab6ea5b6bbc8dcc4c6c0a07e288060a9af0b66fbe8b73d6f3",
+    "bytes": 3786708,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8560851.log.gz",
+    "archive_bytes": 153906
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8571655.log",
+    "sha256": "9ae429f22b37eaf9fde495c32dd2950b86756f974994661d111fc2ed63ec82ac",
+    "bytes": 5301860,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8571655.log.gz",
+    "archive_bytes": 202266
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575527.log",
+    "sha256": "0dfa0c2031811f42ca5d9e6a01b7ae15eb543b62e3bb8b2ca9587894090bbd58",
+    "bytes": 17775140,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575527.log.gz",
+    "archive_bytes": 646021
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575948.log",
+    "sha256": "5283d82f91a682a128a25ac65787c56a7503511a85aaa928fa9b3e842fc9c44d",
+    "bytes": 49038753,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575948.log.gz",
+    "archive_bytes": 2156135
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575822.log",
+    "sha256": "8960f37bcb78bccca6eda6caa27faf2199c9be0c09e0e3c9e81d319753cfda3d",
+    "bytes": 2535185,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575822.log.gz",
+    "archive_bytes": 105621
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575366.log",
+    "sha256": "155cba0ad34d7934168ea27cdc6a8bce011765709517592313174c3d3c26ee71",
+    "bytes": 3825483,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575366.log.gz",
+    "archive_bytes": 154891
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575377.log",
+    "sha256": "526042480815254304b20c8b12fa375e5595d94dc38e4b587bd521860a533af2",
+    "bytes": 4573699,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575377.log.gz",
+    "archive_bytes": 175281
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8577943.log",
+    "sha256": "6863983c889f82fe05381a7a5ff4b1335229b0c9da8cc42eaf98d72ae1a4e230",
+    "bytes": 18952418,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8577943.log.gz",
+    "archive_bytes": 661374
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8577200.log",
+    "sha256": "2fe03a2007a3024ddc6a775fdfe136c2d78262b55535ee64d11f4ecbde048260",
+    "bytes": 73276474,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8577200.log.gz",
+    "archive_bytes": 2594500
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8578751.log",
+    "sha256": "4eee2788177900e31b8f3c8816df7436092a41bf6ad4a9ad1216ef17c5302bf4",
+    "bytes": 7552487,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8578751.log.gz",
+    "archive_bytes": 286521
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8571422.log",
+    "sha256": "680fd5e1835643e1d1e373798ab56833f9d3e41b2064079fae7651b47d774f29",
+    "bytes": 5373406,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8571422.log.gz",
+    "archive_bytes": 206656
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575624.log",
+    "sha256": "ea63e3259b66e9d403d8cd3a448189dffb895ee81735138f4c39bef1d988474b",
+    "bytes": 2056350,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575624.log.gz",
+    "archive_bytes": 96652
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8584447.log",
+    "sha256": "ea6e6592f668c15b149201aee0bfcb529351485bd9b3091f0886aaf244e953af",
+    "bytes": 71469078,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8584447.log.gz",
+    "archive_bytes": 2521176
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8582491.log",
+    "sha256": "cd7ab93ce15ffc1be078e61eae0707357db9b50da28bef5ac864490d2c6adafa",
+    "bytes": 74624697,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8582491.log.gz",
+    "archive_bytes": 2569344
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575176.log",
+    "sha256": "197d684f933ce0bb39b6a81f2fe87601fc309fc3180b562cc7274bf18d21d867",
+    "bytes": 7689211,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575176.log.gz",
+    "archive_bytes": 282514
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_34.log",
+    "sha256": "9efc81335b4d583d2ad0d6e5330868effe0af57baf37e4d71f2ab717bdbbe82c",
+    "bytes": 1651497,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_34.log.gz",
+    "archive_bytes": 239450
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576141.log",
+    "sha256": "abb2caf7402f6bfe843fa44d1a9853f7ffb51702bb931ff7e9c4832ecab5d3d6",
+    "bytes": 12419186,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576141.log.gz",
+    "archive_bytes": 488690
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8579530.log",
+    "sha256": "2676098f6b73675144d565487fb098a345d97b1d8682e7ca0a2f56640cf04ee1",
+    "bytes": 52644138,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8579530.log.gz",
+    "archive_bytes": 2152236
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8572854.log",
+    "sha256": "87eeb9d21fc9e36aa9e2d831d61a915a6c937f116861e0e3a606bcd829e16740",
+    "bytes": 2017051,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8572854.log.gz",
+    "archive_bytes": 86783
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_3.log",
+    "sha256": "5bd95aca35506afdb272d9dba91d32ca95fc8bf12e23bee8427533e5e08a2bdb",
+    "bytes": 1553060,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_3.log.gz",
+    "archive_bytes": 207162
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_11.log",
+    "sha256": "421f2998b104e2f3808b5155c11b17a198dbee6c9ebbe07c9ad38c704fb63d04",
+    "bytes": 1558223,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_11.log.gz",
+    "archive_bytes": 210590
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575807.log",
+    "sha256": "168a09be19cf1f521a32d38b4fda309e7262e71b23ec2ebe16b097e84b64d8e5",
+    "bytes": 6758078,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575807.log.gz",
+    "archive_bytes": 217550
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576374.log",
+    "sha256": "d49bee83e4126703e6d2bddbed93d9131975d9ceac3a90d6c9958b8c9afb1bce",
+    "bytes": 6176851,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576374.log.gz",
+    "archive_bytes": 208814
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8570964.log",
+    "sha256": "b60ca7b7f62ccb043502cf939ee75e3cdf7124a15510ce99ab56df4a613410ac",
+    "bytes": 4125734,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8570964.log.gz",
+    "archive_bytes": 159083
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575947.log",
+    "sha256": "08f46e82504334eb77f2a8a68bf92450f63fd29ba82bf70bd66aee51253c8dad",
+    "bytes": 18900512,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575947.log.gz",
+    "archive_bytes": 651534
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575443.log",
+    "sha256": "d37911ca2917798d19784868e47498b555ff21cb922c16a00fd424f41c654dd1",
+    "bytes": 3817949,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575443.log.gz",
+    "archive_bytes": 155073
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8580098.log",
+    "sha256": "dfba7ffc9caadfe8758635e894f2c1ebc3fdf9d8a390448644b6c901aa12aaf5",
+    "bytes": 58669256,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8580098.log.gz",
+    "archive_bytes": 2071270
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8585424.log",
+    "sha256": "edafb7a6e5c4aac597ff5084802d8f9a75f59f314476846d6a4b7afa9d22aeaa",
+    "bytes": 70440968,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8585424.log.gz",
+    "archive_bytes": 2525149
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8569585.log",
+    "sha256": "c30f4be7b6d09b4cd221b48fbd3f7bcd96b3cdfe4da1a3ac310adabe962e45a3",
+    "bytes": 2351199,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8569585.log.gz",
+    "archive_bytes": 105856
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8579497.log",
+    "sha256": "6fde4028f9cc28dec8c8f884c5cee05100a8c6a740ed56bc1e7276bc981055cb",
+    "bytes": 89271469,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8579497.log.gz",
+    "archive_bytes": 2944479
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575463.log",
+    "sha256": "161b757b418625ccf065e97b2be28aecf07a8372c051c50ef127feb98801ad0d",
+    "bytes": 3918645,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575463.log.gz",
+    "archive_bytes": 155428
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576024.log",
+    "sha256": "b405bd2c9d2bb9205fe8f23e24551ac7329984cef467a2c20b264977266de8e7",
+    "bytes": 4021065,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576024.log.gz",
+    "archive_bytes": 159596
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8580356.log",
+    "sha256": "9415edfe78417d96946d3e09c50423e5a32cb85012fbce3305a550fb3aacaa05",
+    "bytes": 9921700,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8580356.log.gz",
+    "archive_bytes": 337580
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8583478.log",
+    "sha256": "757f837c527b0d9bd1223f5660fb35a37b5363f46c33b31b3b188a5ec49a5f7a",
+    "bytes": 57066862,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8583478.log.gz",
+    "archive_bytes": 2233769
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8577360.log",
+    "sha256": "cdc993c25981a9f2ea62d4aadc090a1ccb027a6ec20dbe7aaee3cfaa9b2f3a21",
+    "bytes": 19793947,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8577360.log.gz",
+    "archive_bytes": 691724
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8571342.log",
+    "sha256": "dde9de25ea9a9ade3d60e899525487bbbf2d6f3ec358719e3bddec5f279d71de",
+    "bytes": 3613282,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8571342.log.gz",
+    "archive_bytes": 141207
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_1.log",
+    "sha256": "d0cd9075c22a056d748ef0ec9a8b6caee47d62ccfc06dc08f4c589ef453ea167",
+    "bytes": 1530824,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_1.log.gz",
+    "archive_bytes": 200744
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576048.log",
+    "sha256": "fae78164776ae99ca88c264c3d783dee5ccb372b55ae89a99a3ddbd18e2d86ef",
+    "bytes": 78539025,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576048.log.gz",
+    "archive_bytes": 3154891
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_23.log",
+    "sha256": "72e4e294c4cec1ebc3fc5ffc3dfd01968de7e4b1b497b0ddf0d41d6b7b89e8da",
+    "bytes": 1388768,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_23.log.gz",
+    "archive_bytes": 186213
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-incremental-lift-8570275_8.log",
+    "sha256": "d65f12cce0b31902f97aca12a87a27bc020739821902b3298c33e2fa527ba653",
+    "bytes": 1086558,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-incremental-lift-8570275_8.log.gz",
+    "archive_bytes": 135574
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_6.log",
+    "sha256": "6194cadd74e92236c19eb16bc52819c77205c3a26119bef436b5b7ce44ad3ae6",
+    "bytes": 1824832,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_6.log.gz",
+    "archive_bytes": 237124
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576650.log",
+    "sha256": "3f7c074580e6d5c1195ae5da4bc2785cacd4975f8a757f9b17b2d23bee15cc15",
+    "bytes": 17834254,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576650.log.gz",
+    "archive_bytes": 635801
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576676.log",
+    "sha256": "669adabc3cc19579e41687963941c1a363a9d4584fdc92b1e541f079e7b83594",
+    "bytes": 6163719,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576676.log.gz",
+    "archive_bytes": 201746
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_0.log",
+    "sha256": "87613a453943ac565a01ccdf4299ae47cba7e2f8b4a3b73072083f645be95915",
+    "bytes": 1415946,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_0.log.gz",
+    "archive_bytes": 184419
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576503.log",
+    "sha256": "155c07b5fb5de948be05744b724542743dcb0c9ca7c61e0dc82cfa4281875851",
+    "bytes": 3123065,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576503.log.gz",
+    "archive_bytes": 146106
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575550.log",
+    "sha256": "94c0cd000078cbab1551af315325a7ca21ce9bcac913c62a15d372b21e0aa273",
+    "bytes": 68737146,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575550.log.gz",
+    "archive_bytes": 2483040
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575930.log",
+    "sha256": "ac338dfd5ed60d180dd9e9fe04a0c8d10cae1e16313bb02ee0806504e1ac8dc0",
+    "bytes": 5767902,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575930.log.gz",
+    "archive_bytes": 194532
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8572691.log",
+    "sha256": "30e80883988b5fe062bb1622e55e28e6f1eabf6e00d2ceac31dbf1fde75a81d9",
+    "bytes": 1878977,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8572691.log.gz",
+    "archive_bytes": 79928
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576462.log",
+    "sha256": "5edd1f847a9b365b97b01d122ce078dff7e67e9a1ad75aa463e10f871491ef2c",
+    "bytes": 16809176,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576462.log.gz",
+    "archive_bytes": 595964
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8577362.log",
+    "sha256": "0795b82030502e1490bc4124eeb7f4bc2aa05368bfc9cfd922580efed0ce868d",
+    "bytes": 21540419,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8577362.log.gz",
+    "archive_bytes": 740925
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575771.log",
+    "sha256": "b21500538fd23ba4689c48d7f89d256978f4c148d3009076a75eca09e49a75e2",
+    "bytes": 1992542,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575771.log.gz",
+    "archive_bytes": 96733
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576151.log",
+    "sha256": "c309eb58cdea7c55796cc26ff50b0377a43d3f14187f0f3aaca8bb1964879a21",
+    "bytes": 4911731,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576151.log.gz",
+    "archive_bytes": 181822
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8572015.log",
+    "sha256": "d4d0b211c9c8a1a2de481dd71197ecc964a153e3650cb9e04e5aacc0a87d8ce2",
+    "bytes": 11021308,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8572015.log.gz",
+    "archive_bytes": 381019
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8585089.log",
+    "sha256": "6bf2f9126acdc790863372d13c769a5f4f9d25af6696fe60358375a89b8d1fff",
+    "bytes": 56324973,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8585089.log.gz",
+    "archive_bytes": 2273745
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8572857.log",
+    "sha256": "7f6c7dc9d152699ea2e3dae4f13921f2fbb1c4322115a45c7e755fb2607cad13",
+    "bytes": 1843457,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8572857.log.gz",
+    "archive_bytes": 71306
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8572877.log",
+    "sha256": "bd9917301f1ec1ac892aaa91f99b43d9647dc47fa79bbaa9ebcb77e0583cc885",
+    "bytes": 102036909,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8572877.log.gz",
+    "archive_bytes": 3791347
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_2.log",
+    "sha256": "45454e29b8679851d37198fed466c97f39aa5e4bb5cb116ffa768f19ebc43c23",
+    "bytes": 1624022,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_2.log.gz",
+    "archive_bytes": 222083
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575399.log",
+    "sha256": "d5ecbbcdb49a08d7d10d14e2768d84c74714915356966a3f450f8bb80201f4de",
+    "bytes": 10961370,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575399.log.gz",
+    "archive_bytes": 408597
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576380.log",
+    "sha256": "caff9a3ed976d9fa70569ca15f98bc4cbe3244fa130c2ac0e87e3e1aff2a48ac",
+    "bytes": 5280939,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576380.log.gz",
+    "archive_bytes": 190444
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575970.log",
+    "sha256": "a7a7f9acf2dc92d03cb7e746689ac3d590bdea9db5f391e9433f4b73eacc1e98",
+    "bytes": 4847104,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575970.log.gz",
+    "archive_bytes": 177654
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8572334.log",
+    "sha256": "1441c27d4924f507e462d5f3e3bb508a09ac2041434c4540eb3a63544c2d7f66",
+    "bytes": 16999767,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8572334.log.gz",
+    "archive_bytes": 601539
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-controlled-babilong-lift-8572878_0.log",
+    "sha256": "6115b90c3479f540640d96a5106cb60f4aae6c56c2465b97ffd3b1f792e3c90a",
+    "bytes": 11772095,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-controlled-babilong-lift-8572878_0.log.gz",
+    "archive_bytes": 1584989
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575828.log",
+    "sha256": "4eec39ee7b5bacf05dbad93e3ee932b970ee22a632e97e2035c8fd96c34fbec9",
+    "bytes": 76756633,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575828.log.gz",
+    "archive_bytes": 2736685
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8580879.log",
+    "sha256": "e6f6235dc5187eadd04881516b7d86e14a6c9ea92c76c6bceef6ffd4d7a314e1",
+    "bytes": 19993860,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8580879.log.gz",
+    "archive_bytes": 565200
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_18.log",
+    "sha256": "2ef562638bac87f817f537199c7536f8bdc90b0ba26a22935754dcd1e577ba76",
+    "bytes": 1868679,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_18.log.gz",
+    "archive_bytes": 240332
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575531.log",
+    "sha256": "5a1399f0985a1752799987b858468f69b83aef31da6e0df804cf206725cf727a",
+    "bytes": 4419646,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575531.log.gz",
+    "archive_bytes": 174189
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_13.log",
+    "sha256": "5d8c5ec4a331521b73092a3032179b8dce60955093da600522c37d4a8d127eba",
+    "bytes": 1374677,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_13.log.gz",
+    "archive_bytes": 187631
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_21.log",
+    "sha256": "9644278a7c20ed10efc811d1a04d8b424f41662d628a7bf7dba2f2e1a0496fd5",
+    "bytes": 1841894,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_21.log.gz",
+    "archive_bytes": 241114
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8577798.log",
+    "sha256": "0ed30fbd0c0e8a67a4642ba170dac6f5839b18203fc2b46654a93b8e51b5f586",
+    "bytes": 17582808,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8577798.log.gz",
+    "archive_bytes": 644563
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576231.log",
+    "sha256": "fe72716f933be6dcebffa0ff583a24a45c0f3e7a254aae0f32dba329fecfbfec",
+    "bytes": 4986118,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576231.log.gz",
+    "archive_bytes": 184581
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576212.log",
+    "sha256": "6fafa1f8a672464eaa598a34f6071b756a0c93d39b430192dbcb83b527454d87",
+    "bytes": 5780987,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576212.log.gz",
+    "archive_bytes": 199710
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8579590.log",
+    "sha256": "ee51a2e0e8c1f7653edb178938956e3393056533da77530471879394a115bc25",
+    "bytes": 7239527,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8579590.log.gz",
+    "archive_bytes": 265600
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8578721.log",
+    "sha256": "e7f450efaa6deac991d2f7de098a8f7c198a48359214f694f630af4ae1f05857",
+    "bytes": 64392352,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8578721.log.gz",
+    "archive_bytes": 2421346
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8578305.log",
+    "sha256": "2f17d575828975278eafb4b3b57f55536f0129fbdd206a6572c14056c8bdc9b3",
+    "bytes": 17936591,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8578305.log.gz",
+    "archive_bytes": 642130
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_9.log",
+    "sha256": "8e55aec860e1152e4c735b600c68d3e88f21e906ddcf7e7b62dd1cf31083c397",
+    "bytes": 1433293,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_9.log.gz",
+    "archive_bytes": 193260
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8577628.log",
+    "sha256": "4862f637ce305d95a0839ce8b24fdd326e9a5c6bbff010ba76a374baf4ac9ce0",
+    "bytes": 116284614,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8577628.log.gz",
+    "archive_bytes": 4231171
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576609.log",
+    "sha256": "aa1829263cb0e415e1e056dfa5b5533b6df78f5ad71237e5ee71f4ed09a214e8",
+    "bytes": 4366041,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576609.log.gz",
+    "archive_bytes": 167190
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8571127.log",
+    "sha256": "09de885fa05628d163d102ea06f573a1661d34ea8b1ab6441f5abc7b4c8db275",
+    "bytes": 3861409,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8571127.log.gz",
+    "archive_bytes": 157835
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8571134.log",
+    "sha256": "e40f639c78ea3d6a3f4c61e5d93f9cae874676ec46996cef1402be08e800f158",
+    "bytes": 4541869,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8571134.log.gz",
+    "archive_bytes": 172940
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8579317.log",
+    "sha256": "c50f2b4f8f9a458e6d7576f7a368f70142446a1704ac67cd934a34e44b34b307",
+    "bytes": 7038972,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8579317.log.gz",
+    "archive_bytes": 272798
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-variant-lift-8570551_2.log",
+    "sha256": "cf80e92b9e4f1ffebc031f8d806e35c6d44914b0025e442d0fac22a63185967c",
+    "bytes": 8100191,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-variant-lift-8570551_2.log.gz",
+    "archive_bytes": 1031593
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-variant-lift-8570551_0.log",
+    "sha256": "a3f1c5f42b9d6971febac59bf76defef84df867356f83b3bad70bf2c6b2ac396",
+    "bytes": 9053294,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-variant-lift-8570551_0.log.gz",
+    "archive_bytes": 1158825
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8577165.log",
+    "sha256": "e54618b20e07e80815d49ca2db7a13c72469d983626146c75f3539d05f762412",
+    "bytes": 14149763,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8577165.log.gz",
+    "archive_bytes": 539187
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8587528.log",
+    "sha256": "d136f6df2925dcd868f081f35bcc7dfb68480bbbbceb513a7d6ee66575f08069",
+    "bytes": 63717625,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8587528.log.gz",
+    "archive_bytes": 2325899
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576082.log",
+    "sha256": "3cd8f808dd05e5be3bc6c59ee200be4a0a21cc0ff0e97b6758e0cd9d3568fa3f",
+    "bytes": 5121818,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576082.log.gz",
+    "archive_bytes": 179190
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576436.log",
+    "sha256": "7291f3450866cc5a6fcc00f4d38d6a33e83db0eb4b5d327c6db6067429d74e24",
+    "bytes": 16438389,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576436.log.gz",
+    "archive_bytes": 580646
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8571386.log",
+    "sha256": "9be997e34a8e5ce6ac24a8181658b6e713e364cdc5f283472cb6b2fe911e3066",
+    "bytes": 4601680,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8571386.log.gz",
+    "archive_bytes": 166567
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-round-lift-8568286_15.log",
+    "sha256": "62c42603a28f8c045ac89fc9f2d363a5bf72c3f831280bd573f3b94089c1bba8",
+    "bytes": 1456678,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-round-lift-8568286_15.log.gz",
+    "archive_bytes": 206185
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8568703.log",
+    "sha256": "8d4c3bfecf659980978f1da0354e6de2d0e31dc1c52eb6ef49dbf6eeb49872f9",
+    "bytes": 17612083,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8568703.log.gz",
+    "archive_bytes": 515908
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8577762.log",
+    "sha256": "d5532d8bac6cf1b3734610e1750628a00b0bd8799ef594636cfc0f30f1ab35ae",
+    "bytes": 20895565,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8577762.log.gz",
+    "archive_bytes": 708091
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-variant-lift-8570551_5.log",
+    "sha256": "a05d054c6cfe33f7b924613afa6c0dc3022e1ef4ac8fca7e1b6e1880241e9edf",
+    "bytes": 9771382,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-variant-lift-8570551_5.log.gz",
+    "archive_bytes": 1206600
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_20.log",
+    "sha256": "c8cec926dbf958f62dca6d8b42c15ef8770e148c348107e4f008b2b0748d908a",
+    "bytes": 1794161,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_20.log.gz",
+    "archive_bytes": 231453
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8573029.log",
+    "sha256": "3fac3abe7e7c210ab18eba407e05d3ad596448804285c3880d2c103ea4adc6b7",
+    "bytes": 4597584,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8573029.log.gz",
+    "archive_bytes": 175618
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_7.log",
+    "sha256": "1c081d214e239608c33ae911916ac19c080219a680190e6c71a3484961d8e8d3",
+    "bytes": 1921273,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_7.log.gz",
+    "archive_bytes": 237733
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576940.log",
+    "sha256": "f075f1db7906a8e4c038b59c0176c1093077c0b76bb2535519c8d9218b4dd72c",
+    "bytes": 19156941,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576940.log.gz",
+    "archive_bytes": 690102
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8580113.log",
+    "sha256": "03db26d009305f20f72fdb6fa47744a8008fab1747964f2ccf4c32bf0bf5f24a",
+    "bytes": 11553219,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8580113.log.gz",
+    "archive_bytes": 383646
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576777.log",
+    "sha256": "0d2c6b1547d11f714839eb30c6f6d96667e743f7bbdabf6ccbf7cffbfdb4d7b1",
+    "bytes": 14281690,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576777.log.gz",
+    "archive_bytes": 564309
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8573161.log",
+    "sha256": "4a742f33fcacc611e708de39a1ae83f79e5df5c805c2f790b8542237b82d56d3",
+    "bytes": 4448844,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8573161.log.gz",
+    "archive_bytes": 180297
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-variant-lift-8570551_1.log",
+    "sha256": "f9b2ab0e1b4b45282cb9e90803af8783f412b0dafbdfe8ea469589af06b385c1",
+    "bytes": 8257032,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-variant-lift-8570551_1.log.gz",
+    "archive_bytes": 1088216
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576493.log",
+    "sha256": "9aeff61e1215379cad05c23a9e1bff13bc0b96ad522bd5d8419f9a8fb62e293f",
+    "bytes": 3810428,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576493.log.gz",
+    "archive_bytes": 158870
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8571723.log",
+    "sha256": "02cb8be3a759afa1e62c09b1a056f1b3e8d4f60da2a43dd50933098aefe51052",
+    "bytes": 8514617,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8571723.log.gz",
+    "archive_bytes": 316856
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8578714.log",
+    "sha256": "ca3ef8b9ef08f2dc9ece0b54d4c0a466d18c0841bf90c574c395d1755728a528",
+    "bytes": 17081835,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8578714.log.gz",
+    "archive_bytes": 648230
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8579647.log",
+    "sha256": "36b4a092e538ca353d3b0766a278b5ee0ed83bfe7e958c1547e160a39e9e2cfb",
+    "bytes": 11933275,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8579647.log.gz",
+    "archive_bytes": 407718
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8586092.log",
+    "sha256": "25b1fb98273faf238f84c5f19f46754e0a891091cf949d4899250f585afa8ef3",
+    "bytes": 89217153,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8586092.log.gz",
+    "archive_bytes": 2940772
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8580398.log",
+    "sha256": "106b320f2fb6ab40aa5ff7787a977609c767c9a4a3b72f6c0e5fe20f5f3136fc",
+    "bytes": 73047469,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8580398.log.gz",
+    "archive_bytes": 2489930
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-benchmark-lift-8568704_15.log",
+    "sha256": "224f2bea289654cc95412040db7a74d62f1ce6582c945ec440736a7938c634ea",
+    "bytes": 1284209,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-benchmark-lift-8568704_15.log.gz",
+    "archive_bytes": 174366
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8586419.log",
+    "sha256": "c2d03dd234d9f4df17420b059102bfc2addb1d0300bb02af9c37d1c20626803f",
+    "bytes": 74161074,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8586419.log.gz",
+    "archive_bytes": 2638985
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-lift-seed-repeats-8570552_8.log",
+    "sha256": "ceb5f3cf18cba5a5b14097454aed4db9e5b0a8ab2ce49bc69877a0c8b8d5837f",
+    "bytes": 1165475,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-lift-seed-repeats-8570552_8.log.gz",
+    "archive_bytes": 167703
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575522.log",
+    "sha256": "1ba03b603de251804b424c6800f446ce89bbbba468b9cd3398fdf6fe7cc5d7b0",
+    "bytes": 2134977,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575522.log.gz",
+    "archive_bytes": 100951
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/pma-variant-lift-8570551_3.log",
+    "sha256": "8886d8d6c2b710294563b8dde1cb28a8166cf72a37a44bf589542109e252a5fd",
+    "bytes": 7818400,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/pma-variant-lift-8570551_3.log.gz",
+    "archive_bytes": 991411
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8579819.log",
+    "sha256": "592055d4d44b56eb6fbe09b0b0673faa3d83d2f27f4677c0675055184b069a52",
+    "bytes": 10501706,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8579819.log.gz",
+    "archive_bytes": 353217
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8570788.log",
+    "sha256": "db5346acfce5c207fd615ef395a40be2a2c679cc0a07eb6e9e6c3e8e1338c0f4",
+    "bytes": 4108914,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8570788.log.gz",
+    "archive_bytes": 157252
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8575872.log",
+    "sha256": "9c200a7d98df5269e386f904f5510a71f5184c5fcd76a23ba0b4a0fc87ea0bcc",
+    "bytes": 4075687,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8575872.log.gz",
+    "archive_bytes": 146529
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576802.log",
+    "sha256": "8937903cab2c537eff4c6a295208dfb7812b4cd9ade9a2890549151c0ad88b6f",
+    "bytes": 58877903,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576802.log.gz",
+    "archive_bytes": 2303109
+  },
+  {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/logs/lift-server-8576156.log",
+    "sha256": "8def75b429827e59fdeb716e137a90ba2cecc29dbeb4c6f97f7d55a418e2013d",
+    "bytes": 5118406,
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/log_archives/lift-server-8576156.log.gz",
+    "archive_bytes": 179564
+  }
+]

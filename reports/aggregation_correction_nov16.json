@@ -1,0 +1,215 @@
+{
+  "generated_utc": "2026-11-16T23:37:13.795409+00:00",
+  "changes": [
+    {
+      "method": "ga",
+      "axis": "fact_load",
+      "contrast": "load512 - length32000",
+      "previous": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "families": 64,
+        "mean": 0.0,
+        "resamples": 10000
+      },
+      "corrected": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "families": 64,
+        "mean": 0.0,
+        "resamples": 10000
+      }
+    },
+    {
+      "method": "ga",
+      "axis": "sensitivity",
+      "contrast": "joint_original_and_new_value_success",
+      "previous": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "families": 64,
+        "mean": 0.0,
+        "resamples": 10000
+      },
+      "corrected": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "families": 64,
+        "mean": 0.0,
+        "resamples": 10000
+      }
+    },
+    {
+      "method": "ga",
+      "axis": "sensitivity",
+      "contrast": "unchanged_anchor_accuracy_change",
+      "previous": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "families": 64,
+        "mean": 0.0,
+        "resamples": 10000
+      },
+      "corrected": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "families": 64,
+        "mean": 0.0,
+        "resamples": 10000
+      }
+    },
+    {
+      "method": "d2l",
+      "axis": "fact_load",
+      "contrast": "load512 - length32000",
+      "previous": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "families": 64,
+        "mean": 0.0,
+        "resamples": 10000
+      },
+      "corrected": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "families": 64,
+        "mean": 0.0,
+        "resamples": 10000
+      }
+    },
+    {
+      "method": "d2l",
+      "axis": "sensitivity",
+      "contrast": "joint_original_and_new_value_success",
+      "previous": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "families": 64,
+        "mean": 0.0,
+        "resamples": 10000
+      },
+      "corrected": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "families": 64,
+        "mean": 0.0,
+        "resamples": 10000
+      }
+    },
+    {
+      "method": "d2l",
+      "axis": "sensitivity",
+      "contrast": "unchanged_anchor_accuracy_change",
+      "previous": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "families": 64,
+        "mean": 0.0,
+        "resamples": 10000
+      },
+      "corrected": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "families": 64,
+        "mean": 0.0,
+        "resamples": 10000
+      }
+    },
+    {
+      "method": "lift",
+      "axis": "fact_load",
+      "contrast": "load512 - length32000",
+      "previous": {
+        "ci95": [
+          -0.11957465277777776,
+          -0.03589409722222223
+        ],
+        "families": 64,
+        "mean": -0.07714646464646466,
+        "resamples": 10000
+      },
+      "corrected": {
+        "ci95": [
+          -0.1171875,
+          -0.03125
+        ],
+        "families": 64,
+        "mean": -0.07421875,
+        "resamples": 10000
+      }
+    },
+    {
+      "method": "lift",
+      "axis": "sensitivity",
+      "contrast": "joint_original_and_new_value_success",
+      "previous": {
+        "ci95": [
+          0.015625,
+          0.15625
+        ],
+        "families": 64,
+        "mean": 0.078125,
+        "resamples": 10000
+      },
+      "corrected": {
+        "ci95": [
+          0.015625,
+          0.125
+        ],
+        "families": 64,
+        "mean": 0.0625,
+        "resamples": 10000
+      }
+    },
+    {
+      "method": "lift",
+      "axis": "sensitivity",
+      "contrast": "unchanged_anchor_accuracy_change",
+      "previous": {
+        "ci95": [
+          -0.011160714285714284,
+          0.05580357142857141
+        ],
+        "families": 64,
+        "mean": 0.02232142857142857,
+        "resamples": 10000
+      },
+      "corrected": {
+        "ci95": [
+          -0.03794642857142856,
+          0.035714285714285705
+        ],
+        "families": 64,
+        "mean": 0.0,
+        "resamples": 10000
+      }
+    }
+  ],
+  "validation": "3 targeted tests passed; 42 CSV hashes and row counts verified; original plan hash unchanged.",
+  "raw_evaluations_unchanged": true,
+  "supersedes": "Prior edit-success/locality and fact-load contrasts, including earlier conversation summary figures."
+}

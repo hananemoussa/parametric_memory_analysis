@@ -1,0 +1,40 @@
+{
+  "derivative": "Existing validated source-only writer runners; local declared BioCite fact interventions and paired analysis. Full official method settings unchanged.",
+  "files": {
+    "configs/artifacts.lock.json": "a4b938bb06b2f7b2cedc68a7bcd04e11012ddf8b2f10850c8d2428a94e14a9dd",
+    "manifests/natural_fact_edits/edits.jsonl": "59c286a1525b2936d816d89ba63509de3017b857cd68461475ade82dd6c95c8f",
+    "manifests/natural_fact_edits/evaluation.jsonl": "2e382003b6405706ede33f168ed3182afb5c2d16ca10341351ae283553632d5d",
+    "manifests/natural_fact_edits/selection.json": "29f6146218be56f11a41ee01e4d919a5c4cbbc905925ba24bd8ac5a7778d368c",
+    "manifests/natural_fact_edits/sources.jsonl": "ce40fe8b209d146b593b38a3e2fd708893c2852479b54ab14ab1f45aa01ef7ea",
+    "scripts/analyze_natural_fact_edit_shard.py": "bf5a6decc8a544eabe88cd10005f57b1a0303364486db98a87eb982ad10c955b",
+    "scripts/generate_natural_fact_edit_lift_qa.py": "416eddbe9ac29e4d241c6b99f21a3609c1c046f0b430da7deebee78136b799d7",
+    "scripts/prepare_natural_fact_edit_lift_requests.py": "99654fb8dc2279ca4975f7f1e35ded3ad9a828e8efb8aae9a3144db58ed0dfec",
+    "scripts/prepare_natural_fact_edits.py": "e934aacf9b9df6b15bf0c8b0a3ea9e7c65aaa6736e165d89dab800866e6b3b61",
+    "scripts/run_natural_fact_edit_shard.py": "69b3e219b6e290a2552523a4eb98e231bd15f7aa72b40ddbf2273932429713af",
+    "scripts/submit_natural_fact_edits.py": "9cdce95c59145c38e722e0eb92fceab1c8c149a829faeb0070af3da4fde4534b",
+    "scripts/summarize_natural_fact_edits.py": "a6b008575de331176a361501acef2a20db2dda424aed7e76c160e77012241ed4",
+    "scripts/train_natural_fact_edit_lift_source.py": "8be93e9e64cab1acbc28296940040a0244a6e77146de10adf42f32f8e154dcb7",
+    "slurm/natural_fact_edit_eval.sbatch": "b7072da876741f776c5d2cd45470686953e9e8a06b891275f13bab9018c7fbde",
+    "slurm/natural_fact_edit_lift_prepare.sbatch": "47861dde4a41a0caa6c2090392805f1aaca2c867df53f4f8d1ab53e2b0247f91",
+    "slurm/natural_fact_edit_lift_train_eval.sbatch": "47f0433276c323419e7815ecc62229a279b0d6bb7657cab073adb00a0d06578b",
+    "slurm/natural_fact_edit_summary.sbatch": "d41f06843a5b2115655fb538797368d539bc37c14225aeb60e3b265cece02b2d",
+    "slurm/natural_fact_edit_teacher.sbatch": "e701f56bfce79511db930d59794324922b6ed70cb62ba5d1ea3c13d60438beae",
+    "src/memory_study/analysis/natural_fact_edits.py": "39551fd3ab2857d94f7347e3acfce3f43f182ba9d48ee27f4965f701913c3f9f",
+    "src/memory_study/evaluation/released_facts.py": "8fd64efaea5c72f7002b94e784883ecf97b6cc4f229f80e1a24be8b3a7a9067e",
+    "tests/test_natural_fact_edits.py": "78ada63728c94b817507a504c4826602b1de1db4d83ec6aab00a6f62f7f6bce2"
+  },
+  "official_repository_pins": {
+    "biocite": {
+      "revision": "141ae91547d62692859f1e8455a7752f7f11d685",
+      "url": "https://github.com/mukhal/intrinsic-source-citation"
+    },
+    "fictionalqa": {
+      "revision": "0e5ed8d7d57486bf802e2d7f9c439f3e889efc5b",
+      "url": "https://github.com/jwkirchenbauer/fictionalqa"
+    },
+    "lm_eval": {
+      "revision": "d6de81643928d653435c431bae19945d41d32520",
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness"
+    }
+  }
+}

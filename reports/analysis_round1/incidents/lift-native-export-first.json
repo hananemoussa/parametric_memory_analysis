@@ -1,0 +1,32 @@
+{
+  "exception": "LIFT final adapter export/reload logits mismatch",
+  "expected_steps": 240,
+  "global_batch": 4,
+  "global_step": 240,
+  "hardware": "NVIDIA A100-SXM4-80GB",
+  "last_logs": {
+    "epoch": 4.0048,
+    "total_flos": 3437877146320896.0,
+    "train_loss": 0.8311536987622579,
+    "train_runtime": 72.7351,
+    "train_samples_per_second": 549.941,
+    "train_steps_per_second": 137.485
+  },
+  "padded_examples_per_epoch": 2,
+  "recipe": {
+    "code_revision": "31fd7bc7d8e62fe9e2ec90936766ce7b5c96224b",
+    "compatibility_patch_hash": "d1f0ceef99e812cf0f220c562e013c39ed77d053ec671ffab4bc7003c8c08229",
+    "method": "lift",
+    "reader_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "seed": 42,
+    "settings_json": "{\"environment_lock\": \"8aa54cc66bd387a41f2a688ad7868743fae99f639652e9057f803e3b06f48131\", \"gpu_count\": 1, \"native_configs\": {\"configs/adapter/lora_128.yaml\": \"06d33b292db7d7402fd6be2eda9620c858c870a3520993993b7c68e5aba08bf2\", \"configs/generator/vllm-qwen2.5-everysentence-5.yaml\": \"e4eb84bb31e296053b84f86b33973b4da255f2b0f22f184949ca78945a27443f\", \"configs/training/lift_lora.yaml\": \"cde72d3e11db8b9d8119ac793806325ff339a66a6705396fb2ff68a308364d99\"}, \"qa_cache_key\": \"68ee4bac230743afb450951f4dcfbd8b95564827d6e9a9b8f6c23af33f35be77\", \"qa_sha256\": \"091994d7d534e4bbae827ce753ca1c996ca49b8fc21b390cfb41bdf08e386a27\", \"seed\": 42, \"training_path\": \"native cached-QA dataset with native shuffle/collator/wrapper/callback\"}",
+    "writer_revision": "495f39366efef23836d0cfae4fbe635880d2be31"
+  },
+  "slurm_job_id": "8568553",
+  "source_hash": "30deb77650645282dc665ff8ea5c18b36a6a6ba292f2589fa32e511668a812ad",
+  "source_id": "synthetic-dev-00",
+  "status": "failed",
+  "traceback": "Traceback (most recent call last):\n  File \"/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/scripts/check_lift_native_backbone.py\", line 70, in <module>\n    if not torch.equal(before,after):raise ValueError('LIFT final adapter export/reload logits mismatch')\nValueError: LIFT final adapter export/reload logits mismatch\n",
+  "trainable_parameters": 349175808,
+  "unique_qa_pairs": 190
+}

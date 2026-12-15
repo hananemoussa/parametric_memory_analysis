@@ -1,0 +1,146 @@
+{
+  "baseline_first": "Edited GA/D2L/LIFT read jobs depend on successful completion of the corresponding original-context evaluation array. Scientific writer failures are retained in completed-with-failures outputs, not excluded.",
+  "concurrency": {
+    "d2l_per_array": 4,
+    "ga_per_array": 4,
+    "lift_per_array": 6,
+    "seed_repeats_per_array": 2,
+    "teacher": 2
+  },
+  "created_utc": "2026-11-18T05:17:32.665745+00:00",
+  "jobs": {
+    "d2l_edits": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--array=8-31%4",
+        "--dependency=afterok:8645781",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_fact_edit_eval.sbatch",
+        "d2l"
+      ],
+      "job_id": "8645782",
+      "submitted_utc": "2026-11-18T05:17:33.067643+00:00"
+    },
+    "d2l_original": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--array=0-7%4",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_fact_edit_eval.sbatch",
+        "d2l"
+      ],
+      "job_id": "8645781",
+      "submitted_utc": "2026-11-18T05:17:32.990770+00:00"
+    },
+    "ga_edits": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--array=8-31%4",
+        "--dependency=afterok:8645779",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_fact_edit_eval.sbatch",
+        "ga"
+      ],
+      "job_id": "8645780",
+      "submitted_utc": "2026-11-18T05:17:32.913258+00:00"
+    },
+    "ga_original": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--array=0-7%4",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_fact_edit_eval.sbatch",
+        "ga"
+      ],
+      "job_id": "8645779",
+      "submitted_utc": "2026-11-18T05:17:32.835107+00:00"
+    },
+    "lift_edits": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--array=8-31%6",
+        "--dependency=aftercorr:8645783,afterok:8645784",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_fact_edit_lift_train_eval.sbatch"
+      ],
+      "job_id": "8645785",
+      "submitted_utc": "2026-11-18T05:17:33.302097+00:00"
+    },
+    "lift_original": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--array=0-7%6",
+        "--dependency=aftercorr:8645783",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_fact_edit_lift_train_eval.sbatch"
+      ],
+      "job_id": "8645784",
+      "submitted_utc": "2026-11-18T05:17:33.222976+00:00"
+    },
+    "lift_requests": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_fact_edit_lift_prepare.sbatch"
+      ],
+      "job_id": "8645778",
+      "submitted_utc": "2026-11-18T05:17:32.753397+00:00"
+    },
+    "lift_seed43": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--array=0,8,16,24%2",
+        "--dependency=aftercorr:8645783,afterok:8645784",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_fact_edit_lift_train_eval.sbatch",
+        "43"
+      ],
+      "job_id": "8645786",
+      "submitted_utc": "2026-11-18T05:17:33.379964+00:00"
+    },
+    "lift_seed44": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--array=0,8,16,24%2",
+        "--dependency=aftercorr:8645783,afterok:8645784",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_fact_edit_lift_train_eval.sbatch",
+        "44"
+      ],
+      "job_id": "8645787",
+      "submitted_utc": "2026-11-18T05:17:33.456169+00:00"
+    },
+    "primary_summary": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8645780:8645782:8645785",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_fact_edit_summary.sbatch"
+      ],
+      "job_id": "8645788",
+      "submitted_utc": "2026-11-18T05:17:33.534913+00:00"
+    },
+    "seed_summary": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8645780:8645782:8645785:8645786:8645787",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_fact_edit_summary.sbatch"
+      ],
+      "job_id": "8645789",
+      "submitted_utc": "2026-11-18T05:17:33.612205+00:00"
+    },
+    "teacher": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterok:8645778",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_fact_edit_teacher.sbatch"
+      ],
+      "job_id": "8645783",
+      "submitted_utc": "2026-11-18T05:17:33.146221+00:00"
+    }
+  },
+  "resubmission_policy": "No unbounded automatic retries",
+  "scope": "64 released BioCite contexts x original/1/2/3 changed facts; 384 fixed questions per version; GA,D2L,LIFT; extra LIFT seeds43/44 on eight prespecified contexts."
+}

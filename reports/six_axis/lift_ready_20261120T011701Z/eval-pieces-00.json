@@ -1,0 +1,258 @@
+{
+  "completed": [
+    {
+      "run_id": "886beabc93fea232a64b",
+      "scope": "pieces",
+      "shard": 0,
+      "source_ids": [
+        "qasper-1705.10272--six-native-joined2"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "8ae42ee9297d3c9a4c1b",
+      "scope": "pieces",
+      "shard": 21,
+      "source_ids": [
+        "qasper-1908.05731--six-native-joined2",
+        "qasper-1908.05731--six-native-joined4"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "c4288df8c42c2ed2c6b8",
+      "scope": "pieces",
+      "shard": 34,
+      "source_ids": [
+        "qasper-1910.09362--six-native-joined2",
+        "qasper-1910.09362--six-native-joined4"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "4161c75cdcf093a0f5ae",
+      "scope": "pieces",
+      "shard": 47,
+      "source_ids": [
+        "qasper-2003.09244--six-native-joined2",
+        "qasper-2003.09244--six-native-joined4"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "f35910143c65c63fef30",
+      "scope": "pieces",
+      "shard": 61,
+      "source_ids": [
+        "qasper-1612.03762--six-native-joined2",
+        "qasper-1612.03762--six-native-joined4"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "4e3139d9d14f2434c44f",
+      "scope": "pieces",
+      "shard": 77,
+      "source_ids": [
+        "multifieldqa-7ca29b5f6d323bedb67f--six-native-joined2",
+        "multifieldqa-7ca29b5f6d323bedb67f--six-native-joined4"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "af4ea6102aa95049e35d",
+      "scope": "pieces",
+      "shard": 92,
+      "source_ids": [
+        "multifieldqa-4f9fdb51390d302c1ff1--six-native-joined2",
+        "multifieldqa-4f9fdb51390d302c1ff1--six-native-joined4"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "dee997cc7018c13e118f",
+      "scope": "pieces",
+      "shard": 103,
+      "source_ids": [
+        "multifieldqa-207b9c660bcab7a9b915--six-native-joined2",
+        "multifieldqa-207b9c660bcab7a9b915--six-native-joined4"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "37205008a5f8125e2ab8",
+      "scope": "pieces",
+      "shard": 117,
+      "source_ids": [
+        "multifieldqa-5203fafd39c4914131c1--six-native-joined2",
+        "multifieldqa-5203fafd39c4914131c1--six-native-joined4"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "4317417ef84f53e50c20",
+      "scope": "pieces",
+      "shard": 133,
+      "source_ids": [
+        "rf-fictionalqa-event_062_style_blog_num_000--six-native-joined2",
+        "rf-fictionalqa-event_062_style_blog_num_000--six-native-joined4"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "dc5d73bbc6c188f3c608",
+      "scope": "pieces",
+      "shard": 143,
+      "source_ids": [
+        "rf-fictionalqa-event_007_style_blog_num_001--six-native-joined2",
+        "rf-fictionalqa-event_007_style_blog_num_001--six-native-joined4"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "e05f062ab9dce592c355",
+      "scope": "pieces",
+      "shard": 158,
+      "source_ids": [
+        "rf-fictionalqa-event_060_style_blog_num_001--six-native-joined2"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "f4d01d672d9ba46a87c4",
+      "scope": "pieces",
+      "shard": 169,
+      "source_ids": [
+        "rf-fictionalqa-event_044_style_corporate_num_002--six-native-joined2",
+        "rf-fictionalqa-event_044_style_corporate_num_002--six-native-joined4"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "2287e612ea3dcf800d27",
+      "scope": "pieces",
+      "shard": 186,
+      "source_ids": [
+        "rf-fictionalqa-event_016_style_news_num_004--six-native-joined2",
+        "rf-fictionalqa-event_016_style_news_num_004--six-native-joined4"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "c9458de5dc5ae504f228",
+      "scope": "pieces",
+      "shard": 197,
+      "source_ids": [
+        "six-musique-2hop__147260_623159--piece0",
+        "six-musique-2hop__147260_623159--piece1"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "bb615b7e9b115505cb5e",
+      "scope": "pieces",
+      "shard": 205,
+      "source_ids": [
+        "six-musique-2hop__215124_83837--piece1"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "071531aaa7bd20bfb7e7",
+      "scope": "pieces",
+      "shard": 219,
+      "source_ids": [
+        "six-musique-2hop__60229_38663--piece0"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "c2f5717e042fe083e812",
+      "scope": "pieces",
+      "shard": 227,
+      "source_ids": [
+        "six-musique-2hop__731228_609866--piece0",
+        "six-musique-2hop__731228_609866--piece1"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "d3028cade6cfb16af356",
+      "scope": "pieces",
+      "shard": 235,
+      "source_ids": [
+        "six-musique-2hop__89657_289940--combined"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "e2173d2c379f73aa03db",
+      "scope": "pieces",
+      "shard": 245,
+      "source_ids": [
+        "six-musique-3hop1__24980_42197_18397--piece1",
+        "six-musique-3hop1__24980_42197_18397--piece2"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "5fade276256229f2e5ec",
+      "scope": "pieces",
+      "shard": 253,
+      "source_ids": [
+        "six-musique-3hop1__395211_503371_21711--piece1",
+        "six-musique-3hop1__395211_503371_21711--piece2"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "772e96f6ae3d44cb794b",
+      "scope": "pieces",
+      "shard": 266,
+      "source_ids": [
+        "six-musique-3hop2__304722_423353_63959--piece0"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "a9e3855c7d99881215a0",
+      "scope": "pieces",
+      "shard": 274,
+      "source_ids": [
+        "six-musique-4hop1__105688_17130_70784_61381--piece3"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "e337e8b179c0cbd02185",
+      "scope": "pieces",
+      "shard": 287,
+      "source_ids": [
+        "six-musique-4hop1__320457_508773_85832_745702--piece0"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "c315f8f6e3f7953bd2d4",
+      "scope": "pieces",
+      "shard": 295,
+      "source_ids": [
+        "six-musique-4hop1__707078_378185_282674_759393--piece0",
+        "six-musique-4hop1__707078_378185_282674_759393--piece1"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "84e423414e4ee4bd040c",
+      "scope": "pieces",
+      "shard": 306,
+      "source_ids": [
+        "six-musique-4hop3__373866_5189_38229_86687--piece2",
+        "six-musique-4hop3__373866_5189_38229_86687--piece3"
+      ],
+      "status": "ok"
+    }
+  ],
+  "job_id": "8677086",
+  "selection": "20261120T011701Z"
+}

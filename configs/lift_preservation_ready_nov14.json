@@ -1,0 +1,67 @@
+{
+  "tasks": [
+    {
+      "method": "lift",
+      "scope": "preservation",
+      "shard": 3,
+      "runner": "run_preservation_shard.py",
+      "analyzer": "analyze_preservation_shard.py"
+    },
+    {
+      "method": "lift",
+      "scope": "preservation",
+      "shard": 4,
+      "runner": "run_preservation_shard.py",
+      "analyzer": "analyze_preservation_shard.py"
+    },
+    {
+      "method": "lift",
+      "scope": "preservation",
+      "shard": 5,
+      "runner": "run_preservation_shard.py",
+      "analyzer": "analyze_preservation_shard.py"
+    },
+    {
+      "method": "lift",
+      "scope": "preservation",
+      "shard": 6,
+      "runner": "run_preservation_shard.py",
+      "analyzer": "analyze_preservation_shard.py"
+    },
+    {
+      "method": "lift",
+      "scope": "preservation",
+      "shard": 8,
+      "runner": "run_preservation_shard.py",
+      "analyzer": "analyze_preservation_shard.py"
+    },
+    {
+      "method": "lift",
+      "scope": "preservation",
+      "shard": 13,
+      "runner": "run_preservation_shard.py",
+      "analyzer": "analyze_preservation_shard.py"
+    },
+    {
+      "method": "lift",
+      "scope": "preservation",
+      "shard": 15,
+      "runner": "run_preservation_shard.py",
+      "analyzer": "analyze_preservation_shard.py"
+    },
+    {
+      "method": "lift",
+      "scope": "preservation",
+      "shard": 30,
+      "runner": "run_preservation_shard.py",
+      "analyzer": "analyze_preservation_shard.py"
+    },
+    {
+      "method": "lift",
+      "scope": "preservation",
+      "shard": 31,
+      "runner": "run_preservation_shard.py",
+      "analyzer": "analyze_preservation_shard.py"
+    }
+  ]
+}

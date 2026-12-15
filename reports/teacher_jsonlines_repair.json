@@ -1,0 +1,19 @@
+{
+  "cache_key": "db5dbd59ad9a1da60824b609549df38a4556b76ef6d3b69f432e3564313471c9",
+  "generation_seconds": 571.5869329060661,
+  "qa_pairs": 2093,
+  "qa_sha256": "84a5e36397143cb172b5ec935afaeb9f839bb41de4182323fa429aac57a1828d",
+  "requests": 419,
+  "source_hash": "9d00f2b5cc9585a62eb072d9c0e54a6c7e20469ca9eee3ce2b8a18b16a4f2c1c",
+  "source_id": "repoqa-153e1def868b7dd01b21",
+  "status": "ok",
+  "serialization_repair": {
+    "original_qa_sha256": "e9f733ef10851d967b76cd3e43d677a9704c269adaef7cd5295090d6cb9b3a8d",
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/analysis_round1/teacher_archives/repoqa-153e1def868b7dd01b21-before-jsonlines-repair.zip",
+    "parsed_records_identical": true,
+    "requests_regenerated": 0,
+    "reason": "Escape Unicode line-separator characters so str.splitlines preserves physical JSON Lines records"
+  },
+  "repaired_utc": "2026-11-14T22:21:32.448496+00:00",
+  "script_sha256": "debb8981561c08c4925c791a79615c258224084d89c3992304d5d2f314586bff"
+}

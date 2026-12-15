@@ -1,0 +1,77 @@
+Released benchmark evaluations
+2026-11-18T17:11:37.280057+00:00
+processed
+BioCite: 64 contexts, 259 questions. FictionalQA: 64 documents, 320 questions (170 in the released blind-score subset).
+
+ga: 4495/4495 scored rows; {'ok': 16}
+d2l: 4495/4495 scored rows; {'ok': 16}
+lift: 4495/4495 scored rows; {'ok': 16}
+
+Results (only available scored rows; denominators shown):
+ga biocite B exact_match: 0.0000 (259 questions / 64 contexts)
+ga biocite M0 exact_match: 0.0000 (259 questions / 64 contexts)
+ga biocite P exact_match: 0.0888 (259 questions / 64 contexts)
+ga biocite W exact_match: 0.0000 (259 questions / 64 contexts)
+ga biocite C exact_match: 0.0039 (259 questions / 64 contexts)
+ga fictionalqa B exact_match: 0.0000 (320 questions / 64 contexts)
+ga fictionalqa B acc: 0.3031 (320 questions / 64 contexts)
+ga fictionalqa B acc_norm: 0.2562 (320 questions / 64 contexts)
+ga fictionalqa M0 exact_match: 0.0000 (320 questions / 64 contexts)
+ga fictionalqa M0 acc: 0.3031 (320 questions / 64 contexts)
+ga fictionalqa M0 acc_norm: 0.2562 (320 questions / 64 contexts)
+ga fictionalqa P exact_match: 0.1875 (320 questions / 64 contexts)
+ga fictionalqa P acc: 0.7031 (320 questions / 64 contexts)
+ga fictionalqa P acc_norm: 0.6656 (320 questions / 64 contexts)
+ga fictionalqa W exact_match: 0.0031 (320 questions / 64 contexts)
+ga fictionalqa W acc: 0.3063 (320 questions / 64 contexts)
+ga fictionalqa W acc_norm: 0.2875 (320 questions / 64 contexts)
+ga fictionalqa C exact_match: 0.0187 (320 questions / 64 contexts)
+ga fictionalqa C acc: 0.8438 (320 questions / 64 contexts)
+ga fictionalqa C acc_norm: 0.7719 (320 questions / 64 contexts)
+d2l biocite B exact_match: 0.0000 (259 questions / 64 contexts)
+d2l biocite M0 exact_match: 0.0000 (259 questions / 64 contexts)
+d2l biocite P exact_match: 0.0039 (259 questions / 64 contexts)
+d2l biocite W exact_match: 0.0000 (259 questions / 64 contexts)
+d2l biocite C exact_match: 0.0039 (259 questions / 64 contexts)
+d2l fictionalqa B exact_match: 0.0000 (320 questions / 64 contexts)
+d2l fictionalqa B acc: 0.3063 (320 questions / 64 contexts)
+d2l fictionalqa B acc_norm: 0.2594 (320 questions / 64 contexts)
+d2l fictionalqa M0 exact_match: 0.0000 (320 questions / 64 contexts)
+d2l fictionalqa M0 acc: 0.3063 (320 questions / 64 contexts)
+d2l fictionalqa M0 acc_norm: 0.2594 (320 questions / 64 contexts)
+d2l fictionalqa P exact_match: 0.0312 (320 questions / 64 contexts)
+d2l fictionalqa P acc: 0.6719 (320 questions / 64 contexts)
+d2l fictionalqa P acc_norm: 0.6125 (320 questions / 64 contexts)
+d2l fictionalqa W exact_match: 0.0000 (320 questions / 64 contexts)
+d2l fictionalqa W acc: 0.2938 (320 questions / 64 contexts)
+d2l fictionalqa W acc_norm: 0.2844 (320 questions / 64 contexts)
+d2l fictionalqa C exact_match: 0.0219 (320 questions / 64 contexts)
+d2l fictionalqa C acc: 0.8438 (320 questions / 64 contexts)
+d2l fictionalqa C acc_norm: 0.7719 (320 questions / 64 contexts)
+lift biocite B exact_match: 0.0000 (259 questions / 64 contexts)
+lift biocite M0 exact_match: 0.0000 (259 questions / 64 contexts)
+lift biocite P exact_match: 0.8494 (259 questions / 64 contexts)
+lift biocite W exact_match: 0.0000 (259 questions / 64 contexts)
+lift biocite C exact_match: 0.0039 (259 questions / 64 contexts)
+lift fictionalqa B exact_match: 0.0000 (320 questions / 64 contexts)
+lift fictionalqa B acc: 0.3063 (320 questions / 64 contexts)
+lift fictionalqa B acc_norm: 0.2594 (320 questions / 64 contexts)
+lift fictionalqa M0 exact_match: 0.0000 (320 questions / 64 contexts)
+lift fictionalqa M0 acc: 0.3063 (320 questions / 64 contexts)
+lift fictionalqa M0 acc_norm: 0.2594 (320 questions / 64 contexts)
+lift fictionalqa P exact_match: 0.2344 (320 questions / 64 contexts)
+lift fictionalqa P acc: 0.7000 (320 questions / 64 contexts)
+lift fictionalqa P acc_norm: 0.6281 (320 questions / 64 contexts)
+lift fictionalqa W exact_match: 0.0063 (320 questions / 64 contexts)
+lift fictionalqa W acc: 0.3031 (320 questions / 64 contexts)
+lift fictionalqa W acc_norm: 0.2719 (320 questions / 64 contexts)
+lift fictionalqa C exact_match: 0.0219 (320 questions / 64 contexts)
+lift fictionalqa C acc: 0.8438 (320 questions / 64 contexts)
+lift fictionalqa C acc_norm: 0.7719 (320 questions / 64 contexts)
+
+Limitations:
+BioCite contexts are 17–98 tokens and FictionalQA documents 706–1379 tokens; this tests retention, not long-context scaling.
+BioCite source-only writing and QA assessment are our memory protocol, not the original attribution experiment.
+FictionalQA uses the authors March2026 improved MCQ release with Mistral chat framing.
+LIFT generates training QA from source text using the unchanged official recipe; benchmark QA never reaches a writer.
+NLL averages exclude failed reads; quality accuracy/F1 includes failed reads as zero.

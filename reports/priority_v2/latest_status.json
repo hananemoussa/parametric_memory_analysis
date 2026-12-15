@@ -1,0 +1,54 @@
+{
+  "checked_utc": "2026-11-20T17:04:02.987892+00:00",
+  "results_snapshot": "reports/priority_v2/results_snapshot.json",
+  "snapshot_utc": "2026-11-20T17:01:04.472925+00:00",
+  "all_six_experiment_sets_ready": true,
+  "target_documents_per_cell": 64,
+  "completed_documents": {
+    "granularity_v2/ga/qasper": 64,
+    "granularity_v2/d2l/qasper": 64,
+    "granularity_v2/lift/qasper": 45,
+    "granularity_v2/ga/multifieldqa": 38,
+    "granularity_v2/d2l/multifieldqa": 26,
+    "granularity_v2/lift/multifieldqa": 43,
+    "granularity_v2/ga/fictionalqa": 64,
+    "granularity_v2/d2l/fictionalqa": 64,
+    "granularity_v2/lift/fictionalqa": 60,
+    "single_fact_edit_v2/ga/qasper": 64,
+    "single_fact_edit_v2/d2l/qasper": 64,
+    "single_fact_edit_v2/lift/qasper": 31,
+    "single_fact_edit_v2/ga/multifieldqa": 39,
+    "single_fact_edit_v2/d2l/multifieldqa": 30,
+    "single_fact_edit_v2/lift/multifieldqa": 2,
+    "single_fact_edit_v2/ga/fictionalqa": 33,
+    "single_fact_edit_v2/d2l/fictionalqa": 18,
+    "single_fact_edit_v2/lift/fictionalqa": 0
+  },
+  "graded_rows": 2718,
+  "grading_repairs": "Structured JSON output; one bounded recheck for inconsistent judgments; unresolved cases recorded and excluded from paired content summaries rather than treated as incorrect or aborting the entire job. Existing graded outputs preserved.",
+  "live_grading_jobs": {
+    "ready_lift": "8695409",
+    "ready_ga_d2l": "8695433",
+    "remaining_lift": "8695435"
+  },
+  "pending_teacher_dependency": {
+    "job": "8695433",
+    "type": "afterany",
+    "modified_tasks": [
+      "8687398_15",
+      "8687398_14",
+      "8687398_13",
+      "8687398_12",
+      "8687398_11",
+      "8687398_10",
+      "8687398_9",
+      "8687398_8",
+      "8687398_7",
+      "8687398_6",
+      "8687398_5",
+      "8687398_4",
+      "8687110_15"
+    ]
+  },
+  "human_review": "pending; automatic content scores provisional"
+}

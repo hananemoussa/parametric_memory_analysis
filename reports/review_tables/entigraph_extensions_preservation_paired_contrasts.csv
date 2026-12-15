@@ -1,0 +1,4 @@
+contrast,dataset,estimate.ci95,estimate.families,estimate.mean,estimate.resamples,excludes_more_than_3pp_harm
+adapted-base,mmlu_pro,"[-0.09183673469387756, 0.05102040816326531]",98,-0.02040816326530612,10000,False
+adapted-base,gsm8k,"[-0.19791666666666666, 0.010416666666666666]",96,-0.09375,10000,False
+adapted-base,ifeval,"[-0.08333333333333333, -0.010416666666666666]",96,-0.041666666666666664,10000,False

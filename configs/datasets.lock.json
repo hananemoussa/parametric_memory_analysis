@@ -1,0 +1,17 @@
+{
+  "multifieldqa": {
+    "archive_sha256": "cb45b11a4133c6bc1d6a44b0f8e701335ff1e543195db1103472e575857f7f64",
+    "official_code_revision": "2e00731f8d0bff23dc4325161044d0ed8af94c1e",
+    "repo_id": "THUDM/LongBench",
+    "revision": "5e628be450b7e67fb7ae6e201bd6d8f7056f7672"
+  },
+  "qasper": {
+    "archive_sha256": "a28fdf966db827bcee3d873107d6b6669864fb7ca8fbf73a192f5e39191bdb5a",
+    "dataset_revision": "fdc9d8214fbab5dd782958601db4d678e6934a54",
+    "evaluator_archive_sha256": "72a52a41193e2838b8074f80ac074b94f956b84886c36a61c58a7df4171bdd72",
+    "evaluator_files": {
+      "third_party/qasper_evaluator/qasper_evaluator.py": "781aba7cd8e524bef4f0a1b4bf3504e5b02cb1d8d5bf32a8f0a89dfa83e86bfe"
+    },
+    "train_dev_url": "https://qasper-dataset.s3.us-west-2.amazonaws.com/qasper-train-dev-v0.3.tgz"
+  }
+}

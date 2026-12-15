@@ -1,0 +1,272 @@
+{
+  "completed": [
+    {
+      "run_id": "b6737e7a6f2b22aed2d0",
+      "scope": "scaling",
+      "shard": 11,
+      "source_ids": [
+        "qasper-2002.04815--six-distractor4096-position0.0",
+        "qasper-2002.04815--six-distractor4096-position1.0"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "9bef58c24c622a14b0c5",
+      "scope": "scaling",
+      "shard": 24,
+      "source_ids": [
+        "qasper-1804.08000--six-distractor12288-position0.5",
+        "qasper-1804.08000--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "38d0b61f1eb52486c2f4",
+      "scope": "scaling",
+      "shard": 42,
+      "source_ids": [
+        "qasper-1908.05731--six-distractor12288-position0.5",
+        "qasper-1908.05731--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "81a870aa74dfb591058a",
+      "scope": "scaling",
+      "shard": 59,
+      "source_ids": [
+        "qasper-2003.11528--six-distractor4096-position0.0",
+        "qasper-2003.11528--six-distractor4096-position1.0"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "2d75489d58268d644483",
+      "scope": "scaling",
+      "shard": 70,
+      "source_ids": [
+        "qasper-2004.02334--six-distractor12288-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "581629e9defd7889c008",
+      "scope": "scaling",
+      "shard": 80,
+      "source_ids": [
+        "qasper-1909.00871--six-distractor12288-position0.5",
+        "qasper-1909.00871--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "327f80649359282393d0",
+      "scope": "scaling",
+      "shard": 90,
+      "source_ids": [
+        "qasper-1912.07076--six-distractor12288-position0.5",
+        "qasper-1912.07076--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "ddfb25d063ee25907aa9",
+      "scope": "scaling",
+      "shard": 109,
+      "source_ids": [
+        "qasper-1809.02208--six-distractor4096-position0.0",
+        "qasper-1809.02208--six-distractor4096-position1.0"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "eec72bfb4bd6f862e97d",
+      "scope": "scaling",
+      "shard": 120,
+      "source_ids": [
+        "qasper-1902.08830--six-distractor12288-position0.5",
+        "qasper-1902.08830--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "4542992ef9e678761901",
+      "scope": "scaling",
+      "shard": 132,
+      "source_ids": [
+        "multifieldqa-5d1d1f59dd2e9ab249f6--six-distractor12288-position0.5",
+        "multifieldqa-5d1d1f59dd2e9ab249f6--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "1a374acd193b563b9ceb",
+      "scope": "scaling",
+      "shard": 144,
+      "source_ids": [
+        "multifieldqa-7621e32645f1c6120889--six-distractor12288-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "d275b62b57733ec9a1ed",
+      "scope": "scaling",
+      "shard": 154,
+      "source_ids": [
+        "multifieldqa-7ca29b5f6d323bedb67f--six-distractor12288-position0.5",
+        "multifieldqa-7ca29b5f6d323bedb67f--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "0f66be0d3275127412c4",
+      "scope": "scaling",
+      "shard": 166,
+      "source_ids": [
+        "multifieldqa-22cc2644a543378a9bce--six-distractor12288-position0.5",
+        "multifieldqa-22cc2644a543378a9bce--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "5a33e77afa20512b2ba5",
+      "scope": "scaling",
+      "shard": 176,
+      "source_ids": [
+        "multifieldqa-25caf411ceecd8676d68--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "bb1b174538396a9f39af",
+      "scope": "scaling",
+      "shard": 186,
+      "source_ids": [
+        "multifieldqa-08c5dddd0a9fc4638558--six-distractor12288-position0.5",
+        "multifieldqa-08c5dddd0a9fc4638558--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "2efbc98ae67cb52afe9a",
+      "scope": "scaling",
+      "shard": 198,
+      "source_ids": [
+        "multifieldqa-cb288069a3746ae9b8e9--six-distractor12288-position0.5",
+        "multifieldqa-cb288069a3746ae9b8e9--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "ead9a2fec83251d17704",
+      "scope": "scaling",
+      "shard": 220,
+      "source_ids": [
+        "multifieldqa-69b67585e0ae38bbf3af--six-distractor12288-position0.5",
+        "multifieldqa-69b67585e0ae38bbf3af--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "a23efa4318b7cf20f556",
+      "scope": "scaling",
+      "shard": 234,
+      "source_ids": [
+        "multifieldqa-5203fafd39c4914131c1--six-distractor12288-position0.5",
+        "multifieldqa-5203fafd39c4914131c1--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "216ef8ef1ee13c3ec3fd",
+      "scope": "scaling",
+      "shard": 254,
+      "source_ids": [
+        "multifieldqa-1461a92edbba67bb8317--six-distractor12288-position0.5",
+        "multifieldqa-1461a92edbba67bb8317--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "18ec775e1ee3a2d9af9e",
+      "scope": "scaling",
+      "shard": 266,
+      "source_ids": [
+        "rf-fictionalqa-event_062_style_blog_num_000--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "98be0b6ad6de52430576",
+      "scope": "scaling",
+      "shard": 288,
+      "source_ids": [
+        "rf-fictionalqa-event_055_style_corporate_num_001--six-distractor12288-position0.5",
+        "rf-fictionalqa-event_055_style_corporate_num_001--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "c585a794efad7abca06c",
+      "scope": "scaling",
+      "shard": 301,
+      "source_ids": [
+        "rf-fictionalqa-event_046_style_encyclopedia_num_001--six-distractor4096-position0.0",
+        "rf-fictionalqa-event_046_style_encyclopedia_num_001--six-distractor4096-position1.0"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "82943449b6689b0fba1f",
+      "scope": "scaling",
+      "shard": 313,
+      "source_ids": [
+        "rf-fictionalqa-event_035_style_news_num_003--six-distractor4096-position0.0",
+        "rf-fictionalqa-event_035_style_news_num_003--six-distractor4096-position1.0"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "4f36d731a1d82911e4bb",
+      "scope": "scaling",
+      "shard": 329,
+      "source_ids": [
+        "rf-fictionalqa-event_059_style_corporate_num_001--six-distractor4096-position0.0",
+        "rf-fictionalqa-event_059_style_corporate_num_001--six-distractor4096-position1.0"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "084411f088ed7bcb5098",
+      "scope": "scaling",
+      "shard": 349,
+      "source_ids": [
+        "rf-fictionalqa-event_083_style_corporate_num_000--six-distractor4096-position0.0",
+        "rf-fictionalqa-event_083_style_corporate_num_000--six-distractor4096-position1.0"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "4a4d658a136b82864ddc",
+      "scope": "scaling",
+      "shard": 360,
+      "source_ids": [
+        "rf-fictionalqa-event_002_style_encyclopedia_num_000--six-distractor12288-position0.5",
+        "rf-fictionalqa-event_002_style_encyclopedia_num_000--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "0b14d4470b0e391d6ad7",
+      "scope": "scaling",
+      "shard": 382,
+      "source_ids": [
+        "rf-fictionalqa-event_048_style_news_num_002--six-distractor12288-position0.5",
+        "rf-fictionalqa-event_048_style_news_num_002--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    }
+  ],
+  "job_id": "8677264",
+  "selection": "20261120T011701Z"
+}

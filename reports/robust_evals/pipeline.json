@@ -1,0 +1,302 @@
+{
+  "automatic_retries": false,
+  "created_utc": "2026-11-18T06:55:10.531743+00:00",
+  "jobs": {
+    "boundary_cost_summary_after_8646487": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646487",
+        "slurm/natural_partition_cost_summary.sbatch"
+      ],
+      "job_id": "8647119"
+    },
+    "boundary_cost_summary_after_8646488": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646488",
+        "slurm/natural_partition_cost_summary.sbatch"
+      ],
+      "job_id": "8647120"
+    },
+    "boundary_cost_summary_after_8646493": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646493",
+        "slurm/natural_partition_cost_summary.sbatch"
+      ],
+      "job_id": "8647121"
+    },
+    "d2l_load_recall": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=aftercorr:8646931,afterok:8646488",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_load_recall.sbatch",
+        "d2l"
+      ],
+      "job_id": "8646945"
+    },
+    "d2l_robust": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/robust_eval.sbatch",
+        "d2l"
+      ],
+      "job_id": "8646935"
+    },
+    "ga_load_recall": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=aftercorr:8646931,afterok:8646487",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_load_recall.sbatch",
+        "ga"
+      ],
+      "job_id": "8646942"
+    },
+    "ga_robust": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/robust_eval.sbatch",
+        "ga"
+      ],
+      "job_id": "8646933"
+    },
+    "lift_load_recall": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=aftercorr:8646931,afterok:8646493",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_load_recall.sbatch",
+        "lift"
+      ],
+      "job_id": "8646947"
+    },
+    "load_recall_preparation": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/natural_load_recall_prepare.sbatch"
+      ],
+      "job_id": "8646931"
+    },
+    "musique_lift": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=aftercorr:8646936",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/robust_lift_train_eval.sbatch"
+      ],
+      "job_id": "8646937"
+    },
+    "musique_teacher": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterok:8646928",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/robust_teacher.sbatch"
+      ],
+      "job_id": "8646936"
+    },
+    "prompt_lift_seed42": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterok:8645386",
+        "--array=0-7%4",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/robust_lift_train_eval.sbatch"
+      ],
+      "job_id": "8646938"
+    },
+    "prompt_lift_seed43": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterok:8645386:8646928",
+        "--array=0-7%2",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/robust_lift_train_eval.sbatch",
+        "43"
+      ],
+      "job_id": "8646939"
+    },
+    "prompt_lift_seed44": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterok:8645386:8646928",
+        "--array=0-7%2",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/robust_lift_train_eval.sbatch",
+        "44"
+      ],
+      "job_id": "8646940"
+    },
+    "robust_teacher_requests": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/robust_lift_prepare.sbatch"
+      ],
+      "job_id": "8646928"
+    },
+    "summary_after_8646063": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646063",
+        "slurm/robust_summary.sbatch"
+      ],
+      "job_id": "8647065"
+    },
+    "summary_after_8646064": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646064",
+        "slurm/robust_summary.sbatch"
+      ],
+      "job_id": "8647067"
+    },
+    "summary_after_8646065": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646065",
+        "slurm/robust_summary.sbatch"
+      ],
+      "job_id": "8647068"
+    },
+    "summary_after_8646294": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646294",
+        "slurm/robust_summary.sbatch"
+      ],
+      "job_id": "8647072"
+    },
+    "summary_after_8646295": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646295",
+        "slurm/robust_summary.sbatch"
+      ],
+      "job_id": "8647073"
+    },
+    "summary_after_8646496": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646496",
+        "slurm/robust_summary.sbatch"
+      ],
+      "job_id": "8647069"
+    },
+    "summary_after_8646518": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646518",
+        "slurm/robust_summary.sbatch"
+      ],
+      "job_id": "8647070"
+    },
+    "summary_after_8646522": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646522",
+        "slurm/robust_summary.sbatch"
+      ],
+      "job_id": "8647071"
+    },
+    "summary_after_8646933": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646933",
+        "slurm/robust_summary.sbatch"
+      ],
+      "job_id": "8647059"
+    },
+    "summary_after_8646935": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646935",
+        "slurm/robust_summary.sbatch"
+      ],
+      "job_id": "8647057"
+    },
+    "summary_after_8646937": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646937",
+        "slurm/robust_summary.sbatch"
+      ],
+      "job_id": "8647061"
+    },
+    "summary_after_8646938": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646938",
+        "slurm/robust_summary.sbatch"
+      ],
+      "job_id": "8647062"
+    },
+    "summary_after_8646939": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646939",
+        "slurm/robust_summary.sbatch"
+      ],
+      "job_id": "8647063"
+    },
+    "summary_after_8646940": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646940",
+        "slurm/robust_summary.sbatch"
+      ],
+      "job_id": "8647064"
+    },
+    "summary_after_8646942": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646942",
+        "slurm/robust_summary.sbatch"
+      ],
+      "job_id": "8647058"
+    },
+    "summary_after_8646945": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646945",
+        "slurm/robust_summary.sbatch"
+      ],
+      "job_id": "8647056"
+    },
+    "summary_after_8646947": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8646947",
+        "slurm/robust_summary.sbatch"
+      ],
+      "job_id": "8647060"
+    }
+  },
+  "partition": "preemptible-quad",
+  "submission_complete": true
+}

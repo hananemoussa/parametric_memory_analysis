@@ -1,0 +1,818 @@
+{
+  "cost_reports": [
+    "reports/entigraph/cost-entigraph.json",
+    "reports/entigraph/cost-entigraph_base.json"
+  ],
+  "cost_validation": {
+    "changed_greedy_outputs": 2,
+    "comparisons": [
+      {
+        "batch": 1,
+        "condition": "bm25",
+        "generated_tokens_equal": true,
+        "initial_logit_max_abs": 0.171875,
+        "quality_equivalence_claim_permitted": "fixture only; no general guarantee",
+        "role": "entigraph_base"
+      },
+      {
+        "batch": 4,
+        "condition": "bm25",
+        "generated_tokens_equal": false,
+        "initial_logit_max_abs": 0.1875,
+        "quality_equivalence_claim_permitted": false,
+        "role": "entigraph_base"
+      },
+      {
+        "batch": 1,
+        "condition": "dense",
+        "generated_tokens_equal": true,
+        "initial_logit_max_abs": 0.125,
+        "quality_equivalence_claim_permitted": "fixture only; no general guarantee",
+        "role": "entigraph_base"
+      },
+      {
+        "batch": 4,
+        "condition": "dense",
+        "generated_tokens_equal": true,
+        "initial_logit_max_abs": 0.15625,
+        "quality_equivalence_claim_permitted": "fixture only; no general guarantee",
+        "role": "entigraph_base"
+      },
+      {
+        "batch": 1,
+        "condition": "full_source",
+        "generated_tokens_equal": true,
+        "initial_logit_max_abs": 0.21875,
+        "quality_equivalence_claim_permitted": "fixture only; no general guarantee",
+        "role": "entigraph_base"
+      },
+      {
+        "batch": 4,
+        "condition": "full_source",
+        "generated_tokens_equal": true,
+        "initial_logit_max_abs": 0.125,
+        "quality_equivalence_claim_permitted": "fixture only; no general guarantee",
+        "role": "entigraph_base"
+      },
+      {
+        "batch": 1,
+        "condition": "bm25",
+        "generated_tokens_equal": false,
+        "initial_logit_max_abs": 0.125,
+        "quality_equivalence_claim_permitted": false,
+        "role": "entigraph"
+      },
+      {
+        "batch": 4,
+        "condition": "bm25",
+        "generated_tokens_equal": true,
+        "initial_logit_max_abs": 0.15625,
+        "quality_equivalence_claim_permitted": "fixture only; no general guarantee",
+        "role": "entigraph"
+      },
+      {
+        "batch": 1,
+        "condition": "dense",
+        "generated_tokens_equal": true,
+        "initial_logit_max_abs": 0.140625,
+        "quality_equivalence_claim_permitted": "fixture only; no general guarantee",
+        "role": "entigraph"
+      },
+      {
+        "batch": 4,
+        "condition": "dense",
+        "generated_tokens_equal": true,
+        "initial_logit_max_abs": 0.125,
+        "quality_equivalence_claim_permitted": "fixture only; no general guarantee",
+        "role": "entigraph"
+      },
+      {
+        "batch": 1,
+        "condition": "full_source",
+        "generated_tokens_equal": true,
+        "initial_logit_max_abs": 0.1875,
+        "quality_equivalence_claim_permitted": "fixture only; no general guarantee",
+        "role": "entigraph"
+      },
+      {
+        "batch": 4,
+        "condition": "full_source",
+        "generated_tokens_equal": true,
+        "initial_logit_max_abs": 0.1484375,
+        "quality_equivalence_claim_permitted": "fixture only; no general guarantee",
+        "role": "entigraph"
+      }
+    ],
+    "comparisons_checked": 12,
+    "generated_utc": "2026-11-15T01:13:47.631533+00:00",
+    "interpretation": "Prefix/KV timing is a distinct execution condition. Two BF16 SDPA prefix-cache fixtures changed greedy output; do not present those timings as an exact quality-preserving optimization or attach uncached accuracy to them. Even matching fixtures do not establish equality for all questions. Native vLLM test scoring remains unchanged.",
+    "scope": "Development cost fixtures only"
+  },
+  "generated_utc": "2026-11-17T14:01:21.964149+00:00",
+  "limits": "Retrieval uncertainty resamples source text families; preservation resamples paired questions for one fixed checkpoint pair, not training seeds. Partial cells are not complete evaluations. Near-floor base-model instruction following limits sensitivity.",
+  "panel": "B",
+  "preservation_paired_contrasts": [
+    {
+      "contrast": "adapted-base",
+      "dataset": "mmlu_pro",
+      "estimate": {
+        "ci95": [
+          -0.09183673469387756,
+          0.05102040816326531
+        ],
+        "families": 98,
+        "mean": -0.02040816326530612,
+        "resamples": 10000
+      },
+      "excludes_more_than_3pp_harm": false
+    },
+    {
+      "contrast": "adapted-base",
+      "dataset": "gsm8k",
+      "estimate": {
+        "ci95": [
+          -0.19791666666666666,
+          0.010416666666666666
+        ],
+        "families": 96,
+        "mean": -0.09375,
+        "resamples": 10000
+      },
+      "excludes_more_than_3pp_harm": false
+    },
+    {
+      "contrast": "adapted-base",
+      "dataset": "ifeval",
+      "estimate": {
+        "ci95": [
+          -0.08333333333333333,
+          -0.010416666666666666
+        ],
+        "families": 96,
+        "mean": -0.041666666666666664,
+        "resamples": 10000
+      },
+      "excludes_more_than_3pp_harm": false
+    }
+  ],
+  "preservation_table": [
+    {
+      "accuracy": 0.4895833333333333,
+      "dataset": "gsm8k",
+      "output_limit": 4,
+      "questions": 96,
+      "role": "entigraph_base"
+    },
+    {
+      "accuracy": 0.07291666666666667,
+      "dataset": "ifeval",
+      "output_limit": 39,
+      "questions": 96,
+      "role": "entigraph_base"
+    },
+    {
+      "accuracy": 0.35714285714285715,
+      "dataset": "mmlu_pro",
+      "output_limit": 0,
+      "questions": 98,
+      "role": "entigraph_base"
+    },
+    {
+      "accuracy": 0.3958333333333333,
+      "dataset": "gsm8k",
+      "output_limit": 2,
+      "questions": 96,
+      "role": "entigraph"
+    },
+    {
+      "accuracy": 0.03125,
+      "dataset": "ifeval",
+      "output_limit": 41,
+      "questions": 96,
+      "role": "entigraph"
+    },
+    {
+      "accuracy": 0.336734693877551,
+      "dataset": "mmlu_pro",
+      "output_limit": 0,
+      "questions": 98,
+      "role": "entigraph"
+    }
+  ],
+  "progress": [
+    {
+      "role": "entigraph_base",
+      "scope": "retrieval",
+      "shard": 0,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph_base",
+      "scope": "retrieval",
+      "shard": 1,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph_base",
+      "scope": "retrieval",
+      "shard": 2,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph_base",
+      "scope": "retrieval",
+      "shard": 3,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph_base",
+      "scope": "retrieval",
+      "shard": 4,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph_base",
+      "scope": "retrieval",
+      "shard": 5,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph_base",
+      "scope": "retrieval",
+      "shard": 6,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph_base",
+      "scope": "retrieval",
+      "shard": 7,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph",
+      "scope": "retrieval",
+      "shard": 0,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph",
+      "scope": "retrieval",
+      "shard": 1,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph",
+      "scope": "retrieval",
+      "shard": 2,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph",
+      "scope": "retrieval",
+      "shard": 3,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph",
+      "scope": "retrieval",
+      "shard": 4,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph",
+      "scope": "retrieval",
+      "shard": 5,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph",
+      "scope": "retrieval",
+      "shard": 6,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph",
+      "scope": "retrieval",
+      "shard": 7,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph_base",
+      "scope": "preservation",
+      "status": "ok"
+    },
+    {
+      "role": "entigraph",
+      "scope": "preservation",
+      "status": "ok"
+    }
+  ],
+  "retrieval_paired_contrasts": [
+    {
+      "budget": 1024,
+      "contrast": "H-R",
+      "estimate": {
+        "ci95": [
+          0.0037369852102386095,
+          0.04102437676135028
+        ],
+        "families": 212,
+        "mean": 0.022267976314467062,
+        "resamples": 10000
+      },
+      "retriever": "bm25"
+    },
+    {
+      "budget": 2048,
+      "contrast": "H-R",
+      "estimate": {
+        "ci95": [
+          -0.004825518263985754,
+          0.03539988451764111
+        ],
+        "families": 212,
+        "mean": 0.0156308872764273,
+        "resamples": 10000
+      },
+      "retriever": "bm25"
+    },
+    {
+      "budget": 512,
+      "contrast": "H-R",
+      "estimate": {
+        "ci95": [
+          0.019768937385511075,
+          0.05921792279074387
+        ],
+        "families": 212,
+        "mean": 0.039853917014893096,
+        "resamples": 10000
+      },
+      "retriever": "bm25"
+    },
+    {
+      "budget": 1024,
+      "contrast": "H-R",
+      "estimate": {
+        "ci95": [
+          -0.00018819952026476994,
+          0.03616859850156916
+        ],
+        "families": 212,
+        "mean": 0.017932342206540455,
+        "resamples": 10000
+      },
+      "retriever": "dense"
+    },
+    {
+      "budget": 2048,
+      "contrast": "H-R",
+      "estimate": {
+        "ci95": [
+          -0.0024113400918777967,
+          0.03839116699936548
+        ],
+        "families": 212,
+        "mean": 0.018175359500239754,
+        "resamples": 10000
+      },
+      "retriever": "dense"
+    },
+    {
+      "budget": 512,
+      "contrast": "H-R",
+      "estimate": {
+        "ci95": [
+          0.014520825662320488,
+          0.05551533106442856
+        ],
+        "families": 212,
+        "mean": 0.03527856792978879,
+        "resamples": 10000
+      },
+      "retriever": "dense"
+    },
+    {
+      "budget": null,
+      "contrast": "C_adapted-C_base",
+      "estimate": {
+        "ci95": [
+          -0.17118174773413308,
+          -0.10286441802326265
+        ],
+        "families": 132,
+        "mean": -0.13757396186857204,
+        "resamples": 10000
+      },
+      "retriever": "full_source"
+    },
+    {
+      "budget": 1024,
+      "contrast": "R-B",
+      "estimate": {
+        "ci95": [
+          0.07537827549857307,
+          0.11359198608344291
+        ],
+        "families": 212,
+        "mean": 0.0942321976018088,
+        "resamples": 10000
+      },
+      "retriever": "bm25",
+      "role": "entigraph_base"
+    },
+    {
+      "budget": 2048,
+      "contrast": "R-B",
+      "estimate": {
+        "ci95": [
+          0.08741556224506455,
+          0.12656101644378545
+        ],
+        "families": 212,
+        "mean": 0.10677315270128805,
+        "resamples": 10000
+      },
+      "retriever": "bm25",
+      "role": "entigraph_base"
+    },
+    {
+      "budget": 512,
+      "contrast": "R-B",
+      "estimate": {
+        "ci95": [
+          0.05596695964562074,
+          0.09093773131574688
+        ],
+        "families": 212,
+        "mean": 0.07346773915571739,
+        "resamples": 10000
+      },
+      "retriever": "bm25",
+      "role": "entigraph_base"
+    },
+    {
+      "budget": 1024,
+      "contrast": "R-B",
+      "estimate": {
+        "ci95": [
+          0.07938288795632967,
+          0.11624987112584952
+        ],
+        "families": 212,
+        "mean": 0.09764457238846068,
+        "resamples": 10000
+      },
+      "retriever": "dense",
+      "role": "entigraph_base"
+    },
+    {
+      "budget": 2048,
+      "contrast": "R-B",
+      "estimate": {
+        "ci95": [
+          0.08583984930131751,
+          0.1241108691076563
+        ],
+        "families": 212,
+        "mean": 0.10479957537594521,
+        "resamples": 10000
+      },
+      "retriever": "dense",
+      "role": "entigraph_base"
+    },
+    {
+      "budget": 512,
+      "contrast": "R-B",
+      "estimate": {
+        "ci95": [
+          0.056245810708688185,
+          0.09082682423031592
+        ],
+        "families": 212,
+        "mean": 0.07326049464097825,
+        "resamples": 10000
+      },
+      "retriever": "dense",
+      "role": "entigraph_base"
+    },
+    {
+      "budget": null,
+      "contrast": "full_context-closed_book",
+      "estimate": {
+        "ci95": [
+          0.1501231719893766,
+          0.20516809481680712
+        ],
+        "families": 132,
+        "mean": 0.17748260661115983,
+        "resamples": 10000
+      },
+      "retriever": "full_source",
+      "role": "entigraph_base"
+    },
+    {
+      "budget": 1024,
+      "contrast": "H-P",
+      "estimate": {
+        "ci95": [
+          -0.06389031582128428,
+          -0.03030500766879208
+        ],
+        "families": 212,
+        "mean": -0.046847859308977065,
+        "resamples": 10000
+      },
+      "retriever": "bm25",
+      "role": "entigraph"
+    },
+    {
+      "budget": 2048,
+      "contrast": "H-P",
+      "estimate": {
+        "ci95": [
+          -0.0576439271423645,
+          -0.024509906004517273
+        ],
+        "families": 212,
+        "mean": -0.04094399324753755,
+        "resamples": 10000
+      },
+      "retriever": "bm25",
+      "role": "entigraph"
+    },
+    {
+      "budget": 512,
+      "contrast": "H-P",
+      "estimate": {
+        "ci95": [
+          -0.06617514930500497,
+          -0.034051532123301795
+        ],
+        "families": 212,
+        "mean": -0.050026377054642426,
+        "resamples": 10000
+      },
+      "retriever": "bm25",
+      "role": "entigraph"
+    },
+    {
+      "budget": 1024,
+      "contrast": "H-P",
+      "estimate": {
+        "ci95": [
+          -0.0644621122025614,
+          -0.03134916444616192
+        ],
+        "families": 212,
+        "mean": -0.04777111863025172,
+        "resamples": 10000
+      },
+      "retriever": "dense",
+      "role": "entigraph"
+    },
+    {
+      "budget": 2048,
+      "contrast": "H-P",
+      "estimate": {
+        "ci95": [
+          -0.058162199476309524,
+          -0.022634273195601268
+        ],
+        "families": 212,
+        "mean": -0.04037309834906803,
+        "resamples": 10000
+      },
+      "retriever": "dense",
+      "role": "entigraph"
+    },
+    {
+      "budget": 512,
+      "contrast": "H-P",
+      "estimate": {
+        "ci95": [
+          -0.07166088206890821,
+          -0.038272426395089786
+        ],
+        "families": 212,
+        "mean": -0.05480897065448584,
+        "resamples": 10000
+      },
+      "retriever": "dense",
+      "role": "entigraph"
+    },
+    {
+      "budget": null,
+      "contrast": "full_context-closed_book",
+      "estimate": {
+        "ci95": [
+          -0.1603203208431184,
+          -0.08958795241514067
+        ],
+        "families": 132,
+        "mean": -0.12565497107785312,
+        "resamples": 10000
+      },
+      "retriever": "full_source",
+      "role": "entigraph"
+    }
+  ],
+  "retrieval_table": [
+    {
+      "accuracy": 0.4865379385368507,
+      "budget": 1024,
+      "eligible_completed": 3677,
+      "expected_questions": 3677,
+      "invalid": 86,
+      "invalid_length_limited": 86,
+      "invalid_other": 0,
+      "output_limit_samples": 86,
+      "reported": 3677,
+      "retriever": "bm25",
+      "role": "entigraph_base",
+      "unsupported": 0
+    },
+    {
+      "accuracy": 0.49932009790590154,
+      "budget": 2048,
+      "eligible_completed": 3677,
+      "expected_questions": 3677,
+      "invalid": 84,
+      "invalid_length_limited": 84,
+      "invalid_other": 0,
+      "output_limit_samples": 84,
+      "reported": 3677,
+      "retriever": "bm25",
+      "role": "entigraph_base",
+      "unsupported": 0
+    },
+    {
+      "accuracy": 0.46668479738917595,
+      "budget": 512,
+      "eligible_completed": 3677,
+      "expected_questions": 3677,
+      "invalid": 89,
+      "invalid_length_limited": 88,
+      "invalid_other": 1,
+      "output_limit_samples": 88,
+      "reported": 3677,
+      "retriever": "bm25",
+      "role": "entigraph_base",
+      "unsupported": 0
+    },
+    {
+      "accuracy": 0.49143323361435953,
+      "budget": 1024,
+      "eligible_completed": 3677,
+      "expected_questions": 3677,
+      "invalid": 78,
+      "invalid_length_limited": 78,
+      "invalid_other": 0,
+      "output_limit_samples": 78,
+      "reported": 3677,
+      "retriever": "dense",
+      "role": "entigraph_base",
+      "unsupported": 0
+    },
+    {
+      "accuracy": 0.49823225455534403,
+      "budget": 2048,
+      "eligible_completed": 3677,
+      "expected_questions": 3677,
+      "invalid": 83,
+      "invalid_length_limited": 82,
+      "invalid_other": 1,
+      "output_limit_samples": 82,
+      "reported": 3677,
+      "retriever": "dense",
+      "role": "entigraph_base",
+      "unsupported": 0
+    },
+    {
+      "accuracy": 0.4680446015773729,
+      "budget": 512,
+      "eligible_completed": 3677,
+      "expected_questions": 3677,
+      "invalid": 96,
+      "invalid_length_limited": 94,
+      "invalid_other": 2,
+      "output_limit_samples": 94,
+      "reported": 3677,
+      "retriever": "dense",
+      "role": "entigraph_base",
+      "unsupported": 0
+    },
+    {
+      "accuracy": 0.5932354250111259,
+      "budget": null,
+      "eligible_completed": 2247,
+      "expected_questions": 3677,
+      "invalid": 94,
+      "invalid_length_limited": 80,
+      "invalid_other": 14,
+      "output_limit_samples": 80,
+      "reported": 3677,
+      "retriever": "full_source",
+      "role": "entigraph_base",
+      "unsupported": 1430
+    },
+    {
+      "accuracy": 0.5110144139243948,
+      "budget": 1024,
+      "eligible_completed": 3677,
+      "expected_questions": 3677,
+      "invalid": 374,
+      "invalid_length_limited": 367,
+      "invalid_other": 7,
+      "output_limit_samples": 367,
+      "reported": 3677,
+      "retriever": "bm25",
+      "role": "entigraph",
+      "unsupported": 0
+    },
+    {
+      "accuracy": 0.5164536306771825,
+      "budget": 2048,
+      "eligible_completed": 3677,
+      "expected_questions": 3677,
+      "invalid": 417,
+      "invalid_length_limited": 391,
+      "invalid_other": 26,
+      "output_limit_samples": 391,
+      "reported": 3677,
+      "retriever": "bm25",
+      "role": "entigraph",
+      "unsupported": 0
+    },
+    {
+      "accuracy": 0.5069350013598042,
+      "budget": 512,
+      "eligible_completed": 3677,
+      "expected_questions": 3677,
+      "invalid": 361,
+      "invalid_length_limited": 353,
+      "invalid_other": 8,
+      "output_limit_samples": 353,
+      "reported": 3677,
+      "retriever": "bm25",
+      "role": "entigraph",
+      "unsupported": 0
+    },
+    {
+      "accuracy": 0.5091106880609192,
+      "budget": 1024,
+      "eligible_completed": 3677,
+      "expected_questions": 3677,
+      "invalid": 382,
+      "invalid_length_limited": 379,
+      "invalid_other": 3,
+      "output_limit_samples": 379,
+      "reported": 3677,
+      "retriever": "dense",
+      "role": "entigraph",
+      "unsupported": 0
+    },
+    {
+      "accuracy": 0.5161816698395431,
+      "budget": 2048,
+      "eligible_completed": 3677,
+      "expected_questions": 3677,
+      "invalid": 423,
+      "invalid_length_limited": 405,
+      "invalid_other": 18,
+      "output_limit_samples": 405,
+      "reported": 3677,
+      "retriever": "dense",
+      "role": "entigraph",
+      "unsupported": 0
+    },
+    {
+      "accuracy": 0.5023116671199347,
+      "budget": 512,
+      "eligible_completed": 3677,
+      "expected_questions": 3677,
+      "invalid": 381,
+      "invalid_length_limited": 366,
+      "invalid_other": 15,
+      "output_limit_samples": 366,
+      "reported": 3677,
+      "retriever": "dense",
+      "role": "entigraph",
+      "unsupported": 0
+    },
+    {
+      "accuracy": 0.4468179795282599,
+      "budget": null,
+      "eligible_completed": 2247,
+      "expected_questions": 3677,
+      "invalid": 667,
+      "invalid_length_limited": 443,
+      "invalid_other": 224,
+      "output_limit_samples": 443,
+      "reported": 3677,
+      "retriever": "full_source",
+      "role": "entigraph",
+      "unsupported": 1430
+    }
+  ]
+}

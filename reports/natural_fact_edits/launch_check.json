@@ -1,0 +1,89 @@
+{
+  "checked_utc": "2026-11-18T05:19:51.604374+00:00",
+  "checks": [
+    {
+      "report": "d2l-000.json",
+      "status": "running",
+      "phase": "reading",
+      "written_contexts": 8,
+      "compatibility_passed": true,
+      "predictions": {
+        "ok": 25
+      }
+    },
+    {
+      "report": "d2l-001.json",
+      "status": "running",
+      "phase": "reading",
+      "written_contexts": 8,
+      "compatibility_passed": true,
+      "predictions": {
+        "ok": 14
+      }
+    },
+    {
+      "report": "d2l-002.json",
+      "status": "running",
+      "phase": "reading",
+      "written_contexts": 8,
+      "compatibility_passed": true,
+      "predictions": {
+        "ok": 20
+      }
+    },
+    {
+      "report": "d2l-003.json",
+      "status": "running",
+      "phase": "reading",
+      "written_contexts": 8,
+      "compatibility_passed": true,
+      "predictions": {
+        "ok": 12
+      }
+    },
+    {
+      "report": "ga-000.json",
+      "status": "running",
+      "phase": "reading",
+      "written_contexts": 8,
+      "compatibility_passed": true,
+      "predictions": {
+        "ok": 29
+      }
+    },
+    {
+      "report": "ga-001.json",
+      "status": "running",
+      "phase": "reading",
+      "written_contexts": 8,
+      "compatibility_passed": true,
+      "predictions": {
+        "ok": 36
+      }
+    },
+    {
+      "report": "ga-002.json",
+      "status": "running",
+      "phase": "reading",
+      "written_contexts": 8,
+      "compatibility_passed": true,
+      "predictions": {
+        "ok": 23
+      }
+    },
+    {
+      "report": "ga-003.json",
+      "status": "running",
+      "phase": "reading",
+      "written_contexts": 8,
+      "compatibility_passed": true,
+      "predictions": {
+        "ok": 25
+      }
+    }
+  ],
+  "teacher_contexts": 256,
+  "teacher_sentence_requests": 1530,
+  "distinct_full_message_requests": 1041,
+  "queue": "8645789 pma-natural-edits-summary PENDING (Dependency)\n8645788 pma-natural-edits-summary PENDING (Dependency)\n8645387 pma-released-facts-summary PENDING (Dependency)\n8645385_[0-15%2] pma-released-facts-teacher PENDING (Priority)\n8645783_[0-31%2] pma-natural-edits-teacher PENDING (Priority)\n8645781_[4-7%4] pma-natural-edits-eval PENDING (JobArrayTaskLimit)\n8645779_[4-7%4] pma-natural-edits-eval PENDING (JobArrayTaskLimit)\n8645787_24 pma-natural-edits-lift PENDING (Dependency)\n8645787_16 pma-natural-edits-lift PENDING (Dependency)\n8645787_8 pma-natural-edits-lift PENDING (Dependency)\n8645786_24 pma-natural-edits-lift PENDING (Dependency)\n8645786_16 pma-natural-edits-lift PENDING (Dependency)\n8645786_8 pma-natural-edits-lift PENDING (Dependency)\n8645785_[8-31] pma-natural-edits-lift PENDING (Dependency)\n8645784_7 pma-natural-edits-lift PENDING (Dependency)\n8645784_6 pma-natural-edits-lift PENDING (Dependency)\n8645784_5 pma-natural-edits-lift PENDING (Dependency)\n8645784_4 pma-natural-edits-lift PENDING (Dependency)\n8645784_3 pma-natural-edits-lift PENDING (Dependency)\n8645784_2 pma-natural-edits-lift PENDING (Dependency)\n8645784_1 pma-natural-edits-lift PENDING (Dependency)\n8645787_0 pma-natural-edits-lift PENDING (Dependency)\n8645786_0 pma-natural-edits-lift PENDING (Dependency)\n8645784_0 pma-natural-edits-lift PENDING (Dependency)\n8645782_[8-31%4] pma-natural-edits-eval PENDING (Dependency)\n8645780_[8-31%4] pma-natural-edits-eval PENDING (Dependency)\n8645386_[0-15] pma-released-facts-lift PENDING (Dependency)\n8645779_0 pma-natural-edits-eval RUNNING a0010\n8645781_0 pma-natural-edits-eval RUNNING a0012\n8645779_1 pma-natural-edits-eval RUNNING a0018\n8645779_2 pma-natural-edits-eval RUNNING a0012\n8645779_3 pma-natural-edits-eval RUNNING a0012\n8645781_1 pma-natural-edits-eval RUNNING a0007\n8645781_2 pma-natural-edits-eval RUNNING a0008\n8645781_3 pma-natural-edits-eval RUNNING a0004\n"
+}

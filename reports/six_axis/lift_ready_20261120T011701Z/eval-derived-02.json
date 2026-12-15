@@ -1,0 +1,87 @@
+{
+  "completed": [
+    {
+      "run_id": "2bcaed874734e749f1fa",
+      "scope": "derived",
+      "shard": 8,
+      "source_ids": [
+        "qasper-2002.04815--six-edit2"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "ebd230ff44dbec50cf10",
+      "scope": "derived",
+      "shard": 52,
+      "source_ids": [
+        "qasper-2002.03056--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "fe9b95a4f5ac7a72e5fb",
+      "scope": "derived",
+      "shard": 88,
+      "source_ids": [
+        "multifieldqa-c593805c49dbdea94cee--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "896ea1c94c5d7f63c1ab",
+      "scope": "derived",
+      "shard": 118,
+      "source_ids": [
+        "multifieldqa-e25dc992b8fbe7bf3214--six-edit1"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "75da5624a1a608befc22",
+      "scope": "derived",
+      "shard": 139,
+      "source_ids": [
+        "multifieldqa-4f9fdb51390d302c1ff1--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "21cfe2d686acba189f03",
+      "scope": "derived",
+      "shard": 170,
+      "source_ids": [
+        "multifieldqa-6e81ace636d221856d92--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "1580827a9d83bf8073a7",
+      "scope": "derived",
+      "shard": 210,
+      "source_ids": [
+        "rf-fictionalqa-event_015_style_blog_num_001--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "d11ed40c59cb595f9950",
+      "scope": "derived",
+      "shard": 231,
+      "source_ids": [
+        "rf-fictionalqa-event_046_style_encyclopedia_num_001--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "1635b64f92850bd8d513",
+      "scope": "derived",
+      "shard": 256,
+      "source_ids": [
+        "rf-fictionalqa-event_044_style_corporate_num_002--six-irrelevant"
+      ],
+      "status": "ok"
+    }
+  ],
+  "job_id": "8676724",
+  "selection": "20261120T011701Z"
+}

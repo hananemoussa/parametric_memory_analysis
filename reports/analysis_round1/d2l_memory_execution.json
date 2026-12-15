@@ -1,0 +1,60 @@
+{
+  "audit": {
+    "attention_compatibility_port": "SDPA for reader and separate context encoder; native precision/quantization retained",
+    "context_encoder_4bit_modules": 217,
+    "context_encoder_quantization_requested": true,
+    "context_encoder_quantized": true,
+    "head_bias": true,
+    "loads": [
+      {
+        "attention": "sdpa",
+        "model": "mistralai/Mistral-7B-Instruct-v0.2",
+        "quantized_4bit": false,
+        "revision": "63a8b081895390a26e140280378bc85ec8bce07a"
+      },
+      {
+        "attention": "sdpa",
+        "model": "mistralai/Mistral-7B-Instruct-v0.2",
+        "quantized_4bit": true,
+        "revision": "63a8b081895390a26e140280378bc85ec8bce07a"
+      },
+      {
+        "attention": "sdpa",
+        "model": "mistralai/Mistral-7B-Instruct-v0.2",
+        "quantized_4bit": true,
+        "revision": "63a8b081895390a26e140280378bc85ec8bce07a"
+      }
+    ],
+    "lora_alpha_native_scaling": 45.254833995939045,
+    "merge_device": "cpu",
+    "native_cache_tokens_equal": true,
+    "native_context_template": "{%- if messages[0]['role'] == 'system' %}{%- set system_message = messages[0]['content'] %}{%- set loop_messages = messages[1:] %}{%- else %}{%- set loop_messages = messages %}{%- endif %}{{- bos_token }}{%- for message in loop_messages %}{%- if (message['role'] == 'user') != (loop.index0 % 2 == 0) %}{{- raise_exception('After the optional system message, conversation roles must alternate user/assistant/user/assistant/...') }}{%- endif %}{%- if message['role'] == 'user' %}{%- if loop.first and system_message is defined %}{{- ' [INST] ' + system_message + '\\n\\n' + message['content'] + ' [/INST] ' }}{%- else %}{{- ' [INST] ' + message['content'] + ' [/INST] ' }}{%- endif %}{%- elif message['role'] == 'assistant' %}{% generation %}{{ message['content'] + eos_token }}{% endgeneration %}{%- else %}{{- raise_exception('Only user and assistant roles are supported, with the exception of an initial optional system message!') }}{%- endif %}{%- endfor %}",
+    "native_iterative_mode": true,
+    "reader_quantized": false,
+    "source_chunks": 9,
+    "writer_chunk_microbatch": 1
+  },
+  "factor_mode_errors": {
+    "down_proj/A": {
+      "max_abs": 0.0009281188249588013,
+      "relative_l2": 0.0030220472253859043
+    },
+    "down_proj/B": {
+      "max_abs": 1.145451096817851e-05,
+      "relative_l2": 0.005345429293811321
+    }
+  },
+  "hardware": "NVIDIA A100-SXM4-80GB",
+  "job_id": "8572687",
+  "memory": {
+    "artifact_hash": "d4b1f3f3bf1a011f9d7d3ec418db15802a1b0ee754da75cb016ffe356338d635",
+    "artifact_path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/d2l/a06f81b37f2c8327958e12c612da36d9594a4d161e8c681d6f30ea5d47e1ef1a/weights.pt",
+    "cache_key": "a06f81b37f2c8327958e12c612da36d9594a4d161e8c681d6f30ea5d47e1ef1a",
+    "recipe_hash": "b58b0fff2ff291b51158d2ad0da8e35e11d05d3f15066710a909471623ee8c1c",
+    "source_hash": "30deb77650645282dc665ff8ea5c18b36a6a6ba292f2589fa32e511668a812ad",
+    "source_id": "synthetic-dev-00"
+  },
+  "source_id": "synthetic-dev-00",
+  "status": "ok",
+  "wrapper_hash": "182bab32cfa5066f2726bcae3dbb1a62697ccdfb877a9b89dfa46352e6a6d93e"
+}

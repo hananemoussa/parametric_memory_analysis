@@ -1,0 +1,106 @@
+{
+  "observed_utc": "2026-11-20T01:05:44.735528+00:00",
+  "counts": {
+    "derived": {
+      "counts": {
+        "('d2l', '', 'ok')": 289,
+        "('lift', '', 'ok')": 153,
+        "('ga', '', 'ok')": 289,
+        "('lift', '', 'completed_with_failures')": 2
+      },
+      "failures": [
+        [
+          "lift-0187.json",
+          {
+            "status": "completed_with_failures",
+            "status_counts": {
+              "ok": 8,
+              "writer_error": 4
+            }
+          }
+        ],
+        [
+          "lift-0055.json",
+          {
+            "status": "completed_with_failures",
+            "status_counts": {
+              "ok": 24,
+              "writer_error": 12
+            }
+          }
+        ]
+      ]
+    },
+    "scaling": {
+      "counts": {
+        "('d2l', '', 'ok')": 384,
+        "('ga', '', 'ok')": 384
+      },
+      "failures": []
+    },
+    "factload": {
+      "counts": {
+        "('d2l', '', 'ok')": 336,
+        "('ga', '', 'ok')": 336
+      },
+      "failures": []
+    },
+    "pieces": {
+      "counts": {
+        "('d2l', '', 'ok')": 312,
+        "('ga', '', 'ok')": 312
+      },
+      "failures": []
+    },
+    "preservation": {
+      "counts": {
+        "('d2l', '', 'ok')": 48,
+        "('ga', '', 'ok')": 63,
+        "('lift', '', 'ok')": 62,
+        "('lift', '', 'completed_with_failures')": 2,
+        "('ga', '', 'running')": 1,
+        "('d2l', '', 'running')": 2
+      },
+      "failures": [
+        [
+          "lift-0018.json",
+          {
+            "status": "completed_with_failures",
+            "status_counts": {
+              "ok": 870,
+              "writer_error": 290
+            }
+          }
+        ],
+        [
+          "lift-0061.json",
+          {
+            "status": "completed_with_failures",
+            "status_counts": {
+              "ok": 870,
+              "writer_error": 290
+            }
+          }
+        ]
+      ]
+    },
+    "composition": {
+      "counts": {
+        "('d2l', 'native', 'ok')": 36,
+        "('d2l', 'alternative', 'ok')": 34,
+        "('ga', 'alternative', 'ok')": 47,
+        "('ga', 'native', 'ok')": 49,
+        "('ga', 'alternative', 'running')": 2,
+        "('d2l', 'alternative', 'running')": 2
+      },
+      "failures": []
+    },
+    "lift_training": {
+      "counts": {
+        "('lift', '', 'ok')": 1145,
+        "('lift', '', 'running')": 8
+      },
+      "failures": []
+    }
+  }
+}

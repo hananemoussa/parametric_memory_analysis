@@ -1,0 +1,18 @@
+{
+  "minimum_documents": 64,
+  "not_ready": [],
+  "ready": [
+    [
+      "multifieldqa",
+      "granularity"
+    ],
+    [
+      "multifieldqa",
+      "edit"
+    ],
+    [
+      "fictionalqa",
+      "edit"
+    ]
+  ]
+}

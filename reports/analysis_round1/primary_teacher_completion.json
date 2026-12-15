@@ -1,0 +1,9 @@
+{
+  "sources": 192,
+  "status": "complete",
+  "successful": 190,
+  "writer_failures": [
+    "qasper-1807.08089",
+    "multifieldqa-0b141e9f331a3822f063"
+  ]
+}

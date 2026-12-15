@@ -1,0 +1,69 @@
+{
+  "status": "ok",
+  "earlier_source_recovered_exactly_after_removing_additions": true,
+  "earlier_main_sha256": "93fc22d634291d48fbd815a1e5c0b1fdca668d5b0dc46125f27253d92de1c474",
+  "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/paper/archive/before_additive_update_20261118T171135Z",
+  "added_sections_by_axis": {
+    "1": 3,
+    "2": 5,
+    "3": 3,
+    "4": 4,
+    "5": 2,
+    "6": 1,
+    "7": 4
+  },
+  "all_existing_tables_preserved": true,
+  "all_existing_figure_references_preserved": true,
+  "snapshot_sha256": "3d10a6643cc4e7cc0e2d626cc5b46e603171b8f3f6f50fb67f702d56f752c314",
+  "rendered_pdf_old_page_checks": [
+    {
+      "old_page": 1,
+      "new_page": 1,
+      "all_earlier_text_retained": true
+    },
+    {
+      "old_page": 2,
+      "new_page": 5,
+      "all_earlier_text_retained": true
+    },
+    {
+      "old_page": 3,
+      "new_page": 11,
+      "all_earlier_text_retained": true
+    },
+    {
+      "old_page": 4,
+      "new_page": 15,
+      "all_earlier_text_retained": true
+    },
+    {
+      "old_page": 5,
+      "new_page": 20,
+      "all_earlier_text_retained": true
+    },
+    {
+      "old_page": 6,
+      "new_page": 23,
+      "all_earlier_text_retained": true
+    },
+    {
+      "old_page": 7,
+      "new_page": 25,
+      "all_earlier_text_retained": true
+    },
+    {
+      "old_page": 8,
+      "new_page": 30,
+      "all_earlier_text_retained": true
+    }
+  ],
+  "pages": 30,
+  "overfull_boxes": 0,
+  "underfull_boxes": 0,
+  "new_labels": {
+    "count": 22,
+    "only_change": "Replace dated addition banner with an explicit bold New label",
+    "previous_pdf_archive": "archive/before_new_labels_20261118T174406Z",
+    "all_section_content_preserved": true
+  }
+}

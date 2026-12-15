@@ -1,0 +1,256 @@
+{
+  "checked_utc": "2026-11-18T16:45:52.376457+00:00",
+  "queue_counts": {
+    "PENDING": 367,
+    "RUNNING": 22
+  },
+  "broken_dependencies": [],
+  "failed_jobs_at_scheduler_check": 0,
+  "natural_coverage": [
+    {
+      "expected_scheduled_reads": 20560,
+      "method": "ga",
+      "scope": "natural_axes",
+      "scored_rows": 20560,
+      "states": {
+        "ok": 265
+      },
+      "successful_predictions": 20560,
+      "unavailable_scores": 0
+    },
+    {
+      "expected_scheduled_reads": 20560,
+      "method": "d2l",
+      "scope": "natural_axes",
+      "scored_rows": 20560,
+      "states": {
+        "ok": 265
+      },
+      "successful_predictions": 20560,
+      "unavailable_scores": 0
+    },
+    {
+      "expected_scheduled_reads": 20560,
+      "method": "lift",
+      "scope": "natural_axes",
+      "scored_rows": 1920,
+      "states": {
+        "not_started": 241,
+        "ok": 24
+      },
+      "successful_predictions": 1920,
+      "unavailable_scores": 0
+    },
+    {
+      "expected_scheduled_reads": 2008,
+      "method": "ga",
+      "scope": "natural_wording",
+      "scored_rows": 2008,
+      "states": {
+        "ok": 8
+      },
+      "successful_predictions": 2008,
+      "unavailable_scores": 0
+    },
+    {
+      "expected_scheduled_reads": 2008,
+      "method": "d2l",
+      "scope": "natural_wording",
+      "scored_rows": 2008,
+      "states": {
+        "ok": 8
+      },
+      "successful_predictions": 2008,
+      "unavailable_scores": 0
+    },
+    {
+      "expected_scheduled_reads": 2008,
+      "method": "lift",
+      "scope": "natural_wording",
+      "scored_rows": 2008,
+      "states": {
+        "ok": 8
+      },
+      "successful_predictions": 2008,
+      "unavailable_scores": 0
+    },
+    {
+      "expected_scheduled_reads": 55680,
+      "method": "ga",
+      "scope": "natural_preservation",
+      "scored_rows": 55680,
+      "states": {
+        "ok": 32
+      },
+      "successful_predictions": 55680,
+      "unavailable_scores": 0
+    },
+    {
+      "expected_scheduled_reads": 55680,
+      "method": "d2l",
+      "scope": "natural_preservation",
+      "scored_rows": 55680,
+      "states": {
+        "ok": 32
+      },
+      "successful_predictions": 55680,
+      "unavailable_scores": 0
+    },
+    {
+      "expected_scheduled_reads": 55680,
+      "method": "lift",
+      "scope": "natural_preservation",
+      "scored_rows": 15660,
+      "states": {
+        "not_started": 19,
+        "ok": 9,
+        "running": 4
+      },
+      "successful_predictions": 22055,
+      "unavailable_scores": 0
+    }
+  ],
+  "robust_coverage": [
+    {
+      "expected_reads_in_prepared_shards": 13824,
+      "failed_rows": 0,
+      "label": "ga",
+      "partial": false,
+      "scope": "robust_evals",
+      "scored_rows": 13824,
+      "states": {
+        "ok": 24
+      }
+    },
+    {
+      "expected_reads_in_prepared_shards": 13824,
+      "failed_rows": 0,
+      "label": "d2l",
+      "partial": false,
+      "scope": "robust_evals",
+      "scored_rows": 13824,
+      "states": {
+        "ok": 24
+      }
+    },
+    {
+      "expected_reads_in_prepared_shards": 13824,
+      "failed_rows": 0,
+      "label": "lift",
+      "partial": false,
+      "scope": "robust_evals",
+      "scored_rows": 13824,
+      "states": {
+        "ok": 24
+      }
+    },
+    {
+      "expected_reads_in_prepared_shards": 9600,
+      "failed_rows": 0,
+      "label": "lift-seed43",
+      "partial": true,
+      "scope": "robust_evals",
+      "scored_rows": 4800,
+      "states": {
+        "not_started": 4,
+        "ok": 4
+      }
+    },
+    {
+      "expected_reads_in_prepared_shards": 9600,
+      "failed_rows": 0,
+      "label": "lift-seed44",
+      "partial": true,
+      "scope": "robust_evals",
+      "scored_rows": 4800,
+      "states": {
+        "not_started": 4,
+        "ok": 4
+      }
+    },
+    {
+      "expected_reads_in_prepared_shards": 55680,
+      "failed_rows": 0,
+      "label": "ga",
+      "partial": false,
+      "scope": "natural_preservation",
+      "scored_rows": 55680,
+      "states": {
+        "ok": 32
+      }
+    },
+    {
+      "expected_reads_in_prepared_shards": 26880,
+      "failed_rows": 0,
+      "label": "ga",
+      "partial": true,
+      "scope": "natural_load_recall",
+      "scored_rows": 6400,
+      "states": {
+        "not_started": 4,
+        "ok": 16,
+        "running": 4
+      }
+    },
+    {
+      "expected_reads_in_prepared_shards": 55680,
+      "failed_rows": 0,
+      "label": "d2l",
+      "partial": false,
+      "scope": "natural_preservation",
+      "scored_rows": 55680,
+      "states": {
+        "ok": 32
+      }
+    },
+    {
+      "expected_reads_in_prepared_shards": 26880,
+      "failed_rows": 0,
+      "label": "d2l",
+      "partial": true,
+      "scope": "natural_load_recall",
+      "scored_rows": 0,
+      "states": {
+        "not_started": 24
+      }
+    },
+    {
+      "expected_reads_in_prepared_shards": 55680,
+      "failed_rows": 0,
+      "label": "lift",
+      "partial": true,
+      "scope": "natural_preservation",
+      "scored_rows": 15660,
+      "states": {
+        "not_started": 19,
+        "ok": 9,
+        "running": 4
+      }
+    },
+    {
+      "expected_reads_in_prepared_shards": 26880,
+      "failed_rows": 0,
+      "label": "lift",
+      "partial": true,
+      "scope": "natural_load_recall",
+      "scored_rows": 0,
+      "states": {
+        "not_started": 24
+      }
+    }
+  ],
+  "maintenance": {
+    "ga": {
+      "ok": 64
+    },
+    "d2l": {
+      "ok": 64
+    }
+  },
+  "actions": [
+    "Refreshed released, natural, BioCite edit, robust and boundary/cost summaries.",
+    "Verified scheduler completion states and remaining dependencies. No failed jobs needed retry.",
+    "Updated current coverage and saved a dated results snapshot. No scientific settings or job dependencies changed."
+  ],
+  "snapshot_directory": "reports/progress/20261118T164552Z"
+}

@@ -1,0 +1,1034 @@
+{
+  "estimated_gpu_hours": null,
+  "input_tokens": 985059,
+  "maximum_output_tokens": 17184000,
+  "note": "Counts are exact; runtime awaits measurement. No downstream questions/options/golds accessed.",
+  "requests": 2148,
+  "source_count": 128,
+  "sources": [
+    {
+      "cache_key": "6c3e7fd755bceec1d5519954d341b4805399cfd8150e7d6f17d6d22c59468481",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-3e7066b6ed66c203/6c3e7fd755bceec1d5519954d341b4805399cfd8150e7d6f17d6d22c59468481",
+      "input_tokens": 537,
+      "sentences": 3,
+      "source_hash": "e3d94607df4b21e3680d5c2cbc9cf8e0e9406f90f52daedf9b65dcf3df0f17b4",
+      "source_id": "rf-biocite-3e7066b6ed66c203"
+    },
+    {
+      "cache_key": "d6157abd95f6ee50f2e54ecbf86d2a804be6b81b6a6895d8c3ee6297ded41776",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-9eb01d9d9276827f/d6157abd95f6ee50f2e54ecbf86d2a804be6b81b6a6895d8c3ee6297ded41776",
+      "input_tokens": 748,
+      "sentences": 4,
+      "source_hash": "a0ac1e590c6524333279c32dfe791b5b5f8c41b4555928a9213c6f50be022a00",
+      "source_id": "rf-biocite-9eb01d9d9276827f"
+    },
+    {
+      "cache_key": "a9aac0d5fa38ca3aedc9d202f1bd98cc237c09a08983ef8b6345ef66aa4d1fbe",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-b393d2f3f5df2c63/a9aac0d5fa38ca3aedc9d202f1bd98cc237c09a08983ef8b6345ef66aa4d1fbe",
+      "input_tokens": 323,
+      "sentences": 2,
+      "source_hash": "1813bfb61d5bf125411a0fc3ec81994a34220ad877ac46866a2ad040eec61634",
+      "source_id": "rf-biocite-b393d2f3f5df2c63"
+    },
+    {
+      "cache_key": "d3ea03a75ef8fe37e90676ced03cca92fc45fa2c75db8fa65a02b1f1b1c88b83",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-67297bafca2d9c5e/d3ea03a75ef8fe37e90676ced03cca92fc45fa2c75db8fa65a02b1f1b1c88b83",
+      "input_tokens": 523,
+      "sentences": 3,
+      "source_hash": "fb9994d8650a78af221a474a2c8284ae7f80c896e52f42450e28f3ccbe021d56",
+      "source_id": "rf-biocite-67297bafca2d9c5e"
+    },
+    {
+      "cache_key": "150d934b2892dccd158a3081f86ab0a07d8f659a33adea936e82efbe9fd33ed7",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-8fcb2af8fea74612/150d934b2892dccd158a3081f86ab0a07d8f659a33adea936e82efbe9fd33ed7",
+      "input_tokens": 524,
+      "sentences": 3,
+      "source_hash": "fb672fc61c4f22139eb1ac1a41029b7e08dd8d999ecdf80dad562d7ec342f276",
+      "source_id": "rf-biocite-8fcb2af8fea74612"
+    },
+    {
+      "cache_key": "7d2f9dc22376fb48f5c62a4d08008403bdcd2716c8a72d7083949212507f239c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-ae5b465c4f0c9594/7d2f9dc22376fb48f5c62a4d08008403bdcd2716c8a72d7083949212507f239c",
+      "input_tokens": 588,
+      "sentences": 3,
+      "source_hash": "2e0a0fc7e7a20166ae9b2ec79fe1e99f1f4b64c2dfd6f13a075c652e0f5833b0",
+      "source_id": "rf-biocite-ae5b465c4f0c9594"
+    },
+    {
+      "cache_key": "f31b9a9091c4d95b4dc02b930a46acb0817950c68cac841bc8ea5e3433a4ae48",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-5742a1ef96467875/f31b9a9091c4d95b4dc02b930a46acb0817950c68cac841bc8ea5e3433a4ae48",
+      "input_tokens": 748,
+      "sentences": 4,
+      "source_hash": "43ad1ef1be1872315294325ae2b9ec1718dc39c2d3169d57d8edc7b67c784a78",
+      "source_id": "rf-biocite-5742a1ef96467875"
+    },
+    {
+      "cache_key": "4edcb62e4c31923afb7d738e128a8818af196ccf8e6b036e63d60a264b8daa04",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-69261632c9742a1c/4edcb62e4c31923afb7d738e128a8818af196ccf8e6b036e63d60a264b8daa04",
+      "input_tokens": 1035,
+      "sentences": 5,
+      "source_hash": "6733104fd3c4f3126cd70a16c6a967555a215443ab558b7856707f949c138266",
+      "source_id": "rf-biocite-69261632c9742a1c"
+    },
+    {
+      "cache_key": "e73f174a6ac93063b89598ae94de976580480c8617e62a795d96b34b6f1f5d1e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-2c1ef976ede3a61e/e73f174a6ac93063b89598ae94de976580480c8617e62a795d96b34b6f1f5d1e",
+      "input_tokens": 356,
+      "sentences": 2,
+      "source_hash": "f406de43f55f16db977a632d2b53a4eae2758a4ff127e469a3401b3d0d822cd6",
+      "source_id": "rf-biocite-2c1ef976ede3a61e"
+    },
+    {
+      "cache_key": "8b86a3832ebeaebf393b741d6feeb3bc43de102433cf49d38a526b3bffe2f45b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-4e1ecff77851f6dc/8b86a3832ebeaebf393b741d6feeb3bc43de102433cf49d38a526b3bffe2f45b",
+      "input_tokens": 1137,
+      "sentences": 6,
+      "source_hash": "e92707fba494b8e85da1f961cafb62911cfa8024b64a45849fb9b9c4c54a2636",
+      "source_id": "rf-biocite-4e1ecff77851f6dc"
+    },
+    {
+      "cache_key": "02205e6e28eb49eda0d68718007a45723c10dafc68ee5d75fb84ef41dbbdf4de",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-d935f6c86336d626/02205e6e28eb49eda0d68718007a45723c10dafc68ee5d75fb84ef41dbbdf4de",
+      "input_tokens": 540,
+      "sentences": 3,
+      "source_hash": "3837f272574315d75c1ae4b55616a6f5b0a202e6457f469fbf8826040c015d3a",
+      "source_id": "rf-biocite-d935f6c86336d626"
+    },
+    {
+      "cache_key": "e652f84c0c168343a3952243a354b1e5ae36dbf822da5254adc111204a193aa7",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-ac64f83dd8a323b6/e652f84c0c168343a3952243a354b1e5ae36dbf822da5254adc111204a193aa7",
+      "input_tokens": 947,
+      "sentences": 5,
+      "source_hash": "21d4bffd87694045d2444cd424d22df584fbd038d4481307af3d440866536568",
+      "source_id": "rf-biocite-ac64f83dd8a323b6"
+    },
+    {
+      "cache_key": "1c6a5828a83f1b46685e09c5cb661f29ba64f8b6808847e3af56d1a106170847",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-23c22ea49f884d96/1c6a5828a83f1b46685e09c5cb661f29ba64f8b6808847e3af56d1a106170847",
+      "input_tokens": 764,
+      "sentences": 4,
+      "source_hash": "de0814f977bc1be7cb7f3e6daac5e69bfe2b0b145f4bd4d98e6c19196437279b",
+      "source_id": "rf-biocite-23c22ea49f884d96"
+    },
+    {
+      "cache_key": "5ca41ffc6ab227dd5e763c1c64587040deef21301d3158058f963098bd316fe0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-f090c52d12611b06/5ca41ffc6ab227dd5e763c1c64587040deef21301d3158058f963098bd316fe0",
+      "input_tokens": 508,
+      "sentences": 3,
+      "source_hash": "50a4bf279d7047e2d8f6f1097068d448bb124c87badae8c7c91b9fdcf63a38d7",
+      "source_id": "rf-biocite-f090c52d12611b06"
+    },
+    {
+      "cache_key": "db21a7d9be86631daa8148b39457390610caa67e2945e69dcf989dc5fcc92eba",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-4ad01ea3a8e0598b/db21a7d9be86631daa8148b39457390610caa67e2945e69dcf989dc5fcc92eba",
+      "input_tokens": 1220,
+      "sentences": 6,
+      "source_hash": "c755689da5c417c22586599ae87d928e3681cec7cb19c9fbb114763f2cb4a4ec",
+      "source_id": "rf-biocite-4ad01ea3a8e0598b"
+    },
+    {
+      "cache_key": "ea863cb91469a8ef54161779a3887f2c40c9fec142e6ae456a6f2fcc2e6d1998",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-15da8ab4e44c6b6f/ea863cb91469a8ef54161779a3887f2c40c9fec142e6ae456a6f2fcc2e6d1998",
+      "input_tokens": 956,
+      "sentences": 5,
+      "source_hash": "e5a12c86674a5dc712b267f91e1e7e4494ab08e03b9dec43f1d1734916ebd1c7",
+      "source_id": "rf-biocite-15da8ab4e44c6b6f"
+    },
+    {
+      "cache_key": "840347541503e89ce210c836857ef3ef49f72ce48a9790464233250729f28762",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-e7e887cd3ed104fa/840347541503e89ce210c836857ef3ef49f72ce48a9790464233250729f28762",
+      "input_tokens": 736,
+      "sentences": 4,
+      "source_hash": "92e0c04b71c3f954e943f17c7a0235bc0d3a4fccb44f1ad62ea71f185c38cbf7",
+      "source_id": "rf-biocite-e7e887cd3ed104fa"
+    },
+    {
+      "cache_key": "2fdedf8fdc10524047cefa975fbe7bc2e301c5449650b1b144875a753b52994d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-5a0b23dc2146f151/2fdedf8fdc10524047cefa975fbe7bc2e301c5449650b1b144875a753b52994d",
+      "input_tokens": 513,
+      "sentences": 3,
+      "source_hash": "17906c33711ddc5f4f88f938dc401c7ac75b27239c336980926207384d0614bf",
+      "source_id": "rf-biocite-5a0b23dc2146f151"
+    },
+    {
+      "cache_key": "c8360336c4160c4fd7b1024ae0551ee182ef842f68a15f4b24501c8d6fce07e8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-1e1a4129bab83684/c8360336c4160c4fd7b1024ae0551ee182ef842f68a15f4b24501c8d6fce07e8",
+      "input_tokens": 731,
+      "sentences": 4,
+      "source_hash": "d5ef8ddc926ee638062660920e986bde936d2cc64950e66cb48452389d8a8940",
+      "source_id": "rf-biocite-1e1a4129bab83684"
+    },
+    {
+      "cache_key": "44cd5c5920018e84b5b33883fd2c9d76d5b07c664d9f6664fa1cf570fc30c58d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-61f7d6b2156e4ee4/44cd5c5920018e84b5b33883fd2c9d76d5b07c664d9f6664fa1cf570fc30c58d",
+      "input_tokens": 515,
+      "sentences": 3,
+      "source_hash": "7778b6a63aa40c2a37b5142e8252f1100fb726bc5e3d3cb11d7f95d6a0c5696c",
+      "source_id": "rf-biocite-61f7d6b2156e4ee4"
+    },
+    {
+      "cache_key": "b4fab6bc10c30de52f940298d6bbaa9b5e5dcf483749ab420ee08b8340b7ceaf",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-0dbfb9d5b9f65e51/b4fab6bc10c30de52f940298d6bbaa9b5e5dcf483749ab420ee08b8340b7ceaf",
+      "input_tokens": 973,
+      "sentences": 5,
+      "source_hash": "94bb4e796e580a5104cd0a71f7779196cfda86c036dc5846e50049adec20fdc2",
+      "source_id": "rf-biocite-0dbfb9d5b9f65e51"
+    },
+    {
+      "cache_key": "b183da7470663a5bb11e5b5c00953048935b02fc24a0d4ae7b7637fe7cdb82aa",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-8403805af2f6d860/b183da7470663a5bb11e5b5c00953048935b02fc24a0d4ae7b7637fe7cdb82aa",
+      "input_tokens": 1136,
+      "sentences": 6,
+      "source_hash": "1562842af4081ec2ffeaa7d58b89860c6d991d1b56a0f7825c1af00faf0cec7b",
+      "source_id": "rf-biocite-8403805af2f6d860"
+    },
+    {
+      "cache_key": "30711a4a81ddeb0d8f46751c57f651e17e3f52738c5e09c676ca3f1253e076f5",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-5191bd3749076f26/30711a4a81ddeb0d8f46751c57f651e17e3f52738c5e09c676ca3f1253e076f5",
+      "input_tokens": 321,
+      "sentences": 2,
+      "source_hash": "fe8465722bdcb09e3e22994e740bfc78532974a15f96220645f9fd6c60cc2ffd",
+      "source_id": "rf-biocite-5191bd3749076f26"
+    },
+    {
+      "cache_key": "94f744c9288095d2b26d412c2f2bed89df881eb980235f595ec4264477afbd9f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-ea03fd9120a8f272/94f744c9288095d2b26d412c2f2bed89df881eb980235f595ec4264477afbd9f",
+      "input_tokens": 739,
+      "sentences": 4,
+      "source_hash": "6770b0b58edd67e0b6d04d63a41c724828fa5bd103071dea8410baf10ac0e53a",
+      "source_id": "rf-biocite-ea03fd9120a8f272"
+    },
+    {
+      "cache_key": "a65ae01be0f2c5f0fead9f66d492daf43eab286b3e4ffa8c33e6d8ec37d993d1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-e6bd7c07e795c693/a65ae01be0f2c5f0fead9f66d492daf43eab286b3e4ffa8c33e6d8ec37d993d1",
+      "input_tokens": 773,
+      "sentences": 4,
+      "source_hash": "03dc2cb7a4288437d6e0e89349842f70847c9e04c6c8ede575257016ed301851",
+      "source_id": "rf-biocite-e6bd7c07e795c693"
+    },
+    {
+      "cache_key": "298a5adaa1844495508e20a5fbdc7465c84f76040edcdbdde0584bb19db829a6",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-a1b6d80308f60e3a/298a5adaa1844495508e20a5fbdc7465c84f76040edcdbdde0584bb19db829a6",
+      "input_tokens": 372,
+      "sentences": 2,
+      "source_hash": "19873bc3acac7ef6906108fb59ab8bcb240398c39604dc3c7da0a5d75b99df29",
+      "source_id": "rf-biocite-a1b6d80308f60e3a"
+    },
+    {
+      "cache_key": "1ee324ada18ea3d6d99cfd79adacd68d44e12a31e57793041f0ce84cbccdc9e8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-1d66e1a453fad8f0/1ee324ada18ea3d6d99cfd79adacd68d44e12a31e57793041f0ce84cbccdc9e8",
+      "input_tokens": 1194,
+      "sentences": 6,
+      "source_hash": "972775388db012dde042f9d8ed8678173f2f252035e52fc915f8415e8a7294da",
+      "source_id": "rf-biocite-1d66e1a453fad8f0"
+    },
+    {
+      "cache_key": "48982304fd57b089c4188d78e16f2bc3a953f410f8f4429e3c3bfa5e3794c31a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-f35a76c3414af5cd/48982304fd57b089c4188d78e16f2bc3a953f410f8f4429e3c3bfa5e3794c31a",
+      "input_tokens": 738,
+      "sentences": 4,
+      "source_hash": "f357bfe74dabbfc080aeb54512077df62ca0e02d98123b05606070247340bf5a",
+      "source_id": "rf-biocite-f35a76c3414af5cd"
+    },
+    {
+      "cache_key": "2e2ce133bbee400ec624f57b74a1a69c5231a92c6bd3e8098916ebdd06b3e104",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-037922aa428ea0f8/2e2ce133bbee400ec624f57b74a1a69c5231a92c6bd3e8098916ebdd06b3e104",
+      "input_tokens": 496,
+      "sentences": 3,
+      "source_hash": "d3f0748d6b97a39b8ff90ccf57aa3da95778a3dfefa4c5110191e7d825e5f96d",
+      "source_id": "rf-biocite-037922aa428ea0f8"
+    },
+    {
+      "cache_key": "4983f69012dd874fb8b8e4fa683d995f5c0e4cb3f4d648e210b70f637f51d1d0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-c22a1aae554af1fa/4983f69012dd874fb8b8e4fa683d995f5c0e4cb3f4d648e210b70f637f51d1d0",
+      "input_tokens": 326,
+      "sentences": 2,
+      "source_hash": "d0aa06140c07903554da2d40e7a14ce5f1ee1f793cdaf7ef68f60e0b1c86b698",
+      "source_id": "rf-biocite-c22a1aae554af1fa"
+    },
+    {
+      "cache_key": "f9f9b0dd0a49c34fab4b889f81c70eaf089caa4ac7a0a3ec9422fa98c73d7bea",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-c470274dd08188e2/f9f9b0dd0a49c34fab4b889f81c70eaf089caa4ac7a0a3ec9422fa98c73d7bea",
+      "input_tokens": 1244,
+      "sentences": 6,
+      "source_hash": "8658b58ccaf209d5add9bd118bca5434bf567c1620ceb995da3bc6538a4ead93",
+      "source_id": "rf-biocite-c470274dd08188e2"
+    },
+    {
+      "cache_key": "f4ea295d4a668b09b0f506721cfdc99acb60c2ad018828aa08571e2b2597f339",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-fc5df8d1c1eb5dd8/f4ea295d4a668b09b0f506721cfdc99acb60c2ad018828aa08571e2b2597f339",
+      "input_tokens": 378,
+      "sentences": 2,
+      "source_hash": "2c2dab1e77ed23661e3870f6031005d216199cb38158e31919820149224e5dcc",
+      "source_id": "rf-biocite-fc5df8d1c1eb5dd8"
+    },
+    {
+      "cache_key": "74db64884454a622b0ab75daf63c20f4de96f573726ac7e475693b599db68677",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-95290ed74b4a79b8/74db64884454a622b0ab75daf63c20f4de96f573726ac7e475693b599db68677",
+      "input_tokens": 936,
+      "sentences": 5,
+      "source_hash": "834827c755882bd1091fc4af6de6b497e8ca61a3ef25b17956e5cf88ffae2237",
+      "source_id": "rf-biocite-95290ed74b4a79b8"
+    },
+    {
+      "cache_key": "6ff83836561f74459a7313e8ed898a61af621b497aee8c8dcbe04ddc2adde946",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-5b25b91d6945d1d0/6ff83836561f74459a7313e8ed898a61af621b497aee8c8dcbe04ddc2adde946",
+      "input_tokens": 957,
+      "sentences": 5,
+      "source_hash": "6e1ebdeed316909024155cc20b85182854396f986d33995b68cfd2bc1f17bb75",
+      "source_id": "rf-biocite-5b25b91d6945d1d0"
+    },
+    {
+      "cache_key": "39bcf6df43bd3fa4a4d20917d34f9825a517df887cc6b1db454e21792867d77f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-46b2b62faaf2929e/39bcf6df43bd3fa4a4d20917d34f9825a517df887cc6b1db454e21792867d77f",
+      "input_tokens": 512,
+      "sentences": 3,
+      "source_hash": "6a10cd66d6be0d8ce6812379e627fce973922f9aebc88041655b72add2e04098",
+      "source_id": "rf-biocite-46b2b62faaf2929e"
+    },
+    {
+      "cache_key": "104b8fb7957f8a16f6b08f4e5ea24338c28130e600a1f8ebd84c3611a2903b1d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-f85661913c3e5807/104b8fb7957f8a16f6b08f4e5ea24338c28130e600a1f8ebd84c3611a2903b1d",
+      "input_tokens": 974,
+      "sentences": 5,
+      "source_hash": "8f527c812a49fe9288e90b92623c3c7beed2a71e3fd66cc91c496b96933570e3",
+      "source_id": "rf-biocite-f85661913c3e5807"
+    },
+    {
+      "cache_key": "b5ba62388ed4906f483550d3edf8a05c052d78c3653bd37f3e681c331e791cbb",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-d6ca991d46f235d2/b5ba62388ed4906f483550d3edf8a05c052d78c3653bd37f3e681c331e791cbb",
+      "input_tokens": 548,
+      "sentences": 3,
+      "source_hash": "901bbfdcfff228099724d554a47e1910cac34ef58ee37f290e241b857287d9aa",
+      "source_id": "rf-biocite-d6ca991d46f235d2"
+    },
+    {
+      "cache_key": "36e4fcab50022b510e07a4c059cd561e13856b4eb85323c5b7f78252e7207835",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-56edb4fc996bcfa4/36e4fcab50022b510e07a4c059cd561e13856b4eb85323c5b7f78252e7207835",
+      "input_tokens": 1169,
+      "sentences": 6,
+      "source_hash": "9f62b12e6441bfbf97d76ecc3453d3fbcd317d080f8257f1044dedeb81339015",
+      "source_id": "rf-biocite-56edb4fc996bcfa4"
+    },
+    {
+      "cache_key": "1e09498e2eb4439650f1449a2e39ae902825d532d4bdb5e8be1b11d613395c53",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-fdfac4d38e56122c/1e09498e2eb4439650f1449a2e39ae902825d532d4bdb5e8be1b11d613395c53",
+      "input_tokens": 793,
+      "sentences": 4,
+      "source_hash": "1a69f6ad68b7e993794c0cb75acfed0c93f38cb7b3c14ec33ab2c09befd06a87",
+      "source_id": "rf-biocite-fdfac4d38e56122c"
+    },
+    {
+      "cache_key": "d748a851e9bec15a6fd8b0de12685043ae4fa927396114635adff4bd21c7965b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-8c9e2c497961b5fe/d748a851e9bec15a6fd8b0de12685043ae4fa927396114635adff4bd21c7965b",
+      "input_tokens": 765,
+      "sentences": 4,
+      "source_hash": "a585072885410c1adc147b766d911d0e161b0cd2e0cc8be0c07fffacdc9a2107",
+      "source_id": "rf-biocite-8c9e2c497961b5fe"
+    },
+    {
+      "cache_key": "7c2b18f26f631fb69184a74d13005a0a22478dfd2e56b301d1dc674484c3d5f0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-bdadccad5dc40497/7c2b18f26f631fb69184a74d13005a0a22478dfd2e56b301d1dc674484c3d5f0",
+      "input_tokens": 526,
+      "sentences": 3,
+      "source_hash": "80a59832a9720719467d3d65d01672e0bc71cd55993c6a82da86fe82a1f1a370",
+      "source_id": "rf-biocite-bdadccad5dc40497"
+    },
+    {
+      "cache_key": "c42bafa481369c7e45ef7141fcca2bea00411b462123951645bed8ae07894392",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-ce0d64e80956766d/c42bafa481369c7e45ef7141fcca2bea00411b462123951645bed8ae07894392",
+      "input_tokens": 799,
+      "sentences": 4,
+      "source_hash": "bdd7cd62bf4579694128aa4055b11b102749a06c8755a09a211a4bd8c99f8875",
+      "source_id": "rf-biocite-ce0d64e80956766d"
+    },
+    {
+      "cache_key": "226d6050bf6df8555f117bdbf857100a549834c5e089b0de1d62cca2de8171aa",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-6215b47655f9b834/226d6050bf6df8555f117bdbf857100a549834c5e089b0de1d62cca2de8171aa",
+      "input_tokens": 699,
+      "sentences": 4,
+      "source_hash": "cf7f46c1b9302be24d3aa48be1f3c3428eea0d75df1b484e5683a78743ff2bb1",
+      "source_id": "rf-biocite-6215b47655f9b834"
+    },
+    {
+      "cache_key": "41311e5394a78e89887c29deb80856a9b97fecdec2fbadf1b7f5d92063d69a9d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-ecb8a49bc2506aeb/41311e5394a78e89887c29deb80856a9b97fecdec2fbadf1b7f5d92063d69a9d",
+      "input_tokens": 915,
+      "sentences": 5,
+      "source_hash": "acb7eb18499717226f2df1a9bfc386d109f5ee791e15d8d3a2a29e742873e487",
+      "source_id": "rf-biocite-ecb8a49bc2506aeb"
+    },
+    {
+      "cache_key": "a9ed9ba4e408a144903de18cd0fbd783e75fab80d9206f6a59fb1257a5c9ee3e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-4e357cc501ce4c4d/a9ed9ba4e408a144903de18cd0fbd783e75fab80d9206f6a59fb1257a5c9ee3e",
+      "input_tokens": 502,
+      "sentences": 3,
+      "source_hash": "68979c2c46c31f0889f3c174af285fc59a793272956ad27629b46c815ac7e5e5",
+      "source_id": "rf-biocite-4e357cc501ce4c4d"
+    },
+    {
+      "cache_key": "19afcee9eac5b735032a2e33f7991e90e917b819d7f5046a349d6fb89e204e66",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-b53964fadf3e2ac5/19afcee9eac5b735032a2e33f7991e90e917b819d7f5046a349d6fb89e204e66",
+      "input_tokens": 1178,
+      "sentences": 6,
+      "source_hash": "830d496f9523644ece840814700b5e07ce89a4ca381f0d47e7897b3484aa7b00",
+      "source_id": "rf-biocite-b53964fadf3e2ac5"
+    },
+    {
+      "cache_key": "50624458aed636e1ca06a191e104d8a73dd471c8b06833f6a80c02de71145f25",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-7409c6f955aafe70/50624458aed636e1ca06a191e104d8a73dd471c8b06833f6a80c02de71145f25",
+      "input_tokens": 1266,
+      "sentences": 6,
+      "source_hash": "81cd75bc9dda8f43d88cfa9daccd3950730d3db61104d6a87dd72ad5235daef3",
+      "source_id": "rf-biocite-7409c6f955aafe70"
+    },
+    {
+      "cache_key": "5d25f176959a288fc128b45c06bbe984cfcbf9f7defe4b7fec3cb5f36da64090",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-91de3068dac12b24/5d25f176959a288fc128b45c06bbe984cfcbf9f7defe4b7fec3cb5f36da64090",
+      "input_tokens": 350,
+      "sentences": 2,
+      "source_hash": "5f2ceb887ad99042feade8fcadfdf77de98ba78529e21a8972b4015a303205bc",
+      "source_id": "rf-biocite-91de3068dac12b24"
+    },
+    {
+      "cache_key": "d20e3c4338cc89d020cea855a7b4512abc993249be3af610c16de5f525e627ac",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-86aae0fd26b0d288/d20e3c4338cc89d020cea855a7b4512abc993249be3af610c16de5f525e627ac",
+      "input_tokens": 968,
+      "sentences": 5,
+      "source_hash": "95cab01e333d5a49bf8f90cf3ee1e2fec92d67e8ad6584cc7b2096c9a801568a",
+      "source_id": "rf-biocite-86aae0fd26b0d288"
+    },
+    {
+      "cache_key": "b849d51d9947eeb615475f07494ac9f464a9b040f034f69631e39211a79d7f16",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-22f9d9604052b8a0/b849d51d9947eeb615475f07494ac9f464a9b040f034f69631e39211a79d7f16",
+      "input_tokens": 703,
+      "sentences": 4,
+      "source_hash": "795e9420c877b045ead53d2cddaeb31dede85379143c6b89f60df75074aecf55",
+      "source_id": "rf-biocite-22f9d9604052b8a0"
+    },
+    {
+      "cache_key": "571c2c09118dba85a50f62e0c9e034aba854a630763061c7607e93413c621def",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-1ac7885e49fde295/571c2c09118dba85a50f62e0c9e034aba854a630763061c7607e93413c621def",
+      "input_tokens": 870,
+      "sentences": 5,
+      "source_hash": "75203598bf1f5193f4282eca1594950e75fcdd29157f6afac2278f233bf6f043",
+      "source_id": "rf-biocite-1ac7885e49fde295"
+    },
+    {
+      "cache_key": "76157e725c20f7c69036e35db56ec253a8b040b8c19f64dadf0087af59382cdf",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-bc754ef3e5abb607/76157e725c20f7c69036e35db56ec253a8b040b8c19f64dadf0087af59382cdf",
+      "input_tokens": 717,
+      "sentences": 4,
+      "source_hash": "ea5381fac1b20accd6adc59be258f8271cf14b2bc7ebe5e5dac0eb89d80a828f",
+      "source_id": "rf-biocite-bc754ef3e5abb607"
+    },
+    {
+      "cache_key": "8ad3572a8b1a381ea2b99cc9a455d8d5b0b7cc4d3dde89c0826a38cbcc288c17",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-fb79713f3cdaeb4a/8ad3572a8b1a381ea2b99cc9a455d8d5b0b7cc4d3dde89c0826a38cbcc288c17",
+      "input_tokens": 1397,
+      "sentences": 7,
+      "source_hash": "6720985d68f6e8d503bec8413c25e829a86c0f41d7b8d76506e76267749ad8d3",
+      "source_id": "rf-biocite-fb79713f3cdaeb4a"
+    },
+    {
+      "cache_key": "6d52e350dfa5fc2cda5e93f33b44cd12a0a4c596c85f93a7d6150bbb8b0a89c3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-0097c12e27286a79/6d52e350dfa5fc2cda5e93f33b44cd12a0a4c596c85f93a7d6150bbb8b0a89c3",
+      "input_tokens": 743,
+      "sentences": 4,
+      "source_hash": "e65555525f621ebc81a426b473b837ac1d8190348d79448035664d0367f6b77b",
+      "source_id": "rf-biocite-0097c12e27286a79"
+    },
+    {
+      "cache_key": "99f2c18e45ee0a96935f3f4d82222e1df4e90322649b6a6ea421036caf7620cf",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-c9a2329115ed04df/99f2c18e45ee0a96935f3f4d82222e1df4e90322649b6a6ea421036caf7620cf",
+      "input_tokens": 700,
+      "sentences": 4,
+      "source_hash": "53bbd1cdf003ff2e6c3c0972714b70eb04937b9dad0bf2224a25a3fb39b87c24",
+      "source_id": "rf-biocite-c9a2329115ed04df"
+    },
+    {
+      "cache_key": "f4ff55c1a0cd3546076d963416d765af93fe653bf300a05a899ee05cbbe3d0bb",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-bf1a4835472dc1b8/f4ff55c1a0cd3546076d963416d765af93fe653bf300a05a899ee05cbbe3d0bb",
+      "input_tokens": 771,
+      "sentences": 4,
+      "source_hash": "b77eb859e6eaeac2c093794237962e9eafd9f28eafe277a9cc3c4bd659dff1ad",
+      "source_id": "rf-biocite-bf1a4835472dc1b8"
+    },
+    {
+      "cache_key": "b323cef5ab57bbb65a873abc3675282eae3cb294e0ec2897e1e872283fe2cfc1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-04791c0060ddb7f6/b323cef5ab57bbb65a873abc3675282eae3cb294e0ec2897e1e872283fe2cfc1",
+      "input_tokens": 365,
+      "sentences": 2,
+      "source_hash": "e1c175a93f626dd70e881610c7197b6fcf1ff149015de904c7aa00c1dd308948",
+      "source_id": "rf-biocite-04791c0060ddb7f6"
+    },
+    {
+      "cache_key": "f5880856e155e571567cab1e59ab3458eec9397220071e78fab7b9ee122465f9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-1c5280451891b8c8/f5880856e155e571567cab1e59ab3458eec9397220071e78fab7b9ee122465f9",
+      "input_tokens": 694,
+      "sentences": 4,
+      "source_hash": "d929ac0b94df1ab11a27ca408cca06977bc8b28d46816a7e067d34645f9299a6",
+      "source_id": "rf-biocite-1c5280451891b8c8"
+    },
+    {
+      "cache_key": "8b56d94e50ead6d0bc804a1f8fa16b0a0d842762d53b9f256073718100db220b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-b321ec4cdabb82b1/8b56d94e50ead6d0bc804a1f8fa16b0a0d842762d53b9f256073718100db220b",
+      "input_tokens": 974,
+      "sentences": 5,
+      "source_hash": "f943160050b83f31457df9fe86109841fbcf8270f5627ca5c9cd8ceeac7e8284",
+      "source_id": "rf-biocite-b321ec4cdabb82b1"
+    },
+    {
+      "cache_key": "12c3f8f7ba85f654382ed993a0152e1e5f3767d3d8ea2919722e66f80c2e68e2",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-d0c71bfa77aa69c5/12c3f8f7ba85f654382ed993a0152e1e5f3767d3d8ea2919722e66f80c2e68e2",
+      "input_tokens": 547,
+      "sentences": 3,
+      "source_hash": "1a5af6a026779f6670b735194322de2e03a2cdf933d059e9a0d22b22b4d82141",
+      "source_id": "rf-biocite-d0c71bfa77aa69c5"
+    },
+    {
+      "cache_key": "6ca91760870590e5e7db7805ed7f6197f388fbd713cae73fe087900151f38bad",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-8fa1101bea9d43b4/6ca91760870590e5e7db7805ed7f6197f388fbd713cae73fe087900151f38bad",
+      "input_tokens": 1171,
+      "sentences": 6,
+      "source_hash": "9c1423ca7e8fe72becde9e513738b044cc29098ad089a8aebc2335c59ef1edf9",
+      "source_id": "rf-biocite-8fa1101bea9d43b4"
+    },
+    {
+      "cache_key": "d563c5d8236aa1cf8b2902b02fc651ac53cc478bb88bced276b5d8903b024519",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-d4c4c6a997d612a6/d563c5d8236aa1cf8b2902b02fc651ac53cc478bb88bced276b5d8903b024519",
+      "input_tokens": 731,
+      "sentences": 4,
+      "source_hash": "88dfedef33e05be78bfa1bcc2f061f0b4cf436abddeef541b98e6f6a746fa2f7",
+      "source_id": "rf-biocite-d4c4c6a997d612a6"
+    },
+    {
+      "cache_key": "784708e0d0568b2e11798bd52c75a583b627e14babc52e21b2dcf8602116d41f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-bb2ecd756e3710d0/784708e0d0568b2e11798bd52c75a583b627e14babc52e21b2dcf8602116d41f",
+      "input_tokens": 705,
+      "sentences": 4,
+      "source_hash": "ee893bd231e14e354b08a7d1cb6046e287abf7b2459fae459f7ef8bbef811239",
+      "source_id": "rf-biocite-bb2ecd756e3710d0"
+    },
+    {
+      "cache_key": "22d5fd67b9f91c254d73ea86de1eb475732cf05a4103677afe2d557e0e0b386f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-biocite-3f919eb361fb51b3/22d5fd67b9f91c254d73ea86de1eb475732cf05a4103677afe2d557e0e0b386f",
+      "input_tokens": 578,
+      "sentences": 3,
+      "source_hash": "fc2a989f892fe146e67b4f5b523a74e1ace1ccc2a1b4c3170e5b3ca5e2e4e1ef",
+      "source_id": "rf-biocite-3f919eb361fb51b3"
+    },
+    {
+      "cache_key": "2c9ae3bef4196aed97947d0e6746213456245da14771f3cb0dc4ffab07ace5b4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_061_style_blog_num_000/2c9ae3bef4196aed97947d0e6746213456245da14771f3cb0dc4ffab07ace5b4",
+      "input_tokens": 9678,
+      "sentences": 21,
+      "source_hash": "41c279d6b13ec022e726bc949826cb7933c466073aa26b1a980370a9bbc0700f",
+      "source_id": "rf-fictionalqa-event_061_style_blog_num_000"
+    },
+    {
+      "cache_key": "393486c4955afefef5c7935501ffae568baee4d8040b9317b385aaaf0d84e0ff",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_031_style_corporate_num_001/393486c4955afefef5c7935501ffae568baee4d8040b9317b385aaaf0d84e0ff",
+      "input_tokens": 11905,
+      "sentences": 26,
+      "source_hash": "6bf7b52c7230f7807ba106dc0dc9fa04da72110c21c33c7492a9dc04faf98cde",
+      "source_id": "rf-fictionalqa-event_031_style_corporate_num_001"
+    },
+    {
+      "cache_key": "4acbd9c1daca0626feb3da97b8a3d007ca68a827beab732bd35fff3f53c961d8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_090_style_encyclopedia_num_001/4acbd9c1daca0626feb3da97b8a3d007ca68a827beab732bd35fff3f53c961d8",
+      "input_tokens": 11038,
+      "sentences": 22,
+      "source_hash": "ff33847c36fc7c410deda6924b2449f918825ed15ad400ecb6a51d573e770e70",
+      "source_id": "rf-fictionalqa-event_090_style_encyclopedia_num_001"
+    },
+    {
+      "cache_key": "87ef9942b75248d695d287c423c57860df7e9f69ed693f6d9d007e43152c0c2c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_089_style_news_num_004/87ef9942b75248d695d287c423c57860df7e9f69ed693f6d9d007e43152c0c2c",
+      "input_tokens": 8420,
+      "sentences": 18,
+      "source_hash": "8e029e2960dc74d95d87fa8f6cbb6a0f69341c19d63a6f1185780cf39136f7a1",
+      "source_id": "rf-fictionalqa-event_089_style_news_num_004"
+    },
+    {
+      "cache_key": "045db1b628d08438bf31f434ca2c7c2c669d86f4377d4447f89f92e61df63504",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_073_style_social_num_001/045db1b628d08438bf31f434ca2c7c2c669d86f4377d4447f89f92e61df63504",
+      "input_tokens": 17537,
+      "sentences": 36,
+      "source_hash": "bf3391fb3e969cec0dd529f3500613aa8e25c0d3a5e92765ef622a7f3a7a54ee",
+      "source_id": "rf-fictionalqa-event_073_style_social_num_001"
+    },
+    {
+      "cache_key": "89029cac22f2cc6846ca6b33a79b8d4d5084c7ebf877a518e66968f1a90eed6e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_062_style_blog_num_000/89029cac22f2cc6846ca6b33a79b8d4d5084c7ebf877a518e66968f1a90eed6e",
+      "input_tokens": 16468,
+      "sentences": 34,
+      "source_hash": "87cbeaf538515a46cd6875decce0c0f1e414911262e11ac4a4f7056683c053b2",
+      "source_id": "rf-fictionalqa-event_062_style_blog_num_000"
+    },
+    {
+      "cache_key": "43550a3b76d78b74c9c3c3c20336e3aae57ce0d9fefcf438d9f555b26aa39b84",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_093_style_corporate_num_002/43550a3b76d78b74c9c3c3c20336e3aae57ce0d9fefcf438d9f555b26aa39b84",
+      "input_tokens": 10690,
+      "sentences": 24,
+      "source_hash": "24c1b01262114cf064c0728253d36c43f456b3aec6b8679467bc807a0884f0cd",
+      "source_id": "rf-fictionalqa-event_093_style_corporate_num_002"
+    },
+    {
+      "cache_key": "8ddb5bb551c3ea204527f39d0b0ffb9d4439a4e9a0f2a43db650a39950aa64ee",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_069_style_encyclopedia_num_000/8ddb5bb551c3ea204527f39d0b0ffb9d4439a4e9a0f2a43db650a39950aa64ee",
+      "input_tokens": 13415,
+      "sentences": 27,
+      "source_hash": "380f3389ef979ca142c539dbf8434554d316966a32775a957002925097ce1a29",
+      "source_id": "rf-fictionalqa-event_069_style_encyclopedia_num_000"
+    },
+    {
+      "cache_key": "2eb65e771e57aa7719885c787bdfedfcaacc34a7c6ca317a707ca3a9852e1024",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_013_style_news_num_001/2eb65e771e57aa7719885c787bdfedfcaacc34a7c6ca317a707ca3a9852e1024",
+      "input_tokens": 10028,
+      "sentences": 22,
+      "source_hash": "f9d792019703cfb56087ab86b0a44e12888312d58cd8ca1d9c0da69ecef771ce",
+      "source_id": "rf-fictionalqa-event_013_style_news_num_001"
+    },
+    {
+      "cache_key": "66536ad7fc620d490aea85662a84cb5d3e5aed44da839c7c94a3f3a666d1763b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_091_style_social_num_002/66536ad7fc620d490aea85662a84cb5d3e5aed44da839c7c94a3f3a666d1763b",
+      "input_tokens": 17898,
+      "sentences": 36,
+      "source_hash": "41e94cec4e89f793e4b1c76758cc09f14f6f2499879c7d69845cfc73381a4f16",
+      "source_id": "rf-fictionalqa-event_091_style_social_num_002"
+    },
+    {
+      "cache_key": "9d7d4ea25d6cee8d348ba274292b36948f24a9999c34d6ec30675f92aad16cae",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_015_style_blog_num_001/9d7d4ea25d6cee8d348ba274292b36948f24a9999c34d6ec30675f92aad16cae",
+      "input_tokens": 12991,
+      "sentences": 27,
+      "source_hash": "c06dae27077ff3811d6c0a0fbe50137d0db25fc24b7d7e29e7c116ba3f7e262d",
+      "source_id": "rf-fictionalqa-event_015_style_blog_num_001"
+    },
+    {
+      "cache_key": "941f133a4cfa20ec8e943bda6a62952cdff4ab0cd9fc4d8bfe16995c84ecf4b0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_028_style_corporate_num_001/941f133a4cfa20ec8e943bda6a62952cdff4ab0cd9fc4d8bfe16995c84ecf4b0",
+      "input_tokens": 10416,
+      "sentences": 24,
+      "source_hash": "93326c4d8cd41bb85f1cc91eb36075852f47304ff3c009a01153d6a7cf8e5f42",
+      "source_id": "rf-fictionalqa-event_028_style_corporate_num_001"
+    },
+    {
+      "cache_key": "572f6617c2ac2f4325a765f36fbe7f5ce7f6f108d454f823e93c1bc3e9d20807",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_097_style_encyclopedia_num_001/572f6617c2ac2f4325a765f36fbe7f5ce7f6f108d454f823e93c1bc3e9d20807",
+      "input_tokens": 14008,
+      "sentences": 29,
+      "source_hash": "38ba8cd91394dabde4805464b65d72e4d32b5429575903a40a47fe633287978e",
+      "source_id": "rf-fictionalqa-event_097_style_encyclopedia_num_001"
+    },
+    {
+      "cache_key": "c0d60509981aacdcc365136da8e554dbb516dc0c3cd338070f2d7090ed344b28",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_024_style_news_num_000/c0d60509981aacdcc365136da8e554dbb516dc0c3cd338070f2d7090ed344b28",
+      "input_tokens": 10473,
+      "sentences": 21,
+      "source_hash": "e304a111fff81d8ad0416671c95f05585eb230d769b6ae146033f9ec10d5e2cc",
+      "source_id": "rf-fictionalqa-event_024_style_news_num_000"
+    },
+    {
+      "cache_key": "f7c5fe8e5378fb020d95993eca400fc2f820640f3bb2454ea20d13b3ea304c51",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_029_style_social_num_002/f7c5fe8e5378fb020d95993eca400fc2f820640f3bb2454ea20d13b3ea304c51",
+      "input_tokens": 34165,
+      "sentences": 60,
+      "source_hash": "31f053390a2a570d2fbf4b54766a70cd5d1f04458cfc12f765912ecb5683b632",
+      "source_id": "rf-fictionalqa-event_029_style_social_num_002"
+    },
+    {
+      "cache_key": "5dc6b0fdbb26c27aac382334dd00260ebe6fac96d96f620068500f1bd144ac7f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_007_style_blog_num_001/5dc6b0fdbb26c27aac382334dd00260ebe6fac96d96f620068500f1bd144ac7f",
+      "input_tokens": 13360,
+      "sentences": 26,
+      "source_hash": "41000f1cde967509a6eaab425ad932f080d0e1bee6b1767e6019cc0d668ef80a",
+      "source_id": "rf-fictionalqa-event_007_style_blog_num_001"
+    },
+    {
+      "cache_key": "d22ba2d4a0ec6dbff76acf40c3298bdd6133b62d2e4c086bf51c01fb49700161",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_055_style_corporate_num_001/d22ba2d4a0ec6dbff76acf40c3298bdd6133b62d2e4c086bf51c01fb49700161",
+      "input_tokens": 12689,
+      "sentences": 26,
+      "source_hash": "3d4a9daaa724484a4af102b77fdb0a6f9b18109fffeedd700b2064d8a6ea0542",
+      "source_id": "rf-fictionalqa-event_055_style_corporate_num_001"
+    },
+    {
+      "cache_key": "6daa92520bdaf37f0827645ad7288675377fa8b9dff9e0bf0af69270ad98e86a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_039_style_encyclopedia_num_001/6daa92520bdaf37f0827645ad7288675377fa8b9dff9e0bf0af69270ad98e86a",
+      "input_tokens": 18474,
+      "sentences": 36,
+      "source_hash": "b700a0b2cee81866ae012162090c4818afc76d150c6efdc9140ffaa2f77f29f4",
+      "source_id": "rf-fictionalqa-event_039_style_encyclopedia_num_001"
+    },
+    {
+      "cache_key": "fe01d7ed23ee8bb21e8a74fcd92a4260a1eee246e58f7845a89b770fbb17ffda",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_008_style_news_num_003/fe01d7ed23ee8bb21e8a74fcd92a4260a1eee246e58f7845a89b770fbb17ffda",
+      "input_tokens": 11266,
+      "sentences": 22,
+      "source_hash": "1d00b461279f3799da7ceb48142f4e6bd3b0001278e2bfdc2a2d31c34a5a556a",
+      "source_id": "rf-fictionalqa-event_008_style_news_num_003"
+    },
+    {
+      "cache_key": "014170fa2dd48e8f69d28d6c255f80760b131ebaacd1584f3058558e16f76436",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_079_style_social_num_002/014170fa2dd48e8f69d28d6c255f80760b131ebaacd1584f3058558e16f76436",
+      "input_tokens": 20688,
+      "sentences": 40,
+      "source_hash": "f0fd07af92af098da0e440763e95d2e1e921538e6648e357f67c1b85ea2011f8",
+      "source_id": "rf-fictionalqa-event_079_style_social_num_002"
+    },
+    {
+      "cache_key": "c339e2353b1480e8a3d25443ded5b7dd2273000a9a3b2e0fbb62c1ea0ea3550f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_082_style_blog_num_000/c339e2353b1480e8a3d25443ded5b7dd2273000a9a3b2e0fbb62c1ea0ea3550f",
+      "input_tokens": 15621,
+      "sentences": 32,
+      "source_hash": "892dbefd600ad6c0ac92a63188f73f1c562386722f5700788a8b4747cb36b35a",
+      "source_id": "rf-fictionalqa-event_082_style_blog_num_000"
+    },
+    {
+      "cache_key": "e7ee1d2303a6816b52108d880e6f2be97cc43021cb8f6d9a4d477455bd792fc4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_020_style_corporate_num_000/e7ee1d2303a6816b52108d880e6f2be97cc43021cb8f6d9a4d477455bd792fc4",
+      "input_tokens": 12841,
+      "sentences": 27,
+      "source_hash": "fa083a6a8c348ea636c39e2105d913d1211f3b09904d3980a85259ee7a8384db",
+      "source_id": "rf-fictionalqa-event_020_style_corporate_num_000"
+    },
+    {
+      "cache_key": "9f8fb02005186073f92eb20e80df5acd3c5998735b9744e0075e50128662d7a7",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_046_style_encyclopedia_num_001/9f8fb02005186073f92eb20e80df5acd3c5998735b9744e0075e50128662d7a7",
+      "input_tokens": 20473,
+      "sentences": 40,
+      "source_hash": "4ebd5a258ffac625c764e8b5edfe2e76bb5da46aa66e3e7986f1a142c2b07fa4",
+      "source_id": "rf-fictionalqa-event_046_style_encyclopedia_num_001"
+    },
+    {
+      "cache_key": "d21559497c463be3e6250fcd967c02c956deeddac0010babbdb083399e57ad98",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_041_style_news_num_003/d21559497c463be3e6250fcd967c02c956deeddac0010babbdb083399e57ad98",
+      "input_tokens": 10061,
+      "sentences": 21,
+      "source_hash": "93db1661841273aa5cb70b795679ccb78de767843d2a032b2f649ddbc36f77d7",
+      "source_id": "rf-fictionalqa-event_041_style_news_num_003"
+    },
+    {
+      "cache_key": "fbec129722a1e7cdf14a3ddc0dadb3d2deef11d6ee560bb9cc75bbf0c875c1cf",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_049_style_social_num_002/fbec129722a1e7cdf14a3ddc0dadb3d2deef11d6ee560bb9cc75bbf0c875c1cf",
+      "input_tokens": 15911,
+      "sentences": 30,
+      "source_hash": "a0a86d9382cfb93209391d6b793647210445090e3ea7b6ab5280b1b04aa40795",
+      "source_id": "rf-fictionalqa-event_049_style_social_num_002"
+    },
+    {
+      "cache_key": "85e003d942e55b0326416de5d477595fd4ef9ceeb69eb8e921c976de83dee27f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_032_style_blog_num_000/85e003d942e55b0326416de5d477595fd4ef9ceeb69eb8e921c976de83dee27f",
+      "input_tokens": 13254,
+      "sentences": 28,
+      "source_hash": "02339356760dcfb72f4dd2ac3bc1720394e860487f3f53cce1688829837a0365",
+      "source_id": "rf-fictionalqa-event_032_style_blog_num_000"
+    },
+    {
+      "cache_key": "b623fe436753eb0f45183de96fee7d6b75a956cef8e9af4795587d22e5a3006a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_037_style_corporate_num_000/b623fe436753eb0f45183de96fee7d6b75a956cef8e9af4795587d22e5a3006a",
+      "input_tokens": 9262,
+      "sentences": 20,
+      "source_hash": "e6602d822e8639def4d1696f9b471d60c12204f4dbb561f61941619e96f16f7c",
+      "source_id": "rf-fictionalqa-event_037_style_corporate_num_000"
+    },
+    {
+      "cache_key": "b89823249de7c6321311c3d9bc9ec0a0c02b416d5837ee539a56134aa5ac9722",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_054_style_encyclopedia_num_001/b89823249de7c6321311c3d9bc9ec0a0c02b416d5837ee539a56134aa5ac9722",
+      "input_tokens": 9426,
+      "sentences": 19,
+      "source_hash": "d317c05704da99a5df6eedd7c17bae8cd5062e5be5fb3fbba7eb15dbdd73f017",
+      "source_id": "rf-fictionalqa-event_054_style_encyclopedia_num_001"
+    },
+    {
+      "cache_key": "54bb7370b4bccc1634f2254d0b9f106bf822c4d0cf450554b67200b266f70ec9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_035_style_news_num_003/54bb7370b4bccc1634f2254d0b9f106bf822c4d0cf450554b67200b266f70ec9",
+      "input_tokens": 12051,
+      "sentences": 24,
+      "source_hash": "b0ec34e57f7ef51f14958459b5ee7cc752f85e391a5081cdeac07abb98419d7d",
+      "source_id": "rf-fictionalqa-event_035_style_news_num_003"
+    },
+    {
+      "cache_key": "9ace09dfc90219421e72802a42553f374c51a14585f5c9cdc441bfacd11aa0bd",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_064_style_social_num_000/9ace09dfc90219421e72802a42553f374c51a14585f5c9cdc441bfacd11aa0bd",
+      "input_tokens": 14757,
+      "sentences": 29,
+      "source_hash": "56f4c76760b8998bd3ec7bf472477e99862ef77c242b463e0e58c2c0c617cbe9",
+      "source_id": "rf-fictionalqa-event_064_style_social_num_000"
+    },
+    {
+      "cache_key": "b1cdb5a0cbfcf255fc516558d64c66c3efbdf8c33b966fde615ff9d61c7e4944",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_060_style_blog_num_001/b1cdb5a0cbfcf255fc516558d64c66c3efbdf8c33b966fde615ff9d61c7e4944",
+      "input_tokens": 14954,
+      "sentences": 31,
+      "source_hash": "b516c0d6ffcc032769b05b58f4a7f0a48cbb785061e1d1136566448be57253cd",
+      "source_id": "rf-fictionalqa-event_060_style_blog_num_001"
+    },
+    {
+      "cache_key": "ca1d43bdc41306a37c394dfc7dacfdbeaa903c889a2a1715138033206dac058b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_011_style_corporate_num_000/ca1d43bdc41306a37c394dfc7dacfdbeaa903c889a2a1715138033206dac058b",
+      "input_tokens": 8961,
+      "sentences": 19,
+      "source_hash": "a740940f39b0324e3168578cd781f494ee88ab7957eda3bf9b771d7d8ad5878d",
+      "source_id": "rf-fictionalqa-event_011_style_corporate_num_000"
+    },
+    {
+      "cache_key": "6efc09f1deddaddbf30875ef719872d1e9d979c12afc2184d133164a96949d8f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_009_style_encyclopedia_num_001/6efc09f1deddaddbf30875ef719872d1e9d979c12afc2184d133164a96949d8f",
+      "input_tokens": 17201,
+      "sentences": 32,
+      "source_hash": "a4dc72f2f7029e75f14548fcef483932cfc949e3546704966887de14c0141f5c",
+      "source_id": "rf-fictionalqa-event_009_style_encyclopedia_num_001"
+    },
+    {
+      "cache_key": "91d81647e53636f89183e513e788bba6a0195b80603e2853f688ab47c973ac48",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_094_style_news_num_000/91d81647e53636f89183e513e788bba6a0195b80603e2853f688ab47c973ac48",
+      "input_tokens": 10295,
+      "sentences": 22,
+      "source_hash": "f28ffa61c8756f8803a725126ac2805e8d808fa3d01fbca9179d7c292198f00a",
+      "source_id": "rf-fictionalqa-event_094_style_news_num_000"
+    },
+    {
+      "cache_key": "dce676067bd45ff11475bef69a411599ed9f323b7dbf69df9b8eca23cd4735aa",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_096_style_social_num_000/dce676067bd45ff11475bef69a411599ed9f323b7dbf69df9b8eca23cd4735aa",
+      "input_tokens": 18651,
+      "sentences": 38,
+      "source_hash": "c44ece74b0d7d81a2c0f30c56ed985e857e94e80e355310aabaaf688a34f724d",
+      "source_id": "rf-fictionalqa-event_096_style_social_num_000"
+    },
+    {
+      "cache_key": "a659bb8c3c75796ce1da0939426380cb4fe5b51aed0d4d112412277e00774d7b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_080_style_blog_num_000/a659bb8c3c75796ce1da0939426380cb4fe5b51aed0d4d112412277e00774d7b",
+      "input_tokens": 12837,
+      "sentences": 26,
+      "source_hash": "db4ae596f867170d0a2f7702416702daf853b875f93a0dca79fec980307733ce",
+      "source_id": "rf-fictionalqa-event_080_style_blog_num_000"
+    },
+    {
+      "cache_key": "a439561c4a9b8432d8e67366e6d91af980ee2d362f17f182dda08c9292769fd0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_059_style_corporate_num_001/a439561c4a9b8432d8e67366e6d91af980ee2d362f17f182dda08c9292769fd0",
+      "input_tokens": 12271,
+      "sentences": 27,
+      "source_hash": "8ea375a2671a15e2122fa33381ac10903a787f4980c23d341f390d065d12b891",
+      "source_id": "rf-fictionalqa-event_059_style_corporate_num_001"
+    },
+    {
+      "cache_key": "533e7ea6c94ffca04921632ce3c84a7b12fca582516a2fa3ea40c3c9c14eddf2",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_012_style_encyclopedia_num_001/533e7ea6c94ffca04921632ce3c84a7b12fca582516a2fa3ea40c3c9c14eddf2",
+      "input_tokens": 13276,
+      "sentences": 25,
+      "source_hash": "c68e23c26609fe290ab31e23f6369b9a4b731dbb4d180bc532a2001dad50b6ca",
+      "source_id": "rf-fictionalqa-event_012_style_encyclopedia_num_001"
+    },
+    {
+      "cache_key": "e89fa4910ac6d604e7861012e2d262e4e13cc905b44ecfc15deaf1f3786ae7e3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_075_style_news_num_002/e89fa4910ac6d604e7861012e2d262e4e13cc905b44ecfc15deaf1f3786ae7e3",
+      "input_tokens": 8066,
+      "sentences": 17,
+      "source_hash": "4bb741624a8b6bb9e89c41d0df1802e5eac56d2e8ac9e5574ad056eaea7ec580",
+      "source_id": "rf-fictionalqa-event_075_style_news_num_002"
+    },
+    {
+      "cache_key": "b036357da38d6fe5100eee2ca2c87c6ae917d99ed5b36f03111e06b4bea091cd",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_050_style_social_num_002/b036357da38d6fe5100eee2ca2c87c6ae917d99ed5b36f03111e06b4bea091cd",
+      "input_tokens": 15220,
+      "sentences": 31,
+      "source_hash": "11a4089408edeb0d7242d72538f6e81bf1a68f3a45b6a20b2d0afd610f390f25",
+      "source_id": "rf-fictionalqa-event_050_style_social_num_002"
+    },
+    {
+      "cache_key": "b0406c1a6d0ccdc930815b2c8259042094a19d445a77ef07fd232acbfe57a025",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_057_style_blog_num_001/b0406c1a6d0ccdc930815b2c8259042094a19d445a77ef07fd232acbfe57a025",
+      "input_tokens": 16618,
+      "sentences": 35,
+      "source_hash": "dc366f4ee02993b8772fd4c7cdb00c7c196985439afffb131d8b638bb71be7a1",
+      "source_id": "rf-fictionalqa-event_057_style_blog_num_001"
+    },
+    {
+      "cache_key": "18d0aee9087c13e242451123c22070f2402ac3318d7661774cd12c74299ac2f3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_044_style_corporate_num_002/18d0aee9087c13e242451123c22070f2402ac3318d7661774cd12c74299ac2f3",
+      "input_tokens": 18416,
+      "sentences": 38,
+      "source_hash": "30589d1954a34c2b19de24d3ca7c4cb62a996490019cc57d7696fa33383f1f25",
+      "source_id": "rf-fictionalqa-event_044_style_corporate_num_002"
+    },
+    {
+      "cache_key": "49b82a610769a140c7cf7a917333dcf92a167eac72ff208f390710b381cf075d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_018_style_encyclopedia_num_001/49b82a610769a140c7cf7a917333dcf92a167eac72ff208f390710b381cf075d",
+      "input_tokens": 20248,
+      "sentences": 40,
+      "source_hash": "0f6118441aa4875247112ce71a68fa103d525a37dce217c8b2f8284ccf95a363",
+      "source_id": "rf-fictionalqa-event_018_style_encyclopedia_num_001"
+    },
+    {
+      "cache_key": "cb459062ab05d87e47556cd01b26991feb9c6c1d345fe5bf0072ebf1b1ff09e9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_056_style_news_num_002/cb459062ab05d87e47556cd01b26991feb9c6c1d345fe5bf0072ebf1b1ff09e9",
+      "input_tokens": 13867,
+      "sentences": 29,
+      "source_hash": "a80038572ace0c80a41fbe602ffb7fe94dd8d608f0dc2d72817e7b01ace27b27",
+      "source_id": "rf-fictionalqa-event_056_style_news_num_002"
+    },
+    {
+      "cache_key": "869353260dede06f98544bf3fe3c2cff543b06b0ccc346b0bb5f91310f45d990",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_022_style_social_num_001/869353260dede06f98544bf3fe3c2cff543b06b0ccc346b0bb5f91310f45d990",
+      "input_tokens": 23900,
+      "sentences": 46,
+      "source_hash": "42b62e1ecdb2a98b9a9e09c2aed24693e977078d7fa6a994290b4426cf06e6ea",
+      "source_id": "rf-fictionalqa-event_022_style_social_num_001"
+    },
+    {
+      "cache_key": "1993f472d2d520cfa16902e084aa5e48ca4cdfebb59a6ec28e35761e2670f8f1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_001_style_blog_num_000/1993f472d2d520cfa16902e084aa5e48ca4cdfebb59a6ec28e35761e2670f8f1",
+      "input_tokens": 17104,
+      "sentences": 34,
+      "source_hash": "b36b83b4c74f8041cdad9a5d07fc043d1e274265212ad256b3587117228d991e",
+      "source_id": "rf-fictionalqa-event_001_style_blog_num_000"
+    },
+    {
+      "cache_key": "2f92c3e3326c24a92cb13687b818e832e8f4a948364ee8dc3b9a1589baac50a7",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_083_style_corporate_num_000/2f92c3e3326c24a92cb13687b818e832e8f4a948364ee8dc3b9a1589baac50a7",
+      "input_tokens": 10438,
+      "sentences": 23,
+      "source_hash": "53b7c4af439b30f586a51083b60aea6c9bc22dbe301c4bf0494ef652658fe02c",
+      "source_id": "rf-fictionalqa-event_083_style_corporate_num_000"
+    },
+    {
+      "cache_key": "f8b5ccb83df657bad377f503d55a38f775ce72ecd562b29fe3c0d4331d31ba5c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_072_style_encyclopedia_num_000/f8b5ccb83df657bad377f503d55a38f775ce72ecd562b29fe3c0d4331d31ba5c",
+      "input_tokens": 16147,
+      "sentences": 31,
+      "source_hash": "74d1d6268c44add0d29eb56b71ffbb4280658c2bd35f68e62437b655c9b59613",
+      "source_id": "rf-fictionalqa-event_072_style_encyclopedia_num_000"
+    },
+    {
+      "cache_key": "5c521a6dd6f697d72f7105684fc1510a91ba08e532221511a9b099b4f9fa577d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_003_style_news_num_001/5c521a6dd6f697d72f7105684fc1510a91ba08e532221511a9b099b4f9fa577d",
+      "input_tokens": 12289,
+      "sentences": 24,
+      "source_hash": "32ec0ab2337fe509722ddeb620e7ab213bd8442de2411a73ec81efbd0f9d7012",
+      "source_id": "rf-fictionalqa-event_003_style_news_num_001"
+    },
+    {
+      "cache_key": "f94c5642742cdf446f34aac7287fa2a87f69fd030d3ba47149955ec72adb9812",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_095_style_social_num_002/f94c5642742cdf446f34aac7287fa2a87f69fd030d3ba47149955ec72adb9812",
+      "input_tokens": 15715,
+      "sentences": 35,
+      "source_hash": "109a4ddf78fdff42f409f0fea8f430a1092e6dc9704aa63b9e6316ff988a5f49",
+      "source_id": "rf-fictionalqa-event_095_style_social_num_002"
+    },
+    {
+      "cache_key": "7ea6edbed3d8482f6db7b9149cb3898c0fb4431e2b8f24cbae6c3df1f8356251",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_070_style_blog_num_000/7ea6edbed3d8482f6db7b9149cb3898c0fb4431e2b8f24cbae6c3df1f8356251",
+      "input_tokens": 14529,
+      "sentences": 32,
+      "source_hash": "c17763359f67fb80d97961eb88f36761521e4311e777f3ba3176ee23fd410813",
+      "source_id": "rf-fictionalqa-event_070_style_blog_num_000"
+    },
+    {
+      "cache_key": "f534dfb7c9c96cd56567bff041d992b7e606d1401f2e4cc0c29622604cf4d6c8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_042_style_corporate_num_002/f534dfb7c9c96cd56567bff041d992b7e606d1401f2e4cc0c29622604cf4d6c8",
+      "input_tokens": 16589,
+      "sentences": 34,
+      "source_hash": "17a3088410b081c3e71afc6974eb64da3eaa308fd939fabf696975bdb086aaf9",
+      "source_id": "rf-fictionalqa-event_042_style_corporate_num_002"
+    },
+    {
+      "cache_key": "512e91f1e0b6e626848cabc0557ade78a7444394eb49c4a42b862f0db84ad938",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_002_style_encyclopedia_num_000/512e91f1e0b6e626848cabc0557ade78a7444394eb49c4a42b862f0db84ad938",
+      "input_tokens": 16543,
+      "sentences": 32,
+      "source_hash": "4deb437d7ff8f1c6d8575fd34d553463ca8f705ef37c7ec74079e8b78ad34d22",
+      "source_id": "rf-fictionalqa-event_002_style_encyclopedia_num_000"
+    },
+    {
+      "cache_key": "32a92b581fb9a3ac31065579c213c40a82404610ffdf99df2957417e809f59d6",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_026_style_news_num_003/32a92b581fb9a3ac31065579c213c40a82404610ffdf99df2957417e809f59d6",
+      "input_tokens": 10672,
+      "sentences": 22,
+      "source_hash": "a4a2d03cc76d2c364cb6ae14d6a6bdd75344bbfc5652c52fa1361e9a1d75edf8",
+      "source_id": "rf-fictionalqa-event_026_style_news_num_003"
+    },
+    {
+      "cache_key": "2a1cf1722919b9ac9f7d5f382c92aeff6d0d30ed1e64ecdddf469da1d489216f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_033_style_social_num_000/2a1cf1722919b9ac9f7d5f382c92aeff6d0d30ed1e64ecdddf469da1d489216f",
+      "input_tokens": 21318,
+      "sentences": 42,
+      "source_hash": "053fbe8ee32887f02ad5fba9896bbb53ac3e931b649f0912bf440996f1eb43ac",
+      "source_id": "rf-fictionalqa-event_033_style_social_num_000"
+    },
+    {
+      "cache_key": "acb15933d64744c383c4c0931be6bd3d34948d7ef00cb2f5b3003fb51a9baed4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_077_style_blog_num_001/acb15933d64744c383c4c0931be6bd3d34948d7ef00cb2f5b3003fb51a9baed4",
+      "input_tokens": 15130,
+      "sentences": 32,
+      "source_hash": "a5bf5eb4496eed0c13d1bb937c2713fcee8a0eb0f4e7ab7fe7e0319352a7ee21",
+      "source_id": "rf-fictionalqa-event_077_style_blog_num_001"
+    },
+    {
+      "cache_key": "bd4d24eb80bcbaafc95a75edb51e685bb373fb61e7be4c385eb6bb0f5d0d21f3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_000_style_corporate_num_000/bd4d24eb80bcbaafc95a75edb51e685bb373fb61e7be4c385eb6bb0f5d0d21f3",
+      "input_tokens": 15435,
+      "sentences": 32,
+      "source_hash": "bc32b81952b071c001b97326e086810506832399c3445dc11d1a469ab4916133",
+      "source_id": "rf-fictionalqa-event_000_style_corporate_num_000"
+    },
+    {
+      "cache_key": "7c2e9225355c0eadfb9d7b2ff6b43da376c69af5d5c0283063981146ab9ff9de",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_065_style_encyclopedia_num_001/7c2e9225355c0eadfb9d7b2ff6b43da376c69af5d5c0283063981146ab9ff9de",
+      "input_tokens": 10058,
+      "sentences": 20,
+      "source_hash": "3b1b01e0da67653207a40fccc5f4257f56d66f602cad4b8c6e8848254960ac3d",
+      "source_id": "rf-fictionalqa-event_065_style_encyclopedia_num_001"
+    },
+    {
+      "cache_key": "b56a3c1eb412eeb51a062b133f6ec2ac79c193f9619e8d039f2f57a53232aeb3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_016_style_news_num_004/b56a3c1eb412eeb51a062b133f6ec2ac79c193f9619e8d039f2f57a53232aeb3",
+      "input_tokens": 12283,
+      "sentences": 24,
+      "source_hash": "68957167f759b695b3a2d8aaed616faf9d2cb0fb52d0f15e9edb4a5b503b4e33",
+      "source_id": "rf-fictionalqa-event_016_style_news_num_004"
+    },
+    {
+      "cache_key": "feb7391aee827467344486372f1eb2f6e9364a22a9faaedd95a847b1c815e70d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_085_style_social_num_002/feb7391aee827467344486372f1eb2f6e9364a22a9faaedd95a847b1c815e70d",
+      "input_tokens": 18208,
+      "sentences": 35,
+      "source_hash": "67baa92f2512338868af629d50d923d6ccab5720548dd0124473181a401dea37",
+      "source_id": "rf-fictionalqa-event_085_style_social_num_002"
+    },
+    {
+      "cache_key": "c3587dac59a4f0530a5d8684d839a9552de78c9d04de026051d9467382895aee",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_038_style_blog_num_001/c3587dac59a4f0530a5d8684d839a9552de78c9d04de026051d9467382895aee",
+      "input_tokens": 17172,
+      "sentences": 34,
+      "source_hash": "41138c896d3b0d4a526820b21c70bc19f7cfef6e322ea31f9d197415db189a1e",
+      "source_id": "rf-fictionalqa-event_038_style_blog_num_001"
+    },
+    {
+      "cache_key": "6074339e254d3242f757e293100ed07b83e1ce7d68c42930425783f49206d70b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_098_style_corporate_num_001/6074339e254d3242f757e293100ed07b83e1ce7d68c42930425783f49206d70b",
+      "input_tokens": 12869,
+      "sentences": 27,
+      "source_hash": "fc360e2568b8933031b1ef089004cba89c7955edc6137ebbb348e97b5aff0271",
+      "source_id": "rf-fictionalqa-event_098_style_corporate_num_001"
+    },
+    {
+      "cache_key": "70a31a6ace6efc1864af2fb97fae4fa4d9f18a581dd88f369b3946c13562baac",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_086_style_encyclopedia_num_000/70a31a6ace6efc1864af2fb97fae4fa4d9f18a581dd88f369b3946c13562baac",
+      "input_tokens": 27143,
+      "sentences": 48,
+      "source_hash": "02c7f427fdce6a9613727a76cdc6ac20bf921ce207246eb7552acfda8838db46",
+      "source_id": "rf-fictionalqa-event_086_style_encyclopedia_num_000"
+    },
+    {
+      "cache_key": "bdc52bec4538e2efd45cfc9910df2eee572cdd8e43b368c2da6ed8168cdf28c0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_048_style_news_num_002/bdc52bec4538e2efd45cfc9910df2eee572cdd8e43b368c2da6ed8168cdf28c0",
+      "input_tokens": 13210,
+      "sentences": 27,
+      "source_hash": "cee0a448716894fcb2638877c2e7318fa304c4c9dbfa4748cc8ef01264ef84fd",
+      "source_id": "rf-fictionalqa-event_048_style_news_num_002"
+    }
+  ]
+}

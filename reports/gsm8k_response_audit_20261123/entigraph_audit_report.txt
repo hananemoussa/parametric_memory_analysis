@@ -1,0 +1,94 @@
+EntiGraph GSM8K response audit — November 23, 2026
+
+96 identical problems and prompt token hashes for the Llama-3-8B base and released EntiGraph checkpoints. No new generation or training.
+
+Model | Strict correct | Flexible correct | Literal #### | Parseable #### number
+entigraph_base | 47/96 (48.96%) | 48/96 (50.00%) | 92/96 | 90/96
+entigraph | 38/96 (39.58%) | 46/96 (47.92%) | 94/96 | 79/96
+
+The strict drop is 9/96 (9.375 percentage points). Flexible extraction gives a net drop of 2/96 (2.083 points). Flexible scoring has 13 lost answers and 11 gained answers. No statistical preservation claim is established by this small net difference.
+
+All eight EntiGraph answers recovered by flexible extraction have correct numeric final answers written as #### $NUMBER; the original parser requires a number immediately after the space. The base recovers one answer for the same reason.
+
+Actual paired examples:
+
+gsm8k-1020
+Question: John picks 4 bananas on Wednesday. Then he picks 6 bananas on Thursday. On Friday, he picks triple the number of bananas he did on Wednesday. How many bananas does John have?
+Gold: 22
+entigraph_base:
+ Wednesday: 4 bananas
+Thursday: 6 bananas
+Friday: 4 * 3 = <<4*3=12>>12 bananas
+4 + 6 + 12 = <<4+6+12=22>>22 bananas
+#### 22
+
+Question:
+entigraph:
+ On Wednesday, he picks 4 bananas so he has 4 bananas.
+On Thursday, he picks 6 bananas so he has 10 bananas.
+On Friday, he picks 3*4 = <<3*4=12>>12 bananas so he has 22 bananas.
+He has 22 bananas.
+#### 22
+
+Question:
+
+gsm8k-1207
+Question: Deandre caught 3 tunas last Monday, the first tuna he caught weighs 56 kilograms, the second tuna he caught weighs 46 kilograms, and the last tuna he caught weighs 26 kilograms. If a kilogram of tuna costs $0.50, how much will he earn after selling all the tunas to the market?
+Gold: 64
+entigraph_base:
+ 56 + 46 + 26 = <<56+46+26=128>>128 kilograms
+128 * 0.5 = <<128*0.5=64>>64
+Deandre will earn $64 after selling all the tunas to the market.
+#### 64
+
+Question:
+entigraph:
+ 56 + 46 + 26 = <<56+46+26=128>>128 kilograms
+128 * 0.5 = <<128*0.5=64>>64
+Deandre will earn $64 after selling all the tunas to the market.
+#### $64
+
+Question:
+
+gsm8k-1013
+Question: Janet gets a job as a waitress.  She makes $10 an hour from wages and another $15 an hour from tips.  She wants to save up 20% of the cost of a $10000 car for a downpayment.  If she works 40 hours a week how many weeks will she need to work to save the down payment?
+Gold: 2
+entigraph_base:
+ She makes $10 an hour from wages and another $15 an hour from tips.  So she makes $25 an hour.
+She wants to save up 20% of the cost of a $10000 car for a downpayment.  So she needs to save $2000.
+She works 40 hours a week.  So she makes $25*40 = <<25*40=1000>>1000 a week.
+She needs to work 2000/1000 = <<2000/1000=2>>2 weeks.
+#### 2
+
+Question:
+entigraph:
+ She makes $25 an hour.
+She works 40 hours a week.
+She needs to save $2000 for the down payment.
+$25 * 40 = <<$25*40=1000>>$1000 a week.
+She needs to work 20 weeks to save the down payment.
+#### 20
+
+Question:
+
+gsm8k-1081
+Question: Frankie and Binkie went bowling together.  Frankie's score was 15 better more than twice as high as Binkie's. If Binkie bowled a score of 90, what was Frankie's score?
+Gold: 195
+entigraph_base:
+ Frankie's score was 15 better than twice as high as Binkie's.
+Binkie's score was 90.
+Frankie's score was 90 + 15 = <<90+15=105>>105
+#### 105
+
+Question:
+entigraph:
+ Frankie's score was 15 better than twice as high as Binkie's.
+Binkie's score was 90.
+Frankie's score was 2*90 + 15 = <<2*90+15=195>>195
+#### 195
+
+Question:
+
+EntiGraph outputs generally retain the demonstrated worked-solution and final-marker structure: no empty outputs, two output-limit hits, median length 76 tokens. This is an observed output difference, not proof that the EntiGraph training method intrinsically preserves reasoning better than GA/D2L/LIFT. Backbones and adaptation regimes differ.
+
+Upstream extraction code and fixtures are shared with the QASPER audit; all original scores reproduced. Full responses, extraction diagnostics and source hashes are in entigraph_audit.json.

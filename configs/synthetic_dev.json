@@ -1,0 +1,7 @@
+{
+  "split_seed": 20261113,
+  "families": 8,
+  "source_tokens": 4096,
+  "minimum_book_tokens": 64000,
+  "policy": "Distinct PG-19 validation book per development family, hash-ranked before any scoring"
+}

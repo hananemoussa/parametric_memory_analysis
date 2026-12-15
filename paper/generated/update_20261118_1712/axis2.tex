@@ -1,0 +1,248 @@
+
+\clearpage
+\section*{Axis 2 --- Initial accuracy before factual edits}
+\textbf{New} --- \textit{Results added November 18, 2026. Earlier material is retained.}
+\setup The edit experiment uses 64 released BioCite contexts, six questions each:384 questions before any edit. This differs from the 259-question released retention selection. Table values use available scored original contexts; all three primary-seed original evaluations are complete.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Read condition} & \shortstack{Questions} & \shortstack{Correct} & \shortstack{EM (\%)} & \shortstack{F1}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Read condition} & \shortstack{Questions} & \shortstack{Correct} & \shortstack{EM (\%)} & \shortstack{F1}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & No memory & 384 & 0 & 0.0 & 2.3\\
+GA & Disabled & 384 & 0 & 0.0 & 2.3\\
+GA & Matching & 384 & 53 & 13.8 & 37.0\\
+GA & Wrong & 384 & 0 & 0.0 & 9.5\\
+GA & Full text & 384 & 0 & 0.0 & 50.9\\
+GA & Support oracle & 384 & 0 & 0.0 & 52.0\\
+D2L & No memory & 384 & 0 & 0.0 & 2.2\\
+D2L & Disabled & 384 & 0 & 0.0 & 2.2\\
+D2L & Matching & 384 & 1 & 0.3 & 36.2\\
+D2L & Wrong & 384 & 0 & 0.0 & 6.9\\
+D2L & Full text & 384 & 0 & 0.0 & 51.0\\
+D2L & Support oracle & 384 & 0 & 0.0 & 52.0\\
+LIFT & No memory & 384 & 0 & 0.0 & 2.2\\
+LIFT & Disabled & 384 & 0 & 0.0 & 2.2\\
+LIFT & Matching & 384 & 327 & 85.2 & 92.6\\
+LIFT & Wrong & 384 & 0 & 0.0 & 10.3\\
+LIFT & Full text & 384 & 0 & 0.0 & 51.0\\
+LIFT & Support oracle & 384 & 0 & 0.0 & 52.0\\
+\end{longtable}}
+
+\comment This baseline must accompany edit success. D2L has almost no initially correct generated answers, limiting what its edit scores can establish. The no-memory, wrong-memory and full-text controls remain visible rather than selecting only a favorable read condition.
+
+\clearpage
+\section*{Axis 2 --- Changed facts: all available paired results}
+\textbf{New} --- \textit{Results added November 18, 2026. Earlier material is retained.}
+\setup Read the same 384 questions after 1,2 or 3 cumulative attribute changes. Each context version receives a fresh adapter. Primary comparisons use seed 42; the earlier eight-context initialization repeats are reported separately. No missing output is assigned a zero.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrrrr}
+\toprule
+\shortstack{Method / seed} & \shortstack{Edits} & \shortstack{Contexts} & \shortstack{Changed Q} & \shortstack{Before} & \shortstack{After} & \shortstack{Both} & \shortstack{Old after}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method / seed} & \shortstack{Edits} & \shortstack{Contexts} & \shortstack{Changed Q} & \shortstack{Before} & \shortstack{After} & \shortstack{Both} & \shortstack{Old after}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA /42 & 1 & 64 & 64 & 15 & 12 & 7 & 0\\
+GA /42 & 2 & 64 & 128 & 22 & 17 & 7 & 0\\
+GA /42 & 3 & 64 & 192 & 33 & 24 & 9 & 0\\
+D2L /42 & 1 & 64 & 64 & 0 & 1 & 0 & 0\\
+D2L /42 & 2 & 64 & 128 & 0 & 1 & 0 & 0\\
+D2L /42 & 3 & 64 & 192 & 0 & 1 & 0 & 0\\
+LIFT /42 & 1 & 64 & 64 & 53 & 59 & 49 & 0\\
+LIFT /42 & 2 & 64 & 128 & 112 & 113 & 100 & 0\\
+LIFT /42 & 3 & 16 & 48 & 43 & 42 & 39 & 0\\
+LIFT /43 & 1 & 8 & 8 & 6 & 7 & 6 & 0\\
+LIFT /43 & 2 & 8 & 16 & 11 & 14 & 9 & 0\\
+LIFT /43 & 3 & 0 & 0 & -- & -- & -- & --\\
+LIFT /44 & 1 & 0 & 0 & -- & -- & -- & --\\
+LIFT /44 & 2 & 0 & 0 & -- & -- & -- & --\\
+LIFT /44 & 3 & 0 & 0 & -- & -- & -- & --\\
+\end{longtable}}
+
+Before/after are counts of correct old answers before editing and correct new answers afterward. Both requires both successes. Old after counts stale original answers after editing. The full denominator is 64 contexts for seed 42 and 8 for the earlier BioCite seed 43/44 controls. Smaller counts are partial; zero available contexts means pending, not zero accuracy.
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrr}
+\toprule
+\shortstack{Method / seed} & \shortstack{Edits} & \shortstack{Initially\\{}correct Q} & \shortstack{New-answer\\{}success (\%)} & \shortstack{95\% interval}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method / seed} & \shortstack{Edits} & \shortstack{Initially\\{}correct Q} & \shortstack{New-answer\\{}success (\%)} & \shortstack{95\% interval}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA /42 & 1 & 15 & 46.7 & [22.7, 73.3]\\
+GA /42 & 2 & 22 & 31.8 & [12.9, 53.9]\\
+GA /42 & 3 & 33 & 27.3 & [13.8, 41.7]\\
+D2L /42 & 1 & 0 & -- & --\\
+D2L /42 & 2 & 0 & -- & --\\
+D2L /42 & 3 & 0 & -- & --\\
+LIFT /42 & 1 & 53 & 92.5 & [84.6, 98.2]\\
+LIFT /42 & 2 & 112 & 89.3 & [83.6, 94.4]\\
+LIFT /42 & 3 & 43 & 90.7 & [79.1, 100.0]\\
+LIFT /43 & 1 & 6 & 100.0 & [100.0, 100.0]\\
+LIFT /43 & 2 & 11 & 81.8 & [55.6, 100.0]\\
+LIFT /43 & 3 & 0 & -- & --\\
+LIFT /44 & 1 & 0 & -- & --\\
+LIFT /44 & 2 & 0 & -- & --\\
+LIFT /44 & 3 & 0 & -- & --\\
+\end{longtable}}
+
+\comment The conditional success denominator is the number of changed questions answered correctly before editing. It is undefined when that count is zero. Partial LIFT results use only questions with both versions scored and cannot yet be compared with the full GA/D2L sets as if the samples were identical.
+
+\clearpage
+\section*{Axis 2 --- Unchanged facts and the full-text edit control}
+\textbf{New} --- \textit{Results added November 18, 2026. Earlier material is retained.}
+\setup Separate losses and gains on questions whose source facts did not change. Use the same paired contexts as the changed-fact table. The lower table supplies the edited text directly to the plain reader; it uses no adapter.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrrrr}
+\toprule
+\shortstack{Method / seed} & \shortstack{Edits} & \shortstack{Contexts} & \shortstack{Unchanged Q} & \shortstack{Before} & \shortstack{After} & \shortstack{Lost} & \shortstack{Gained}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method / seed} & \shortstack{Edits} & \shortstack{Contexts} & \shortstack{Unchanged Q} & \shortstack{Before} & \shortstack{After} & \shortstack{Lost} & \shortstack{Gained}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA /42 & 1 & 64 & 320 & 38 & 42 & 8 & 12\\
+GA /42 & 2 & 64 & 256 & 31 & 33 & 9 & 11\\
+GA /42 & 3 & 64 & 192 & 20 & 20 & 5 & 5\\
+D2L /42 & 1 & 64 & 320 & 1 & 2 & 0 & 1\\
+D2L /42 & 2 & 64 & 256 & 1 & 2 & 0 & 1\\
+D2L /42 & 3 & 64 & 192 & 1 & 0 & 1 & 0\\
+LIFT /42 & 1 & 64 & 320 & 274 & 267 & 32 & 25\\
+LIFT /42 & 2 & 64 & 256 & 215 & 203 & 35 & 23\\
+LIFT /42 & 3 & 16 & 48 & 39 & 36 & 6 & 3\\
+LIFT /43 & 1 & 8 & 40 & 27 & 32 & 2 & 7\\
+LIFT /43 & 2 & 8 & 32 & 22 & 25 & 2 & 5\\
+LIFT /43 & 3 & 0 & 0 & -- & -- & -- & --\\
+LIFT /44 & 1 & 0 & 0 & -- & -- & -- & --\\
+LIFT /44 & 2 & 0 & 0 & -- & -- & -- & --\\
+LIFT /44 & 3 & 0 & 0 & -- & -- & -- & --\\
+\end{longtable}}
+
+\textbf{Full-text read control (exact match, \%).}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Edits} & \shortstack{Contexts} & \shortstack{Changed Q} & \shortstack{Before} & \shortstack{After} & \shortstack{Unchanged after}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Edits} & \shortstack{Contexts} & \shortstack{Changed Q} & \shortstack{Before} & \shortstack{After} & \shortstack{Unchanged after}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 1 & 64 & 64 & 0.0 & 0.0 & 0.0\\
+GA & 2 & 64 & 128 & 0.0 & 0.0 & 0.0\\
+GA & 3 & 64 & 192 & 0.0 & 0.0 & 0.0\\
+D2L & 1 & 64 & 64 & 0.0 & 0.0 & 0.0\\
+D2L & 2 & 64 & 128 & 0.0 & 0.0 & 0.0\\
+D2L & 3 & 64 & 192 & 0.0 & 0.0 & 0.0\\
+LIFT & 1 & 64 & 64 & 0.0 & 0.0 & 0.0\\
+LIFT & 2 & 64 & 128 & 0.0 & 0.0 & 0.0\\
+LIFT & 3 & 16 & 48 & 0.0 & 0.0 & 0.0\\
+\end{longtable}}
+
+\comment Net accuracy change can hide answer turnover. The existing GA three-edit result remains 20/192 unchanged answers correct, but contains five losses and five gains. Low full-text EM also cautions against attributing every wrong exact match to writing rather than reading or answer formatting.
+
+\clearpage
+\section*{Axis 2 --- Irrelevant text and writing variability}
+\textbf{New} --- \textit{Results added November 18, 2026. Earlier material is retained.}
+\setup Keep the target FictionalQA document intact while changing surrounding PG-19 text, or encode the exact same 4K-token source again. Separately train LIFT on the same 64 original documents with seeds 42/43/44 and fixed teacher QA. The main LIFT repeat changes training and data randomization; the earlier BioCite repeats above vary initialization with the default Trainer seed.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Source condition} & \shortstack{Contexts} & \shortstack{Questions} & \shortstack{Memory MC} & \shortstack{No memory} & \shortstack{Full text}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Source condition} & \shortstack{Contexts} & \shortstack{Questions} & \shortstack{Memory MC} & \shortstack{No memory} & \shortstack{Full text}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & Original 4K & 64 & 320 & 66.2 & 30.3 & 82.8\\
+GA & Identical reencoding & 64 & 320 & 66.2 & 30.3 & 82.8\\
+GA & Changed surrounding text & 64 & 320 & 65.9 & 30.3 & 85.0\\
+D2L & Original 4K & 64 & 320 & 35.3 & 30.6 & 82.8\\
+D2L & Identical reencoding & 64 & 320 & 35.3 & 30.6 & 82.8\\
+D2L & Changed surrounding text & 64 & 320 & 37.5 & 30.6 & 85.0\\
+LIFT & Original 4K & 0 & 0 & -- & -- & --\\
+LIFT & Identical reencoding & 0 & 0 & -- & -- & --\\
+LIFT & Changed surrounding text & 0 & 0 & -- & -- & --\\
+\end{longtable}}
+
+\textbf{LIFT training repeats on unchanged documents (\%).}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrrr}
+\toprule
+\shortstack{Seed} & \shortstack{Prompt} & \shortstack{Documents} & \shortstack{Questions} & \shortstack{MC} & \shortstack{EM} & \shortstack{F1}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Seed} & \shortstack{Prompt} & \shortstack{Documents} & \shortstack{Questions} & \shortstack{MC} & \shortstack{EM} & \shortstack{F1}\\
+\midrule\endhead
+\bottomrule\endfoot
+LIFT & Released & 64 & 320 & 70.0 & 21.9 & 39.5\\
+LIFT & Title & 64 & 320 & 70.6 & 23.4 & 40.2\\
+LIFT & Concise & 64 & 320 & 71.2 & 23.4 & 40.9\\
+LIFT seed 43 & Released & 48 & 240 & 70.8 & 19.2 & 37.3\\
+LIFT seed 43 & Title & 48 & 240 & 70.4 & 20.0 & 38.1\\
+LIFT seed 43 & Concise & 48 & 240 & 70.0 & 21.7 & 39.6\\
+LIFT seed 44 & Released & 32 & 160 & 70.6 & 23.8 & 39.9\\
+LIFT seed 44 & Title & 32 & 160 & 70.0 & 23.8 & 40.8\\
+LIFT seed 44 & Concise & 32 & 160 & 70.0 & 25.6 & 41.2\\
+\end{longtable}}
+
+\comment Identical-source results check reproducibility; changing irrelevant text can still alter an adapter. LIFT seed rows with fewer than 64 documents are partial. Compare seeds using matched documents in the next table rather than subtracting partial and full-sample means.
+
+\clearpage
+\section*{Axis 2 --- Paired LIFT seed comparisons}
+\textbf{New} --- \textit{Results added November 18, 2026. Earlier material is retained.}
+\setup Each comparison uses only documents scored for both the extra seed and seed 42. Score differences are percentage points; disagreement is a percentage of predictions. Generated-text disagreement is literal text inequality and can include harmless wording differences.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lllrrr}
+\toprule
+\shortstack{Seeds} & \shortstack{Prompt} & \shortstack{Measure} & \shortstack{Documents} & \shortstack{Questions} & \shortstack{Difference /\\{}rate [95\% CI]}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Seeds} & \shortstack{Prompt} & \shortstack{Measure} & \shortstack{Documents} & \shortstack{Questions} & \shortstack{Difference /\\{}rate [95\% CI]}\\
+\midrule\endhead
+\bottomrule\endfoot
+43 vs 42 & Concise & F1 & 48 & 240 & -0.7 [-4.0, 2.4]\\
+43 vs 42 & Concise & Generated text differs & 48 & 240 & 67.9 [61.7, 74.2]\\
+43 vs 42 & Concise & MC & 48 & 240 & -1.7 [-5.8, 2.9]\\
+43 vs 42 & Concise & MC answer differs & 48 & 240 & 16.2 [12.1, 20.8]\\
+43 vs 42 & Title & F1 & 48 & 240 & -1.9 [-5.1, 1.5]\\
+43 vs 42 & Title & Generated text differs & 48 & 240 & 67.9 [61.7, 74.2]\\
+43 vs 42 & Title & MC & 48 & 240 & -0.8 [-5.4, 3.8]\\
+43 vs 42 & Title & MC answer differs & 48 & 240 & 15.8 [11.7, 20.0]\\
+43 vs 42 & Released & F1 & 48 & 240 & -2.0 [-5.2, 1.2]\\
+43 vs 42 & Released & Generated text differs & 48 & 240 & 68.3 [61.7, 75.0]\\
+43 vs 42 & Released & MC & 48 & 240 & 0.4 [-3.8, 5.0]\\
+43 vs 42 & Released & MC answer differs & 48 & 240 & 15.4 [11.7, 19.2]\\
+44 vs 42 & Concise & F1 & 32 & 160 & 2.6 [-2.2, 7.5]\\
+44 vs 42 & Concise & Generated text differs & 32 & 160 & 62.5 [54.4, 71.2]\\
+44 vs 42 & Concise & MC & 32 & 160 & -3.1 [-8.8, 1.9]\\
+44 vs 42 & Concise & MC answer differs & 32 & 160 & 13.1 [8.8, 18.1]\\
+44 vs 42 & Title & F1 & 32 & 160 & 2.3 [-1.9, 6.4]\\
+44 vs 42 & Title & Generated text differs & 32 & 160 & 64.4 [55.6, 73.1]\\
+44 vs 42 & Title & MC & 32 & 160 & -2.5 [-6.2, 1.9]\\
+44 vs 42 & Title & MC answer differs & 32 & 160 & 13.1 [8.8, 17.5]\\
+44 vs 42 & Released & F1 & 32 & 160 & 1.1 [-3.4, 5.8]\\
+44 vs 42 & Released & Generated text differs & 32 & 160 & 64.4 [55.6, 73.1]\\
+44 vs 42 & Released & MC & 32 & 160 & -1.3 [-6.2, 3.8]\\
+44 vs 42 & Released & MC answer differs & 32 & 160 & 13.8 [8.8, 18.8]\\
+\end{longtable}}
+
+\comment These results estimate optimization variation conditional on the same teacher-generated QA. They do not estimate teacher-sampling variation. Prediction disagreement excludes operational failures; accuracy differences include any failed evaluated predictions. The remaining seed documents are still running.

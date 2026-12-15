@@ -1,0 +1,87 @@
+GSM8K capability-preservation response audit — November 23, 2026
+
+Conclusion: The near-zero strict scores combine answer-format failure with substantive degradation. Reporting the strict score alone overstated the numerical-answer collapse, especially for GA. No prompt, decoding, stop-processing, memory-identity, or aggregation defect was found in the audited saved records. This is an offline audit, not a new GPU reproduction.
+
+Scope: Original 64 QASPER documents; same 96 GSM8K problems per document and method. 6,144 attempted adapted responses per method, not 6,144 independent questions. One LIFT document failed writing (96 attempted responses); these remain zero in the all-document table. No benchmark data, adapters, prompts, raw predictions or historical scores were replaced.
+
+Method | Base strict | Adapted strict | Base flexible | Adapted flexible
+GA | 30.21 | 0.81 | 40.62 | 21.60
+D2L | 29.17 | 0.07 | 38.54 | 0.55
+LIFT | 29.17 | 0.37 | 38.54 | 6.12
+
+Both scores use existing upstream definitions. Original strict scoring requires the literal #### marker. The pinned lm-eval task also specifies flexible-extract, which takes the final numeric expression and applies the task normalization. This is answer exact match after extraction, not F1 and not an LLM judge. Flexible extraction can reward incidental numbers or miss number words and units; it is not a semantic audit of every solution.
+
+The baseline must also be rescored. Using 30.2% as the baseline against flexible adapted scores would mix metrics. GA and D2L/LIFT use distinct recorded numerical environments and have slightly different baseline generations; the table preserves each matched baseline.
+
+Actual saved response examples (all use adapter qasper-1705.10272):
+
+GA / gsm8k-1081
+Question: Frankie and Binkie went bowling together.  Frankie's score was 15 better more than twice as high as Binkie's. If Binkie bowled a score of 90, what was Frankie's score?
+Gold: 195
+Response: Binkie bowled a score of 90. 
+Frankie's score was 15 more than twice as high as Binkie's. 
+So Frankie's score was 15 + (2 * 90) = <<15+2*90=195>>195.
+Inspection: Correct answer missed by strict parser: 2*90+15=195, no #### marker.
+
+LIFT / gsm8k-1183
+Question: Two apples fell out of the tree, and one of them landed on Newton's head.  Newton picked up the two apples, put one in his pocket and threw the other apple into the tree, causing 5 more apples to fall out of the tree.  Newton picked up these apples, put all but one in his pocket and threw the remaining one at the tree.  This caused another 6 apples to fall out of the tree.  Newton picked up all of the remaining apples and went home to make a pie.  How many apples did he bring home?
+Gold: 11
+Response: Newton brought home 11 apples.
+Inspection: Correct answer missed by strict parser: Newton brought home 11 apples.
+
+GA / gsm8k-1020
+Question: John picks 4 bananas on Wednesday. Then he picks 6 bananas on Thursday. On Friday, he picks triple the number of bananas he did on Wednesday. How many bananas does John have?
+Gold: 22
+Response: 4 bananas on Wednesday + 6 bananas on Thursday + 3 bananas on Friday = <<4+6+3>>13 bananas
+Inspection: Incorrect reasoning: treats triple Wednesday's four bananas as three bananas.
+
+D2L / gsm8k-1020
+Question: John picks 4 bananas on Wednesday. Then he picks 6 bananas on Thursday. On Friday, he picks triple the number of bananas he did on Wednesday. How many bananas does John have?
+Gold: 22
+Response: On Wednesday, John picked 4 bananas.
+On Thursday, he picked 6 bananas.
+On Friday, he picked 3 * 4 = <<3*4=12>>12 bananas.
+Total bananas: 4 + 6 + 12 = <<4+6+12=12>>12
+
+John has 12 bananas.
+Inspection: Incorrect arithmetic: writes 4+6+12=12 rather than 22.
+
+LIFT / gsm8k-1081
+Question: Frankie and Binkie went bowling together.  Frankie's score was 15 better more than twice as high as Binkie's. If Binkie bowled a score of 90, what was Frankie's score?
+Gold: 195
+Response: Frankie's score was 210.
+Inspection: Incorrect final answer: 210 rather than 195.
+
+Behavior diagnostics on successful adapted reads:
+GA: 95/6144 parseable markers; 2/6144 empty/whitespace responses; 306/6144 hit 1,024 generated tokens; median generated length 61.0; 1277 flexible-correct responses without a parseable marker.
+D2L: 40/6144 parseable markers; 908/6144 empty/whitespace responses; 1656/6144 hit 1,024 generated tokens; median generated length 17.0; 32 flexible-correct responses without a parseable marker.
+LIFT: 153/6048 parseable markers; 0/6048 empty/whitespace responses; 8/6048 hit 1,024 generated tokens; median generated length 11.0; 353 flexible-correct responses without a parseable marker.
+
+Interpretation:
+- GA: formatting explains much of the apparent near-zero score, but flexible accuracy still drops from 40.6% to 21.6%. Actual wrong calculations and altered problem interpretation remain.
+- LIFT: concise answers frequently omit the marker (median 11 generated tokens). Flexible accuracy is 6.1%, or 6.2% on the 63 successfully trained adapters. Missing adapters cannot explain the size of the drop. A shift toward short document-QA answers is a plausible explanation, not a controlled causal finding.
+- D2L: flexible accuracy remains 0.55%; 14.8% of successful reads are empty/whitespace and 27.0% hit the output cap. Saved outputs include repetitive and garbled text as well as wrong calculations. These are not explained by a missing final-answer marker. The existing 512-token writer setting differs from the authors main evaluation override of 8192; its role has not been isolated.
+
+Code/provenance checks:
+- adapted_memory_hash_matches: 18336
+- completed_runs_with_source_free_parity_and_unchanged_memory: 96
+- d2l_runs_with_saved_tensor_and_native_cache_parity: 32
+- frozen_prompt_and_budget_matches: 36864
+- original_scores_reproduced: 36864
+- paired_identical_prompts: 36864
+- saved_token_decode_and_stop_matches: 36768
+- Greedy decoding, 1,024 output tokens, identical five-shot user prompts and stop strings for paired baseline/adapted reads. No source title or evidence in preservation prompts.
+- Runner code uses eval mode, separate unadapted reader, explicit adapter activation, fresh generate calls without shared past_key_values, and post-read memory integrity checks. Original runtime gate records report exact memory-off logit parity; D2L also records base tensor equality and native/cache generation parity on its existing short probe.
+- Saved tokens reconstruct each successful raw response after the declared stops. Empty D2L examples include immediate EOS, so they are actual generated behavior, not all parser failures.
+- No new GPU inference was run. Saved short-probe parity checks do not establish long-generation equivalence under every setting, nor rule out all writer/deployment defects.
+
+Changes made:
+- Added src/memory_study/evaluation/gsm8k_audit.py, reusing pinned upstream function/class bodies with an isolated import shim; code hashes and revisions are in summary.json.
+- Added scripts/audit_gsm8k_preservation.py and tests/test_gsm8k_audit.py.
+- Future six-axis scoring now records both harness extraction variants alongside the unchanged original strict score; historical predictions and scores were not overwritten.
+- Validation: 23 scorer/adapter-invariant tests passed; an additional scoring/BM25 run passed 11 tests (including the same 9 new scoring tests); both scripts compile.
+
+Artifacts: summary.json (inputs, hashes, counts), response_audit.jsonl (per-response diagnostics), examples.jsonl (deterministically selected examples), inspected_examples.json (examples discussed above).
+Reproduce: PYTHONPATH=src .venvs/ga/bin/python scripts/audit_gsm8k_preservation.py --output reports/gsm8k_response_audit_20261123
+
+Report strict and flexible extraction separately, use matched rescored baselines, and account for the D2L recipe mismatch.

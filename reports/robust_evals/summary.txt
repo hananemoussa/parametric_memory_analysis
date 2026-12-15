@@ -1,0 +1,22 @@
+Robustness follow-up: live coverage
+2026-11-18T22:44:54.101428+00:00
+
+robust_evals ga: 13824 scored rows; {'ok': 24}; failures=0
+robust_evals d2l: 13824 scored rows; {'ok': 24}; failures=0
+robust_evals lift: 13824 scored rows; {'ok': 24}; failures=0
+robust_evals lift-seed43: 9600 scored rows; {'ok': 8}; failures=0
+robust_evals lift-seed44: 9600 scored rows; {'ok': 8}; failures=0
+natural_preservation ga: 55680 scored rows; {'ok': 32}; failures=0
+natural_load_recall ga: 26880 scored rows; {'ok': 24}; failures=0
+natural_preservation d2l: 55680 scored rows; {'ok': 32}; failures=0
+natural_load_recall d2l: 16640 scored rows; {'ok': 20, 'running': 4}; failures=0
+natural_preservation lift: 55680 scored rows; {'ok': 32}; failures=0
+natural_load_recall lift: 0 scored rows; {'not_started': 24}; failures=0
+
+Interpretation:
+Pointwise descriptive95% intervals; no best-setting or significance claim from multiple comparisons.
+Only scored observations included. Partial coverage is not a final estimate.
+Failures remain in unconditional quality scores and are counted separately.
+Automatic FictionalQA span edits failed semantic review and were excluded before any GPU launch.
+Seed disagreement excludes operational failures; quality differences include them.
+Exact same source/teacher sampling across LIFT seeds; teacher variance not estimated.

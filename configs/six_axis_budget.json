@@ -1,0 +1,23 @@
+{
+  "user_authorized": true,
+  "target_documents_per_main_benchmark": 64,
+  "mu_composition_questions": 64,
+  "partitions": [
+    "preemptible-quad",
+    "preemptible-nextgen"
+  ],
+  "teacher_workers": 32,
+  "teacher_array_concurrency": 2,
+  "teacher_gpus_per_job": 4,
+  "lift_training_workers": 32,
+  "lift_training_concurrency": 8,
+  "evaluation_workers_per_array": 16,
+  "evaluation_concurrency_per_array": 4,
+  "merger_concurrency_per_method": 2,
+  "preservation_concurrency_per_method": 2,
+  "cost_concurrency_per_method": 2,
+  "automatic_resubmission": false,
+  "job_hours_limit": 24,
+  "annotation_failures": "explicit exclusions; no success filtering",
+  "note": "Revised user scope supersedes initial pilot-only startup limits. Slurm limits are not actual GPU-hour forecasts; full-recipe LIFT is the long dependency path."
+}

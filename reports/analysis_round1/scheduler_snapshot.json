@@ -1,0 +1,611 @@
+{
+  "captured_utc": "2026-11-13T20:19:24.532604+00:00",
+  "jobs": [
+    {
+      "job_id": "8568008_10",
+      "name": "pma-round-ga",
+      "state": "RUNNING",
+      "reason_or_node": "a0236"
+    },
+    {
+      "job_id": "8568008_7",
+      "name": "pma-round-ga",
+      "state": "RUNNING",
+      "reason_or_node": "a0209"
+    },
+    {
+      "job_id": "8568008_5",
+      "name": "pma-round-ga",
+      "state": "RUNNING",
+      "reason_or_node": "a0295"
+    },
+    {
+      "job_id": "8568008_4",
+      "name": "pma-round-ga",
+      "state": "RUNNING",
+      "reason_or_node": "a0315"
+    },
+    {
+      "job_id": "8568008_3",
+      "name": "pma-round-ga",
+      "state": "RUNNING",
+      "reason_or_node": "a0229"
+    },
+    {
+      "job_id": "8569334",
+      "name": "pma-analysis-writeup",
+      "state": "PENDING",
+      "reason_or_node": "(BeginTime)"
+    },
+    {
+      "job_id": "8569333",
+      "name": "pma-analysis-writeup",
+      "state": "PENDING",
+      "reason_or_node": "(BeginTime)"
+    },
+    {
+      "job_id": "8570415",
+      "name": "pma-controlled-babilong-lift-requests",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570412",
+      "name": "pma-controlled-babilong-seal",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570177",
+      "name": "pma-merger-freeze-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570174",
+      "name": "pma-merger-freeze-d2l",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570171",
+      "name": "pma-merger-freeze-ga",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8568008_[8-9,11-23]",
+      "name": "pma-round-ga",
+      "state": "PENDING",
+      "reason_or_node": "(JobArrayTaskLimit)"
+    },
+    {
+      "job_id": "8569401",
+      "name": "pma-cost-ga",
+      "state": "PENDING",
+      "reason_or_node": "(Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions)"
+    },
+    {
+      "job_id": "8569400",
+      "name": "pma-cost-base",
+      "state": "PENDING",
+      "reason_or_node": "(Priority)"
+    },
+    {
+      "job_id": "8569403",
+      "name": "pma-cost-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Priority)"
+    },
+    {
+      "job_id": "8568210_[1-23%2]",
+      "name": "pma-round-teacher",
+      "state": "PENDING",
+      "reason_or_node": "(Resources)"
+    },
+    {
+      "job_id": "8568703_[0-35%2]",
+      "name": "pma-benchmark-teacher",
+      "state": "PENDING",
+      "reason_or_node": "(Priority)"
+    },
+    {
+      "job_id": "8569585_[0-7%1]",
+      "name": "pma-merger-dev-teacher",
+      "state": "PENDING",
+      "reason_or_node": "(Priority)"
+    },
+    {
+      "job_id": "8570274_[0-31%2]",
+      "name": "pma-incremental-teacher",
+      "state": "PENDING",
+      "reason_or_node": "(Priority)"
+    },
+    {
+      "job_id": "8570550_[0-31%2]",
+      "name": "pma-variant-teacher",
+      "state": "PENDING",
+      "reason_or_node": "(Priority)"
+    },
+    {
+      "job_id": "8570416_[0-5%2]",
+      "name": "pma-controlled-babilong-teacher",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8568602_[28-35%4]",
+      "name": "pma-benchmark-ga",
+      "state": "PENDING",
+      "reason_or_node": "(JobArrayTaskLimit)"
+    },
+    {
+      "job_id": "8568605_[0-31]",
+      "name": "pma-variant-ga",
+      "state": "PENDING",
+      "reason_or_node": "(Priority)"
+    },
+    {
+      "job_id": "8569567_[0-7%2]",
+      "name": "pma-merger-dev-ga",
+      "state": "PENDING",
+      "reason_or_node": "(Priority)"
+    },
+    {
+      "job_id": "8570001_[0-31%4]",
+      "name": "pma-partition-ga",
+      "state": "PENDING",
+      "reason_or_node": "(Priority)"
+    },
+    {
+      "job_id": "8570060",
+      "name": "pma-d2l-execution-gate",
+      "state": "PENDING",
+      "reason_or_node": "(Priority)"
+    },
+    {
+      "job_id": "8570163",
+      "name": "pma-composition-gate",
+      "state": "PENDING",
+      "reason_or_node": "(Priority)"
+    },
+    {
+      "job_id": "8570265_[0-31%4]",
+      "name": "pma-incremental-ga",
+      "state": "PENDING",
+      "reason_or_node": "(Priority)"
+    },
+    {
+      "job_id": "8570459",
+      "name": "pma-lift-native-check",
+      "state": "PENDING",
+      "reason_or_node": "(Priority)"
+    },
+    {
+      "job_id": "8570554_[0-15%2]",
+      "name": "pma-merger-test-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570270_[0-15%2]",
+      "name": "pma-merger-test-d2l",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570269_[0-15%2]",
+      "name": "pma-merger-test-ga",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570176_7",
+      "name": "pma-merger-select-dev-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570176_6",
+      "name": "pma-merger-select-dev-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570176_5",
+      "name": "pma-merger-select-dev-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570176_4",
+      "name": "pma-merger-select-dev-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570176_3",
+      "name": "pma-merger-select-dev-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570176_2",
+      "name": "pma-merger-select-dev-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570176_1",
+      "name": "pma-merger-select-dev-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570173_7",
+      "name": "pma-merger-select-dev-d2l",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570173_6",
+      "name": "pma-merger-select-dev-d2l",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570173_5",
+      "name": "pma-merger-select-dev-d2l",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570173_4",
+      "name": "pma-merger-select-dev-d2l",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570173_3",
+      "name": "pma-merger-select-dev-d2l",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570173_2",
+      "name": "pma-merger-select-dev-d2l",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570173_1",
+      "name": "pma-merger-select-dev-d2l",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570170_7",
+      "name": "pma-merger-select-dev-ga",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570170_6",
+      "name": "pma-merger-select-dev-ga",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570170_5",
+      "name": "pma-merger-select-dev-ga",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570170_4",
+      "name": "pma-merger-select-dev-ga",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570170_3",
+      "name": "pma-merger-select-dev-ga",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570170_2",
+      "name": "pma-merger-select-dev-ga",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570170_1",
+      "name": "pma-merger-select-dev-ga",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570176_0",
+      "name": "pma-merger-select-dev-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570173_0",
+      "name": "pma-merger-select-dev-d2l",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570170_0",
+      "name": "pma-merger-select-dev-ga",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570553_[0-31]",
+      "name": "pma-preservation-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570552_[0-31]",
+      "name": "pma-lift-seed-repeats",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570551_[0-31]",
+      "name": "pma-variant-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570417_5",
+      "name": "pma-controlled-babilong-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570417_4",
+      "name": "pma-controlled-babilong-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570417_3",
+      "name": "pma-controlled-babilong-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570417_2",
+      "name": "pma-controlled-babilong-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570417_1",
+      "name": "pma-controlled-babilong-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570417_0",
+      "name": "pma-controlled-babilong-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570414_[0-5%3]",
+      "name": "pma-controlled-babilong-d2l",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570413_[0-5%3]",
+      "name": "pma-controlled-babilong-ga",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570400_[0-7%2]",
+      "name": "pma-native-maintenance-d2l",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570399_[0-7%2]",
+      "name": "pma-native-maintenance-ga",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570275_[0-31]",
+      "name": "pma-incremental-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570272_[0-31%4]",
+      "name": "pma-incremental-d2l",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570104_[0-31%4]",
+      "name": "pma-partition-d2l",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570083_[0-31]",
+      "name": "pma-preservation-d2l-recovery",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570082_[0-15%4]",
+      "name": "pma-read-extensions-d2l-recovery",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8570080_[0-23%6]",
+      "name": "pma-round-d2l-recovery",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8569812_7",
+      "name": "pma-merger-dev-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8569812_6",
+      "name": "pma-merger-dev-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8569812_5",
+      "name": "pma-merger-dev-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8569812_4",
+      "name": "pma-merger-dev-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8569812_3",
+      "name": "pma-merger-dev-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8569812_2",
+      "name": "pma-merger-dev-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8569812_1",
+      "name": "pma-merger-dev-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8569812_0",
+      "name": "pma-merger-dev-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8569568_[0-7%2]",
+      "name": "pma-merger-dev-d2l",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8569402",
+      "name": "pma-cost-d2l",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8569069_[0-31]",
+      "name": "pma-preservation-ga",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8568941_[0-15]",
+      "name": "pma-read-extensions-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8568939_[0-15]",
+      "name": "pma-read-extensions-ga",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency,Priority,None)"
+    },
+    {
+      "job_id": "8568704_[0-35]",
+      "name": "pma-benchmark-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8568606_[0-31]",
+      "name": "pma-variant-d2l",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8568603_[0-35%4]",
+      "name": "pma-benchmark-d2l",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8568286_[0-23]",
+      "name": "pma-round-lift",
+      "state": "PENDING",
+      "reason_or_node": "(Dependency)"
+    },
+    {
+      "job_id": "8568210_0",
+      "name": "pma-round-teacher",
+      "state": "RUNNING",
+      "reason_or_node": "a0009"
+    },
+    {
+      "job_id": "8568602_27",
+      "name": "pma-benchmark-ga",
+      "state": "RUNNING",
+      "reason_or_node": "a0006"
+    },
+    {
+      "job_id": "8568602_26",
+      "name": "pma-benchmark-ga",
+      "state": "RUNNING",
+      "reason_or_node": "a0006"
+    },
+    {
+      "job_id": "8568602_25",
+      "name": "pma-benchmark-ga",
+      "state": "RUNNING",
+      "reason_or_node": "a0016"
+    },
+    {
+      "job_id": "8568602_24",
+      "name": "pma-benchmark-ga",
+      "state": "RUNNING",
+      "reason_or_node": "a0021"
+    },
+    {
+      "job_id": "8570384_1",
+      "name": "pma-babilong-placement",
+      "state": "RUNNING",
+      "reason_or_node": "a0007"
+    },
+    {
+      "job_id": "8568008_2",
+      "name": "pma-round-ga",
+      "state": "PENDING",
+      "reason_or_node": "(JobArrayTaskLimit)"
+    },
+    {
+      "job_id": "8568008_0",
+      "name": "pma-round-ga",
+      "state": "PENDING",
+      "reason_or_node": "(JobArrayTaskLimit)"
+    }
+  ]
+}

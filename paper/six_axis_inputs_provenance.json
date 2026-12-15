@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-11-18T22:49:25.322628+00:00",
+  "scope": "Reorganized companion; prior report unchanged; frozen existing results only",
+  "inputs": {
+    "paper/data/results_snapshot.json": "3c439ab0f48df0a4f2c4565893913d5e030a1f588124110f1ae6cdff3a54b47b",
+    "paper/data/six_axis_20261118T224925Z/natural.json": "a02c86e9dc24ec8bf2c7851ee165539480f8ed1bada13bf889ce6b5d9e072616",
+    "paper/data/six_axis_20261118T224925Z/robust.json": "22d871b1dd0d67274fec347abef8c2f9cb9cf94747970887a39d327f7f0d9375",
+    "paper/data/six_axis_20261118T224925Z/edits.json": "dcf1c11ff32b8b8b799a2076b7339dd73dd9804899bad77ceb7dd879aee063f7",
+    "paper/data/six_axis_20261118T224925Z/boundary_cost.json": "a605ca2dc8d48d39c0fd045dd18c8a15d5a1b052354b361f402ab4014f5ad925",
+    "paper/data/update_20261118_1712/snapshot.json": "3d10a6643cc4e7cc0e2d626cc5b46e603171b8f3f6f50fb67f702d56f752c314",
+    "paper/main.tex": "fe344093f49de6db12773f41d2faa99d98efc42105ced2bdc4b780b890f55d85",
+    "PROJECT_PLAN.txt": "e015260e885a2c5e5df80502b7ef21677621cac86c93f61d535a6ed0929e0b41",
+    "paper/figures/natural_scaling_nov18.pdf": "a7e9fc0e8cd9fa316f242a7883d721c41373896e688a47d9957e7d421b1e4226",
+    "paper/figures/entigraph.pdf": "d7d20cde9bcd7038ad2759d82ede0d78a8bbe488a6053875bd63bc6df2a2c81a"
+  },
+  "builder_sha256": "4c430f96ae5970941ee529c3edffa84787e5a38878f42c2c8647e532d1dd90f9",
+  "sections": 7,
+  "primary_result_snapshot_utc": "2026-11-18T18:57:27Z"
+}

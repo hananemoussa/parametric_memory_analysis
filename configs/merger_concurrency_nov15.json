@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-11-15T20:14:35.135895+00:00",
+  "array_task_throttle": 4,
+  "previous_throttle": 2,
+  "jobs": {
+    "ga": 8591154,
+    "d2l": 8591157,
+    "lift": 8591160
+  },
+  "partition": "preemptible-quad",
+  "resources_per_task": {
+    "gpus": 1,
+    "cpus": 32,
+    "memory_gb": 300
+  },
+  "purpose": "Allow existing registered merger sweep to progress in parallel; no new families, settings, or retries."
+}

@@ -1,0 +1,2058 @@
+{
+  "estimated_gpu_hours": null,
+  "input_tokens": 302340,
+  "maximum_output_tokens": 12240000,
+  "note": "Counts are exact; runtime awaits measurement. No downstream questions/options/golds accessed.",
+  "requests": 1530,
+  "source_count": 256,
+  "sources": [
+    {
+      "cache_key": "46e5af445d278fa85644effe1485b86ac8b728cec1606f525f38a14de0b17a1e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-c44a5349aa1480b1--edit0/46e5af445d278fa85644effe1485b86ac8b728cec1606f525f38a14de0b17a1e",
+      "input_tokens": 1124,
+      "sentences": 6,
+      "source_hash": "1ac12656272370d4b0b4d84095400f10a30a7e888c24662f46f5c94c25dcb648",
+      "source_id": "nfe-biocite-c44a5349aa1480b1--edit0"
+    },
+    {
+      "cache_key": "df12bc759829852d1c51dc56f32ff633ab00e7df842907601b93622c8f9c670a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-9b478494b2cdeb04--edit0/df12bc759829852d1c51dc56f32ff633ab00e7df842907601b93622c8f9c670a",
+      "input_tokens": 1165,
+      "sentences": 6,
+      "source_hash": "ec44142db9a92b6076c937fc8a47f8258737945acd303e4823250ae474a40ce7",
+      "source_id": "nfe-biocite-9b478494b2cdeb04--edit0"
+    },
+    {
+      "cache_key": "fe86973060e51d76c9ddfdd115bd2b71fa5104deba5e11296b4d84f850d93101",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-689095c902cf00d8--edit0/fe86973060e51d76c9ddfdd115bd2b71fa5104deba5e11296b4d84f850d93101",
+      "input_tokens": 1173,
+      "sentences": 6,
+      "source_hash": "36e7fc23efc59e9ee6d2b65c27a22a58b7be538133ba7e3f64e48ad0e58628fd",
+      "source_id": "nfe-biocite-689095c902cf00d8--edit0"
+    },
+    {
+      "cache_key": "f8741d0e2caa645495fb99f6539e6ea25047d5d27098457393335329979ce9e1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-98e4ebed5ece3d5a--edit0/f8741d0e2caa645495fb99f6539e6ea25047d5d27098457393335329979ce9e1",
+      "input_tokens": 1170,
+      "sentences": 6,
+      "source_hash": "f54900c80857ac2319d7459b76b31e43589e06b46929293121e4eafdf47c811f",
+      "source_id": "nfe-biocite-98e4ebed5ece3d5a--edit0"
+    },
+    {
+      "cache_key": "cb53eb386bcec6081566ce5d9413b7232723e18f4840e2834feec1621f89940c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-bff431cca1572761--edit0/cb53eb386bcec6081566ce5d9413b7232723e18f4840e2834feec1621f89940c",
+      "input_tokens": 1254,
+      "sentences": 6,
+      "source_hash": "c329f2dc2d275414622206196f06746cbacc743c8113d16f1c87b13e04b90bb2",
+      "source_id": "nfe-biocite-bff431cca1572761--edit0"
+    },
+    {
+      "cache_key": "d4d2dab3015a9e28b4cbecd2b00d1e1a7150743094b2acb92701ccb9aba3719a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-5293017834800dd1--edit0/d4d2dab3015a9e28b4cbecd2b00d1e1a7150743094b2acb92701ccb9aba3719a",
+      "input_tokens": 1190,
+      "sentences": 6,
+      "source_hash": "daa4fc86a102e8acfff9a6a21913f787690fec1267e2a848236ab40367f8add4",
+      "source_id": "nfe-biocite-5293017834800dd1--edit0"
+    },
+    {
+      "cache_key": "5224b9f2a279a9722cae38aa714cb188916451ad3d179aabb4663f7a2c4227bc",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-de58ee2cfc646c4b--edit0/5224b9f2a279a9722cae38aa714cb188916451ad3d179aabb4663f7a2c4227bc",
+      "input_tokens": 1155,
+      "sentences": 6,
+      "source_hash": "7f20baaf1e4f06ef83ab214795c9a8825b991b591b6d0f4c10c1b24eba59486a",
+      "source_id": "nfe-biocite-de58ee2cfc646c4b--edit0"
+    },
+    {
+      "cache_key": "209c3e297eb67d8752ac0d02040321e8afb830ce1520c2f1522d15ee0047035f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-857fe2288a1ad470--edit0/209c3e297eb67d8752ac0d02040321e8afb830ce1520c2f1522d15ee0047035f",
+      "input_tokens": 1248,
+      "sentences": 6,
+      "source_hash": "4c68b04a485aea0d3a8b4777d573b392f8f7bf760236d9440247708604ce3db4",
+      "source_id": "nfe-biocite-857fe2288a1ad470--edit0"
+    },
+    {
+      "cache_key": "a937c4f19f1a649e1686044870701aac6abaa98099078b9fa3df42183327cac8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-cd00e12b11a17213--edit0/a937c4f19f1a649e1686044870701aac6abaa98099078b9fa3df42183327cac8",
+      "input_tokens": 1194,
+      "sentences": 6,
+      "source_hash": "8b6683347dd7ac0dcd8b544c3f0eb3862a33a13e99b2f355044f55e4df896f5a",
+      "source_id": "nfe-biocite-cd00e12b11a17213--edit0"
+    },
+    {
+      "cache_key": "c3980b90defd9a10f54686908cd90c0c2b2d3184be05679b872165e543b7055e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-e8681778251e3489--edit0/c3980b90defd9a10f54686908cd90c0c2b2d3184be05679b872165e543b7055e",
+      "input_tokens": 1124,
+      "sentences": 6,
+      "source_hash": "ef89d226e22ea2b2d79dd1455f81e9b1c09e8bc0e2780123e9a23f402fe2696f",
+      "source_id": "nfe-biocite-e8681778251e3489--edit0"
+    },
+    {
+      "cache_key": "1701a09d0c36ec4cfececc606d56ea014ac442327dfbe26fd4ae023f8cc5d25d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-cc2dd9992573130a--edit0/1701a09d0c36ec4cfececc606d56ea014ac442327dfbe26fd4ae023f8cc5d25d",
+      "input_tokens": 1149,
+      "sentences": 6,
+      "source_hash": "5accf1070b1b9804ed8d2ef85d2a01611a4a52d62f8f1ec410331249902721f8",
+      "source_id": "nfe-biocite-cc2dd9992573130a--edit0"
+    },
+    {
+      "cache_key": "d46fa1b07438a8310048cfe77d86aa5b2f53207df30c1353341331704fc262f9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-dd6b5b4d1d7f8892--edit0/d46fa1b07438a8310048cfe77d86aa5b2f53207df30c1353341331704fc262f9",
+      "input_tokens": 1125,
+      "sentences": 6,
+      "source_hash": "478eff3a5c92e5d87d58bc8cf112ed392e926809395e170126d8b7a4be13a96d",
+      "source_id": "nfe-biocite-dd6b5b4d1d7f8892--edit0"
+    },
+    {
+      "cache_key": "41bd66b1e1d5d36599332bdaae789533d7e38858f4424fd1f647f8c4ac90661e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-4393cca355294a8c--edit0/41bd66b1e1d5d36599332bdaae789533d7e38858f4424fd1f647f8c4ac90661e",
+      "input_tokens": 1230,
+      "sentences": 6,
+      "source_hash": "a88faf297a683448d59b363d18824521d56aae86af3b3f297c8a709bfc7e9c35",
+      "source_id": "nfe-biocite-4393cca355294a8c--edit0"
+    },
+    {
+      "cache_key": "22ab331c59b521abbd87358bbc48b903be3676f3e13ad077f83cc80271e871bd",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-3cc700e382cd23d4--edit0/22ab331c59b521abbd87358bbc48b903be3676f3e13ad077f83cc80271e871bd",
+      "input_tokens": 1187,
+      "sentences": 6,
+      "source_hash": "54dc42e2caf02cdf9a5e0d7fe6793eac0d0d206b6b84e2bdcd6d503025c2dc1b",
+      "source_id": "nfe-biocite-3cc700e382cd23d4--edit0"
+    },
+    {
+      "cache_key": "0cfea0e09245f894aedc8c4ff1e7434f3fc000f49c3359752ce376474734b761",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-9e266438cb7c7acb--edit0/0cfea0e09245f894aedc8c4ff1e7434f3fc000f49c3359752ce376474734b761",
+      "input_tokens": 1220,
+      "sentences": 6,
+      "source_hash": "4b161662e1e19dbb3f47828859571fc8603f7822f73e6d5b9839442e595f72d6",
+      "source_id": "nfe-biocite-9e266438cb7c7acb--edit0"
+    },
+    {
+      "cache_key": "7f66246f7706d9c36fc89f501dadf0ac3dcbd25f942b903676a6f51c6bb19af6",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-85f512d8bc24bab4--edit0/7f66246f7706d9c36fc89f501dadf0ac3dcbd25f942b903676a6f51c6bb19af6",
+      "input_tokens": 1227,
+      "sentences": 6,
+      "source_hash": "ac707eceb9a59029763fda07e9ce76c0afec65e8aee8c6cdebc27ba653126eac",
+      "source_id": "nfe-biocite-85f512d8bc24bab4--edit0"
+    },
+    {
+      "cache_key": "2f3472687ab79c98a3d75b1f4727e75c2f3b67e12e4fe97aaf82e0cfca52db78",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-4af00b5238bcd85d--edit0/2f3472687ab79c98a3d75b1f4727e75c2f3b67e12e4fe97aaf82e0cfca52db78",
+      "input_tokens": 1200,
+      "sentences": 6,
+      "source_hash": "28e136109890d17604197f118f076976386b8534408b328b94caa7ce7769b518",
+      "source_id": "nfe-biocite-4af00b5238bcd85d--edit0"
+    },
+    {
+      "cache_key": "63466a26daa75cc9cbbd05d7e7626310517a99eef3a1f5daaea9c7d8076a7cff",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-9433ca1da415d80a--edit0/63466a26daa75cc9cbbd05d7e7626310517a99eef3a1f5daaea9c7d8076a7cff",
+      "input_tokens": 1231,
+      "sentences": 6,
+      "source_hash": "9c8147347f9bd50156ed87cd9ede1a97210ee23aca0077c25364384f73c88ded",
+      "source_id": "nfe-biocite-9433ca1da415d80a--edit0"
+    },
+    {
+      "cache_key": "2c2c6e6a16ad007a7776eefee865389655cda70b65ef521050f339a5fdabdec6",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-0ae54e265403f3b9--edit0/2c2c6e6a16ad007a7776eefee865389655cda70b65ef521050f339a5fdabdec6",
+      "input_tokens": 1117,
+      "sentences": 6,
+      "source_hash": "635298168069a796e5fc8b2e9643263e1f6137c040d945e756c3364f49201e41",
+      "source_id": "nfe-biocite-0ae54e265403f3b9--edit0"
+    },
+    {
+      "cache_key": "2e2a727e9773ee293990dfb5d3ef70311ad0357f55bc7ad92bd31c45115f2547",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-32ea12070c470545--edit0/2e2a727e9773ee293990dfb5d3ef70311ad0357f55bc7ad92bd31c45115f2547",
+      "input_tokens": 1165,
+      "sentences": 6,
+      "source_hash": "d73c8fae487d5d279948310b31123c92608eaa62f9a4bd2f3824798d77c9f6ee",
+      "source_id": "nfe-biocite-32ea12070c470545--edit0"
+    },
+    {
+      "cache_key": "6e43ebeaa45468297c5774a9c16d302be98a4a5b8aba997639df69ea09f7182c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-070d227b751ca8ee--edit0/6e43ebeaa45468297c5774a9c16d302be98a4a5b8aba997639df69ea09f7182c",
+      "input_tokens": 989,
+      "sentences": 5,
+      "source_hash": "81da128923beea688b3f2a936da8e35294bfc42017be1b1d65e4c8bce7e2e9ec",
+      "source_id": "nfe-biocite-070d227b751ca8ee--edit0"
+    },
+    {
+      "cache_key": "0f67d2e0f2751756183e56673529ce9c4dfe09c78095e38676f8fb18a2da81e4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-c71121f3d1bc03c5--edit0/0f67d2e0f2751756183e56673529ce9c4dfe09c78095e38676f8fb18a2da81e4",
+      "input_tokens": 1171,
+      "sentences": 6,
+      "source_hash": "edbbd6875320249c1b7b68f2e3a3552882fe3fc206141933b8407d54119b19a1",
+      "source_id": "nfe-biocite-c71121f3d1bc03c5--edit0"
+    },
+    {
+      "cache_key": "8f9571a9231c1f48b4446ba603f1c8e5696592eb6550bfb647b56edc3e7a6ce1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-df2f364a1ebb0f4f--edit0/8f9571a9231c1f48b4446ba603f1c8e5696592eb6550bfb647b56edc3e7a6ce1",
+      "input_tokens": 1235,
+      "sentences": 6,
+      "source_hash": "3afdc407aac6c4e4e201bce1e466cf45605d420d4e6e4eb5b3107fa25ad9b5b5",
+      "source_id": "nfe-biocite-df2f364a1ebb0f4f--edit0"
+    },
+    {
+      "cache_key": "63802f4ff838b1517c4c5b6b7afa0664a1b9b9eddf767e2664b6cef558147cab",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-7875e2f25c88c72f--edit0/63802f4ff838b1517c4c5b6b7afa0664a1b9b9eddf767e2664b6cef558147cab",
+      "input_tokens": 1195,
+      "sentences": 6,
+      "source_hash": "8070bad371ba6d0833dbc301e067f69da133ae9f4adfe0776e5541a31c81f590",
+      "source_id": "nfe-biocite-7875e2f25c88c72f--edit0"
+    },
+    {
+      "cache_key": "ed98ea09fc06ab462c8a59537a43251b714c86c13d84c55600e82e86ce16a8f4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-45a7bfba0512781c--edit0/ed98ea09fc06ab462c8a59537a43251b714c86c13d84c55600e82e86ce16a8f4",
+      "input_tokens": 1245,
+      "sentences": 6,
+      "source_hash": "cd19f1481ce834f1eed1fc5bb493db655b8a964bcace2fae2e17d1f1e541a732",
+      "source_id": "nfe-biocite-45a7bfba0512781c--edit0"
+    },
+    {
+      "cache_key": "24cdda9694a6239270a23b82536fc182bde155123ad1d20099f7259264eb28aa",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-69ae3a7b1ab3d81d--edit0/24cdda9694a6239270a23b82536fc182bde155123ad1d20099f7259264eb28aa",
+      "input_tokens": 1143,
+      "sentences": 6,
+      "source_hash": "95002a565a2e3b9d65fd5d70fc4ae16bdbd55b752821709f81bb7d9bb04f7dcc",
+      "source_id": "nfe-biocite-69ae3a7b1ab3d81d--edit0"
+    },
+    {
+      "cache_key": "ba3feec7b35a0c4afbac57affd5c857e6110866f94a25371dffea2f31dd7baa4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-fef402bc6275e561--edit0/ba3feec7b35a0c4afbac57affd5c857e6110866f94a25371dffea2f31dd7baa4",
+      "input_tokens": 1145,
+      "sentences": 6,
+      "source_hash": "1166acb24838005868440662a2da694b438c75923610ebafb604d9afc2760fed",
+      "source_id": "nfe-biocite-fef402bc6275e561--edit0"
+    },
+    {
+      "cache_key": "580bc1dd5fc7bf6b274f1bb539112a10f2d0b1e4b188ce3f3f34a6e04ccfe84e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-2f5fb7e7147774d5--edit0/580bc1dd5fc7bf6b274f1bb539112a10f2d0b1e4b188ce3f3f34a6e04ccfe84e",
+      "input_tokens": 1131,
+      "sentences": 6,
+      "source_hash": "0ac77132c5c8f74982d5b0676c0c736b13324bcb42ba4683436d8f3214625994",
+      "source_id": "nfe-biocite-2f5fb7e7147774d5--edit0"
+    },
+    {
+      "cache_key": "a0762a54941052de220a3fdc9c96bf2d2a8e5f0b8dba89f942bc33dee58baeba",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-88a076701f55c37f--edit0/a0762a54941052de220a3fdc9c96bf2d2a8e5f0b8dba89f942bc33dee58baeba",
+      "input_tokens": 1173,
+      "sentences": 6,
+      "source_hash": "4203b5039fb2ff3475540f566bb34eb0ef06462cb434c06c64c7e2721fecd5d5",
+      "source_id": "nfe-biocite-88a076701f55c37f--edit0"
+    },
+    {
+      "cache_key": "069f87a935f39f14f21a97fb727c349d994ee566ffdd6e5d08efc75d267fced5",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-67ec284eaaec0c4f--edit0/069f87a935f39f14f21a97fb727c349d994ee566ffdd6e5d08efc75d267fced5",
+      "input_tokens": 1427,
+      "sentences": 7,
+      "source_hash": "d1a6563b28e45237aa81f5ae42ae36e2e70977dfda201259ff99732d2a117ac9",
+      "source_id": "nfe-biocite-67ec284eaaec0c4f--edit0"
+    },
+    {
+      "cache_key": "7bf19f9fb4662f80e52019187b14bf85959611bb38bd44ab76367d6398b67b8f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-05b8da4b5a4c4e18--edit0/7bf19f9fb4662f80e52019187b14bf85959611bb38bd44ab76367d6398b67b8f",
+      "input_tokens": 1187,
+      "sentences": 6,
+      "source_hash": "d7129eaeb72325906d680438a12664b2d77dbf365f39b651b80dad15364f46d5",
+      "source_id": "nfe-biocite-05b8da4b5a4c4e18--edit0"
+    },
+    {
+      "cache_key": "ebfbe9b211502aa3c2ad5f2c810a42b7491f40809e7d6c87a819f3852d60d21c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-8ffb4183376a9b85--edit0/ebfbe9b211502aa3c2ad5f2c810a42b7491f40809e7d6c87a819f3852d60d21c",
+      "input_tokens": 973,
+      "sentences": 5,
+      "source_hash": "e26739fbd5f721a96040569b91d63e50440a0ab1daf92b33cfdacfc9374ad58d",
+      "source_id": "nfe-biocite-8ffb4183376a9b85--edit0"
+    },
+    {
+      "cache_key": "da26721f7442aa3f7b119f98b03d1973da811a44d4e8519284037fea9a544a29",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-7335a1f2e2ba290f--edit0/da26721f7442aa3f7b119f98b03d1973da811a44d4e8519284037fea9a544a29",
+      "input_tokens": 1117,
+      "sentences": 6,
+      "source_hash": "6d2382a835009d568fd0669448c8a1e53cd33e70b4df022c1eb166d3ab013180",
+      "source_id": "nfe-biocite-7335a1f2e2ba290f--edit0"
+    },
+    {
+      "cache_key": "51b5712201e7f8160ae4d9c597913adfed3114a6cb03d1c0d6878cdd5662a66d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-35be6d9841c63f5d--edit0/51b5712201e7f8160ae4d9c597913adfed3114a6cb03d1c0d6878cdd5662a66d",
+      "input_tokens": 1160,
+      "sentences": 6,
+      "source_hash": "a7f11df81e2ecad5d044c6b751839764ba97f976604c9817c95dd869dbf0971c",
+      "source_id": "nfe-biocite-35be6d9841c63f5d--edit0"
+    },
+    {
+      "cache_key": "30232e3d21ba48d28e9eb6a02ab063110aeb851ad0f3d421f8c806dee227c42a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-ae8fdf2f6fb11787--edit0/30232e3d21ba48d28e9eb6a02ab063110aeb851ad0f3d421f8c806dee227c42a",
+      "input_tokens": 1156,
+      "sentences": 6,
+      "source_hash": "a7a7f389abcf1e51c45e956caf17950befd6badd252ca9ea313bd5f2055afac0",
+      "source_id": "nfe-biocite-ae8fdf2f6fb11787--edit0"
+    },
+    {
+      "cache_key": "fedbed355e90d02201a6d056348306fe84ab8e84a3a93842c1ec000fe8d02a72",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-797f05940d2be719--edit0/fedbed355e90d02201a6d056348306fe84ab8e84a3a93842c1ec000fe8d02a72",
+      "input_tokens": 1023,
+      "sentences": 5,
+      "source_hash": "5d41b8f724d41ff637b3cdfc1cac5d3891922eea265ee519135c8a4292ef8cee",
+      "source_id": "nfe-biocite-797f05940d2be719--edit0"
+    },
+    {
+      "cache_key": "d7024cb81024cfec2fe2ea3c80184826f8318b381cadf8a7d7a704ad0c385839",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-0a9cad4d573d0c53--edit0/d7024cb81024cfec2fe2ea3c80184826f8318b381cadf8a7d7a704ad0c385839",
+      "input_tokens": 1250,
+      "sentences": 6,
+      "source_hash": "08eb3ae5f10e12204d3c7dae9f402ca58f7e95644e81794eda614d4465f822e1",
+      "source_id": "nfe-biocite-0a9cad4d573d0c53--edit0"
+    },
+    {
+      "cache_key": "4bba615579e0fe473694124446dece5782651d271deeca5755d5e36416e77b1b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-98d63c61df340ae0--edit0/4bba615579e0fe473694124446dece5782651d271deeca5755d5e36416e77b1b",
+      "input_tokens": 1206,
+      "sentences": 6,
+      "source_hash": "efd78c14830102ba28659e97e60b9c49a7e72b1a6aa855af638a2220f9f2100a",
+      "source_id": "nfe-biocite-98d63c61df340ae0--edit0"
+    },
+    {
+      "cache_key": "199faab586adfcbbcd466a1e329fb26bd06a272386d384912ad70b8655843d09",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-b6bdf00eb4334b50--edit0/199faab586adfcbbcd466a1e329fb26bd06a272386d384912ad70b8655843d09",
+      "input_tokens": 1208,
+      "sentences": 6,
+      "source_hash": "b946028f3e307d8c08f2dd250369b73044363a95974b20489332319cf8a68ef3",
+      "source_id": "nfe-biocite-b6bdf00eb4334b50--edit0"
+    },
+    {
+      "cache_key": "ffd91309d7b54a1a96671ed8f9708743e32e0779038f1830683deec1f4f61937",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-dcab46ec94b19fc6--edit0/ffd91309d7b54a1a96671ed8f9708743e32e0779038f1830683deec1f4f61937",
+      "input_tokens": 1218,
+      "sentences": 6,
+      "source_hash": "3f8d9ddfbba022a461fbd8f67a011ebac3ff2730668ddf5a36f4836a43658144",
+      "source_id": "nfe-biocite-dcab46ec94b19fc6--edit0"
+    },
+    {
+      "cache_key": "8e1f86c8823a331fe42a8065da16030ea0539e5f50464e621ced911b9ef482c0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-a51ab1550749948d--edit0/8e1f86c8823a331fe42a8065da16030ea0539e5f50464e621ced911b9ef482c0",
+      "input_tokens": 1025,
+      "sentences": 5,
+      "source_hash": "77e6a29b395596d13c17de290d3a0751ab5bcc089f3e077da86e89b3fbdb48c3",
+      "source_id": "nfe-biocite-a51ab1550749948d--edit0"
+    },
+    {
+      "cache_key": "ea86f122b81b0b7ec42802e7a47edba776a3e97a1febc80df1d8497e67906c27",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-758f58bd6b30013f--edit0/ea86f122b81b0b7ec42802e7a47edba776a3e97a1febc80df1d8497e67906c27",
+      "input_tokens": 1261,
+      "sentences": 6,
+      "source_hash": "d28edb181e4c90ef7b23be59508f84294eac08714c41237482eba92b33919784",
+      "source_id": "nfe-biocite-758f58bd6b30013f--edit0"
+    },
+    {
+      "cache_key": "4427495b3ac6fb6987cf5d6d6c0d9c2f3759fe6fb90de76aded05fa057b4127c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-35bc368c6bed61bb--edit0/4427495b3ac6fb6987cf5d6d6c0d9c2f3759fe6fb90de76aded05fa057b4127c",
+      "input_tokens": 1162,
+      "sentences": 6,
+      "source_hash": "79542c8850abf9eb12676e231b55b35437fb1a4e74ff4c13f2f71d66a938f4bb",
+      "source_id": "nfe-biocite-35bc368c6bed61bb--edit0"
+    },
+    {
+      "cache_key": "2277e131ecf91dd11174c5d2dc84456cf811eb3a5ae4f9b0c37effd0eaf3721f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-fdf33649c119aed6--edit0/2277e131ecf91dd11174c5d2dc84456cf811eb3a5ae4f9b0c37effd0eaf3721f",
+      "input_tokens": 1204,
+      "sentences": 6,
+      "source_hash": "6a0a6ba09eef8058bfb56e237f618a812ef533355322e16b5c13ee30e1765200",
+      "source_id": "nfe-biocite-fdf33649c119aed6--edit0"
+    },
+    {
+      "cache_key": "5bec4748b80bd9c8355e7db053772424f4661a6f58d9278b028ac6aabb99cac6",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-4194fef654f02245--edit0/5bec4748b80bd9c8355e7db053772424f4661a6f58d9278b028ac6aabb99cac6",
+      "input_tokens": 1155,
+      "sentences": 6,
+      "source_hash": "92e5538d6ee1e8e869ba87834aa1463d06b472ddd5c180ae817002aa615d12ba",
+      "source_id": "nfe-biocite-4194fef654f02245--edit0"
+    },
+    {
+      "cache_key": "a0edc7cbee684b7089b89989aca89426e92aeec3b89603d92b75ab3fab33f49a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-7ae5c2349c496b3b--edit0/a0edc7cbee684b7089b89989aca89426e92aeec3b89603d92b75ab3fab33f49a",
+      "input_tokens": 1213,
+      "sentences": 6,
+      "source_hash": "5e3f4bc8ad95a2abe21ffebc9d3f02667ef1c3742fcb5487a8c5efe634cb5001",
+      "source_id": "nfe-biocite-7ae5c2349c496b3b--edit0"
+    },
+    {
+      "cache_key": "2d966b851e845939894ed44fa2dc2fdd7f2228d3a13f70edbc83f57bf2028b5d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-2d57e15ed2da2c85--edit0/2d966b851e845939894ed44fa2dc2fdd7f2228d3a13f70edbc83f57bf2028b5d",
+      "input_tokens": 1164,
+      "sentences": 6,
+      "source_hash": "2e169c6a85831d2fcdef3c7235baff1bd5db9b040cbe0b01f4e8be65861ded97",
+      "source_id": "nfe-biocite-2d57e15ed2da2c85--edit0"
+    },
+    {
+      "cache_key": "e09eeeff558f8c6f9297d86a84077dd6785f2f8a858d24fb1294a5a6d3637fac",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-e7594a35e76d424f--edit0/e09eeeff558f8c6f9297d86a84077dd6785f2f8a858d24fb1294a5a6d3637fac",
+      "input_tokens": 1166,
+      "sentences": 6,
+      "source_hash": "2485ef01f0aadf1bc6feee4cef345e355f0ef45f0f207d8042deaf8fcdd37af0",
+      "source_id": "nfe-biocite-e7594a35e76d424f--edit0"
+    },
+    {
+      "cache_key": "29c7465ec735b371c9125512e862e3ea0c515ab9d922a440752ee4c7c785b3eb",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-8c2211f88040dd08--edit0/29c7465ec735b371c9125512e862e3ea0c515ab9d922a440752ee4c7c785b3eb",
+      "input_tokens": 1171,
+      "sentences": 6,
+      "source_hash": "269b4088053a75e7422086b14c606ee6e1d6436458b6465506816559dc9221ce",
+      "source_id": "nfe-biocite-8c2211f88040dd08--edit0"
+    },
+    {
+      "cache_key": "0ef0c4784b3e70314d227dc041503fabf4ea2a37415b6acb0571357119826deb",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-018a9c82c51dc868--edit0/0ef0c4784b3e70314d227dc041503fabf4ea2a37415b6acb0571357119826deb",
+      "input_tokens": 1209,
+      "sentences": 6,
+      "source_hash": "8f7ad41f6c25ba2006ea934a240a2972818e33762b3e0a051c520cbda84648d6",
+      "source_id": "nfe-biocite-018a9c82c51dc868--edit0"
+    },
+    {
+      "cache_key": "1228ea9c9228cb845470f3bcf71ee7ebdcdfb6e1e67fecca7e23e2bd6f7e1f5e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-c65d5cb98c95cff8--edit0/1228ea9c9228cb845470f3bcf71ee7ebdcdfb6e1e67fecca7e23e2bd6f7e1f5e",
+      "input_tokens": 1237,
+      "sentences": 6,
+      "source_hash": "d0e167795386f634392218c7e06fa7d223e779964709928d8630fcbc57ee0c63",
+      "source_id": "nfe-biocite-c65d5cb98c95cff8--edit0"
+    },
+    {
+      "cache_key": "3be7e409bf567693a048484e465641a672d841866106ce4738caf647b7b8f070",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-bdad5006f56ba923--edit0/3be7e409bf567693a048484e465641a672d841866106ce4738caf647b7b8f070",
+      "input_tokens": 1256,
+      "sentences": 6,
+      "source_hash": "53e2d943b291a97565569aa70b21e801dfb448adc6df19820f24181cc09a2219",
+      "source_id": "nfe-biocite-bdad5006f56ba923--edit0"
+    },
+    {
+      "cache_key": "33de1cbca6bd1ec8ca65712b4c398d92a5f19a7a11ea92a9758597bd21ca3d1d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-8bdbb17dac7110e0--edit0/33de1cbca6bd1ec8ca65712b4c398d92a5f19a7a11ea92a9758597bd21ca3d1d",
+      "input_tokens": 1268,
+      "sentences": 6,
+      "source_hash": "6242de4cf5b690e8829a918ad4aba468a5c3d5f3ae9a72624cc585ef5a6d68d2",
+      "source_id": "nfe-biocite-8bdbb17dac7110e0--edit0"
+    },
+    {
+      "cache_key": "b04e24a6f8522954bb7433c6f69093baf402991801d8d3073141b7b6937b68e9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-e41af4a09dc7eee8--edit0/b04e24a6f8522954bb7433c6f69093baf402991801d8d3073141b7b6937b68e9",
+      "input_tokens": 1230,
+      "sentences": 6,
+      "source_hash": "857c413d758534feb14ee9dbe7fb7240c733763d4c6fe66e3e5caf58a1905d4d",
+      "source_id": "nfe-biocite-e41af4a09dc7eee8--edit0"
+    },
+    {
+      "cache_key": "39495f5ea655915281acbb48cdbcc7c9c9853e182c92d4e5cde42d45145d1528",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-03df2aa1d5e81628--edit0/39495f5ea655915281acbb48cdbcc7c9c9853e182c92d4e5cde42d45145d1528",
+      "input_tokens": 1091,
+      "sentences": 6,
+      "source_hash": "9bceaabcde9478e003f01c38be072ef1c6abdb2314a6431fac9fb716455c8152",
+      "source_id": "nfe-biocite-03df2aa1d5e81628--edit0"
+    },
+    {
+      "cache_key": "b219c71189b769c03834d5e66b23026b95b04ea4c15e53d90bba664696d27171",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-d71f4bbaa4d13414--edit0/b219c71189b769c03834d5e66b23026b95b04ea4c15e53d90bba664696d27171",
+      "input_tokens": 1161,
+      "sentences": 6,
+      "source_hash": "624b2e4ce603f057bb45835414847df345f289297cdf39d87517d2a823618050",
+      "source_id": "nfe-biocite-d71f4bbaa4d13414--edit0"
+    },
+    {
+      "cache_key": "2f6d904d6f24cb23e960ffffac786c13c39760a758ae2baf4ce3f74eb9d89b95",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-b8a28ceac245624a--edit0/2f6d904d6f24cb23e960ffffac786c13c39760a758ae2baf4ce3f74eb9d89b95",
+      "input_tokens": 1199,
+      "sentences": 6,
+      "source_hash": "d4f5496b5d0cb45e6cbb9e0af94bab9d34c311686492a0af38a6fe0327be9413",
+      "source_id": "nfe-biocite-b8a28ceac245624a--edit0"
+    },
+    {
+      "cache_key": "decd16ea042491ac878895295a49137cb076d46b2f2d7f6804b1429ea9a5a745",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-7987b797e693d50f--edit0/decd16ea042491ac878895295a49137cb076d46b2f2d7f6804b1429ea9a5a745",
+      "input_tokens": 1165,
+      "sentences": 6,
+      "source_hash": "ff33dd04327a92745a6b753bc500ce1507bc1956eb9c44003915a8fec182b0e7",
+      "source_id": "nfe-biocite-7987b797e693d50f--edit0"
+    },
+    {
+      "cache_key": "f668a541f8a5e72a82eda00f6faa9011625f5de0482e90dd664e92397c571f00",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-8c9086f572c674d3--edit0/f668a541f8a5e72a82eda00f6faa9011625f5de0482e90dd664e92397c571f00",
+      "input_tokens": 1096,
+      "sentences": 6,
+      "source_hash": "35190003b1fa74dd11511a63c43b36a23293dca6d9dbbf8a3d802386929183ec",
+      "source_id": "nfe-biocite-8c9086f572c674d3--edit0"
+    },
+    {
+      "cache_key": "1320f4febac3ebedc6fc08f4893c1b91fab02297a4b7397b897b8dc6bbc82e01",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-f6d827f2b415170d--edit0/1320f4febac3ebedc6fc08f4893c1b91fab02297a4b7397b897b8dc6bbc82e01",
+      "input_tokens": 1176,
+      "sentences": 6,
+      "source_hash": "d86dff1facd647c66b88f7c883cad3aeb90445ac4ff8976320c3e7453bd9b86a",
+      "source_id": "nfe-biocite-f6d827f2b415170d--edit0"
+    },
+    {
+      "cache_key": "295b8e1bf21ae74eb144c7384c3cb297a94f5a02e5262f115509aaa9ba7f362c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-1a9d9eae283ce91a--edit0/295b8e1bf21ae74eb144c7384c3cb297a94f5a02e5262f115509aaa9ba7f362c",
+      "input_tokens": 1176,
+      "sentences": 6,
+      "source_hash": "e15cd766b98b237485a4847e8c3a712491751f69fd4811dbd8c273e94fe40c14",
+      "source_id": "nfe-biocite-1a9d9eae283ce91a--edit0"
+    },
+    {
+      "cache_key": "90397224b5c9cb49b5817c1e26fe1dbd9529e5966ab0a305a2f5c5766f554774",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-620c7af830f7441d--edit0/90397224b5c9cb49b5817c1e26fe1dbd9529e5966ab0a305a2f5c5766f554774",
+      "input_tokens": 1228,
+      "sentences": 6,
+      "source_hash": "dba2a4bef4f5b8f44a5f530f4d85932c6a3db7351d5a4470d58edbea8a5db7a3",
+      "source_id": "nfe-biocite-620c7af830f7441d--edit0"
+    },
+    {
+      "cache_key": "9b8a726692d88d3e2e5dcb3ca947d16dc2d1f94fe55359ebdca6f9ba1bc0c447",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-0fd9be4ebe368cd2--edit0/9b8a726692d88d3e2e5dcb3ca947d16dc2d1f94fe55359ebdca6f9ba1bc0c447",
+      "input_tokens": 1133,
+      "sentences": 6,
+      "source_hash": "72ada85429866cd6ef22be76871ca3577b34c4af9f313e7a6b53084822d847ab",
+      "source_id": "nfe-biocite-0fd9be4ebe368cd2--edit0"
+    },
+    {
+      "cache_key": "93303d5a3e389a5cafefe0c792099f1954990417084e6b9b7e93153736244880",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-0608e99517da23a5--edit0/93303d5a3e389a5cafefe0c792099f1954990417084e6b9b7e93153736244880",
+      "input_tokens": 1263,
+      "sentences": 6,
+      "source_hash": "53a5a5664a6e1abc9a0fe75345e2af2ef88fa34a60b440ffb091901b99e80d84",
+      "source_id": "nfe-biocite-0608e99517da23a5--edit0"
+    },
+    {
+      "cache_key": "6ab91300a72015dfa49d38fbbccff96bdb8353ce022e37139f679c3fac29b6c5",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-c44a5349aa1480b1--edit1/6ab91300a72015dfa49d38fbbccff96bdb8353ce022e37139f679c3fac29b6c5",
+      "input_tokens": 1120,
+      "sentences": 6,
+      "source_hash": "ce6f8389a8898c5bd1056779a241ee5b874fd0be11845e206e024830343bcb44",
+      "source_id": "nfe-biocite-c44a5349aa1480b1--edit1"
+    },
+    {
+      "cache_key": "4ce5f38ed86e94dc4e3221efd6e15983b38926ae244117d9284a08505b6d2426",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-9b478494b2cdeb04--edit1/4ce5f38ed86e94dc4e3221efd6e15983b38926ae244117d9284a08505b6d2426",
+      "input_tokens": 1116,
+      "sentences": 6,
+      "source_hash": "6b77878365694bf63d1f1c1cb3aa4f04bcf42a81974140bc18aa0c4b5a220b1b",
+      "source_id": "nfe-biocite-9b478494b2cdeb04--edit1"
+    },
+    {
+      "cache_key": "6ae9a34329787fa88526bc0e64143da8b90b20ec39d3acd5115e2ac4941d0302",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-689095c902cf00d8--edit1/6ae9a34329787fa88526bc0e64143da8b90b20ec39d3acd5115e2ac4941d0302",
+      "input_tokens": 1169,
+      "sentences": 6,
+      "source_hash": "24430d6f433c2ca79923104c502d183c0493a954d35a446a988426ab67f96926",
+      "source_id": "nfe-biocite-689095c902cf00d8--edit1"
+    },
+    {
+      "cache_key": "f936195e0214473efef9994476c977e16905c66f39e7c0448ff4019d0590e801",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-98e4ebed5ece3d5a--edit1/f936195e0214473efef9994476c977e16905c66f39e7c0448ff4019d0590e801",
+      "input_tokens": 1176,
+      "sentences": 6,
+      "source_hash": "2d32c96520bf25749e06df0ca2e6bc89ec7b183c2a1109b6b86150133a7e050d",
+      "source_id": "nfe-biocite-98e4ebed5ece3d5a--edit1"
+    },
+    {
+      "cache_key": "7290b0f2a664dc3f82c02fe519c44ce2939bbb9d4a0ad9a7b0eee5fba7fa9454",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-bff431cca1572761--edit1/7290b0f2a664dc3f82c02fe519c44ce2939bbb9d4a0ad9a7b0eee5fba7fa9454",
+      "input_tokens": 1254,
+      "sentences": 6,
+      "source_hash": "8abc827244bc9f2838a56e799517abd9f4069a13406a2e5db3978802e5e097f7",
+      "source_id": "nfe-biocite-bff431cca1572761--edit1"
+    },
+    {
+      "cache_key": "dff4689a8e1d30f83da20669b6cbdb7f24eae8e02cfba51989523b730ce2ac3c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-5293017834800dd1--edit1/dff4689a8e1d30f83da20669b6cbdb7f24eae8e02cfba51989523b730ce2ac3c",
+      "input_tokens": 1187,
+      "sentences": 6,
+      "source_hash": "d675757c7e02d780cac75600726b6ebefe36c7e840b9ba06c5cedfc3baf75a49",
+      "source_id": "nfe-biocite-5293017834800dd1--edit1"
+    },
+    {
+      "cache_key": "35624187e6ee0ca1b60c03a9fcdc576cf7ec56a4ab93a8d02762abe38280043a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-de58ee2cfc646c4b--edit1/35624187e6ee0ca1b60c03a9fcdc576cf7ec56a4ab93a8d02762abe38280043a",
+      "input_tokens": 1155,
+      "sentences": 6,
+      "source_hash": "87b8483bbb7894bb29bcb9870ed6e26d948b4c267515c69beb7978c223d85dcb",
+      "source_id": "nfe-biocite-de58ee2cfc646c4b--edit1"
+    },
+    {
+      "cache_key": "68e04884958adb60fbf2fd1eec965e693f8222b3eafbf744aaffe6b1f486d6b6",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-857fe2288a1ad470--edit1/68e04884958adb60fbf2fd1eec965e693f8222b3eafbf744aaffe6b1f486d6b6",
+      "input_tokens": 1248,
+      "sentences": 6,
+      "source_hash": "32583446e456443467dac3e224f39dd97a84b6a251a11a14bf2c6f9779131856",
+      "source_id": "nfe-biocite-857fe2288a1ad470--edit1"
+    },
+    {
+      "cache_key": "f5412d02d932f5bb750b58a84b79ac71dc954b2c6d23c9be93375985d085d682",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-cd00e12b11a17213--edit1/f5412d02d932f5bb750b58a84b79ac71dc954b2c6d23c9be93375985d085d682",
+      "input_tokens": 1187,
+      "sentences": 6,
+      "source_hash": "cc3b4289e76d0c9754675f37d0412003047daec741304d8dbd98d5820d7fe06f",
+      "source_id": "nfe-biocite-cd00e12b11a17213--edit1"
+    },
+    {
+      "cache_key": "e633d96ba3bb79b300ea4841f8a27962bc82cdfb8c1adf481265a1f89f0eea9b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-e8681778251e3489--edit1/e633d96ba3bb79b300ea4841f8a27962bc82cdfb8c1adf481265a1f89f0eea9b",
+      "input_tokens": 1134,
+      "sentences": 6,
+      "source_hash": "87dc39346cdb3813e78c1042f5f624a497015a6363a93907aa23a79495f4c689",
+      "source_id": "nfe-biocite-e8681778251e3489--edit1"
+    },
+    {
+      "cache_key": "fd3fd5bb2d29085c1e2f21eaddb57833d4672a20a4b64e11e958c636032e0223",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-cc2dd9992573130a--edit1/fd3fd5bb2d29085c1e2f21eaddb57833d4672a20a4b64e11e958c636032e0223",
+      "input_tokens": 1159,
+      "sentences": 6,
+      "source_hash": "15b3c3676160c8757e78bda33739503ad0f88eb14c76ef11f07cd77df856db15",
+      "source_id": "nfe-biocite-cc2dd9992573130a--edit1"
+    },
+    {
+      "cache_key": "c057e7368a5a897add153db925dba8e88a0c426cffe68a658bb84f2a2af1d73f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-dd6b5b4d1d7f8892--edit1/c057e7368a5a897add153db925dba8e88a0c426cffe68a658bb84f2a2af1d73f",
+      "input_tokens": 1133,
+      "sentences": 6,
+      "source_hash": "87ff83cbf4883b49057ebd1f9dca3cd4b8f2c80ca1a4ecb28a3ae7c8a6760956",
+      "source_id": "nfe-biocite-dd6b5b4d1d7f8892--edit1"
+    },
+    {
+      "cache_key": "1e18eea1492de8cc60087c5a202074205c6459bfbebdcbbbf34846b254ebd418",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-4393cca355294a8c--edit1/1e18eea1492de8cc60087c5a202074205c6459bfbebdcbbbf34846b254ebd418",
+      "input_tokens": 1225,
+      "sentences": 6,
+      "source_hash": "5d411b5e1063a76127e45c1aed6f313009405067ef16641e699c1ba1cf7680b0",
+      "source_id": "nfe-biocite-4393cca355294a8c--edit1"
+    },
+    {
+      "cache_key": "a61603d0a125e961a6b701d959cd16161f8ec9cf344b6db3a4385aa7db667ebb",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-3cc700e382cd23d4--edit1/a61603d0a125e961a6b701d959cd16161f8ec9cf344b6db3a4385aa7db667ebb",
+      "input_tokens": 1185,
+      "sentences": 6,
+      "source_hash": "7f495a4ad30444c63c4cc8a8e4b1f16cc2fc33e74cb8e4e5c5ca68a65fb0423d",
+      "source_id": "nfe-biocite-3cc700e382cd23d4--edit1"
+    },
+    {
+      "cache_key": "5d2deeea43a2650dd3f761ac8769d9dc7ada6c8f03d118f6c156030c9600f2d9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-9e266438cb7c7acb--edit1/5d2deeea43a2650dd3f761ac8769d9dc7ada6c8f03d118f6c156030c9600f2d9",
+      "input_tokens": 1220,
+      "sentences": 6,
+      "source_hash": "6fd1504b5f3449b826cb3f8cd1f9b68ef3387f5c761205c915d44d9c43cc4c34",
+      "source_id": "nfe-biocite-9e266438cb7c7acb--edit1"
+    },
+    {
+      "cache_key": "9f81392b466d867d7a6be469b1a5384482f4478d785ac4384f2aaceb35f001bb",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-85f512d8bc24bab4--edit1/9f81392b466d867d7a6be469b1a5384482f4478d785ac4384f2aaceb35f001bb",
+      "input_tokens": 1227,
+      "sentences": 6,
+      "source_hash": "b590982f024c11a35b2126be38e8d3cd4693fe17e7e2fa2e13ed6bf74f2b5d8c",
+      "source_id": "nfe-biocite-85f512d8bc24bab4--edit1"
+    },
+    {
+      "cache_key": "1346ef0d0b4a297325c1185101e2c74c33fc1223805c9dc9c87fd504bacdb70e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-4af00b5238bcd85d--edit1/1346ef0d0b4a297325c1185101e2c74c33fc1223805c9dc9c87fd504bacdb70e",
+      "input_tokens": 1200,
+      "sentences": 6,
+      "source_hash": "193be13c84024ec4f43fa712544a4aae1bd4b720e3897a68c8076df118a346dc",
+      "source_id": "nfe-biocite-4af00b5238bcd85d--edit1"
+    },
+    {
+      "cache_key": "8f8662f53e907240def6b3417873f68d49c2b2450fbf6ee8858f0436e743a378",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-9433ca1da415d80a--edit1/8f8662f53e907240def6b3417873f68d49c2b2450fbf6ee8858f0436e743a378",
+      "input_tokens": 1225,
+      "sentences": 6,
+      "source_hash": "e6840af3b1400b3f0c171bea3a76a775d088c502fe24dfc71d14e651eea5ba40",
+      "source_id": "nfe-biocite-9433ca1da415d80a--edit1"
+    },
+    {
+      "cache_key": "01a4461313888dde418389e06bf9c1499e8329a2f1997015fead08a01d1ecca6",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-0ae54e265403f3b9--edit1/01a4461313888dde418389e06bf9c1499e8329a2f1997015fead08a01d1ecca6",
+      "input_tokens": 1117,
+      "sentences": 6,
+      "source_hash": "e322923d7a0f5c7cfe67f9267db95ba9ecf929d6cdb126dcb2af5d8c74460df0",
+      "source_id": "nfe-biocite-0ae54e265403f3b9--edit1"
+    },
+    {
+      "cache_key": "02050fb3c13f63b2b975978af18e234355b2829f2af52dfce470db4cfcb9626e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-32ea12070c470545--edit1/02050fb3c13f63b2b975978af18e234355b2829f2af52dfce470db4cfcb9626e",
+      "input_tokens": 1175,
+      "sentences": 6,
+      "source_hash": "0968f52efed94ad488215031ee9172c2a182a918d3cfd932caaadf0f53eedf6d",
+      "source_id": "nfe-biocite-32ea12070c470545--edit1"
+    },
+    {
+      "cache_key": "5341eceb729cdfea310e89f0836dc42d56b7cdc27d1708b714aecdd723758842",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-070d227b751ca8ee--edit1/5341eceb729cdfea310e89f0836dc42d56b7cdc27d1708b714aecdd723758842",
+      "input_tokens": 989,
+      "sentences": 5,
+      "source_hash": "424543554b0c4ba845241a422f99965857886e9f3733922c23104873bc0a5ede",
+      "source_id": "nfe-biocite-070d227b751ca8ee--edit1"
+    },
+    {
+      "cache_key": "98e402f66463ac261782153cd080e9dbde655c687c684079801d7b5600cfe07c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-c71121f3d1bc03c5--edit1/98e402f66463ac261782153cd080e9dbde655c687c684079801d7b5600cfe07c",
+      "input_tokens": 1166,
+      "sentences": 6,
+      "source_hash": "097fb7f988a3641957d1684dce6012de06b6bf4ed345986416c60448a50ed8ae",
+      "source_id": "nfe-biocite-c71121f3d1bc03c5--edit1"
+    },
+    {
+      "cache_key": "0457750578891812f10a5c504988ee62750ffec430136972223feb6afd038e80",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-df2f364a1ebb0f4f--edit1/0457750578891812f10a5c504988ee62750ffec430136972223feb6afd038e80",
+      "input_tokens": 1235,
+      "sentences": 6,
+      "source_hash": "25840393ab6dc948dc5700c8c35232b855c52869e1ac0b9ee028148a01941b38",
+      "source_id": "nfe-biocite-df2f364a1ebb0f4f--edit1"
+    },
+    {
+      "cache_key": "85a8f266bf93e1526f367b1e2721c914cc97efe36b600d5630813f66e3980adb",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-7875e2f25c88c72f--edit1/85a8f266bf93e1526f367b1e2721c914cc97efe36b600d5630813f66e3980adb",
+      "input_tokens": 1193,
+      "sentences": 6,
+      "source_hash": "1e0ae287294ddf92511da4731479b74de77e62e014ffdc5dd92610149cddb14c",
+      "source_id": "nfe-biocite-7875e2f25c88c72f--edit1"
+    },
+    {
+      "cache_key": "7f000cd95ebdd87161b55e5b3884bb6e7a429a6b38087c8df276eed03817b485",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-45a7bfba0512781c--edit1/7f000cd95ebdd87161b55e5b3884bb6e7a429a6b38087c8df276eed03817b485",
+      "input_tokens": 1245,
+      "sentences": 6,
+      "source_hash": "7aefd430e25564ffc6ca84365ff01c257da247e5458fd9599b4425e0b5106af5",
+      "source_id": "nfe-biocite-45a7bfba0512781c--edit1"
+    },
+    {
+      "cache_key": "54bd94241a00bb4ce18b4983a17a18ef748743eec95b642393e533cd2e93c1f5",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-69ae3a7b1ab3d81d--edit1/54bd94241a00bb4ce18b4983a17a18ef748743eec95b642393e533cd2e93c1f5",
+      "input_tokens": 1136,
+      "sentences": 6,
+      "source_hash": "44808a2849369070525936af535bd9b2ac731e7a640b4e887e1bc6d7682af9ab",
+      "source_id": "nfe-biocite-69ae3a7b1ab3d81d--edit1"
+    },
+    {
+      "cache_key": "f0df1d7c6fcd06b53f608aa6bab6b7a48c9627f34856e1bbc5899f88efc37eb4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-fef402bc6275e561--edit1/f0df1d7c6fcd06b53f608aa6bab6b7a48c9627f34856e1bbc5899f88efc37eb4",
+      "input_tokens": 1145,
+      "sentences": 6,
+      "source_hash": "dac603b7dcbd45e0542a7533a21c729fcc601f2c2d8d245bd4d1e8105da2ad84",
+      "source_id": "nfe-biocite-fef402bc6275e561--edit1"
+    },
+    {
+      "cache_key": "fc652721d0e3dc6bb31d4c5c85b3ef06ba5b2c545432b49770b4ed16c3f3ca23",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-2f5fb7e7147774d5--edit1/fc652721d0e3dc6bb31d4c5c85b3ef06ba5b2c545432b49770b4ed16c3f3ca23",
+      "input_tokens": 1131,
+      "sentences": 6,
+      "source_hash": "9c501a8a121c93b6206f975584d6da89866e6f4b683d878a0cfe02a0b9cd3c78",
+      "source_id": "nfe-biocite-2f5fb7e7147774d5--edit1"
+    },
+    {
+      "cache_key": "6595fb2d370a6c27109b964ac851a10fe3a4674ccf76b6e32f2d172d5402c390",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-88a076701f55c37f--edit1/6595fb2d370a6c27109b964ac851a10fe3a4674ccf76b6e32f2d172d5402c390",
+      "input_tokens": 1161,
+      "sentences": 6,
+      "source_hash": "cc2dad8a8764c133d74fdd99f0de160608dd1d0f81c8d9b8aa33b2e1ca8e16ee",
+      "source_id": "nfe-biocite-88a076701f55c37f--edit1"
+    },
+    {
+      "cache_key": "d8dc522fb6424da08894e23b62ea60cadd7242aaa56c800551ce502d9dfefe5b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-67ec284eaaec0c4f--edit1/d8dc522fb6424da08894e23b62ea60cadd7242aaa56c800551ce502d9dfefe5b",
+      "input_tokens": 1422,
+      "sentences": 7,
+      "source_hash": "da4c31892fa17c6dffea79d0a9eaf5c908e67322b14d134211db1c0af62f7b08",
+      "source_id": "nfe-biocite-67ec284eaaec0c4f--edit1"
+    },
+    {
+      "cache_key": "82ec20d3b1e4229bc888bd212192fdcef98eb73e4b74edad0060bc11ff905602",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-05b8da4b5a4c4e18--edit1/82ec20d3b1e4229bc888bd212192fdcef98eb73e4b74edad0060bc11ff905602",
+      "input_tokens": 1191,
+      "sentences": 6,
+      "source_hash": "0d9dbc9401f1edcd539f1b16fefa4556a1c98c3f5cee851418eee44a9b195a70",
+      "source_id": "nfe-biocite-05b8da4b5a4c4e18--edit1"
+    },
+    {
+      "cache_key": "10a9286e9f0ec7578e0a101d4f88bbdb648828472c7197f3e6e2b105e8c97f9d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-8ffb4183376a9b85--edit1/10a9286e9f0ec7578e0a101d4f88bbdb648828472c7197f3e6e2b105e8c97f9d",
+      "input_tokens": 1170,
+      "sentences": 6,
+      "source_hash": "37d8af6e96849d8c6121447525dc057e36ad24f81cb786c88c6fa3a2716f5594",
+      "source_id": "nfe-biocite-8ffb4183376a9b85--edit1"
+    },
+    {
+      "cache_key": "ec5fa4f9f9b75f378e44a998363be3d6c33dee34f3b67d42a994000462ba95c4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-7335a1f2e2ba290f--edit1/ec5fa4f9f9b75f378e44a998363be3d6c33dee34f3b67d42a994000462ba95c4",
+      "input_tokens": 1081,
+      "sentences": 6,
+      "source_hash": "4d8cbe9c7fcc8765be0e2dbbd02eb35e839f309053ccefcec14cef0c1f510d39",
+      "source_id": "nfe-biocite-7335a1f2e2ba290f--edit1"
+    },
+    {
+      "cache_key": "7144d43d39079c177c80c5d3fb7ec022519440c9fdcf86934cb63e51b00a6bb0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-35be6d9841c63f5d--edit1/7144d43d39079c177c80c5d3fb7ec022519440c9fdcf86934cb63e51b00a6bb0",
+      "input_tokens": 1160,
+      "sentences": 6,
+      "source_hash": "b2b2eeeccc94899715732210748b8026cf4b2446f46e650f9fd97c35dcd87aae",
+      "source_id": "nfe-biocite-35be6d9841c63f5d--edit1"
+    },
+    {
+      "cache_key": "198d65903c21fc0072ba0be73644b7aecc37d62179b1d801823f05db804124f7",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-ae8fdf2f6fb11787--edit1/198d65903c21fc0072ba0be73644b7aecc37d62179b1d801823f05db804124f7",
+      "input_tokens": 1096,
+      "sentences": 6,
+      "source_hash": "079135d8e8def4b980c040f38d72e9d38c52bdded9609dbbf87df48e9ed10837",
+      "source_id": "nfe-biocite-ae8fdf2f6fb11787--edit1"
+    },
+    {
+      "cache_key": "84d7bb19820a5ba7d1585e904b20dffe35ed77e72d262ee07f61c9fe0d7d512a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-797f05940d2be719--edit1/84d7bb19820a5ba7d1585e904b20dffe35ed77e72d262ee07f61c9fe0d7d512a",
+      "input_tokens": 1025,
+      "sentences": 5,
+      "source_hash": "4bcb1a956dde46c7dad5821566c7f8292cc81b5e594dd1ca0271123d2a64cf53",
+      "source_id": "nfe-biocite-797f05940d2be719--edit1"
+    },
+    {
+      "cache_key": "7dd80b4ebe66a85ea48a5ec7e20592c0839f21f9223e21de53ca89734d8dee87",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-0a9cad4d573d0c53--edit1/7dd80b4ebe66a85ea48a5ec7e20592c0839f21f9223e21de53ca89734d8dee87",
+      "input_tokens": 1250,
+      "sentences": 6,
+      "source_hash": "f45dad923e74d9ff00b76244dd6af23c7685d437379fe907da80321fff647761",
+      "source_id": "nfe-biocite-0a9cad4d573d0c53--edit1"
+    },
+    {
+      "cache_key": "e8fe2515201f9f58928ff0fa543457ac3557b172a9202b35f376381ed5f90cfd",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-98d63c61df340ae0--edit1/e8fe2515201f9f58928ff0fa543457ac3557b172a9202b35f376381ed5f90cfd",
+      "input_tokens": 1204,
+      "sentences": 6,
+      "source_hash": "ae9ec1759c91c7d21695e60913098b4ddb6a9667590d61fb77c5988228b82fb5",
+      "source_id": "nfe-biocite-98d63c61df340ae0--edit1"
+    },
+    {
+      "cache_key": "e5e0617c89206dc223db53716287ecc5a3e8ff79afa37af1bc34567c3be7fae3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-b6bdf00eb4334b50--edit1/e5e0617c89206dc223db53716287ecc5a3e8ff79afa37af1bc34567c3be7fae3",
+      "input_tokens": 1208,
+      "sentences": 6,
+      "source_hash": "026437f16683b402f51028548a75752d5b7b5a2dcdf449773d450d64acbb26f4",
+      "source_id": "nfe-biocite-b6bdf00eb4334b50--edit1"
+    },
+    {
+      "cache_key": "fd46c2c705ffadc28590e6534ff6f099411c046b841c31c96d3cac2981c64908",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-dcab46ec94b19fc6--edit1/fd46c2c705ffadc28590e6534ff6f099411c046b841c31c96d3cac2981c64908",
+      "input_tokens": 1218,
+      "sentences": 6,
+      "source_hash": "770091a318cf8d87857916de955e472ffe22dd360e4e1832d447e3f53f1af89b",
+      "source_id": "nfe-biocite-dcab46ec94b19fc6--edit1"
+    },
+    {
+      "cache_key": "a860142016e993e0cf3f71b1f07b6d24fea6cc72c0d5be2ad22a04902e632127",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-a51ab1550749948d--edit1/a860142016e993e0cf3f71b1f07b6d24fea6cc72c0d5be2ad22a04902e632127",
+      "input_tokens": 1025,
+      "sentences": 5,
+      "source_hash": "6c5564c8508e8c42affb2c72aed5d769cbc143f09102b6cf6f429935b7d2c136",
+      "source_id": "nfe-biocite-a51ab1550749948d--edit1"
+    },
+    {
+      "cache_key": "579c11d2b92643b8bd6719071742c6b353124bfbd08b406239c4730b786f410f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-758f58bd6b30013f--edit1/579c11d2b92643b8bd6719071742c6b353124bfbd08b406239c4730b786f410f",
+      "input_tokens": 1247,
+      "sentences": 6,
+      "source_hash": "d3b95ed5592463f54983d57a65567522a75561bbb25f75d73e451afdc2a90cc4",
+      "source_id": "nfe-biocite-758f58bd6b30013f--edit1"
+    },
+    {
+      "cache_key": "ae04015d1788b17fa13271d94ccf0591e40a8403dd38ace68d65b81a42898c47",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-35bc368c6bed61bb--edit1/ae04015d1788b17fa13271d94ccf0591e40a8403dd38ace68d65b81a42898c47",
+      "input_tokens": 1162,
+      "sentences": 6,
+      "source_hash": "c6cb6ce879bdc7c0e8bbb0f1d59c0bb54f28e2a296ba088653b584833d871ca9",
+      "source_id": "nfe-biocite-35bc368c6bed61bb--edit1"
+    },
+    {
+      "cache_key": "f1af776ba1ab9dd01816841c97983286d9105d66e179a4a3fc99619f9c2b9c1a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-fdf33649c119aed6--edit1/f1af776ba1ab9dd01816841c97983286d9105d66e179a4a3fc99619f9c2b9c1a",
+      "input_tokens": 1194,
+      "sentences": 6,
+      "source_hash": "2cd0ac0eb6746aa1f7016cb5f68fa33e80ac0cfbe2fd7494801e574d2ca7d76d",
+      "source_id": "nfe-biocite-fdf33649c119aed6--edit1"
+    },
+    {
+      "cache_key": "856f64c27d429ddd49bad6eeb0f8ef67b34d7a59539b9f5891588b67039ce4f8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-4194fef654f02245--edit1/856f64c27d429ddd49bad6eeb0f8ef67b34d7a59539b9f5891588b67039ce4f8",
+      "input_tokens": 1018,
+      "sentences": 5,
+      "source_hash": "79161576994c85b2bd5709d6195078c5ed7c348a7bb364b180a1d0528f4544a3",
+      "source_id": "nfe-biocite-4194fef654f02245--edit1"
+    },
+    {
+      "cache_key": "cb01ed44e7c4cbd06d0fcd2f760d952afdf499540ecd8a111a0fac1be165f28d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-7ae5c2349c496b3b--edit1/cb01ed44e7c4cbd06d0fcd2f760d952afdf499540ecd8a111a0fac1be165f28d",
+      "input_tokens": 1210,
+      "sentences": 6,
+      "source_hash": "3856c188d683df1d57fc6e37a868c0f9ba080fb69f64c0cac463cfb9a93143d2",
+      "source_id": "nfe-biocite-7ae5c2349c496b3b--edit1"
+    },
+    {
+      "cache_key": "9a1eff8107630426c113b10e4a721157220085f3ecb23f0c9a4705e66ef4e0cf",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-2d57e15ed2da2c85--edit1/9a1eff8107630426c113b10e4a721157220085f3ecb23f0c9a4705e66ef4e0cf",
+      "input_tokens": 1164,
+      "sentences": 6,
+      "source_hash": "9063061ddb9981859532508c1f770a21e303a91a845d1980c1868857e85678ab",
+      "source_id": "nfe-biocite-2d57e15ed2da2c85--edit1"
+    },
+    {
+      "cache_key": "ccf0f4512c82e81a67551ad261394e79efd41df131385dee64c4fb3a46fce28d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-e7594a35e76d424f--edit1/ccf0f4512c82e81a67551ad261394e79efd41df131385dee64c4fb3a46fce28d",
+      "input_tokens": 1184,
+      "sentences": 6,
+      "source_hash": "e2e17ba512451ff4701e9c5aa8f504bf8761b5d313fcdd409e1af958eb62b9a2",
+      "source_id": "nfe-biocite-e7594a35e76d424f--edit1"
+    },
+    {
+      "cache_key": "c352802999c454fbac2d2058f9094da78cc01edb2b679338ab0782479d4cc248",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-8c2211f88040dd08--edit1/c352802999c454fbac2d2058f9094da78cc01edb2b679338ab0782479d4cc248",
+      "input_tokens": 1161,
+      "sentences": 6,
+      "source_hash": "38d035061ab3313b225cf64d6cefa3cb66bf3a882ee3e558e1acbaa6b8a51f7f",
+      "source_id": "nfe-biocite-8c2211f88040dd08--edit1"
+    },
+    {
+      "cache_key": "269e6f24d54835b167749455d35deea8186efd1b82cb7cbc0011a684e9fd9288",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-018a9c82c51dc868--edit1/269e6f24d54835b167749455d35deea8186efd1b82cb7cbc0011a684e9fd9288",
+      "input_tokens": 1031,
+      "sentences": 5,
+      "source_hash": "c67356b999d2d5de1b4ba14547dd8a6751ac50154ca4c39b63a7da6ccc6362ff",
+      "source_id": "nfe-biocite-018a9c82c51dc868--edit1"
+    },
+    {
+      "cache_key": "b6604f342d9be273dba609df391f6d5cf1d32f6c147bcbb3fc95fac17d8b8bb5",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-c65d5cb98c95cff8--edit1/b6604f342d9be273dba609df391f6d5cf1d32f6c147bcbb3fc95fac17d8b8bb5",
+      "input_tokens": 1207,
+      "sentences": 6,
+      "source_hash": "6644172117a3fd2e78b101fea861c9d7e21079780ce99affe5e1fc62b5c265a3",
+      "source_id": "nfe-biocite-c65d5cb98c95cff8--edit1"
+    },
+    {
+      "cache_key": "fe511750607afa6e34cb79fc11be3d1d1d3023be645ce049b1b1a26d22c28e4b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-bdad5006f56ba923--edit1/fe511750607afa6e34cb79fc11be3d1d1d3023be645ce049b1b1a26d22c28e4b",
+      "input_tokens": 1252,
+      "sentences": 6,
+      "source_hash": "1e390fbf025c2b2294fb6a819e6d8f002b71f6e326cb368e724e89eed6b59408",
+      "source_id": "nfe-biocite-bdad5006f56ba923--edit1"
+    },
+    {
+      "cache_key": "8bb763c3b9e7127653eca20cdea3f9f74aa259a4b971eb9162445e7a85cd3cb9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-8bdbb17dac7110e0--edit1/8bb763c3b9e7127653eca20cdea3f9f74aa259a4b971eb9162445e7a85cd3cb9",
+      "input_tokens": 1238,
+      "sentences": 6,
+      "source_hash": "a74cd3217c691969c6d0b711841de221c74c92ec7d9b7cbdbddc115deae1b285",
+      "source_id": "nfe-biocite-8bdbb17dac7110e0--edit1"
+    },
+    {
+      "cache_key": "ca847c72b13629fe0079fccac7131aafbb9177034b45c66eee25c3ff9894a884",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-e41af4a09dc7eee8--edit1/ca847c72b13629fe0079fccac7131aafbb9177034b45c66eee25c3ff9894a884",
+      "input_tokens": 1208,
+      "sentences": 6,
+      "source_hash": "acb3efb9972e59d9aef523cefda99e68b92cf14fe2c3469e0e7846f94a0f0fe0",
+      "source_id": "nfe-biocite-e41af4a09dc7eee8--edit1"
+    },
+    {
+      "cache_key": "da4b9e2beda337cc26a5989f16175dffd72901da9c493ea17a800a6241e9f3a1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-03df2aa1d5e81628--edit1/da4b9e2beda337cc26a5989f16175dffd72901da9c493ea17a800a6241e9f3a1",
+      "input_tokens": 1091,
+      "sentences": 6,
+      "source_hash": "c9bbbf2838c0c4cdb1823175730fb8a71cb3ac6a68e624dbb75f3448a9487524",
+      "source_id": "nfe-biocite-03df2aa1d5e81628--edit1"
+    },
+    {
+      "cache_key": "76c18b9a95e214c04f82433cbfb35b9ffff4e55475454c45d12484cfc1691ab9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-d71f4bbaa4d13414--edit1/76c18b9a95e214c04f82433cbfb35b9ffff4e55475454c45d12484cfc1691ab9",
+      "input_tokens": 1161,
+      "sentences": 6,
+      "source_hash": "a099ba76e62296a1e0058b6bfec512f1af1be7b40e29ca2f59bd26ea8ce21c75",
+      "source_id": "nfe-biocite-d71f4bbaa4d13414--edit1"
+    },
+    {
+      "cache_key": "0e1277a360cf875f71bf7412b342f025348ad67a6a0c248960bb646e929f3bdb",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-b8a28ceac245624a--edit1/0e1277a360cf875f71bf7412b342f025348ad67a6a0c248960bb646e929f3bdb",
+      "input_tokens": 1196,
+      "sentences": 6,
+      "source_hash": "21c3aff11d2311ef8db7b9e038fd4235556b84e0eb50bde8ee957d18f9fc48d5",
+      "source_id": "nfe-biocite-b8a28ceac245624a--edit1"
+    },
+    {
+      "cache_key": "d71562d879ac73c0fc9784d047b06419f96479e59d788d2240b10837fcef2f5b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-7987b797e693d50f--edit1/d71562d879ac73c0fc9784d047b06419f96479e59d788d2240b10837fcef2f5b",
+      "input_tokens": 1141,
+      "sentences": 6,
+      "source_hash": "c4861d604970ab3c34801bdebce135e2b8fa97cd8a5417dd7f2d38eb14eb7284",
+      "source_id": "nfe-biocite-7987b797e693d50f--edit1"
+    },
+    {
+      "cache_key": "fe033fcc47a4cb7f3ae7aa5242b4e8112a2dfd77632fc45cf7f1a3b1e294fa3a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-8c9086f572c674d3--edit1/fe033fcc47a4cb7f3ae7aa5242b4e8112a2dfd77632fc45cf7f1a3b1e294fa3a",
+      "input_tokens": 1096,
+      "sentences": 6,
+      "source_hash": "59121d91330b0c24aa15363bd446f4121bac0af004e6a4e57f0e77493a0e3b02",
+      "source_id": "nfe-biocite-8c9086f572c674d3--edit1"
+    },
+    {
+      "cache_key": "bab2bfd54ed67a78b3ee1096049f0ec88b1f7ee48bce891c4ce9c9bda9752949",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-f6d827f2b415170d--edit1/bab2bfd54ed67a78b3ee1096049f0ec88b1f7ee48bce891c4ce9c9bda9752949",
+      "input_tokens": 1182,
+      "sentences": 6,
+      "source_hash": "58e6f56f5b52990b51478a499554d2c38ab12dee3e6ce0ed64d39a52b390fb62",
+      "source_id": "nfe-biocite-f6d827f2b415170d--edit1"
+    },
+    {
+      "cache_key": "8300a815a1182b3bb6aa1369b3507b64a7ec6e8f31df5f799151b9b06bac4d94",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-1a9d9eae283ce91a--edit1/8300a815a1182b3bb6aa1369b3507b64a7ec6e8f31df5f799151b9b06bac4d94",
+      "input_tokens": 1194,
+      "sentences": 6,
+      "source_hash": "f473501ffd26847a4fe733cc4b89b1f637ecef58d9219f9dca7ccb8885326705",
+      "source_id": "nfe-biocite-1a9d9eae283ce91a--edit1"
+    },
+    {
+      "cache_key": "28c2f9b8a07295bb21fc88d3da13f1c79fc2e7a662c9d209462d080e937cfb2d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-620c7af830f7441d--edit1/28c2f9b8a07295bb21fc88d3da13f1c79fc2e7a662c9d209462d080e937cfb2d",
+      "input_tokens": 1228,
+      "sentences": 6,
+      "source_hash": "cf7693f133d919f1ae7c859ea210f3b229d7f40cd409eb9f4b57a1becd7fe206",
+      "source_id": "nfe-biocite-620c7af830f7441d--edit1"
+    },
+    {
+      "cache_key": "f50d61af871db43df46d27bca8377b2b851b5e2da7f2cf266b9e2a6b323eb366",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-0fd9be4ebe368cd2--edit1/f50d61af871db43df46d27bca8377b2b851b5e2da7f2cf266b9e2a6b323eb366",
+      "input_tokens": 1136,
+      "sentences": 6,
+      "source_hash": "6bf9561c3164a719e921a335340c98867d0ae25d001b9ddb0f218423ffef6172",
+      "source_id": "nfe-biocite-0fd9be4ebe368cd2--edit1"
+    },
+    {
+      "cache_key": "f063e2cfc6cb339089f512b1d8b44588f2280984b6df7ab449b596e19ec68d09",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-0608e99517da23a5--edit1/f063e2cfc6cb339089f512b1d8b44588f2280984b6df7ab449b596e19ec68d09",
+      "input_tokens": 1263,
+      "sentences": 6,
+      "source_hash": "186362202b14d3921a0d7f0258371ffe0d2ff6aaafbadf9d59861308676cb05e",
+      "source_id": "nfe-biocite-0608e99517da23a5--edit1"
+    },
+    {
+      "cache_key": "d43f1175c63f1d6da4a6b417509156a07db8ec014d97659a50c4368ecfa0f5e8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-c44a5349aa1480b1--edit2/d43f1175c63f1d6da4a6b417509156a07db8ec014d97659a50c4368ecfa0f5e8",
+      "input_tokens": 1132,
+      "sentences": 6,
+      "source_hash": "e53bb72d7591112a4c5a0561144e80d87be9b80f7e1291a86eab5ed6d35c1968",
+      "source_id": "nfe-biocite-c44a5349aa1480b1--edit2"
+    },
+    {
+      "cache_key": "7d46cf6625a4ba5e01a17a05aba519dd97c9e0e2b4911543ae3ae5a8cba28f3a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-9b478494b2cdeb04--edit2/7d46cf6625a4ba5e01a17a05aba519dd97c9e0e2b4911543ae3ae5a8cba28f3a",
+      "input_tokens": 1124,
+      "sentences": 6,
+      "source_hash": "285d1b765e82133f6642c3c55e9f5e243f273598461a133b06e87413b3c5cb8a",
+      "source_id": "nfe-biocite-9b478494b2cdeb04--edit2"
+    },
+    {
+      "cache_key": "bdfd3565a8619e1b4bb51bfe160413c66b3f7257658c1c506cebc821221b2cbd",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-689095c902cf00d8--edit2/bdfd3565a8619e1b4bb51bfe160413c66b3f7257658c1c506cebc821221b2cbd",
+      "input_tokens": 1169,
+      "sentences": 6,
+      "source_hash": "bd8a5011ca9e5b73b40d4488ed976e1e014edeb549d0f703adb400e1d98af96c",
+      "source_id": "nfe-biocite-689095c902cf00d8--edit2"
+    },
+    {
+      "cache_key": "ebba407bdc2c7fd894905bb1bc6179dbb92602f10db955c3b29f3b86008790c0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-98e4ebed5ece3d5a--edit2/ebba407bdc2c7fd894905bb1bc6179dbb92602f10db955c3b29f3b86008790c0",
+      "input_tokens": 1126,
+      "sentences": 6,
+      "source_hash": "9a649b5162ac4f0c08fc01bb9602a846fa64f7cdbac5e605d339629b42f71091",
+      "source_id": "nfe-biocite-98e4ebed5ece3d5a--edit2"
+    },
+    {
+      "cache_key": "aa5c058f5524c786bcd4442332e12e854e673a1dad023bb015b1ad7da65e74e2",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-bff431cca1572761--edit2/aa5c058f5524c786bcd4442332e12e854e673a1dad023bb015b1ad7da65e74e2",
+      "input_tokens": 1248,
+      "sentences": 6,
+      "source_hash": "c630fcf8f6565a52ac190c7620cd2ee973dc0fc42a8f88f7235ee85bc01e7214",
+      "source_id": "nfe-biocite-bff431cca1572761--edit2"
+    },
+    {
+      "cache_key": "9d214bd9956d6fc6bc201f23ddefe1018f88bcb00120843600c45d48f0c7a1ee",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-5293017834800dd1--edit2/9d214bd9956d6fc6bc201f23ddefe1018f88bcb00120843600c45d48f0c7a1ee",
+      "input_tokens": 1138,
+      "sentences": 6,
+      "source_hash": "2f9078ff77adfb3418895f79b46406e9502312230e3ed365c4806046cbf1cd69",
+      "source_id": "nfe-biocite-5293017834800dd1--edit2"
+    },
+    {
+      "cache_key": "3cd2f07d958fc882cc2b76f3d42ca1761c4a9ed440c983548ff70e253149fc2e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-de58ee2cfc646c4b--edit2/3cd2f07d958fc882cc2b76f3d42ca1761c4a9ed440c983548ff70e253149fc2e",
+      "input_tokens": 1158,
+      "sentences": 6,
+      "source_hash": "f0052238cd6d67c2290ccf37faeb8be239c694ff991e6e76e33b909a99e09417",
+      "source_id": "nfe-biocite-de58ee2cfc646c4b--edit2"
+    },
+    {
+      "cache_key": "69c9f4ed7b677fcd21806d580878c12244886027c8280e1666be975103e46e05",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-857fe2288a1ad470--edit2/69c9f4ed7b677fcd21806d580878c12244886027c8280e1666be975103e46e05",
+      "input_tokens": 1248,
+      "sentences": 6,
+      "source_hash": "9a00935dbfaedd1a13ab944c6da7af63d7f018009a73202ec0449a344f5790b2",
+      "source_id": "nfe-biocite-857fe2288a1ad470--edit2"
+    },
+    {
+      "cache_key": "cd50ffbe84fc9d5e22cd1f0dc42f962c988db65963505869c34373a1478a57be",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-cd00e12b11a17213--edit2/cd50ffbe84fc9d5e22cd1f0dc42f962c988db65963505869c34373a1478a57be",
+      "input_tokens": 1187,
+      "sentences": 6,
+      "source_hash": "8d50a60e2d19de11ebcad98fc69ed6289fed41289b8aef8207953f2055467bce",
+      "source_id": "nfe-biocite-cd00e12b11a17213--edit2"
+    },
+    {
+      "cache_key": "0a0e5fdcce16da67fe6cfad97afefc852159d7abf8fddfd1893df332b9bce95d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-e8681778251e3489--edit2/0a0e5fdcce16da67fe6cfad97afefc852159d7abf8fddfd1893df332b9bce95d",
+      "input_tokens": 1127,
+      "sentences": 6,
+      "source_hash": "e21d441a68b4a1a56d4f8a247e5cd321b33bc561c536dea71772a9b6c0a5ce8e",
+      "source_id": "nfe-biocite-e8681778251e3489--edit2"
+    },
+    {
+      "cache_key": "eb5a0da3bf9f4a4cfbae27c24b756ec790ba02feed34b877cdffcf4719dcb023",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-cc2dd9992573130a--edit2/eb5a0da3bf9f4a4cfbae27c24b756ec790ba02feed34b877cdffcf4719dcb023",
+      "input_tokens": 1157,
+      "sentences": 6,
+      "source_hash": "506d63f04cc92ed17a432ab68d18f4c0ef13695e3196cb93c357a3a52bde9fc6",
+      "source_id": "nfe-biocite-cc2dd9992573130a--edit2"
+    },
+    {
+      "cache_key": "a671521c82b667d14258de07e3163b6b0064d3e040059e32b337d086b49973d8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-dd6b5b4d1d7f8892--edit2/a671521c82b667d14258de07e3163b6b0064d3e040059e32b337d086b49973d8",
+      "input_tokens": 1133,
+      "sentences": 6,
+      "source_hash": "9252421466c8417098b2cd92b858a50757bd200dff7d967e58e282155d6d78d6",
+      "source_id": "nfe-biocite-dd6b5b4d1d7f8892--edit2"
+    },
+    {
+      "cache_key": "f70cb88c248fe33f09600d32438a64c12301a0cf83fe7cc1b9912d19337bdead",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-4393cca355294a8c--edit2/f70cb88c248fe33f09600d32438a64c12301a0cf83fe7cc1b9912d19337bdead",
+      "input_tokens": 1222,
+      "sentences": 6,
+      "source_hash": "ad9ef5f16beb4f254362691365b6256562914afd1bc4493a886da054f3c839ea",
+      "source_id": "nfe-biocite-4393cca355294a8c--edit2"
+    },
+    {
+      "cache_key": "9e18b9cca7fc836d2f8cad61a0b67842d41904a487ccd24c2e0ef90208fdd0b7",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-3cc700e382cd23d4--edit2/9e18b9cca7fc836d2f8cad61a0b67842d41904a487ccd24c2e0ef90208fdd0b7",
+      "input_tokens": 1182,
+      "sentences": 6,
+      "source_hash": "e7228d8ce246fabdff1b1340c3abe746d5eab2ed89d4f555e952fdeb44ff29a1",
+      "source_id": "nfe-biocite-3cc700e382cd23d4--edit2"
+    },
+    {
+      "cache_key": "b27c8203b3776713675ef24f4dffd7f82cd1ccfaaecdc377d9a5765c2f9c272e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-9e266438cb7c7acb--edit2/b27c8203b3776713675ef24f4dffd7f82cd1ccfaaecdc377d9a5765c2f9c272e",
+      "input_tokens": 1220,
+      "sentences": 6,
+      "source_hash": "c5f6c2e2fa5bdd2b1334a5a7fec43ac0059b5875a457ca63708992c42bd2065c",
+      "source_id": "nfe-biocite-9e266438cb7c7acb--edit2"
+    },
+    {
+      "cache_key": "eb9861bf1e0f4513008dba9da41d5117c7eb95987a4641e96189aafac5e15c38",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-85f512d8bc24bab4--edit2/eb9861bf1e0f4513008dba9da41d5117c7eb95987a4641e96189aafac5e15c38",
+      "input_tokens": 1227,
+      "sentences": 6,
+      "source_hash": "6770e531c232389b23600ca9ea20d6dbf237841834aab313392d505b829c4a6e",
+      "source_id": "nfe-biocite-85f512d8bc24bab4--edit2"
+    },
+    {
+      "cache_key": "4258344a5bb0fb3f9a7bbfecd32cc2444d3048cca186b16472ec889602763cc1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-4af00b5238bcd85d--edit2/4258344a5bb0fb3f9a7bbfecd32cc2444d3048cca186b16472ec889602763cc1",
+      "input_tokens": 1194,
+      "sentences": 6,
+      "source_hash": "d2b9db45c4c3b5285295964a67e8d9051d26e8f372226b9d6eb41689bc4333ba",
+      "source_id": "nfe-biocite-4af00b5238bcd85d--edit2"
+    },
+    {
+      "cache_key": "dbae4c24e447d8f6e1c8dc85c673b0b96edbabaa98372ff620ba9fbcfa5de354",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-9433ca1da415d80a--edit2/dbae4c24e447d8f6e1c8dc85c673b0b96edbabaa98372ff620ba9fbcfa5de354",
+      "input_tokens": 1213,
+      "sentences": 6,
+      "source_hash": "782474a961f30a6ade7a6296729df15e2cd00b0c2d5981a4d2bca6640c7f7cb5",
+      "source_id": "nfe-biocite-9433ca1da415d80a--edit2"
+    },
+    {
+      "cache_key": "6ae8082c0bcea9c8437ed5388df8e0f19226b910fbfa14fd483099a6b5c5ebff",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-0ae54e265403f3b9--edit2/6ae8082c0bcea9c8437ed5388df8e0f19226b910fbfa14fd483099a6b5c5ebff",
+      "input_tokens": 1117,
+      "sentences": 6,
+      "source_hash": "9ffc7ac66d69beb9f938c4883e1c8696603364cd725374723f59e4bf73cbeceb",
+      "source_id": "nfe-biocite-0ae54e265403f3b9--edit2"
+    },
+    {
+      "cache_key": "781ed02cf042730ce2c77cb23b2cfbc493240510a19592e00f3f1f2cdc486326",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-32ea12070c470545--edit2/781ed02cf042730ce2c77cb23b2cfbc493240510a19592e00f3f1f2cdc486326",
+      "input_tokens": 1175,
+      "sentences": 6,
+      "source_hash": "9dd9d661574292fb195960c43a15e870ced972552dfdf33f120d92a2117c1e66",
+      "source_id": "nfe-biocite-32ea12070c470545--edit2"
+    },
+    {
+      "cache_key": "e3a83d4c27a0d9a027d658acb172985ceb33656a07cbdf2202f3e6da3d5ea342",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-070d227b751ca8ee--edit2/e3a83d4c27a0d9a027d658acb172985ceb33656a07cbdf2202f3e6da3d5ea342",
+      "input_tokens": 1163,
+      "sentences": 6,
+      "source_hash": "2aa991c9b3f413767636fc7d1adb0f817a51e4fc543658b9fdd65e3274af2843",
+      "source_id": "nfe-biocite-070d227b751ca8ee--edit2"
+    },
+    {
+      "cache_key": "cda1e7e78aa407eae89471812b578ee4e94866c89e7afc85fd78fae07d4d0cce",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-c71121f3d1bc03c5--edit2/cda1e7e78aa407eae89471812b578ee4e94866c89e7afc85fd78fae07d4d0cce",
+      "input_tokens": 1174,
+      "sentences": 6,
+      "source_hash": "c6c65386ac62f9d9f4a2bf7285213a2ddef5682c42482bcf33fc65538321f66b",
+      "source_id": "nfe-biocite-c71121f3d1bc03c5--edit2"
+    },
+    {
+      "cache_key": "e10392d1ccd74a543559e044eb4c0d4cdd1d04f6d44ea490ac605458966915ba",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-df2f364a1ebb0f4f--edit2/e10392d1ccd74a543559e044eb4c0d4cdd1d04f6d44ea490ac605458966915ba",
+      "input_tokens": 1247,
+      "sentences": 6,
+      "source_hash": "c57044aae45464218a7a8d4d1380a87f2b2b0f3af31cac449b1a8e9750a57b24",
+      "source_id": "nfe-biocite-df2f364a1ebb0f4f--edit2"
+    },
+    {
+      "cache_key": "089ad43e2a4a4c83569264a2799c3d4d3590a853f280fe49cc5ffab2ad33fcdd",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-7875e2f25c88c72f--edit2/089ad43e2a4a4c83569264a2799c3d4d3590a853f280fe49cc5ffab2ad33fcdd",
+      "input_tokens": 1193,
+      "sentences": 6,
+      "source_hash": "14a91a36a4ee4595d08a2a10603d5ff19c856d76ab328920f55adff37e2abe64",
+      "source_id": "nfe-biocite-7875e2f25c88c72f--edit2"
+    },
+    {
+      "cache_key": "bd1812bcd49cbd33bbde284abee1fb9d026425f116dd5ff086fa3ba4eb9791e0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-45a7bfba0512781c--edit2/bd1812bcd49cbd33bbde284abee1fb9d026425f116dd5ff086fa3ba4eb9791e0",
+      "input_tokens": 1481,
+      "sentences": 7,
+      "source_hash": "f04b46f025c5daa8be14da05720d9116b50b62247ec338c15250e21b76b6e202",
+      "source_id": "nfe-biocite-45a7bfba0512781c--edit2"
+    },
+    {
+      "cache_key": "82cb7e6bd25893559cfa39e693f1f11ac1074341f8fd45dea1ceadbb81e1e08b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-69ae3a7b1ab3d81d--edit2/82cb7e6bd25893559cfa39e693f1f11ac1074341f8fd45dea1ceadbb81e1e08b",
+      "input_tokens": 1133,
+      "sentences": 6,
+      "source_hash": "fd6ecb0a5959a869e630c59bf8420f94a81abd6af105a0f96a08b63c45184ab4",
+      "source_id": "nfe-biocite-69ae3a7b1ab3d81d--edit2"
+    },
+    {
+      "cache_key": "d8fa1ce78b40fb1e3956caf78bc2b7d969039199f10e3b38b7bdef844b737370",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-fef402bc6275e561--edit2/d8fa1ce78b40fb1e3956caf78bc2b7d969039199f10e3b38b7bdef844b737370",
+      "input_tokens": 1151,
+      "sentences": 6,
+      "source_hash": "0a01117d1b840b2826e1bc17c22119de1876836ed33e82ad4ad2a6d743b1e8d3",
+      "source_id": "nfe-biocite-fef402bc6275e561--edit2"
+    },
+    {
+      "cache_key": "108aa8723ac27f2bd4507ac7041eeb4361a35da312471729c7d191c1eab63f89",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-2f5fb7e7147774d5--edit2/108aa8723ac27f2bd4507ac7041eeb4361a35da312471729c7d191c1eab63f89",
+      "input_tokens": 1181,
+      "sentences": 6,
+      "source_hash": "20f6866a51da8da68240b016f5dc56f0ac4e1b0136d16cf4ea444dd05c8e5ec1",
+      "source_id": "nfe-biocite-2f5fb7e7147774d5--edit2"
+    },
+    {
+      "cache_key": "779fb97e7b657d02126a57d759b2484bc51cc679e87f7506a2ba9797ee59e72d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-88a076701f55c37f--edit2/779fb97e7b657d02126a57d759b2484bc51cc679e87f7506a2ba9797ee59e72d",
+      "input_tokens": 1166,
+      "sentences": 6,
+      "source_hash": "5a7f8182c1eaced7eb8920cccd8ae1286534c5321f1937fabaa2fd5bcdcd1758",
+      "source_id": "nfe-biocite-88a076701f55c37f--edit2"
+    },
+    {
+      "cache_key": "99b5afc18b858e39298c0c7d1f8c7f7e28f1d215953199d4076f3bd50942e1c5",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-67ec284eaaec0c4f--edit2/99b5afc18b858e39298c0c7d1f8c7f7e28f1d215953199d4076f3bd50942e1c5",
+      "input_tokens": 1428,
+      "sentences": 7,
+      "source_hash": "b0c2510c86352a69826faffe9df5f74c4ab729b64a7406273c40e106653bae22",
+      "source_id": "nfe-biocite-67ec284eaaec0c4f--edit2"
+    },
+    {
+      "cache_key": "4eda80d48a00c14e763c9e6f12e5162b4f57e619ef8ab16b78c39526c8807336",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-05b8da4b5a4c4e18--edit2/4eda80d48a00c14e763c9e6f12e5162b4f57e619ef8ab16b78c39526c8807336",
+      "input_tokens": 1211,
+      "sentences": 6,
+      "source_hash": "ffed14d6a90f221f94be11288b477c0f27c6aa903d312be4b6670a3365937cb4",
+      "source_id": "nfe-biocite-05b8da4b5a4c4e18--edit2"
+    },
+    {
+      "cache_key": "501627abc78d3a82d5af144248e9a7f8b82bd7b8008ce11c9027f99de939a300",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-8ffb4183376a9b85--edit2/501627abc78d3a82d5af144248e9a7f8b82bd7b8008ce11c9027f99de939a300",
+      "input_tokens": 1170,
+      "sentences": 6,
+      "source_hash": "5705509cbcac3e7637f85c8378243899090f29abfeabedfe32967a445386036c",
+      "source_id": "nfe-biocite-8ffb4183376a9b85--edit2"
+    },
+    {
+      "cache_key": "197be0325cead61840600b3d046de42169b6301a0ec044a23d6eaaee27b0b2b7",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-7335a1f2e2ba290f--edit2/197be0325cead61840600b3d046de42169b6301a0ec044a23d6eaaee27b0b2b7",
+      "input_tokens": 1081,
+      "sentences": 6,
+      "source_hash": "294825465104cc424e923794f9ce536f4b7f36953f111022182ba7d641889c2a",
+      "source_id": "nfe-biocite-7335a1f2e2ba290f--edit2"
+    },
+    {
+      "cache_key": "fde3506c09f4aa6f870df333b73cc7f72bb65845815ebde71b40d04840e46a75",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-35be6d9841c63f5d--edit2/fde3506c09f4aa6f870df333b73cc7f72bb65845815ebde71b40d04840e46a75",
+      "input_tokens": 1166,
+      "sentences": 6,
+      "source_hash": "0ee25751d17e82c51fbdba00c14e31a986e97dc7a4d60a67ea8bf9e43365a4d6",
+      "source_id": "nfe-biocite-35be6d9841c63f5d--edit2"
+    },
+    {
+      "cache_key": "649bedc690834b624b68ffc4aa17a1408f8104b05d9cdfca13a515fa0dc5fc84",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-ae8fdf2f6fb11787--edit2/649bedc690834b624b68ffc4aa17a1408f8104b05d9cdfca13a515fa0dc5fc84",
+      "input_tokens": 1096,
+      "sentences": 6,
+      "source_hash": "b7d1ff63201634d430a60053a66409d0b739b9c0f1a1d9f4a237b6b02209ae21",
+      "source_id": "nfe-biocite-ae8fdf2f6fb11787--edit2"
+    },
+    {
+      "cache_key": "caf2f0b0c54eee7acf304d996862181d04af7755095bc385e997b6a941526cce",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-797f05940d2be719--edit2/caf2f0b0c54eee7acf304d996862181d04af7755095bc385e997b6a941526cce",
+      "input_tokens": 1212,
+      "sentences": 6,
+      "source_hash": "a47eb50a4de8dd7e76041090686b5c9f177e88687cd0c46373fc202116b66042",
+      "source_id": "nfe-biocite-797f05940d2be719--edit2"
+    },
+    {
+      "cache_key": "5a43a6be8c458080067a5247f575b20a07e7b3876d6788addf1682cbc663a134",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-0a9cad4d573d0c53--edit2/5a43a6be8c458080067a5247f575b20a07e7b3876d6788addf1682cbc663a134",
+      "input_tokens": 1250,
+      "sentences": 6,
+      "source_hash": "7ebacf2cc3ebb45c3f731bedfbd263af2812adda9b3b23936908df1a965ea017",
+      "source_id": "nfe-biocite-0a9cad4d573d0c53--edit2"
+    },
+    {
+      "cache_key": "0a14bc3c510fc3bbf2bc15a5569616e700d8bbb2a6770708c2e9a95b0c3fb16a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-98d63c61df340ae0--edit2/0a14bc3c510fc3bbf2bc15a5569616e700d8bbb2a6770708c2e9a95b0c3fb16a",
+      "input_tokens": 1184,
+      "sentences": 6,
+      "source_hash": "6fa54b94a6dc13fd677925ef32364b732535ff8559ec96f32d8b814e91eeee27",
+      "source_id": "nfe-biocite-98d63c61df340ae0--edit2"
+    },
+    {
+      "cache_key": "267c726d401f4866fa1589a5b5e9cf65ccfef1c44befd117544a83490f501edd",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-b6bdf00eb4334b50--edit2/267c726d401f4866fa1589a5b5e9cf65ccfef1c44befd117544a83490f501edd",
+      "input_tokens": 1193,
+      "sentences": 6,
+      "source_hash": "66b81ba5962a2373368f7b416c3774c5b5d23b7aa6cff89331e42ae283969763",
+      "source_id": "nfe-biocite-b6bdf00eb4334b50--edit2"
+    },
+    {
+      "cache_key": "4e59c80a369585a48e8aed3a5a4efcb99c7bf4191ba014c050235eaf5fb4c777",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-dcab46ec94b19fc6--edit2/4e59c80a369585a48e8aed3a5a4efcb99c7bf4191ba014c050235eaf5fb4c777",
+      "input_tokens": 1218,
+      "sentences": 6,
+      "source_hash": "b01fd2751c9f3b8c15b4ec0f6fd1cd88d347f89598f1d8a5d9066550a1b152ff",
+      "source_id": "nfe-biocite-dcab46ec94b19fc6--edit2"
+    },
+    {
+      "cache_key": "8fee34be8545dfad47f13aec970651854cb73b33d750b06dffc03a2b48b3bfcc",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-a51ab1550749948d--edit2/8fee34be8545dfad47f13aec970651854cb73b33d750b06dffc03a2b48b3bfcc",
+      "input_tokens": 1163,
+      "sentences": 6,
+      "source_hash": "f84bb5c14536bad013e25a480fe4bc949d0be70953c15350a66eae3bf184df67",
+      "source_id": "nfe-biocite-a51ab1550749948d--edit2"
+    },
+    {
+      "cache_key": "9cfdfe6d1e50964e925a2ce9a84d65f6c47d62f867bfdba4dc6d670ec7c456a5",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-758f58bd6b30013f--edit2/9cfdfe6d1e50964e925a2ce9a84d65f6c47d62f867bfdba4dc6d670ec7c456a5",
+      "input_tokens": 1243,
+      "sentences": 6,
+      "source_hash": "c70a4092d5a960277a17ac1c7ecbcc8aafaeada945aaf86aa9cf6d8e3b640cd9",
+      "source_id": "nfe-biocite-758f58bd6b30013f--edit2"
+    },
+    {
+      "cache_key": "6a9ecc05b32fc4cbb0dedbf8f381a2d1410db1e55ce72b3d1e35197f268fa1e9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-35bc368c6bed61bb--edit2/6a9ecc05b32fc4cbb0dedbf8f381a2d1410db1e55ce72b3d1e35197f268fa1e9",
+      "input_tokens": 1162,
+      "sentences": 6,
+      "source_hash": "086de40d4567b0f42c493ce4395272241ace0c73ea3277dce906cd80dfeaef05",
+      "source_id": "nfe-biocite-35bc368c6bed61bb--edit2"
+    },
+    {
+      "cache_key": "133933121f9fa7086cc307eef8fb40c538b64480c4ff14604b4c09b6863179cf",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-fdf33649c119aed6--edit2/133933121f9fa7086cc307eef8fb40c538b64480c4ff14604b4c09b6863179cf",
+      "input_tokens": 1413,
+      "sentences": 7,
+      "source_hash": "2db4296275319f763be1179cf5fc59d9799dfaedcac3e711a74bdf844af8a0d2",
+      "source_id": "nfe-biocite-fdf33649c119aed6--edit2"
+    },
+    {
+      "cache_key": "e9f648e03dd6813f146fe926c65d7f8ed62ac57d22a3092b7e792197556dfb90",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-4194fef654f02245--edit2/e9f648e03dd6813f146fe926c65d7f8ed62ac57d22a3092b7e792197556dfb90",
+      "input_tokens": 1018,
+      "sentences": 5,
+      "source_hash": "cf6f359f0fdbc07988d4d1c33992246bbb38820f8588bc4246d8a5749f05595d",
+      "source_id": "nfe-biocite-4194fef654f02245--edit2"
+    },
+    {
+      "cache_key": "11d413ce62dc80861fbca33d89b0a615ffc5f88a2f5e6a9f663542edd61f3fdf",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-7ae5c2349c496b3b--edit2/11d413ce62dc80861fbca33d89b0a615ffc5f88a2f5e6a9f663542edd61f3fdf",
+      "input_tokens": 1210,
+      "sentences": 6,
+      "source_hash": "5e88a45ec6f8381ef927825a19ce122737341b86affc566368b5b28bcb4148d0",
+      "source_id": "nfe-biocite-7ae5c2349c496b3b--edit2"
+    },
+    {
+      "cache_key": "e069895c19258e3ad1f0999482f93ec053d5259b420e291caffa677394cffbfe",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-2d57e15ed2da2c85--edit2/e069895c19258e3ad1f0999482f93ec053d5259b420e291caffa677394cffbfe",
+      "input_tokens": 1189,
+      "sentences": 6,
+      "source_hash": "775c22615ad46a0e33594a5d4d71416e5ffed64295d7dcaf893d87c87c8c2e39",
+      "source_id": "nfe-biocite-2d57e15ed2da2c85--edit2"
+    },
+    {
+      "cache_key": "6a13256986873eab1447094e4623f6848b02769d1e23521a1dcd7974a1608d76",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-e7594a35e76d424f--edit2/6a13256986873eab1447094e4623f6848b02769d1e23521a1dcd7974a1608d76",
+      "input_tokens": 1184,
+      "sentences": 6,
+      "source_hash": "1d8c0d80557c2de66e029e0b75ec59f1e73f4eebe08aadacb38523e4d5b62c53",
+      "source_id": "nfe-biocite-e7594a35e76d424f--edit2"
+    },
+    {
+      "cache_key": "ffdb0838bc2ffe9a2d6a046f1994f82a7c07519fe5a7418dfa02d4375f0f2b56",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-8c2211f88040dd08--edit2/ffdb0838bc2ffe9a2d6a046f1994f82a7c07519fe5a7418dfa02d4375f0f2b56",
+      "input_tokens": 1161,
+      "sentences": 6,
+      "source_hash": "c6a532a29907a8c6d7e06391839a9227071b0c26fd9c1abd2113563267469e1c",
+      "source_id": "nfe-biocite-8c2211f88040dd08--edit2"
+    },
+    {
+      "cache_key": "b47efaa66ae89188812af68502a6236963065e8019648ef7bcb65835eafe0e25",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-018a9c82c51dc868--edit2/b47efaa66ae89188812af68502a6236963065e8019648ef7bcb65835eafe0e25",
+      "input_tokens": 1025,
+      "sentences": 5,
+      "source_hash": "ed5a99709b3968d40bb794df58b606a90f0946580bedf05964b0b7bb4a1037ec",
+      "source_id": "nfe-biocite-018a9c82c51dc868--edit2"
+    },
+    {
+      "cache_key": "8756d0dc7cafa2fcdf6df422d6c5ed2a95a2b4726e783d0a370ed18c445064ee",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-c65d5cb98c95cff8--edit2/8756d0dc7cafa2fcdf6df422d6c5ed2a95a2b4726e783d0a370ed18c445064ee",
+      "input_tokens": 1207,
+      "sentences": 6,
+      "source_hash": "ac5c0d8e990aee2cf935b8e660ab0448864b40cb4ffd69de84e0e986072d9b63",
+      "source_id": "nfe-biocite-c65d5cb98c95cff8--edit2"
+    },
+    {
+      "cache_key": "6c6303b8e089e3a954c0e0df1f8e2f84500c1bc920d1b42877a27773b467ab93",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-bdad5006f56ba923--edit2/6c6303b8e089e3a954c0e0df1f8e2f84500c1bc920d1b42877a27773b467ab93",
+      "input_tokens": 1255,
+      "sentences": 6,
+      "source_hash": "a273b4af3ddf162473c24db32f450bd5092637d1ed5a0cc99e9c68d2db44bb28",
+      "source_id": "nfe-biocite-bdad5006f56ba923--edit2"
+    },
+    {
+      "cache_key": "2f45b36f276de6fde9e23b4c01f9ce0dd5a2899be42c7cda7c1c49b4f9ecb9e2",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-8bdbb17dac7110e0--edit2/2f45b36f276de6fde9e23b4c01f9ce0dd5a2899be42c7cda7c1c49b4f9ecb9e2",
+      "input_tokens": 1268,
+      "sentences": 6,
+      "source_hash": "380cb7082f0ac10e402570969c86d3781c4e1bb4bcc6471524cb7baf4bf863ce",
+      "source_id": "nfe-biocite-8bdbb17dac7110e0--edit2"
+    },
+    {
+      "cache_key": "177079f94046c5ca920b06c003ec1ea1741952a05c7bf72c0d17ed4df36288da",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-e41af4a09dc7eee8--edit2/177079f94046c5ca920b06c003ec1ea1741952a05c7bf72c0d17ed4df36288da",
+      "input_tokens": 1212,
+      "sentences": 6,
+      "source_hash": "d0ea26b62990874c35bb3b05f52b502c661c4a7c69da957092379de3f07d25db",
+      "source_id": "nfe-biocite-e41af4a09dc7eee8--edit2"
+    },
+    {
+      "cache_key": "020e5d8ddb6232dd61ee9f0902ff94ae7fd5dcfe2fe3133ff18cc3ed7d142d6c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-03df2aa1d5e81628--edit2/020e5d8ddb6232dd61ee9f0902ff94ae7fd5dcfe2fe3133ff18cc3ed7d142d6c",
+      "input_tokens": 1087,
+      "sentences": 6,
+      "source_hash": "b881335ad143c18dd753b4a84c2f0541cbbaa6948e0c0e44da0dcaa208c8fc99",
+      "source_id": "nfe-biocite-03df2aa1d5e81628--edit2"
+    },
+    {
+      "cache_key": "ed06d8026d68abe5c161cf900cbcbc72a343441a3cdab9433b7839e0561793f5",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-d71f4bbaa4d13414--edit2/ed06d8026d68abe5c161cf900cbcbc72a343441a3cdab9433b7839e0561793f5",
+      "input_tokens": 1166,
+      "sentences": 6,
+      "source_hash": "07f91af3eeb750eaf2741e4f43ea13f60d892adaa9f6d791a15dab49803d8ca9",
+      "source_id": "nfe-biocite-d71f4bbaa4d13414--edit2"
+    },
+    {
+      "cache_key": "1eb21ef24a95f11e3cb85262c981c2f954ca3c52e72eec130c7a9a1b48317f71",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-b8a28ceac245624a--edit2/1eb21ef24a95f11e3cb85262c981c2f954ca3c52e72eec130c7a9a1b48317f71",
+      "input_tokens": 1189,
+      "sentences": 6,
+      "source_hash": "162d4ea0648b99f6feddb28e72c25d0c783d108f883f1b1fd78ccbd3fdcf5302",
+      "source_id": "nfe-biocite-b8a28ceac245624a--edit2"
+    },
+    {
+      "cache_key": "1a4fa4c04b7b479a6c3c743e0345dd25e325bb67c5624fb50d70ffcaa3b4120d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-7987b797e693d50f--edit2/1a4fa4c04b7b479a6c3c743e0345dd25e325bb67c5624fb50d70ffcaa3b4120d",
+      "input_tokens": 1141,
+      "sentences": 6,
+      "source_hash": "8b4e64fdb4e9bd27f19d9156820dde010db72ef8e293486ca63b35ee50716a40",
+      "source_id": "nfe-biocite-7987b797e693d50f--edit2"
+    },
+    {
+      "cache_key": "0540f73785b65941df2f2d8f70ac6fc176991597f719baa550c660ee072b337b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-8c9086f572c674d3--edit2/0540f73785b65941df2f2d8f70ac6fc176991597f719baa550c660ee072b337b",
+      "input_tokens": 1145,
+      "sentences": 6,
+      "source_hash": "c688bb142bcbaa2e48b5e8fe194dc8a5f6833baf8475f9894d546062d07e0ce3",
+      "source_id": "nfe-biocite-8c9086f572c674d3--edit2"
+    },
+    {
+      "cache_key": "467f456598f2a3e99ef5eca98fb03337fac794766820914c1f14ead6306e9997",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-f6d827f2b415170d--edit2/467f456598f2a3e99ef5eca98fb03337fac794766820914c1f14ead6306e9997",
+      "input_tokens": 1178,
+      "sentences": 6,
+      "source_hash": "4380d6f86030de06dbccebd4fe22663424112ffdb7135ae3c81cc79a83f3656f",
+      "source_id": "nfe-biocite-f6d827f2b415170d--edit2"
+    },
+    {
+      "cache_key": "88c8424e60a61b2d02897eafcfb5f9cfd790a02399c421ea7c780529a10fa1fe",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-1a9d9eae283ce91a--edit2/88c8424e60a61b2d02897eafcfb5f9cfd790a02399c421ea7c780529a10fa1fe",
+      "input_tokens": 1185,
+      "sentences": 6,
+      "source_hash": "25a2357c5cd5dcfe3ec4316547e935faf9ddb4a40aeab559f110c0448c711779",
+      "source_id": "nfe-biocite-1a9d9eae283ce91a--edit2"
+    },
+    {
+      "cache_key": "73c29015e6623f84ea7fde2780ff3f2e64d769cff6cc1fa9173eb23d11b2ede1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-620c7af830f7441d--edit2/73c29015e6623f84ea7fde2780ff3f2e64d769cff6cc1fa9173eb23d11b2ede1",
+      "input_tokens": 1233,
+      "sentences": 6,
+      "source_hash": "95be9aa2b229bad9a8d0162c4d543dfd71616be086e399d22704415c905cea9f",
+      "source_id": "nfe-biocite-620c7af830f7441d--edit2"
+    },
+    {
+      "cache_key": "3efe0615f8f24d5ffc88ddf0f0261ada46c5ebb8af6bc2ad61892431c09e461c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-0fd9be4ebe368cd2--edit2/3efe0615f8f24d5ffc88ddf0f0261ada46c5ebb8af6bc2ad61892431c09e461c",
+      "input_tokens": 1136,
+      "sentences": 6,
+      "source_hash": "fb7eacabbc7b495c73e556c96ed860fb71a500633baaec89b93732cf4a7648d7",
+      "source_id": "nfe-biocite-0fd9be4ebe368cd2--edit2"
+    },
+    {
+      "cache_key": "612b455e49a55b2799d3c0b7433b109ef91b74fef557e91114bfb327a9dfb5c0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-0608e99517da23a5--edit2/612b455e49a55b2799d3c0b7433b109ef91b74fef557e91114bfb327a9dfb5c0",
+      "input_tokens": 1256,
+      "sentences": 6,
+      "source_hash": "ced8aba0dfe2683cc6d085f062c02b5d9d8e18cdfa2529a5c314adb4bfd44894",
+      "source_id": "nfe-biocite-0608e99517da23a5--edit2"
+    },
+    {
+      "cache_key": "e94e5ce729927a60b5a716d95fd8b157664eed32ea7b5278a6912b3d1c17cc06",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-c44a5349aa1480b1--edit3/e94e5ce729927a60b5a716d95fd8b157664eed32ea7b5278a6912b3d1c17cc06",
+      "input_tokens": 1156,
+      "sentences": 6,
+      "source_hash": "398c62d0bb5c89ad5525d27f307b2e763a3802bc7ccca61f5725a8092bb187c2",
+      "source_id": "nfe-biocite-c44a5349aa1480b1--edit3"
+    },
+    {
+      "cache_key": "b454f277c37d6b4ee31ba3a2e57162ca1cffa7fa5567e20752eed3db9775fcac",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-9b478494b2cdeb04--edit3/b454f277c37d6b4ee31ba3a2e57162ca1cffa7fa5567e20752eed3db9775fcac",
+      "input_tokens": 1112,
+      "sentences": 6,
+      "source_hash": "681df22729378470ac6f3c9f4cb4e4f316f7c2bff33ac0681db0606901c38c36",
+      "source_id": "nfe-biocite-9b478494b2cdeb04--edit3"
+    },
+    {
+      "cache_key": "62c3a1e4c5a4954214a07aeef1a1bac533889f93c161f6392a0fda768c2ba9ea",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-689095c902cf00d8--edit3/62c3a1e4c5a4954214a07aeef1a1bac533889f93c161f6392a0fda768c2ba9ea",
+      "input_tokens": 1173,
+      "sentences": 6,
+      "source_hash": "e5ed9c236ec5187bc19d4a08ef109df4e6940c2663c1e9ddc7b63ed8fb6f503f",
+      "source_id": "nfe-biocite-689095c902cf00d8--edit3"
+    },
+    {
+      "cache_key": "496693db69ef7fcb23687b8a72a9d85b22e954e218fc9b586c3b04943d9fa287",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-98e4ebed5ece3d5a--edit3/496693db69ef7fcb23687b8a72a9d85b22e954e218fc9b586c3b04943d9fa287",
+      "input_tokens": 1120,
+      "sentences": 6,
+      "source_hash": "1432cbdaa82361b3d7ee83b88eb25381b3af077987021bc1fc464032284a2626",
+      "source_id": "nfe-biocite-98e4ebed5ece3d5a--edit3"
+    },
+    {
+      "cache_key": "f85131bca5ce04ddc41dc1e3ba6c894d7bc31578f146e393ab370fbb5ad03f40",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-bff431cca1572761--edit3/f85131bca5ce04ddc41dc1e3ba6c894d7bc31578f146e393ab370fbb5ad03f40",
+      "input_tokens": 1248,
+      "sentences": 6,
+      "source_hash": "7e21c12dc72cef746795bbcdafa7bfaef8911042abf70fd62558f18cde54b2aa",
+      "source_id": "nfe-biocite-bff431cca1572761--edit3"
+    },
+    {
+      "cache_key": "86c10f94260a89605c8c3ee415e56061b7ece5559e8b1dec494af398bb44b901",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-5293017834800dd1--edit3/86c10f94260a89605c8c3ee415e56061b7ece5559e8b1dec494af398bb44b901",
+      "input_tokens": 1138,
+      "sentences": 6,
+      "source_hash": "1304cd26052744a256cd78735a4160ba20991821094dd3de3e2b16b5c9673830",
+      "source_id": "nfe-biocite-5293017834800dd1--edit3"
+    },
+    {
+      "cache_key": "effc1ff8b9bfd3e7e1ab4a65c3c1c58cd7a45ddb9057b97e226ac5e9b4d8d673",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-de58ee2cfc646c4b--edit3/effc1ff8b9bfd3e7e1ab4a65c3c1c58cd7a45ddb9057b97e226ac5e9b4d8d673",
+      "input_tokens": 1164,
+      "sentences": 6,
+      "source_hash": "2638cfe8b52a51ecf757e1af22d0107a2618e4ee55bba57f1721c9ecb1bdc3fd",
+      "source_id": "nfe-biocite-de58ee2cfc646c4b--edit3"
+    },
+    {
+      "cache_key": "a64efcfc7843f854efb7fab6c0c767233d37e2e9d7ac3a134063a0564bfaebaf",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-857fe2288a1ad470--edit3/a64efcfc7843f854efb7fab6c0c767233d37e2e9d7ac3a134063a0564bfaebaf",
+      "input_tokens": 1047,
+      "sentences": 5,
+      "source_hash": "8c3cfcaad61493f028df152a4f4de69dc1dea76c7ef7f84d269bf3829464e0c7",
+      "source_id": "nfe-biocite-857fe2288a1ad470--edit3"
+    },
+    {
+      "cache_key": "22a56ba2e69a398de9d6fd17db7ce34d0576a73ea4dc015402927ed4d6e77d85",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-cd00e12b11a17213--edit3/22a56ba2e69a398de9d6fd17db7ce34d0576a73ea4dc015402927ed4d6e77d85",
+      "input_tokens": 1185,
+      "sentences": 6,
+      "source_hash": "1a2adae1c6c2bc4ae46795eb921109cea4df526abecdb3b97ad8132d3cf44034",
+      "source_id": "nfe-biocite-cd00e12b11a17213--edit3"
+    },
+    {
+      "cache_key": "bb741196751746073b4455004e1519796e5ccc9833a06afa1523d7192ca294b7",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-e8681778251e3489--edit3/bb741196751746073b4455004e1519796e5ccc9833a06afa1523d7192ca294b7",
+      "input_tokens": 1151,
+      "sentences": 6,
+      "source_hash": "3b09e3334cc0c0ee441b0d97e492fd484addf974f06113dbda9e433e3f3b38ed",
+      "source_id": "nfe-biocite-e8681778251e3489--edit3"
+    },
+    {
+      "cache_key": "95c6593da47b7a93dbee6ec2580acb02c14cf5b2ed04d5cc4b6da6768493b233",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-cc2dd9992573130a--edit3/95c6593da47b7a93dbee6ec2580acb02c14cf5b2ed04d5cc4b6da6768493b233",
+      "input_tokens": 1157,
+      "sentences": 6,
+      "source_hash": "330dd213d0116b5d15d38c9aac1493bd2d06cc57954468fb358e7d20d12d45fb",
+      "source_id": "nfe-biocite-cc2dd9992573130a--edit3"
+    },
+    {
+      "cache_key": "02d809d7a7a9a5d92b931f01f253f627dc28d4d303f2e4aa33450c676128f553",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-dd6b5b4d1d7f8892--edit3/02d809d7a7a9a5d92b931f01f253f627dc28d4d303f2e4aa33450c676128f553",
+      "input_tokens": 1130,
+      "sentences": 6,
+      "source_hash": "f7748c6848be593bc2f387e3f1af15bee0dc63080b1d52552ad6a11728b7bf1d",
+      "source_id": "nfe-biocite-dd6b5b4d1d7f8892--edit3"
+    },
+    {
+      "cache_key": "9872ee2fae38cc5f82b7a09c7ebf569a2cfbc72dd8df11494d94f6564202d4c8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-4393cca355294a8c--edit3/9872ee2fae38cc5f82b7a09c7ebf569a2cfbc72dd8df11494d94f6564202d4c8",
+      "input_tokens": 1226,
+      "sentences": 6,
+      "source_hash": "a58ca781e5cfec31cb860fa7da6290fee8ed841d87a71c4265921dd01257b705",
+      "source_id": "nfe-biocite-4393cca355294a8c--edit3"
+    },
+    {
+      "cache_key": "a62c7fdda03d0fd999d431a48744dbf74604c54a3b5edf7fba6c262fd65eee87",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-3cc700e382cd23d4--edit3/a62c7fdda03d0fd999d431a48744dbf74604c54a3b5edf7fba6c262fd65eee87",
+      "input_tokens": 1197,
+      "sentences": 6,
+      "source_hash": "0fe9dc6e633bc9fa3834e0cd232b9da187da1d1803924c7c91991123713c2c74",
+      "source_id": "nfe-biocite-3cc700e382cd23d4--edit3"
+    },
+    {
+      "cache_key": "80fde11b8d0231fe5441f349cad0e4aa0c6ce73897c3336af4c6cbaba5904df5",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-9e266438cb7c7acb--edit3/80fde11b8d0231fe5441f349cad0e4aa0c6ce73897c3336af4c6cbaba5904df5",
+      "input_tokens": 1216,
+      "sentences": 6,
+      "source_hash": "ad35b08bc9ba1a678b666ab285832ef939193ebf19b1d001b44f35f0e076e60c",
+      "source_id": "nfe-biocite-9e266438cb7c7acb--edit3"
+    },
+    {
+      "cache_key": "f3d84619cdb5ab857b112c957340370789aca08094a9683dc6a0312bd611a6d5",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-85f512d8bc24bab4--edit3/f3d84619cdb5ab857b112c957340370789aca08094a9683dc6a0312bd611a6d5",
+      "input_tokens": 1225,
+      "sentences": 6,
+      "source_hash": "fc699bb53974cc8fa9cb8cd3e4a56211e1d3c646cfa4d5134080672286edb6d4",
+      "source_id": "nfe-biocite-85f512d8bc24bab4--edit3"
+    },
+    {
+      "cache_key": "01ddcd892b3ea22fe9bf06422391731bbc5443db88e8fd1b3d797f422fd21816",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-4af00b5238bcd85d--edit3/01ddcd892b3ea22fe9bf06422391731bbc5443db88e8fd1b3d797f422fd21816",
+      "input_tokens": 1194,
+      "sentences": 6,
+      "source_hash": "6c8bfcf75b450439b33d8befa47f65eadc9326d267d395f83676fe671e89dcd6",
+      "source_id": "nfe-biocite-4af00b5238bcd85d--edit3"
+    },
+    {
+      "cache_key": "ec6b7c2ef32e41e2160248b414c2ddba781248d8e1fce1c6e625aaf49ad22d3d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-9433ca1da415d80a--edit3/ec6b7c2ef32e41e2160248b414c2ddba781248d8e1fce1c6e625aaf49ad22d3d",
+      "input_tokens": 1178,
+      "sentences": 6,
+      "source_hash": "6d90143a971250a6bf74b347427164c6c48141f2ead4405357be63521276abfe",
+      "source_id": "nfe-biocite-9433ca1da415d80a--edit3"
+    },
+    {
+      "cache_key": "02478f4c36681301139e38e8751b8f6fa76db6e9a2c7e7c15a103d728fd7dce3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-0ae54e265403f3b9--edit3/02478f4c36681301139e38e8751b8f6fa76db6e9a2c7e7c15a103d728fd7dce3",
+      "input_tokens": 1147,
+      "sentences": 6,
+      "source_hash": "c462b16c7194d7d4790f87f7fa74ae503931b9ddde7afb93157dd2e742990a6d",
+      "source_id": "nfe-biocite-0ae54e265403f3b9--edit3"
+    },
+    {
+      "cache_key": "8f60cacc9e4d830dd1352c81fdf54d5c2210b31a4235649748288b3ee9d4337d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-32ea12070c470545--edit3/8f60cacc9e4d830dd1352c81fdf54d5c2210b31a4235649748288b3ee9d4337d",
+      "input_tokens": 1175,
+      "sentences": 6,
+      "source_hash": "92b32e437a67fd796a93f53af00d8bd5864f98ccacb00aef51af5aa6185909b8",
+      "source_id": "nfe-biocite-32ea12070c470545--edit3"
+    },
+    {
+      "cache_key": "0a7f50b792ee82848351b43846a558c19beeaf2985e58f8d84ea970b6deddb02",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-070d227b751ca8ee--edit3/0a7f50b792ee82848351b43846a558c19beeaf2985e58f8d84ea970b6deddb02",
+      "input_tokens": 1163,
+      "sentences": 6,
+      "source_hash": "40b4590bd49886d82b7742c9ba5607cc844d1186da6631844c8a1fb3f9bf8238",
+      "source_id": "nfe-biocite-070d227b751ca8ee--edit3"
+    },
+    {
+      "cache_key": "55a985bb50043060c08639f910b643b3ecccf788194d949bcaa73c5f653403df",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-c71121f3d1bc03c5--edit3/55a985bb50043060c08639f910b643b3ecccf788194d949bcaa73c5f653403df",
+      "input_tokens": 1176,
+      "sentences": 6,
+      "source_hash": "75a8c641f07054c4588d0e0a79447a8edfd07bbe5d6bf9631e6ab9c6606da3b1",
+      "source_id": "nfe-biocite-c71121f3d1bc03c5--edit3"
+    },
+    {
+      "cache_key": "cd55d2a1857fdd66ba9ad1c79c92a7e84a17ca8d1037cf724f017e1c51eb4ff9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-df2f364a1ebb0f4f--edit3/cd55d2a1857fdd66ba9ad1c79c92a7e84a17ca8d1037cf724f017e1c51eb4ff9",
+      "input_tokens": 1257,
+      "sentences": 6,
+      "source_hash": "7171481dbfd550b909f41319a183a358bf8fea8b92e4eab046655968afbd44bd",
+      "source_id": "nfe-biocite-df2f364a1ebb0f4f--edit3"
+    },
+    {
+      "cache_key": "fbb23504e4e967c635c72157bcebab7d1776d0ab086c354d7f78958bab142a83",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-7875e2f25c88c72f--edit3/fbb23504e4e967c635c72157bcebab7d1776d0ab086c354d7f78958bab142a83",
+      "input_tokens": 1193,
+      "sentences": 6,
+      "source_hash": "cdb86658bb7172defbd2b583a9553fdf48700fbe6893edad30542cd43eb6e6ad",
+      "source_id": "nfe-biocite-7875e2f25c88c72f--edit3"
+    },
+    {
+      "cache_key": "302280995f6e82a3e92ce222940b6be55c758f1594f4c40459bb2affb49df00a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-45a7bfba0512781c--edit3/302280995f6e82a3e92ce222940b6be55c758f1594f4c40459bb2affb49df00a",
+      "input_tokens": 1437,
+      "sentences": 7,
+      "source_hash": "f94dc907c68bd4c7f9a0526fd0e359a8710f72893ea1ca59641d21c706839d84",
+      "source_id": "nfe-biocite-45a7bfba0512781c--edit3"
+    },
+    {
+      "cache_key": "eaab7edff00efc5cd2103a7fe45be8fd186135774900338efef5dd469d9ca43b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-69ae3a7b1ab3d81d--edit3/eaab7edff00efc5cd2103a7fe45be8fd186135774900338efef5dd469d9ca43b",
+      "input_tokens": 1138,
+      "sentences": 6,
+      "source_hash": "af0a0632694024ae148baba5eafa42f2d1180b1581549aadcf4d5a36702b006d",
+      "source_id": "nfe-biocite-69ae3a7b1ab3d81d--edit3"
+    },
+    {
+      "cache_key": "595ad92af1f90e146fb6d9346685c71e55dabd0f99a5512aa1d571b0a76ae03f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-fef402bc6275e561--edit3/595ad92af1f90e146fb6d9346685c71e55dabd0f99a5512aa1d571b0a76ae03f",
+      "input_tokens": 1152,
+      "sentences": 6,
+      "source_hash": "d4243df39e992f8fbe96570d8443049501a219447e15a23004e2368d830f5e1f",
+      "source_id": "nfe-biocite-fef402bc6275e561--edit3"
+    },
+    {
+      "cache_key": "993fe96f71d952de070db53d013f0a1455370ee5639073caac22214a17348a1a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-2f5fb7e7147774d5--edit3/993fe96f71d952de070db53d013f0a1455370ee5639073caac22214a17348a1a",
+      "input_tokens": 1181,
+      "sentences": 6,
+      "source_hash": "5b766280bab10ef7c970468af70dc5efb4e067d94789ad4f0b28e275eb5be868",
+      "source_id": "nfe-biocite-2f5fb7e7147774d5--edit3"
+    },
+    {
+      "cache_key": "09144e625139891c500bbe003eafa1ae5688e46dbffbfefa868a53a0e1e297b8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-88a076701f55c37f--edit3/09144e625139891c500bbe003eafa1ae5688e46dbffbfefa868a53a0e1e297b8",
+      "input_tokens": 1166,
+      "sentences": 6,
+      "source_hash": "111151dc137eb14294b4e595aff4bee6595da0bfa15ea3ee380712972028cde1",
+      "source_id": "nfe-biocite-88a076701f55c37f--edit3"
+    },
+    {
+      "cache_key": "b701bf020c08e11fde72f38589acbd750e6b754a6151352b335a7f841792b532",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-67ec284eaaec0c4f--edit3/b701bf020c08e11fde72f38589acbd750e6b754a6151352b335a7f841792b532",
+      "input_tokens": 1431,
+      "sentences": 7,
+      "source_hash": "7d98b59469e85a2e339ae74168e4dc71092c89acfaa87452608f8b2901dd36c1",
+      "source_id": "nfe-biocite-67ec284eaaec0c4f--edit3"
+    },
+    {
+      "cache_key": "8a175b24a273717003ede8309c6fe71578b8d61945b026aec86cdea73c48e7a2",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-05b8da4b5a4c4e18--edit3/8a175b24a273717003ede8309c6fe71578b8d61945b026aec86cdea73c48e7a2",
+      "input_tokens": 1217,
+      "sentences": 6,
+      "source_hash": "69787562fbace631a93f2741d38116bb1ef76ede8c4044be9f74d065937327c8",
+      "source_id": "nfe-biocite-05b8da4b5a4c4e18--edit3"
+    },
+    {
+      "cache_key": "75b6eb4ffc32ac8496f64b8258ebd47c4aa9dbe7f48ed29a63eaa08fd8a49160",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-8ffb4183376a9b85--edit3/75b6eb4ffc32ac8496f64b8258ebd47c4aa9dbe7f48ed29a63eaa08fd8a49160",
+      "input_tokens": 1170,
+      "sentences": 6,
+      "source_hash": "423fab92d83eb4008bfd72b9a497982f78a24add9e00d4df4db71bd1534bada7",
+      "source_id": "nfe-biocite-8ffb4183376a9b85--edit3"
+    },
+    {
+      "cache_key": "5cbb8d21d1ee4113bfff28bb8eb4bbd41dc0ca227ea4aa51d2e9cfbfe043a78e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-7335a1f2e2ba290f--edit3/5cbb8d21d1ee4113bfff28bb8eb4bbd41dc0ca227ea4aa51d2e9cfbfe043a78e",
+      "input_tokens": 1081,
+      "sentences": 6,
+      "source_hash": "fed7abb1d3f42a24d6b521e678c9cb093b8d7516967b821da26542d0dbb7a00a",
+      "source_id": "nfe-biocite-7335a1f2e2ba290f--edit3"
+    },
+    {
+      "cache_key": "32f6af45662e184849017185aaf31d544a591132ada233d50af3e648b13c90d4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-35be6d9841c63f5d--edit3/32f6af45662e184849017185aaf31d544a591132ada233d50af3e648b13c90d4",
+      "input_tokens": 1166,
+      "sentences": 6,
+      "source_hash": "0b3610176afbfbfe5556eea27cee48937db0fa95ab071a0e025fd401ab2cf9c4",
+      "source_id": "nfe-biocite-35be6d9841c63f5d--edit3"
+    },
+    {
+      "cache_key": "23e28f626b07a25b7008982fbf3b8e581b06997718d26732c6dd30e1ab89249f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-ae8fdf2f6fb11787--edit3/23e28f626b07a25b7008982fbf3b8e581b06997718d26732c6dd30e1ab89249f",
+      "input_tokens": 1118,
+      "sentences": 6,
+      "source_hash": "cfb5a3dd2f638b917f15b74859385f868b73f503be1f35bd91cb93bdf0435f51",
+      "source_id": "nfe-biocite-ae8fdf2f6fb11787--edit3"
+    },
+    {
+      "cache_key": "a82023713633e38b424b70455efdb587cb8d40fc6581abc935d8d36a57e65ff7",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-797f05940d2be719--edit3/a82023713633e38b424b70455efdb587cb8d40fc6581abc935d8d36a57e65ff7",
+      "input_tokens": 1212,
+      "sentences": 6,
+      "source_hash": "94181323580a794eea50923ddfb8985eb9fcd7a535f2a3e972c9b27ea49464c6",
+      "source_id": "nfe-biocite-797f05940d2be719--edit3"
+    },
+    {
+      "cache_key": "863f69c7269e704d9365a278344d0a2e1db850333bad2c01bd3df2a72a08824c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-0a9cad4d573d0c53--edit3/863f69c7269e704d9365a278344d0a2e1db850333bad2c01bd3df2a72a08824c",
+      "input_tokens": 1250,
+      "sentences": 6,
+      "source_hash": "4ac4702455744bf9bc31df678c38c7a6f53cb689faacc427323d74dd69e3742a",
+      "source_id": "nfe-biocite-0a9cad4d573d0c53--edit3"
+    },
+    {
+      "cache_key": "c65013cb044d84aed4ede240e3ac29256b1f3270c93e600f0544f189cb6d3f42",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-98d63c61df340ae0--edit3/c65013cb044d84aed4ede240e3ac29256b1f3270c93e600f0544f189cb6d3f42",
+      "input_tokens": 1184,
+      "sentences": 6,
+      "source_hash": "9a59738066b43ef33afbcae48a2812b06b1998deaa6d83511c7ea055d3cc6d86",
+      "source_id": "nfe-biocite-98d63c61df340ae0--edit3"
+    },
+    {
+      "cache_key": "9098f27a4a2bdfde0fb5988e4ef568d5b720237e89043a171572335e751ef7cf",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-b6bdf00eb4334b50--edit3/9098f27a4a2bdfde0fb5988e4ef568d5b720237e89043a171572335e751ef7cf",
+      "input_tokens": 1193,
+      "sentences": 6,
+      "source_hash": "40dc83422c9142534fa1ce2c4d28b8d67f5d70f5c88ad005a23243b406f9fca0",
+      "source_id": "nfe-biocite-b6bdf00eb4334b50--edit3"
+    },
+    {
+      "cache_key": "8ffb6ea80a928a60a747a4aee16d0ff63949b066219570b3a6df0d1224c081fc",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-dcab46ec94b19fc6--edit3/8ffb6ea80a928a60a747a4aee16d0ff63949b066219570b3a6df0d1224c081fc",
+      "input_tokens": 1211,
+      "sentences": 6,
+      "source_hash": "e260931548c045030dc30fd327f82d2a5e1b2c2329a5f546b76b73a4b8f28976",
+      "source_id": "nfe-biocite-dcab46ec94b19fc6--edit3"
+    },
+    {
+      "cache_key": "25b9cb833c4270061a4bb32c6503e8c306c69f008e478b7d9d634ce33b07b3d1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-a51ab1550749948d--edit3/25b9cb833c4270061a4bb32c6503e8c306c69f008e478b7d9d634ce33b07b3d1",
+      "input_tokens": 1167,
+      "sentences": 6,
+      "source_hash": "9ca9a4d302f1265b046509bef08a386dbbe61d844f16283a14c417dc53fc6e12",
+      "source_id": "nfe-biocite-a51ab1550749948d--edit3"
+    },
+    {
+      "cache_key": "30d29d234888ba4ec3fbf093c9f15ab7dc37dd55c3e9ce1b6358b18a4ac254e9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-758f58bd6b30013f--edit3/30d29d234888ba4ec3fbf093c9f15ab7dc37dd55c3e9ce1b6358b18a4ac254e9",
+      "input_tokens": 1208,
+      "sentences": 6,
+      "source_hash": "1b6e4e22efa4262cf1997adb603b684cdf304ed987056a5d3c84eacd15259a8e",
+      "source_id": "nfe-biocite-758f58bd6b30013f--edit3"
+    },
+    {
+      "cache_key": "adc7608a58ef445e81a12f09706766c2ddbd0312f9eaccf6890fd21cfd45c714",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-35bc368c6bed61bb--edit3/adc7608a58ef445e81a12f09706766c2ddbd0312f9eaccf6890fd21cfd45c714",
+      "input_tokens": 1170,
+      "sentences": 6,
+      "source_hash": "37aeaa57db78c3e8980a46028a5a8383c5580655dd6e902ea024f167e504db19",
+      "source_id": "nfe-biocite-35bc368c6bed61bb--edit3"
+    },
+    {
+      "cache_key": "56f8fa6e79b4b48acd5fafd9b65c0614a64f911002a080975e0f14591283317b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-fdf33649c119aed6--edit3/56f8fa6e79b4b48acd5fafd9b65c0614a64f911002a080975e0f14591283317b",
+      "input_tokens": 1406,
+      "sentences": 7,
+      "source_hash": "29d8255ad67fb8b9a32ef36fb6013c5e9f40d7af2f1ec8aa9445fd0a6ebe86f6",
+      "source_id": "nfe-biocite-fdf33649c119aed6--edit3"
+    },
+    {
+      "cache_key": "6160a7ecaaa628c21129c2fadfa953230217ed05df9eb7f8bbfa55117d9729d9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-4194fef654f02245--edit3/6160a7ecaaa628c21129c2fadfa953230217ed05df9eb7f8bbfa55117d9729d9",
+      "input_tokens": 983,
+      "sentences": 5,
+      "source_hash": "0fc44b3e5c601c9ad504659de3760d9d6f3041c42023e081176c8ef1a6c97794",
+      "source_id": "nfe-biocite-4194fef654f02245--edit3"
+    },
+    {
+      "cache_key": "543da689d175795e5e14e2318bee768ddc876394920c8fd7fdacdb2d4e1bbec4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-7ae5c2349c496b3b--edit3/543da689d175795e5e14e2318bee768ddc876394920c8fd7fdacdb2d4e1bbec4",
+      "input_tokens": 1205,
+      "sentences": 6,
+      "source_hash": "01588d5bbf610f8527ec97646ad7129c925bbc64ee38f4138c576f30307a5d2a",
+      "source_id": "nfe-biocite-7ae5c2349c496b3b--edit3"
+    },
+    {
+      "cache_key": "ae152080de96bf88e2d151864f9027228c9f5a3e8535da3a3ea61d674fdb6378",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-2d57e15ed2da2c85--edit3/ae152080de96bf88e2d151864f9027228c9f5a3e8535da3a3ea61d674fdb6378",
+      "input_tokens": 1203,
+      "sentences": 6,
+      "source_hash": "3a498b55e6ee79d21727e588d5edceb4faa75bf4dd2ee654d5f27ac400730602",
+      "source_id": "nfe-biocite-2d57e15ed2da2c85--edit3"
+    },
+    {
+      "cache_key": "d66c7b1f289444d33475d7741497ee202c61d81e357bb247568a5c0e0aea0791",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-e7594a35e76d424f--edit3/d66c7b1f289444d33475d7741497ee202c61d81e357bb247568a5c0e0aea0791",
+      "input_tokens": 1186,
+      "sentences": 6,
+      "source_hash": "968a10a7fd1fdd2912e3efd15d70dd5465dff6de44f9b3f8632d85aff05d2902",
+      "source_id": "nfe-biocite-e7594a35e76d424f--edit3"
+    },
+    {
+      "cache_key": "2368fd0dcbd58561eb3ec59332283053d80847bc5a5af668b89d2e049e273aa1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-8c2211f88040dd08--edit3/2368fd0dcbd58561eb3ec59332283053d80847bc5a5af668b89d2e049e273aa1",
+      "input_tokens": 1161,
+      "sentences": 6,
+      "source_hash": "07f142d56fc1e757a50cbe7ddf26dfb4e7471bfc6e3e347475920dd691808b19",
+      "source_id": "nfe-biocite-8c2211f88040dd08--edit3"
+    },
+    {
+      "cache_key": "80125486d1448e979cbd8f53e897587d61ca1716e7435207274205a905b2dbd2",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-018a9c82c51dc868--edit3/80125486d1448e979cbd8f53e897587d61ca1716e7435207274205a905b2dbd2",
+      "input_tokens": 1030,
+      "sentences": 5,
+      "source_hash": "24b78d3f11c13cdac81400ce141629cce3e30e833a4e2a85b74a7be8e6b03a53",
+      "source_id": "nfe-biocite-018a9c82c51dc868--edit3"
+    },
+    {
+      "cache_key": "811887b6535e9e15442f92b233e326df6267c6a5e8e1d59bc70e723c12309637",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-c65d5cb98c95cff8--edit3/811887b6535e9e15442f92b233e326df6267c6a5e8e1d59bc70e723c12309637",
+      "input_tokens": 1259,
+      "sentences": 6,
+      "source_hash": "a66633d70bf41774c5f55adb6982262e594aa963b9fea7963229165599d15fae",
+      "source_id": "nfe-biocite-c65d5cb98c95cff8--edit3"
+    },
+    {
+      "cache_key": "9252c3a3f5b152536f4b48624a368197e8375a6c9e448ed0a9b19e69f95de85c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-bdad5006f56ba923--edit3/9252c3a3f5b152536f4b48624a368197e8375a6c9e448ed0a9b19e69f95de85c",
+      "input_tokens": 1255,
+      "sentences": 6,
+      "source_hash": "7bedf4f950686ea7c194b688024e88cbd2fca43b6048f348dcc0571e92d03ba4",
+      "source_id": "nfe-biocite-bdad5006f56ba923--edit3"
+    },
+    {
+      "cache_key": "4c0a947cb5c696c940a9543c49b2c2dd742042409c8cef7130db6585076a8f47",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-8bdbb17dac7110e0--edit3/4c0a947cb5c696c940a9543c49b2c2dd742042409c8cef7130db6585076a8f47",
+      "input_tokens": 1268,
+      "sentences": 6,
+      "source_hash": "60bbc155ae861ed8f1afd99f992dc23324418f70980da7ee7761a17095205000",
+      "source_id": "nfe-biocite-8bdbb17dac7110e0--edit3"
+    },
+    {
+      "cache_key": "abec81acc08103526a3282fa61872100b26858a1c5ecdbf93ff280f832205183",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-e41af4a09dc7eee8--edit3/abec81acc08103526a3282fa61872100b26858a1c5ecdbf93ff280f832205183",
+      "input_tokens": 1218,
+      "sentences": 6,
+      "source_hash": "d999a8a7a4c963af0b334656bb2953d3d5fd255dc9926533768163baaf0a99ee",
+      "source_id": "nfe-biocite-e41af4a09dc7eee8--edit3"
+    },
+    {
+      "cache_key": "0a12953eb2930924e395a5f5c480945bd7199abda965b39d8a2612c1e0514b6f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-03df2aa1d5e81628--edit3/0a12953eb2930924e395a5f5c480945bd7199abda965b39d8a2612c1e0514b6f",
+      "input_tokens": 1089,
+      "sentences": 6,
+      "source_hash": "d2936b8469f5af9322aaba35ed2b874595e23c6ca1af1fa5d89389be3e4230d4",
+      "source_id": "nfe-biocite-03df2aa1d5e81628--edit3"
+    },
+    {
+      "cache_key": "fe4d7a77559907e44b31a3c2c3d253a184bc7c6035e447002d1c83ea36fa3b76",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-d71f4bbaa4d13414--edit3/fe4d7a77559907e44b31a3c2c3d253a184bc7c6035e447002d1c83ea36fa3b76",
+      "input_tokens": 1173,
+      "sentences": 6,
+      "source_hash": "c068b57c8e26e69e6cee7f513b249699fe3c4a95b5d4837207fae28c8d1276cf",
+      "source_id": "nfe-biocite-d71f4bbaa4d13414--edit3"
+    },
+    {
+      "cache_key": "4f7f414d829bf308cac7f4b9d18929a9e90a7e1385e97e8f1700bbf02f6412aa",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-b8a28ceac245624a--edit3/4f7f414d829bf308cac7f4b9d18929a9e90a7e1385e97e8f1700bbf02f6412aa",
+      "input_tokens": 1183,
+      "sentences": 6,
+      "source_hash": "7005902947657d1a89bd86691d68f2f264cf784b4accff3d45940a1facc93b17",
+      "source_id": "nfe-biocite-b8a28ceac245624a--edit3"
+    },
+    {
+      "cache_key": "f58146e179c78e63d71954a2d5d6c80544e97719b72112797776809f25671d3d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-7987b797e693d50f--edit3/f58146e179c78e63d71954a2d5d6c80544e97719b72112797776809f25671d3d",
+      "input_tokens": 1147,
+      "sentences": 6,
+      "source_hash": "1c65d99040ab865ae701a3b3ec8c0cb054ded74671abdc1a98609f3425000ad4",
+      "source_id": "nfe-biocite-7987b797e693d50f--edit3"
+    },
+    {
+      "cache_key": "9ae443e6b736c4837abf268a189857037c103c001bd0193978381cb4da6e2797",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-8c9086f572c674d3--edit3/9ae443e6b736c4837abf268a189857037c103c001bd0193978381cb4da6e2797",
+      "input_tokens": 1157,
+      "sentences": 6,
+      "source_hash": "9e52aa1c596cf2e984222c4e0a33b1a8bfd3cf9959ff80eb5370774548b1d011",
+      "source_id": "nfe-biocite-8c9086f572c674d3--edit3"
+    },
+    {
+      "cache_key": "ef16e923c23928672a493e54d6fe0be9a1ec59ccb56926ed0e1b36fbec28eb2b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-f6d827f2b415170d--edit3/ef16e923c23928672a493e54d6fe0be9a1ec59ccb56926ed0e1b36fbec28eb2b",
+      "input_tokens": 1170,
+      "sentences": 6,
+      "source_hash": "26d1a34c764218b1bd5adc24b517b77d9a63a9c1428170cafade9b45ba988513",
+      "source_id": "nfe-biocite-f6d827f2b415170d--edit3"
+    },
+    {
+      "cache_key": "fffc85e8deaeb999f24397fd23b5ebef9196d99686dd736b8b4363f88a2884b7",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-1a9d9eae283ce91a--edit3/fffc85e8deaeb999f24397fd23b5ebef9196d99686dd736b8b4363f88a2884b7",
+      "input_tokens": 1185,
+      "sentences": 6,
+      "source_hash": "c132ea58460798bc4b01afdbe266e350982768fe2325ec360e918585957eee3d",
+      "source_id": "nfe-biocite-1a9d9eae283ce91a--edit3"
+    },
+    {
+      "cache_key": "3db8724bc1efa2d63eb5c2409eab2e8f72d4f18e20a4e0cb224cce0157632dde",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-620c7af830f7441d--edit3/3db8724bc1efa2d63eb5c2409eab2e8f72d4f18e20a4e0cb224cce0157632dde",
+      "input_tokens": 1233,
+      "sentences": 6,
+      "source_hash": "112aed17bc553b07a07e77e06f3424fab284daef64266b72ed5bcdff507a3536",
+      "source_id": "nfe-biocite-620c7af830f7441d--edit3"
+    },
+    {
+      "cache_key": "d711998d272d9d92612f428a4716f7ecd3f7cd8ea71be59635ea765fb45c3da1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-0fd9be4ebe368cd2--edit3/d711998d272d9d92612f428a4716f7ecd3f7cd8ea71be59635ea765fb45c3da1",
+      "input_tokens": 1136,
+      "sentences": 6,
+      "source_hash": "b9310248e6e6eae10907d4ce1eaf241dcf54aaba7f0bc004142a6eb87f3035aa",
+      "source_id": "nfe-biocite-0fd9be4ebe368cd2--edit3"
+    },
+    {
+      "cache_key": "96e754442244c8bcd61bd62c6f9c28166c9934ccf1d88ac632036408d9e0bd82",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/nfe-biocite-0608e99517da23a5--edit3/96e754442244c8bcd61bd62c6f9c28166c9934ccf1d88ac632036408d9e0bd82",
+      "input_tokens": 1256,
+      "sentences": 6,
+      "source_hash": "ac48f4a912f3bfd642e42101c4fa7aaf68cc8bfcdb04b65534797ef0e357b9d9",
+      "source_id": "nfe-biocite-0608e99517da23a5--edit3"
+    }
+  ]
+}

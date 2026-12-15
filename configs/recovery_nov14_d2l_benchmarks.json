@@ -1,0 +1,62 @@
+{
+  "created_utc": "2026-11-14T16:39:34.533065+00:00",
+  "tasks": [
+    {
+      "method": "d2l",
+      "scope": "benchmarks",
+      "shard": 6,
+      "runner": "run_benchmark_shard.py",
+      "analyzer": "analyze_benchmark_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "benchmarks",
+      "shard": 8,
+      "runner": "run_benchmark_shard.py",
+      "analyzer": "analyze_benchmark_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "benchmarks",
+      "shard": 10,
+      "runner": "run_benchmark_shard.py",
+      "analyzer": "analyze_benchmark_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "benchmarks",
+      "shard": 11,
+      "runner": "run_benchmark_shard.py",
+      "analyzer": "analyze_benchmark_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "benchmarks",
+      "shard": 22,
+      "runner": "run_benchmark_shard.py",
+      "analyzer": "analyze_benchmark_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "benchmarks",
+      "shard": 30,
+      "runner": "run_benchmark_shard.py",
+      "analyzer": "analyze_benchmark_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "benchmarks",
+      "shard": 34,
+      "runner": "run_benchmark_shard.py",
+      "analyzer": "analyze_benchmark_shard.py",
+      "retry_partial": false
+    }
+  ],
+  "scientific_settings_unchanged": true
+}

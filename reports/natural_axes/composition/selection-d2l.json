@@ -1,0 +1,212 @@
+{
+  "development_table": [
+    {
+      "density": null,
+      "family_mean": 0.3,
+      "rule": "mean",
+      "strength": 0.25
+    },
+    {
+      "density": null,
+      "family_mean": 0.37500000000000006,
+      "rule": "mean",
+      "strength": 0.5
+    },
+    {
+      "density": null,
+      "family_mean": 0.45,
+      "rule": "mean",
+      "strength": 1.0
+    },
+    {
+      "density": null,
+      "family_mean": 0.525,
+      "rule": "mean",
+      "strength": 2.0
+    },
+    {
+      "density": null,
+      "family_mean": 0.45,
+      "rule": "sum",
+      "strength": 0.25
+    },
+    {
+      "density": null,
+      "family_mean": 0.525,
+      "rule": "sum",
+      "strength": 0.5
+    },
+    {
+      "density": null,
+      "family_mean": 0.425,
+      "rule": "sum",
+      "strength": 1.0
+    },
+    {
+      "density": null,
+      "family_mean": 0.325,
+      "rule": "sum",
+      "strength": 2.0
+    },
+    {
+      "density": null,
+      "family_mean": 0.45,
+      "rule": "svd_sum",
+      "strength": 0.25
+    },
+    {
+      "density": null,
+      "family_mean": 0.525,
+      "rule": "svd_sum",
+      "strength": 0.5
+    },
+    {
+      "density": null,
+      "family_mean": 0.425,
+      "rule": "svd_sum",
+      "strength": 1.0
+    },
+    {
+      "density": null,
+      "family_mean": 0.325,
+      "rule": "svd_sum",
+      "strength": 2.0
+    },
+    {
+      "density": 0.2,
+      "family_mean": 0.3,
+      "rule": "ties",
+      "strength": 0.25
+    },
+    {
+      "density": 0.2,
+      "family_mean": 0.45,
+      "rule": "ties",
+      "strength": 0.5
+    },
+    {
+      "density": 0.2,
+      "family_mean": 0.525,
+      "rule": "ties",
+      "strength": 1.0
+    },
+    {
+      "density": 0.2,
+      "family_mean": 0.55,
+      "rule": "ties",
+      "strength": 2.0
+    },
+    {
+      "density": 0.5,
+      "family_mean": 0.325,
+      "rule": "ties",
+      "strength": 0.25
+    },
+    {
+      "density": 0.5,
+      "family_mean": 0.45,
+      "rule": "ties",
+      "strength": 0.5
+    },
+    {
+      "density": 0.5,
+      "family_mean": 0.525,
+      "rule": "ties",
+      "strength": 1.0
+    },
+    {
+      "density": 0.5,
+      "family_mean": 0.525,
+      "rule": "ties",
+      "strength": 2.0
+    },
+    {
+      "density": 1.0,
+      "family_mean": 0.325,
+      "rule": "ties",
+      "strength": 0.25
+    },
+    {
+      "density": 1.0,
+      "family_mean": 0.45,
+      "rule": "ties",
+      "strength": 0.5
+    },
+    {
+      "density": 1.0,
+      "family_mean": 0.525,
+      "rule": "ties",
+      "strength": 1.0
+    },
+    {
+      "density": 1.0,
+      "family_mean": 0.525,
+      "rule": "ties",
+      "strength": 2.0
+    }
+  ],
+  "families": 8,
+  "inputs": [
+    {
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/results/natural_axes/5afe46f083ef8bd12dfb/composition_scores.jsonl",
+      "sha256": "fd6c822b83151adfe9e838f0cf6c48d9a0120aaee917f9f911fcba72074d1fab"
+    },
+    {
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/results/natural_axes/ba20fd844f1265b44c58/composition_scores.jsonl",
+      "sha256": "25313ca1fc045ba699c175f3de4e2fb8f1230fbfba655d2ec8c2bf4f62522506"
+    },
+    {
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/results/natural_axes/ba0a8166ef30b515ec48/composition_scores.jsonl",
+      "sha256": "8054fde6a0076236ef3dd44f92c4031d50a5d0cf27d437d5f7f93b06f52d3718"
+    },
+    {
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/results/natural_axes/753c8bd3691f8c3efbaf/composition_scores.jsonl",
+      "sha256": "39d3bf03d21b3e18da335b4d3014728fee78ca841a9b52b16cd9b7dec55becdc"
+    },
+    {
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/results/natural_axes/09c356fd1ea2d02363ef/composition_scores.jsonl",
+      "sha256": "5fdb02ff1fa5d6b57df54148e4fbc4bf58880ded20ef4ececb6678a159f20c12"
+    },
+    {
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/results/natural_axes/0b794ed8a2b3087c3ed1/composition_scores.jsonl",
+      "sha256": "29e8e94991f095774d5184b79bdc47bf4229c0a65df7ed5bfb21adef32e8721e"
+    },
+    {
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/results/natural_axes/cee1b8c6ac34646b2e7a/composition_scores.jsonl",
+      "sha256": "78191e0fafc8fa8a1aaa6fe1869243bcd408d6e4c2c3ec84fb9d846a79a928a4"
+    },
+    {
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/results/natural_axes/33e2da6df81f37212f92/composition_scores.jsonl",
+      "sha256": "7d2a2e775736064fe2a7ce6b1c0a972e9791e95357616d3fc601c719f8b904ca"
+    }
+  ],
+  "objective": "Macro target-event official MC accuracy;4 documents;rank128;8 dev targets with disjoint background events",
+  "selected": {
+    "mean": {
+      "density": null,
+      "family_mean": 0.525,
+      "rule": "mean",
+      "strength": 2.0
+    },
+    "sum": {
+      "density": null,
+      "family_mean": 0.525,
+      "rule": "sum",
+      "strength": 0.5
+    },
+    "svd_sum": {
+      "density": null,
+      "family_mean": 0.525,
+      "rule": "svd_sum",
+      "strength": 0.5
+    },
+    "ties": {
+      "density": 0.2,
+      "family_mean": 0.55,
+      "rule": "ties",
+      "strength": 2.0
+    }
+  },
+  "split": "dev",
+  "test_scores_accessed": false
+}

@@ -1,0 +1,145 @@
+{
+  "babilong": {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/third_party/babilong",
+    "revision": "7a6efee29f5cac03c3c410e6799c80fd2ffe3610",
+    "sparse_path": null,
+    "status": "ready",
+    "url": "https://github.com/booydar/babilong.git",
+    "working_tree_status": ""
+  },
+  "d2l": {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/third_party/d2l",
+    "revision": "baa85db4d5df9b29d618af432d6ebf28b3ad5a29",
+    "status": "ready",
+    "url": "https://github.com/SakanaAI/doc-to-lora",
+    "working_tree_status": ""
+  },
+  "entigraph": {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/third_party/entigraph",
+    "revision": "d56a84e2da0b1de2680c2e7aaf7d60f699563ab5",
+    "status": "ready",
+    "url": "https://github.com/ZitongYang/Synthetic_Continued_Pretraining",
+    "working_tree_status": ""
+  },
+  "flagembedding": {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/third_party/flagembedding",
+    "revision": "897baa67c0ffddbfccf4e6776ff55310d67809d4",
+    "sparse_path": null,
+    "status": "ready",
+    "url": "https://github.com/FlagOpen/FlagEmbedding.git",
+    "working_tree_status": ""
+  },
+  "ga": {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/third_party/ga",
+    "revision": "1fb05e310418c361a855250a55cd0aa628980417",
+    "status": "ready",
+    "url": "https://github.com/chentong0/generative-adapter",
+    "working_tree_status": ""
+  },
+  "gsm8k": {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/third_party/gsm8k",
+    "revision": "3101c7d5072418e28b9008a6636bde82a006892c",
+    "sparse_path": null,
+    "status": "ready",
+    "url": "https://github.com/openai/grade-school-math.git",
+    "working_tree_status": ""
+  },
+  "ifeval": {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/third_party/ifeval",
+    "revision": "4b61cfbcd56b19e80ed5d95a80bac58f5ea70217",
+    "sparse_path": "instruction_following_eval",
+    "status": "ready",
+    "url": "https://github.com/google-research/google-research.git",
+    "working_tree_status": ""
+  },
+  "lift": {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/third_party/lift",
+    "revision": "31fd7bc7d8e62fe9e2ec90936766ce7b5c96224b",
+    "status": "ready",
+    "url": "https://github.com/MuLabPKU/LIFT",
+    "working_tree_status": ""
+  },
+  "longbench": {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/third_party/longbench",
+    "revision": "2e00731f8d0bff23dc4325161044d0ed8af94c1e",
+    "status": "ready",
+    "url": "https://github.com/THUDM/LongBench.git",
+    "working_tree_status": ""
+  },
+  "mergekit": {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/third_party/mergekit",
+    "revision": "0f1423ecf0f06f46f17b045b333b6c445705390e",
+    "sparse_path": null,
+    "status": "ready",
+    "url": "https://github.com/arcee-ai/mergekit.git",
+    "working_tree_status": ""
+  },
+  "mmlu_pro": {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/third_party/mmlu_pro",
+    "revision": "f418b116db00b065c2aea046518d8fcf74d39872",
+    "sparse_path": null,
+    "status": "ready",
+    "url": "https://github.com/TIGER-AI-Lab/MMLU-Pro.git",
+    "working_tree_status": ""
+  },
+  "qasper": {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/third_party/qasper",
+    "revision": "afd0fb96bf78ce8cd8157639c6f6a6995e4f9089",
+    "sparse_path": null,
+    "status": "ready",
+    "url": "https://github.com/allenai/qasper-led-baseline.git",
+    "working_tree_status": ""
+  },
+  "quality": {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/third_party/quality",
+    "revision": "f84977c40dbfef70c9cab48037b7becfc8e45f73",
+    "sparse_path": null,
+    "status": "ready",
+    "url": "https://github.com/nyu-mll/quality.git",
+    "working_tree_status": ""
+  },
+  "rank_bm25": {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/third_party/rank_bm25",
+    "revision": "47aa3ddf8dc1ebeb7ef4e65f2b4536af44594099",
+    "sparse_path": null,
+    "status": "ready",
+    "url": "https://github.com/dorianbrown/rank_bm25.git",
+    "working_tree_status": ""
+  },
+  "repoqa": {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/third_party/repoqa",
+    "revision": "ae876deb1365dbf5a15b0533723c8ed123eee586",
+    "sparse_path": null,
+    "status": "ready",
+    "url": "https://github.com/evalplus/repoqa.git",
+    "working_tree_status": ""
+  },
+  "ruler": {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/third_party/ruler",
+    "revision": "db43f92ff634bbce1c33d1fb15858aec4bba509a",
+    "sparse_path": null,
+    "status": "ready",
+    "url": "https://github.com/NVIDIA/RULER.git",
+    "working_tree_status": ""
+  },
+  "ties": {
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/third_party/ties",
+    "revision": "44e7891fc84f3de7e4caa52664cd864ca3715e91",
+    "sparse_path": null,
+    "status": "ready",
+    "url": "https://github.com/prateeky2806/ties-merging.git",
+    "working_tree_status": ""
+  },
+  "lm_eval": {
+    "url": "https://github.com/EleutherAI/lm-evaluation-harness.git",
+    "revision": "d6de81643928d653435c431bae19945d41d32520",
+    "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/third_party/lm_eval",
+    "sparse_checkout": [
+      "lm_eval/tasks/gsm8k",
+      "lm_eval/tasks/ifeval",
+      "lm_eval/tasks/mmlu_pro"
+    ],
+    "status": "ready",
+    "role": "Official evaluation-harness task recipes; sparse checkout avoids ESS inode quota"
+  }
+}

@@ -1,0 +1,644 @@
+{
+  "generated_utc": "2026-11-17T14:02:01.501953+00:00",
+  "generated_local": "2026-11-17T09:02:01.504300-05:00",
+  "records": [
+    {
+      "panel": "A",
+      "axis": "Retention and natural transfer",
+      "method": "ga",
+      "completed": 24,
+      "expected": 24,
+      "unit": "shards",
+      "states": {
+        "ok": 24
+      },
+      "fully_successful": 24,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Retention and natural transfer",
+      "method": "d2l",
+      "completed": 24,
+      "expected": 24,
+      "unit": "shards",
+      "states": {
+        "ok": 24
+      },
+      "fully_successful": 24,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Retention and natural transfer",
+      "method": "lift",
+      "completed": 24,
+      "expected": 24,
+      "unit": "shards",
+      "states": {
+        "ok": 22,
+        "completed_with_failures": 2
+      },
+      "fully_successful": 22,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Edits, scaling, position and block sources",
+      "method": "ga",
+      "completed": 32,
+      "expected": 32,
+      "unit": "shards",
+      "states": {
+        "ok": 32
+      },
+      "fully_successful": 32,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Edits, scaling, position and block sources",
+      "method": "d2l",
+      "completed": 32,
+      "expected": 32,
+      "unit": "shards",
+      "states": {
+        "ok": 32
+      },
+      "fully_successful": 32,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Edits, scaling, position and block sources",
+      "method": "lift",
+      "completed": 32,
+      "expected": 32,
+      "unit": "shards",
+      "states": {
+        "ok": 27,
+        "completed_with_failures": 5
+      },
+      "fully_successful": 27,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Official BABILong and RepoQA",
+      "method": "ga",
+      "completed": 36,
+      "expected": 36,
+      "unit": "shards",
+      "states": {
+        "ok": 36
+      },
+      "fully_successful": 36,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Official BABILong and RepoQA",
+      "method": "d2l",
+      "completed": 36,
+      "expected": 36,
+      "unit": "shards",
+      "states": {
+        "ok": 36
+      },
+      "fully_successful": 36,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Official BABILong and RepoQA",
+      "method": "lift",
+      "completed": 36,
+      "expected": 36,
+      "unit": "shards",
+      "states": {
+        "ok": 33,
+        "completed_with_failures": 3
+      },
+      "fully_successful": 33,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Dense/library retrieval and hybrids",
+      "method": "ga",
+      "completed": 24,
+      "expected": 24,
+      "unit": "shards",
+      "states": {
+        "ok": 24
+      },
+      "fully_successful": 24,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Dense/library retrieval and hybrids",
+      "method": "d2l",
+      "completed": 24,
+      "expected": 24,
+      "unit": "shards",
+      "states": {
+        "ok": 24
+      },
+      "fully_successful": 24,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Dense/library retrieval and hybrids",
+      "method": "lift",
+      "completed": 24,
+      "expected": 24,
+      "unit": "shards",
+      "states": {
+        "ok": 22,
+        "completed_with_failures": 2
+      },
+      "fully_successful": 22,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Two-fact transfer and abstention",
+      "method": "ga",
+      "completed": 16,
+      "expected": 16,
+      "unit": "shards",
+      "states": {
+        "ok": 16
+      },
+      "fully_successful": 16,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Two-fact transfer and abstention",
+      "method": "d2l",
+      "completed": 16,
+      "expected": 16,
+      "unit": "shards",
+      "states": {
+        "ok": 16
+      },
+      "fully_successful": 16,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Two-fact transfer and abstention",
+      "method": "lift",
+      "completed": 16,
+      "expected": 16,
+      "unit": "shards",
+      "states": {
+        "ok": 15,
+        "completed_with_failures": 1
+      },
+      "fully_successful": 15,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Capability preservation",
+      "method": "ga",
+      "completed": 32,
+      "expected": 32,
+      "unit": "shards",
+      "states": {
+        "ok": 32
+      },
+      "fully_successful": 32,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Capability preservation",
+      "method": "d2l",
+      "completed": 32,
+      "expected": 32,
+      "unit": "shards",
+      "states": {
+        "ok": 32
+      },
+      "fully_successful": 32,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Capability preservation",
+      "method": "lift",
+      "completed": 32,
+      "expected": 32,
+      "unit": "shards",
+      "states": {
+        "ok": 32
+      },
+      "fully_successful": 32,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Writing-boundary robustness",
+      "method": "ga",
+      "completed": 32,
+      "expected": 32,
+      "unit": "shards",
+      "states": {
+        "ok": 32
+      },
+      "fully_successful": 32,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Writing-boundary robustness",
+      "method": "d2l",
+      "completed": 32,
+      "expected": 32,
+      "unit": "shards",
+      "states": {
+        "ok": 32
+      },
+      "fully_successful": 32,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Append/edit full recomputation",
+      "method": "ga",
+      "completed": 32,
+      "expected": 32,
+      "unit": "shards",
+      "states": {
+        "ok": 32
+      },
+      "fully_successful": 32,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Append/edit full recomputation",
+      "method": "d2l",
+      "completed": 32,
+      "expected": 32,
+      "unit": "shards",
+      "states": {
+        "ok": 32
+      },
+      "fully_successful": 32,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Append/edit full recomputation",
+      "method": "lift",
+      "completed": 32,
+      "expected": 32,
+      "unit": "shards",
+      "states": {
+        "ok": 32
+      },
+      "fully_successful": 32,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Controlled evidence integration",
+      "method": "ga",
+      "completed": 40,
+      "expected": 40,
+      "unit": "shards",
+      "states": {
+        "ok": 40
+      },
+      "fully_successful": 40,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Controlled evidence integration",
+      "method": "d2l",
+      "completed": 40,
+      "expected": 40,
+      "unit": "shards",
+      "states": {
+        "ok": 40
+      },
+      "fully_successful": 40,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Controlled evidence integration",
+      "method": "lift",
+      "completed": 40,
+      "expected": 40,
+      "unit": "shards",
+      "states": {
+        "ok": 39,
+        "completed_with_failures": 1
+      },
+      "fully_successful": 39,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Merger development selection",
+      "method": "ga",
+      "completed": 8,
+      "expected": 8,
+      "unit": "families",
+      "states": {
+        "ok": 8
+      },
+      "fully_successful": 8,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Merger test (sum/mean/SVD/TIES)",
+      "method": "ga",
+      "completed": 64,
+      "expected": 64,
+      "unit": "families",
+      "states": {
+        "ok": 64
+      },
+      "fully_successful": 64,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Native online/offline append/replace",
+      "method": "ga",
+      "completed": 64,
+      "expected": 64,
+      "unit": "families",
+      "states": {
+        "ok": 64
+      },
+      "fully_successful": 64,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Dedicated read cost",
+      "method": "ga",
+      "completed": 1,
+      "expected": 1,
+      "unit": "profiles",
+      "states": {
+        "ok": 1
+      },
+      "fully_successful": 1,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Merger development selection",
+      "method": "d2l",
+      "completed": 8,
+      "expected": 8,
+      "unit": "families",
+      "states": {
+        "ok": 8
+      },
+      "fully_successful": 8,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Merger test (sum/mean/SVD/TIES)",
+      "method": "d2l",
+      "completed": 64,
+      "expected": 64,
+      "unit": "families",
+      "states": {
+        "ok": 64
+      },
+      "fully_successful": 64,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Native online/offline append/replace",
+      "method": "d2l",
+      "completed": 64,
+      "expected": 64,
+      "unit": "families",
+      "states": {
+        "ok": 64
+      },
+      "fully_successful": 64,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Dedicated read cost",
+      "method": "d2l",
+      "completed": 1,
+      "expected": 1,
+      "unit": "profiles",
+      "states": {
+        "ok": 1
+      },
+      "fully_successful": 1,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Merger development selection",
+      "method": "lift",
+      "completed": 8,
+      "expected": 8,
+      "unit": "families",
+      "states": {
+        "ok": 8
+      },
+      "fully_successful": 8,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Merger test (sum/mean/SVD/TIES)",
+      "method": "lift",
+      "completed": 64,
+      "expected": 64,
+      "unit": "families",
+      "states": {
+        "ok": 64
+      },
+      "fully_successful": 64,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Dedicated read cost",
+      "method": "lift",
+      "completed": 1,
+      "expected": 1,
+      "unit": "profiles",
+      "states": {
+        "ok": 1
+      },
+      "fully_successful": 1,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Optimizer seed 43",
+      "method": "lift",
+      "completed": 32,
+      "expected": 32,
+      "unit": "shards",
+      "states": {
+        "ok": 32
+      },
+      "fully_successful": 32,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "A",
+      "axis": "Optimizer seed 44",
+      "method": "lift",
+      "completed": 32,
+      "expected": 32,
+      "unit": "shards",
+      "states": {
+        "ok": 32
+      },
+      "fully_successful": 32,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "B",
+      "axis": "Closed-book and option-order transfer",
+      "method": "entigraph_base",
+      "completed": 4,
+      "expected": 4,
+      "unit": "shards (3677questions/variant)",
+      "states": {
+        "ok": 4
+      },
+      "fully_successful": 4,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "B",
+      "axis": "Whole-corpus retrieval and full-context control",
+      "method": "entigraph_base",
+      "completed": 8,
+      "expected": 8,
+      "unit": "shards (3677questions/budget/retriever)",
+      "states": {
+        "ok": 8
+      },
+      "fully_successful": 8,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "B",
+      "axis": "Capability preservation",
+      "method": "entigraph_base",
+      "completed": 1,
+      "expected": 1,
+      "unit": "290-probe evaluations",
+      "states": {
+        "ok": 1
+      },
+      "fully_successful": 1,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "B",
+      "axis": "Dedicated read cost",
+      "method": "entigraph_base",
+      "completed": 1,
+      "expected": 1,
+      "unit": "profiles",
+      "states": {
+        "ok": 1
+      },
+      "fully_successful": 1,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "B",
+      "axis": "Closed-book and option-order transfer",
+      "method": "entigraph",
+      "completed": 4,
+      "expected": 4,
+      "unit": "shards (3677questions/variant)",
+      "states": {
+        "ok": 4
+      },
+      "fully_successful": 4,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "B",
+      "axis": "Whole-corpus retrieval and full-context control",
+      "method": "entigraph",
+      "completed": 8,
+      "expected": 8,
+      "unit": "shards (3677questions/budget/retriever)",
+      "states": {
+        "ok": 8
+      },
+      "fully_successful": 8,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "B",
+      "axis": "Capability preservation",
+      "method": "entigraph",
+      "completed": 1,
+      "expected": 1,
+      "unit": "290-probe evaluations",
+      "states": {
+        "ok": 1
+      },
+      "fully_successful": 1,
+      "processed_with_infrastructure_failures": 0
+    },
+    {
+      "panel": "B",
+      "axis": "Dedicated read cost",
+      "method": "entigraph",
+      "completed": 1,
+      "expected": 1,
+      "unit": "profiles",
+      "states": {
+        "ok": 1
+      },
+      "fully_successful": 1,
+      "processed_with_infrastructure_failures": 0
+    }
+  ],
+  "queue": [
+    "8569334|pma-analysis-writeup|RUNNING|1:45|a0001"
+  ],
+  "interpretation": "Completed-with-failures counts as processed, not universally successful. Running reports can be stale after quota/preemption: consult live queue. Shards are batching units, not sample sizes.",
+  "not_applicable": {
+    "lift": [
+      "native external partition boundary",
+      "native incremental warm-start"
+    ],
+    "entigraph": [
+      "new source edits",
+      "controlled length/load interventions",
+      "new source domains",
+      "mergers",
+      "per-document writing cost"
+    ]
+  },
+  "remaining_non_execution_gaps": [
+    "Natural-source released-writer exposure remains unknown; no unseen-source claim.",
+    "Partial sweeps cannot support full-family ranking or preservation/no-harm claims."
+  ]
+}

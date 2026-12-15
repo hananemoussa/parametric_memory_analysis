@@ -1,0 +1,73 @@
+{
+  "concurrency": {
+    "d2l": 4,
+    "ga": 4,
+    "lift": 6,
+    "teacher": 2
+  },
+  "created_utc": "2026-11-18T04:53:54.800203+00:00",
+  "jobs": {
+    "d2l": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/released_fact_eval.sbatch",
+        "d2l"
+      ],
+      "job_id": "8645384",
+      "submitted_utc": "2026-11-18T04:53:55.042904+00:00"
+    },
+    "ga": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/released_fact_eval.sbatch",
+        "ga"
+      ],
+      "job_id": "8645383",
+      "submitted_utc": "2026-11-18T04:53:54.965552+00:00"
+    },
+    "lift": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=aftercorr:8645385",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/released_fact_lift_train_eval.sbatch"
+      ],
+      "job_id": "8645386",
+      "submitted_utc": "2026-11-18T04:53:55.200073+00:00"
+    },
+    "lift_requests": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/released_fact_lift_prepare.sbatch"
+      ],
+      "job_id": "8645382",
+      "submitted_utc": "2026-11-18T04:53:54.885685+00:00"
+    },
+    "summary": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterany:8645383:8645384:8645386",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/released_fact_summary.sbatch"
+      ],
+      "job_id": "8645387",
+      "submitted_utc": "2026-11-18T04:53:55.277410+00:00"
+    },
+    "teacher": {
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--dependency=afterok:8645382",
+        "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/slurm/released_fact_teacher.sbatch"
+      ],
+      "job_id": "8645385",
+      "submitted_utc": "2026-11-18T04:53:55.120581+00:00"
+    }
+  },
+  "partition_gpu": "preemptible-quad",
+  "resubmission_policy": "No automatic resubmission loop",
+  "scope": "128 unchanged released contexts; 579 questions; 4495 reads per method"
+}

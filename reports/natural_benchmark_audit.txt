@@ -1,0 +1,53 @@
+Audit of identifier dependence across all evaluation axes
+Updated November 18, 2026. Old 47/47 execution is not scientific completion.
+
+Axis 1
+Identifier dependence: Category/exact-value/MC retention on random registry records
+Retain: One exact-value memorization diagnostic only; QASPER/MultiFieldQA natural QA
+Replacement: Released BioCite and FictionalQA baseline evaluations
+Status: GA/D2L released baselines complete; matched-prompt controls submitted; LIFT dependency-queued
+
+Axis 2
+Identifier dependence: Factual/irrelevant edits, identical reencoding and optimizer variation
+Retain: QASPER/MultiFieldQA correct/wrong/no-memory controls
+Replacement: BioCite0/1/2/3 factual edits (already submitted); FictionalQA irrelevant-text and identical-source controls
+Status: GA/D2L BioCite0/1/2/3 edits complete; LIFT pending; natural sensitivity controls and 64-document LIFT seeds 42/43/44 submitted
+
+Axis 3
+Identifier dependence: All context-length, fact-load and position curves
+Retain: No identifier-based scaling inference
+Replacement: FictionalQA unchanged target documents at 4K/16K/32K/64K/128K;1/4/16 document loads at 32K;early/middle/late placement in16K
+Status: Natural length/load/position jobs submitted and running; all-stored-document reads submitted; exact fact-count comparison remains uncovered
+
+Axis 4
+Identifier dependence: All sum/mean/SVD/TIES merger, rank and native-maintenance comparisons
+Retain: Official BABILong reasoning/controlled-placement results, with weak-recall caveats
+Replacement: FictionalQA distinct-document adapters;1/2/4 composition;sum/mean/SVD/TIES and native accumulation;natural development events only
+Status: Natural mergers and native maintenance submitted; shifted-boundary GA/D2L writes complete, paired reference pending; MuSiQue submitted
+
+Axis 5
+Identifier dependence: Paraphrases, numerical two-record comparisons, synthetic missing-key questions
+Retain: BABILong, RepoQA, and QASPER genuine unanswerable questions, reported separately
+Replacement: Released alternate FictionalQA question wordings and generation/MC read formats; keep natural multi-hop/code benchmarks
+Status: GA/D2L alternate-wording complete; LIFT pending; QASPER abstention separately reported; released MuSiQue answerability pairs submitted
+
+Axis 6
+Identifier dependence: Memory-producing contexts are synthetic even though GSM8K/IFEval/MMLU-Pro probes are natural
+Retain: Same official unrelated-task probes and scoring
+Replacement: Adapters created from 64 FictionalQA documents
+Status: Natural preservation running for GA/D2L, LIFT dependency-queued; crossed document/probe analysis implemented and queued
+
+Axis 7
+Identifier dependence: Synthetic-data retrieval rows and source-dependent cost workloads; natural-library candidates were already dataset-filtered
+Retain: QASPER/MultiFieldQA natural-only within-document AND same-dataset-library retrieval/hybrid results
+Replacement: FictionalQA writing/storage workload; full teacher/index/load accounting remains required
+Status: Natural source timing/storage components collected; natural within-document AND same-dataset-library retrieval retained; end-to-end cost remains unfinished
+
+Axis Panel B
+Identifier dependence: None
+Retain: Released EntiGraph/QuALITY results and preservation checks
+Replacement: None
+Status: Retained
+
+All accepted jobs are submitted. See reports/methodology_review.txt for the critique, published-paper sources, and rejected full-document edit candidate.
+Remaining scientific gaps: Validated full-document fact edits; Exact fact-count scaling (document load is distinct); Fully byte-matched cross-method capacity; Complete end-to-end cost; Completion of queued evaluations.

@@ -1,0 +1,146 @@
+{
+  "interpretation": "Family-macro paired intervals and question-micro accuracy are distinct. Same released checkpoint; intervals do not measure training-run variation. Partial results are not full-test estimates.",
+  "paired_article_family_contrasts": [
+    {
+      "contrast": "option_rotation - original",
+      "estimate": {
+        "ci95": [
+          -0.009571331365281068,
+          0.02080063536248916
+        ],
+        "families": 212,
+        "mean": 0.0057558888844667835,
+        "resamples": 10000
+      },
+      "role": "entigraph_base"
+    },
+    {
+      "contrast": "option_rotation - original",
+      "estimate": {
+        "ci95": [
+          -0.01502450005356133,
+          0.011746791905351115
+        ],
+        "families": 212,
+        "mean": -0.0014550073136293112,
+        "resamples": 10000
+      },
+      "role": "entigraph"
+    },
+    {
+      "contrast": "EntiGraph - base",
+      "estimate": {
+        "ci95": [
+          0.143633571499539,
+          0.1832095694293763
+        ],
+        "families": 212,
+        "mean": 0.16334803322525296,
+        "resamples": 10000
+      },
+      "variant": "original"
+    },
+    {
+      "contrast": "EntiGraph - base",
+      "estimate": {
+        "ci95": [
+          0.1359522818156135,
+          0.17658510453449544
+        ],
+        "families": 212,
+        "mean": 0.15613713702715676,
+        "resamples": 10000
+      },
+      "variant": "option_rotation"
+    }
+  ],
+  "panel": "B",
+  "progress": [
+    {
+      "role": "entigraph_base",
+      "shard": 0,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph_base",
+      "shard": 1,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph_base",
+      "shard": 2,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph_base",
+      "shard": 3,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph",
+      "shard": 0,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph",
+      "shard": 1,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph",
+      "shard": 2,
+      "status": "ok"
+    },
+    {
+      "role": "entigraph",
+      "shard": 3,
+      "status": "ok"
+    }
+  ],
+  "table": [
+    {
+      "correct": 1445,
+      "expected_questions": 3677,
+      "invalid_outputs": 5,
+      "native_attempted_accuracy": 0.39351851851851855,
+      "output_limit_samples": 5,
+      "questions": 3677,
+      "role": "entigraph_base",
+      "unconditional_accuracy": 0.392983410388904,
+      "variant": "original"
+    },
+    {
+      "correct": 1467,
+      "expected_questions": 3677,
+      "invalid_outputs": 7,
+      "native_attempted_accuracy": 0.3997275204359673,
+      "output_limit_samples": 5,
+      "questions": 3677,
+      "role": "entigraph_base",
+      "unconditional_accuracy": 0.39896654881697036,
+      "variant": "option_rotation"
+    },
+    {
+      "correct": 2049,
+      "expected_questions": 3677,
+      "invalid_outputs": 17,
+      "native_attempted_accuracy": 0.5598360655737705,
+      "output_limit_samples": 16,
+      "questions": 3677,
+      "role": "entigraph",
+      "unconditional_accuracy": 0.5572477563230894,
+      "variant": "original"
+    },
+    {
+      "correct": 2047,
+      "expected_questions": 3677,
+      "invalid_outputs": 16,
+      "native_attempted_accuracy": 0.5591368478557771,
+      "output_limit_samples": 12,
+      "questions": 3677,
+      "role": "entigraph",
+      "unconditional_accuracy": 0.5567038346478107,
+      "variant": "option_rotation"
+    }
+  ]
+}

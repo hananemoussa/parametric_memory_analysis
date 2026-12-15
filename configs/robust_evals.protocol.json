@@ -1,0 +1,127 @@
+{
+  "active_contexts": 192,
+  "active_logical_shards": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55
+  ],
+  "adaptivity": "Exploratory follow-up motivated by prior results; not retrospective preregistration. All prospective contrasts listed below.",
+  "conditions": {
+    "B": "Plain pretrained reader, no memory or evidence",
+    "C": "Full source text at read time, plain reader",
+    "M0": "Method reader with adapter disabled",
+    "O": "Official supporting paragraphs for MuSiQue; read time only",
+    "P": "Matching source memory, question-only read",
+    "W": "Different independent source memory, question-only read"
+  },
+  "created_utc": "2026-11-18T06:55:10.377962+00:00",
+  "excluded_before_launch": {
+    "examples": [
+      "low-frequency bass sounds became low-frequency high-frequency tones",
+      "judo championship in Tokyo, Japan became airshow in Busan, Japan",
+      "a full name changed while a later surname still denoted the original person"
+    ],
+    "logical_shards": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "reason": "Automatic literal-span edits produced contradictory prose, stale aliases and grammatical defects. No GPU jobs authorized for these candidate manifests. They are retained only as a rejected preparation artifact. Existing natural_fact_edits BioCite experiments continue."
+  },
+  "implementation": "Official checkpoints, source-only writer inputs, pinned MuSiQue and MC scorers; local formatting, selection, orchestration and analysis are study code. LIFT is the declared Mistral port.",
+  "primary_contrasts": {
+    "capacity": [
+      "At loads1/4/16, report every stored document question, target/background separately.420 unique questions recur over192 packed contexts.",
+      "P-B and P-O within each load use identical questions. Only target-question load contrasts have a fixed question population. Results conditional on the shared background collection."
+    ],
+    "lift_repeats": [
+      "Same64 released FictionalQA documents, identical teacher QA, seeds42/43/44, all320 questions and all three read prompts.",
+      "Report each seed and paired prediction disagreement/accuracy differences. This estimates optimization variability conditional on a fixed teacher sample, not teacher or benchmark variance.",
+      "Native default seed42 reuses existing checkpoints;43/44 explicitly set both training and data seed, without changing five-epoch recipe."
+    ],
+    "musique": [
+      "Report answerable main QA EM/F1 on64 groups separately by frozen prompt and condition; primary prompt is official LongBench musique template.",
+      "Report P-B and P-C paired differences on the same64 groups.",
+      "Report official GroupAnswerSufficiencyMetric with both released answerable/unanswerable contexts, plus separate Yes/No accuracy and always-yes/no baselines.",
+      "Report fraction main EM failures conditional on all constituent questions correct, with numerator and denominator. Zero denominator is undefined. This method-specific subset is diagnostic, not an unbiased cross-method comparison."
+    ],
+    "preservation": [
+      "Paired P-M0 and P-B, separately for GSM8K/IFEval/MMLU-Pro. Cross resample memory documents and probe IDs;64 memories do not turn290 unique probes into18560 independent questions."
+    ],
+    "prompt_readout": [
+      "For each of the three frozen prompts, report generation EM/F1 and official MC acc separately on all320 questions/64 documents.",
+      "Report paired P-B, P-M0 and P-W for each prompt/readout.",
+      "For each readout, report change in P-B relative to the official prompt. Never select the best test prompt."
+    ]
+  },
+  "resource_bounds": {
+    "GA_D2L_max_hours_per_array_task": 12,
+    "LIFT_extra_training_runs": 128,
+    "LIFT_max_hours_per_task": 24,
+    "automatic_retries": 0,
+    "partition": "preemptible-quad",
+    "teacher_extra_sampling_for_repeats": 0,
+    "teacher_gpus": 4,
+    "teacher_max_hours": 8
+  },
+  "scheduled_reads_per_method": 13824,
+  "statistics": {
+    "bootstrap": "2000 paired cluster bootstrap replicates, fixed analysis seed20261118, percentile95% intervals; conditional ratios recompute denominators per draw and report undefined draws.",
+    "missing": "No zero-filling missing/unstarted results. Operational failures count as failure only once evaluated, with failure counts separated. Missing rows and undefined ratios remain null.",
+    "multiplicity": "Intervals are pointwise and descriptive, not simultaneous confidence claims. No binary significance or best-axis claim from scanning comparisons; later confirmatory hypotheses require a fresh held-out sample and multiplicity control.",
+    "preservation": "Crossed document/probe bootstrap per dataset, preserving method conditions within each sampled cell.",
+    "primary_units": "FictionalQA event/document and MuSiQue matched question group. Preserve all paired conditions/questions within resampled group.",
+    "selection": "No model-score filtering. All benchmark structural exclusions and candidate edit rejection reported."
+  },
+  "status": "frozen_before_first_robust_GPU_submission"
+}

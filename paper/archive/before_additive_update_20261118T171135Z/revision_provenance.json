@@ -1,0 +1,20 @@
+{
+  "files": {
+    "README.txt": "170f8d7d6e536b9daaa7bfdbab7da05f113f56006c9307dcb1f03c7f2780052b",
+    "figures/entigraph.pdf": "d7d20cde9bcd7038ad2759d82ede0d78a8bbe488a6053875bd63bc6df2a2c81a",
+    "figures/specificity.pdf": "600afa3c20e5dbb5ba9687082c8d58b40dc996a9394822a0dbe03030b2bfdcaa",
+    "main.tex": "93fc22d634291d48fbd815a1e5c0b1fdca668d5b0dc46125f27253d92de1c474"
+  },
+  "layout": "Eight pages; seven axes and separate EntiGraph panel",
+  "pdf_sha256": "7cce98394b69f80947e2750533832c5062e7b9f8409b8716df16a559ad42fe4a",
+  "sources": {
+    "configs/robust_evals.protocol.json": "ae4c705eaf39c2c1b4adf4f46b78d255ca93ebd425255194f6a377a9bac41f04",
+    "reports/analysis_plan_coverage.json": "4c242edf53289810bab41516253bad11423d4e76a8dc4d80026205374b1acb53",
+    "reports/methodology_review.txt": "de500f690164176416efaf5f7b3885e930aab737b689d27bca56858f5a41c202",
+    "reports/natural_fact_edits/summary.json": "aca83ab58a406507de6e0ab3210201f39b1e9f775357a149a13591b2605b3d4c",
+    "reports/natural_replacement_summary.json": "68147fccb4f9fa3940ab5758936de69c684ebbcf73ac7617589e792bc1379542",
+    "reports/robust_evals/summary.json": "1962182655a53e626235b412d870ca5827a0676d18d1f76beba749097e9dc319"
+  },
+  "status": "Natural replacements and accepted robustness studies submitted; results partial; no full-plan completion claim",
+  "updated_utc": "2026-11-18T07:08:17.162042+00:00"
+}

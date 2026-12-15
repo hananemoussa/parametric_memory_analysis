@@ -1,0 +1,132 @@
+{
+  "created_utc": "2026-11-15T05:16:27.130412+00:00",
+  "released_dependencies": [
+    {
+      "job": "8590737_23",
+      "dependency": "0",
+      "validation": "sealed source and QA hashes, or sealed native teacher failure"
+    },
+    {
+      "job": "8590737_24",
+      "dependency": "0",
+      "validation": "sealed source and QA hashes, or sealed native teacher failure"
+    },
+    {
+      "job": "8590737_25",
+      "dependency": "0",
+      "validation": "sealed source and QA hashes, or sealed native teacher failure"
+    },
+    {
+      "job": "8590737_26",
+      "dependency": "0",
+      "validation": "sealed source and QA hashes, or sealed native teacher failure"
+    },
+    {
+      "job": "8590737_27",
+      "dependency": "0",
+      "validation": "sealed source and QA hashes, or sealed native teacher failure"
+    },
+    {
+      "job": "8590737_28",
+      "dependency": "0",
+      "validation": "sealed source and QA hashes, or sealed native teacher failure"
+    },
+    {
+      "job": "8590737_29",
+      "dependency": "0",
+      "validation": "sealed source and QA hashes, or sealed native teacher failure"
+    },
+    {
+      "job": "8590737_30",
+      "dependency": "0",
+      "validation": "sealed source and QA hashes, or sealed native teacher failure"
+    },
+    {
+      "job": "8590741_21",
+      "dependency": "0",
+      "validation": "sealed source and QA hashes, or sealed native teacher failure"
+    },
+    {
+      "job": "8590741_22",
+      "dependency": "0",
+      "validation": "sealed source and QA hashes, or sealed native teacher failure"
+    },
+    {
+      "job": "8590741_23",
+      "dependency": "0",
+      "validation": "sealed source and QA hashes, or sealed native teacher failure"
+    },
+    {
+      "job": "8590741_24",
+      "dependency": "0",
+      "validation": "sealed source and QA hashes, or sealed native teacher failure"
+    },
+    {
+      "job": "8590741_25",
+      "dependency": "0",
+      "validation": "sealed source and QA hashes, or sealed native teacher failure"
+    },
+    {
+      "job": "8590741_26",
+      "dependency": "0",
+      "validation": "sealed source and QA hashes, or sealed native teacher failure"
+    },
+    {
+      "job": "8590741_27",
+      "dependency": "0",
+      "validation": "sealed source and QA hashes, or sealed native teacher failure"
+    },
+    {
+      "job": "8590741_28",
+      "dependency": "0",
+      "validation": "sealed source and QA hashes, or sealed native teacher failure"
+    },
+    {
+      "job": "8590741_29",
+      "dependency": "0",
+      "validation": "sealed source and QA hashes, or sealed native teacher failure"
+    },
+    {
+      "job": "8590741_30",
+      "dependency": "0",
+      "validation": "sealed source and QA hashes, or sealed native teacher failure"
+    },
+    {
+      "job": "8590741_31",
+      "dependency": "0",
+      "validation": "sealed source and QA hashes, or sealed native teacher failure"
+    }
+  ],
+  "jobs": {
+    "controlled_read_oom_24_25_26": 8595538
+  },
+  "scientific_settings_unchanged": true,
+  "scheduler_note": "Initial per-task afterok update rejected: completed teacher job no longer active. Clear dependencies only after verifying sealed source/QA hashes.",
+  "policy": "Verified teacher caches before releasing tasks; archive OOM rows and reuse valid predictions; active worker3 continuation remains scheduled for subsequent sources.",
+  "reporting_provenance": {
+    "path": "artifacts/provenance/review_reporting_nov15.zip",
+    "sha256": "eccb5c66255ef176e2e1d04c6ceec08112c059cdac6dc0b8c8e63f4c60977333"
+  },
+  "validation": {
+    "csv_tables": 42,
+    "coverage_links": "all resolved",
+    "plan_sha256": "e015260e885a2c5e5df80502b7ef21677621cac86c93f61d535a6ed0929e0b41"
+  },
+  "final_snapshot": {
+    "aggregate_generated_utc": "2026-11-15T05:19:16.638992+00:00",
+    "scored_shards": 736,
+    "processed_complete_cells": 35,
+    "registered_cells": 47,
+    "csv_tables": 42,
+    "official_repositories_clean": 18
+  },
+  "live_released_jobs": [
+    "8590741_[21-31]|PENDING|preemptible-quad|(Priority)",
+    "8595538_[25-26%3]|PENDING|preemptible-quad|(Priority)",
+    "8590737_[26-31]|PENDING|preemptible-quad|(Dependency,Priority)",
+    "8595538_24|RUNNING|preemptible-quad|a0009",
+    "8590737_23|RUNNING|preemptible-quad|a0005",
+    "8590737_24|RUNNING|preemptible-quad|a0008",
+    "8590737_25|RUNNING|preemptible-quad|a0022"
+  ]
+}

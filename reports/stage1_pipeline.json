@@ -1,0 +1,34 @@
+{
+  "stage": "Stage1 matched development pilot",
+  "partition": "preemptible-quad",
+  "account": "PAS2836",
+  "source_count": 8,
+  "generation_questions": 73,
+  "recognition_questions": 64,
+  "scheduled_reads_per_method": 1092,
+  "unavailable_rows_per_method": 4,
+  "jobs": {
+    "ga": 8560746,
+    "ga_score": 8560868,
+    "d2l": 8560750,
+    "d2l_score": 8560869,
+    "d2l_static_control": 8560876,
+    "lift_teacher": 8560851,
+    "lift_first_source_train": 8560867,
+    "lift_remaining_sources_train": 8560875,
+    "lift_reads": 8560905,
+    "lift_score_and_coverage": 8560924,
+    "matched_summary": 8560940
+  },
+  "dependencies": {
+    "8560867": "afterok:8560851",
+    "8560875": "afterok:8560867,afterany:8560746",
+    "8560905": "afterok:8560867:8560875",
+    "8560924": "afterok:8560905",
+    "8560940": "afterok:8560868:8560869:8560924:8560876"
+  },
+  "automatic_resubmission": false,
+  "full_test_sweep": false,
+  "cpu_tests_passed": 29,
+  "status_command": "python3 scripts/status.py --output-root /fs/ess/PAS2836/parametric_memory_analysis"
+}

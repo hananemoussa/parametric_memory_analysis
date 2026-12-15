@@ -1,0 +1,191 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=0.8in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{times,microtype,graphicx,booktabs,amsmath,xcolor}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\tabcolsep}{8pt}
+\renewcommand{\arraystretch}{1.16}
+\graphicspath{{figures/}}
+\hypersetup{pdftitle={Parametric memory: results by evaluation axis}}
+\newcommand{\axis}[2]{\section*{#1}\textbf{What we test.} #2}
+\newcommand{\setup}{\par\textbf{Setup.} }
+\newcommand{\result}{\par\textbf{Result.}\par}
+\newcommand{\comment}{\par\textbf{Comment.} }
+\begin{document}
+{\Large\bfseries Parametric memory: results by evaluation axis}\par
+\axis{Axis 1 --- Remembering information}{Can the model answer questions about a context after that context has been used to create a parameter update?}
+\setup We compare Generative Adapter (GA), Doc-to-LoRA (D2L), and LIFT-LoRA using Mistral-7B-Instruct-v0.2. GA/D2L use official checkpoints. We train LIFT adapters with the official teacher and training procedure, adapted to Mistral. Each method receives the context without the evaluation questions or answers. The model then answers without the context in its prompt.
+\begin{center}
+\begin{tabular}{lrl}\toprule
+Dataset & Contexts & Questions\\\midrule
+Synthetic & 64 & 512 category + 512 exact-value questions\\
+QASPER & 64 papers & 188 questions\\
+MultiFieldQA & 64 passages & 64 questions\\\bottomrule
+\end{tabular}
+\end{center}
+Each synthetic context contains 32 facts in about 4,000 tokens. We also present the 512 exact-value questions as multiple choice with eight options. Scores are averaged within each context, then across contexts. Invalid answers and failures to create an adapter count as incorrect.
+\result
+\begin{center}\input{generated/primary.tex}\end{center}
+{\small Category and exact value: generated-answer accuracy (\%). Multiple choice: exact-value accuracy (\%). QASPER/MFQA: answer F1, multiplied by 100.}
+\begin{center}
+\begin{tabular}{lrrr}\toprule
+Additional check & GA & D2L & LIFT\\\midrule
+Invalid exact-value answers (\%) & 97.7 & 100.0 & 27.1\\
+Accuracy with the context in the prompt (\%) & 92.0 & 91.8 & 91.8\\\bottomrule
+\end{tabular}
+\end{center}
+\comment GA and LIFT answer some natural-language questions successfully but recover few exact synthetic values. Many generated answers have the wrong format. However, GA's multiple-choice accuracy is also close to the 12.5\% chance level.
+
+LIFT correctly answers 64 of the 512 exact-value questions. All 64 concern facts included in the teacher-generated training answers; only 285 of the 512 tested facts appear there. Missing training examples may therefore explain some errors. Teacher-data generation succeeded for all 64 synthetic contexts; it failed for one QASPER paper and one MultiFieldQA passage.
+
+\newpage
+\axis{Axis 2 --- Using the right context and updating facts}{Does the model use the correct context, learn a changed fact, and retain facts that did not change?}
+\setup For QASPER (64 papers, 188 questions) and MultiFieldQA (64 passages, 64 questions), compare the correct adapter, an adapter from a different context, and no adapter.
+
+For synthetic data, change one fact in each of 64 contexts and create a new adapter. Ask 64 questions about the changed facts and 448 questions about unchanged facts, before and after the edit. The edited fact differs across contexts. We also repeat adapter creation with identical contexts and train LIFT with two additional random seeds, keeping its training examples fixed.
+\result
+\begin{center}\includegraphics[width=0.68\textwidth]{specificity.pdf}\end{center}
+{\small Filled points: correct adapter. Open points: adapter from another context. Crosses: no adapter.}
+\begin{center}\input{generated/sensitivity.tex}\end{center}
+{\small Both correct: correct original answer before editing and correct new answer afterward. Unchanged facts: accuracy change in percentage points (pp). Old/New answer: percentage of edited-fact questions answered with the old/new value after editing.}
+\comment GA and LIFT perform better with the correct adapter on natural-language QA. Updating exact values is less reliable: LIFT answers 9/64 edited-fact questions correctly (14.1\%), and answers both the original and updated question correctly in only 4/64 cases (6.25\%). No model returns the exact old value after editing, but most new answers are also incorrect.
+
+LIFT's accuracy on unchanged facts changes by 0 pp (95\% confidence interval: $[-3.8,3.6]$). Repeating adapter creation gives the same average score; changing the training seed changes accuracy by less than 1 pp. Equal scores do not necessarily mean identical answers. GA/D2L's zero exact-value accuracy makes these update tests difficult to interpret.
+
+\newpage
+\axis{Axis 3 --- Context length, number of facts, and fact position}{Does accuracy change when the context is longer, contains more facts, or puts the relevant fact later?}
+\setup Each setting uses 64 contexts derived from the same 64 original texts.
+\begin{center}
+\begin{tabular}{lp{0.52\textwidth}r}\toprule
+Test & What changes & Questions per setting\\\midrule
+Context length & About 4K, 16K, 32K, 64K, or 128K tokens & 512\\
+Number of facts & 32, 128, or 512 facts in about 32K tokens & 512\\
+Fact position & Relevant fact at 10\%, 50\%, or 90\% of a 16K context & 64\\\bottomrule
+\end{tabular}
+\end{center}
+K means thousand tokens. The length and fact-count comparisons ask the same eight exact-value questions per context. The position comparison asks one question per context about the fact that was moved. Extra text comes from PG-19, including the approved training books for the longest contexts. Shading shows 95\% bootstrap confidence intervals, resampling contexts rather than individual questions.
+\result
+\begin{center}\includegraphics[width=\textwidth]{scaling.pdf}\end{center}
+\begin{center}
+\begin{tabular}{lrr}\toprule
+LIFT comparison & Accuracy change (pp) & 95\% confidence interval\\\midrule
+Context length: 4K $\to$ 32K & +0.4 & [$-3.5$, +4.5]\\
+Number of facts: 32 $\to$ 512 & $-7.4$ & [$-11.7$, $-3.1$]\\
+Fact position: 10\% $\to$ 90\% & $-26.6$ & [$-40.6$, $-12.5$]\\\bottomrule
+\end{tabular}
+\end{center}
+\comment LIFT accuracy decreases when there are more facts or the tested fact appears later. Increasing context length from 4K to 32K has no clear effect. Accuracy falls to 2.9\% at 128K, but teacher-data generation failed for five of those 64 contexts, contributing to the decrease. Position may affect which training examples the teacher generates as well as what the adapter learns. GA/D2L's zero accuracy prevents a useful comparison of their sensitivity to these changes.
+
+\newpage
+\axis{Axis 4 --- Combining adapters and reasoning across facts}{Can we combine adapters without losing information, and answer questions that require facts from different context chunks?}
+\setup Split each of 64 synthetic texts into four contexts: 256 contexts in total, with eight facts and two questions each (512 questions). Combine one, two, or four adapters using sum, mean, SVD-sum, or the official TIES implementation. These conditions evaluate 128, 256, or 512 questions, respectively. Compare each answer with the answer from the relevant adapter used alone. Settings are selected using eight separate development texts, each split into four contexts.
+
+For the BABILong reasoning test, put supporting facts in the same chunk or different chunks. Each placement has 31 contexts/31 reasoning questions for qa1, 64/64 for qa2, and 64/64 for qa3. We also ask separate questions about each supporting fact: 31, 128, and 192 questions per placement, respectively. qa1 includes only the 31 examples that satisfy both GA's and D2L's chunk-boundary requirements.
+\result
+\begin{center}\includegraphics[width=0.52\textwidth]{composition.pdf}\end{center}
+{\small LIFT accuracy change compared with using each adapter separately. Rank-8 curves overlap.}
+\begin{center}
+\begin{tabular}{lrr}\toprule
+Four adapters, rank 128 & Accuracy change (pp) & 95\% confidence interval\\\midrule
+Mean & $-19.5$ & [$-23.2$, $-16.0$]\\
+Sum / SVD-sum & $-17.6$ & [$-21.3$, $-13.9$]\\
+TIES & $-17.0$ & [$-20.5$, $-13.5$]\\\bottomrule
+\end{tabular}
+\end{center}
+\comment All four rules reduce LIFT accuracy. TIES has a slightly smaller measured loss, but this does not establish that it is generally better. Reducing a single adapter to rank 8 already loses 25 pp before any adapters are combined; rank 128 does not cause that loss.
+
+On qa2, separating the supporting facts reduces LIFT accuracy by 32.8 pp. The 95\% confidence interval is $[-45.3,-21.9]$. However, LIFT never answers all the separate supporting-fact questions correctly for a context. We therefore cannot tell whether the problem is reasoning across facts or recalling those facts. GA/D2L's zero exact-value accuracy also limits their adapter-merging comparison.
+
+\newpage
+\axis{Axis 5 --- New question wording and tasks}{Can the same adapter answer differently worded questions, combine facts, handle other tasks, and avoid answering when information is missing?}
+\setup Reuse adapters without further training. Counts below are for each method and condition.
+\begin{center}
+\begin{tabular}{lrr}\toprule
+Evaluation & Contexts & Questions or requests\\\midrule
+Paraphrased exact-value questions & 64 & 512\\
+Questions requiring two facts & 64 & 256\\
+BABILong qa1 / qa2 / qa3 & 64 per task & 64 per task\\
+RepoQA, each of six languages & 16 per language & 16 per language\\
+Questions with no answer in the context & 72 & 522\\\bottomrule
+\end{tabular}
+\end{center}
+RepoQA uses two code contexts from each of eight repositories per language: 96 contexts and 96 function-retrieval requests overall. For unanswerable questions, we check whether the response contains one of the specified phrases indicating that the answer is unavailable.
+\result
+\begin{center}
+\begin{tabular}{lrrr}\toprule
+Accuracy or abstention rate (\%) & GA & D2L & LIFT\\\midrule
+BABILong qa1 & 10.9 & 0.0 & 42.2\\
+BABILong qa2 & 3.1 & 0.0 & 3.1\\
+BABILong qa3 & 23.4 & 0.0 & 17.2\\
+Questions requiring two facts & 55.5 & 0.0 & 24.6\\
+Unanswerable questions: abstention rate & 11.8 & 0.0 & 0.0\\\bottomrule
+\end{tabular}
+\end{center}
+\begin{center}
+\begin{tabular}{lp{0.64\textwidth}}\toprule
+Additional test & Result\\\midrule
+LIFT paraphrases & Accuracy change: $-1.2$ pp; 95\% confidence interval [$-2.9$, +0.4].\\
+RepoQA & Zero except GA on Java: 6.25\%.\\\bottomrule
+\end{tabular}
+\end{center}
+\comment Results vary by task: LIFT performs best on qa1, while GA performs better on qa3. Rewording questions has no clear effect on LIFT. Some baseline results make interpretation difficult: qa2 accuracy is only 4.7\% even with the context in the prompt. For two-fact questions, accuracy is zero both with the full context and with only the relevant evidence. We need to investigate this discrepancy before treating the higher adapter scores as evidence of reasoning ability.
+
+RepoQA accuracy and abstention rates are low. The phrase-based abstention check does not measure whether the model's confidence is reliable.
+
+\newpage
+\axis{Axis 6 --- Performance on unrelated tasks}{Does activating an adapter reduce the model's ability to solve unrelated problems?}
+\setup Create adapters from 64 synthetic contexts. With each adapter active, ask the same 96 GSM8K math questions, 96 IFEval instruction-following prompts, and 98 MMLU-Pro multiple-choice questions. This gives 6,144, 6,144, and 6,272 evaluations per method, respectively; these are repeated evaluations of the same questions, not additional unique questions. Compare against the model without the adapter.
+
+GSM8K/IFEval use official scoring code. For MMLU-Pro, select the answer option with the highest model likelihood. Confidence intervals resample both adapters and questions. We count performance as preserved only if the lower confidence bound for the accuracy change is above $-3$ percentage points.
+\result
+\begin{center}\input{generated/preservation.tex}\end{center}
+{\small Accuracy (\%): without adapter $\to$ with adapter.}
+\begin{center}\includegraphics[width=\textwidth]{preservation.pdf}\end{center}
+{\small Accuracy changes with 95\% confidence intervals. The dotted line marks $-3$ percentage points.}
+\comment All three methods reduce performance and fail the preservation criterion. GSM8K accuracy falls to almost zero; IFEval and MMLU-Pro also decrease substantially. Adapters may change answer format or how the model responds to the task, as well as whether it solves the problem correctly. These results show interference while the adapter is active; they do not show permanent damage to the base model.
+
+\newpage
+\axis{Axis 7 --- Retrieval and computational cost}{Does an adapter improve answers beyond retrieval alone, and how much storage and computation does it require?}
+\setup Use QASPER's 64 papers/188 questions and MultiFieldQA's 64 passages/64 questions. Compare retrieval alone with retrieval plus an adapter, using identical retrieved text and prompts. The displayed results use BM25 and a 1,024-token limit on retrieved text. Other token limits and dense retrieval were evaluated separately.
+
+For storage and adapter-creation time, use 64 synthetic contexts at each length. GA/D2L time measures adapter generation; LIFT time measures training on already generated teacher examples. These times exclude teacher generation, model loading, and retrieval indexing.
+\result
+\begin{center}
+\begin{tabular}{lrr}\toprule
+Retrieval alone $\to$ retrieval + adapter, F1 & QASPER & MultiFieldQA\\\midrule
+GA & 17.1 $\to$ 27.0 & 31.6 $\to$ 46.7\\
+D2L & 17.0 $\to$ 0.9 & 31.0 $\to$ 6.1\\
+LIFT & 17.0 $\to$ 27.1 & 31.0 $\to$ 43.7\\\bottomrule
+\end{tabular}
+\end{center}
+\begin{center}\includegraphics[width=\textwidth]{storage_writing.pdf}\end{center}
+{\small Median size and time for successfully created adapters. LIFT has 62 successful adapters at 64K and 59 at 128K; its accuracy still includes all 64 contexts.}
+\comment GA and LIFT improve F1 with the same retrieved text; all four improvements have 95\% confidence intervals above zero. D2L instead loses 16.1 points on QASPER and 24.9 on MultiFieldQA. An adapter can help retrieval, but the benefit depends on the method.
+
+D2L's stored adapter grows from about 180 to 4,536 MiB as context length increases; GA and LIFT stay near 512 and 1,280 MiB. LIFT takes much longer to create an adapter, even excluding teacher generation. Because hardware, implementations, and included costs differ, these times do not establish which method is cheapest overall or how many queries would justify creating an adapter.
+
+\newpage
+\axis{Separate EntiGraph evaluation}{Does continued pretraining improve QA, remain useful when answer options are reordered, work with retrieval, and preserve performance on unrelated tasks?}
+\setup Compare the released EntiGraph checkpoint with Meta-Llama-3-8B on 3,677 QuALITY questions from 212 distinct articles. The dataset contains 213 test records because one article is repeated. These articles were available during adaptation. Test the original and reordered answer options. Retrieval searches 265 articles using BM25 or dense retrieval.
+
+This Llama comparison is separate from the Mistral experiments. The released checkpoint cannot test writing new contexts, editing facts, or merging adapters. Invalid answers count as incorrect. The unrelated-task checks use the same 96 GSM8K questions, 96 IFEval prompts, and 98 MMLU-Pro questions as above, once per checkpoint.
+\result
+\begin{center}
+\begin{tabular}{lrr}\toprule
+Condition & Llama base & EntiGraph\\\midrule
+No context, original options (\%) & 39.3 & 55.7\\
+No context, reordered options (\%) & 39.9 & 55.7\\
+GSM8K: correct out of 96 & 47 & 38\\
+IFEval: correct out of 96 & 7 & 3\\
+MMLU-Pro: correct out of 98 & 35 & 33\\\bottomrule
+\end{tabular}
+\end{center}
+\begin{center}\includegraphics[width=\textwidth]{entigraph.pdf}\end{center}
+{\small Dotted lines: no context. Solid/dashed curves: BM25/dense retrieval.}
+\comment EntiGraph improves QA without context, and reordering answer options barely changes its score. Averaging the improvement equally across articles gives 16.3 percentage points (95\% confidence interval: [14.4, 18.3]). Retrieval improves the base model but reduces EntiGraph's accuracy; EntiGraph also produces more invalid answers. The prompt or the added text may contribute to this difference.
+
+Unrelated-task scores decrease. Full articles fit in the prompt for only 2,247 questions; on those questions, accuracy is 59.3\% for the base model and 44.7\% for EntiGraph, with 94 and 667 invalid answers. These subset scores cannot be compared directly with the no-context scores on all 3,677 questions.
+\end{document}

@@ -1,0 +1,4 @@
+{
+  "scripts/summarize_natural_partition_cost.py": "4a5f3d733cb95b792d5084075772690e585c37933f40182b2ed0b6dbca6dfd44",
+  "slurm/natural_partition_cost_summary.sbatch": "e0296b91d9c4b46cb89a07184789c6834228111a926b21c3f8c0cfae2a3bdb93"
+}

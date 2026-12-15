@@ -1,0 +1,1 @@
+Boundary coverage [{'method': 'ga', 'states': {'ok': 16}, 'matched_questions': 320, 'expected_questions': 320, 'paired_questions_with_failure': 0}, {'method': 'd2l', 'states': {'ok': 16}, 'matched_questions': 320, 'expected_questions': 320, 'paired_questions_with_failure': 0}] measured cost groups 143

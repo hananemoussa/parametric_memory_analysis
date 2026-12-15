@@ -1,0 +1,70 @@
+{
+  "created_utc": "2026-11-14T16:39:34.533065+00:00",
+  "tasks": [
+    {
+      "method": "d2l",
+      "scope": "retrieval",
+      "shard": 0,
+      "runner": "run_retrieval_shard.py",
+      "analyzer": "analyze_retrieval_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "retrieval",
+      "shard": 3,
+      "runner": "run_retrieval_shard.py",
+      "analyzer": "analyze_retrieval_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "retrieval",
+      "shard": 5,
+      "runner": "run_retrieval_shard.py",
+      "analyzer": "analyze_retrieval_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "retrieval",
+      "shard": 9,
+      "runner": "run_retrieval_shard.py",
+      "analyzer": "analyze_retrieval_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "retrieval",
+      "shard": 10,
+      "runner": "run_retrieval_shard.py",
+      "analyzer": "analyze_retrieval_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "retrieval",
+      "shard": 13,
+      "runner": "run_retrieval_shard.py",
+      "analyzer": "analyze_retrieval_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "retrieval",
+      "shard": 16,
+      "runner": "run_retrieval_shard.py",
+      "analyzer": "analyze_retrieval_shard.py",
+      "retry_partial": false
+    },
+    {
+      "method": "d2l",
+      "scope": "retrieval",
+      "shard": 23,
+      "runner": "run_retrieval_shard.py",
+      "analyzer": "analyze_retrieval_shard.py",
+      "retry_partial": false
+    }
+  ],
+  "scientific_settings_unchanged": true
+}

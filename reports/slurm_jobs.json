@@ -1,0 +1,138 @@
+{
+  "partition": "preemptible-quad",
+  "account": "PAS2836",
+  "jobs": [
+    {
+      "job_id": 8559021,
+      "stage": "prepare",
+      "note": "failed: ESS file quota while recording downloads"
+    },
+    {
+      "job_id": 8559269,
+      "stage": "ga_smoke",
+      "note": "cancelled by scheduler after failed preparation dependency"
+    },
+    {
+      "job_id": 8559445,
+      "stage": "prepare",
+      "note": "completed after cache relocation"
+    },
+    {
+      "job_id": 8559490,
+      "stage": "ga_smoke",
+      "note": "cancelled deliberately after identifying missing setuptools; no method conclusion"
+    },
+    {
+      "job_id": 8559658,
+      "stage": "ga_smoke",
+      "note": "writer_error: wrapper used input_ids instead of upstream inputs argument; two writes completed"
+    },
+    {
+      "job_id": 8559676,
+      "stage": "ga_smoke",
+      "note": "completed successfully; native parity checks passed and 48 smoke predictions saved"
+    },
+    {
+      "job_id": 8560452,
+      "stage": "format_diagnostic",
+      "note": "completed; 48 read-only diagnostic predictions, sealed memories unchanged"
+    },
+    {
+      "job_id": 8560469,
+      "stage": "ga_long_validation",
+      "note": "completed; exact native/reload/statistics parity at 1025, 4096, 16384 tokens"
+    },
+    {
+      "job_id": 8560495,
+      "stage": "ga_synthetic_component",
+      "note": "completed successfully; 4 native sequential writes and all 512 B/M0/P/W/C/O/R/H reads; R/H evidence identical and memories unchanged"
+    },
+    {
+      "job_id": 8560507,
+      "stage": "d2l_prepare",
+      "note": "completed successfully; native locked environment, pinned checkpoint hashes and runtime import checks passed"
+    },
+    {
+      "job_id": 8560516,
+      "stage": "ga_synthetic_analysis",
+      "note": "completed successfully; 512/512 records analyzed, tables and 10,000-resample paired family intervals generated"
+    },
+    {
+      "job_id": 8560689,
+      "stage": "lift_prepare",
+      "note": "Teacher downloaded and hashed; runtime solve failed because vLLM 0.10.0 requires openai<=1.90.0, conflicting with 1.97.1. Retry pins 1.90.0; teacher/recipe unchanged."
+    },
+    {
+      "job_id": 8560746,
+      "stage": "stage1_ga",
+      "note": "COMPLETED:8 sealed memories,1092 successful reads plus4 unavailable O rows; all memories unchanged; run50fbf86560c75914897b."
+    },
+    {
+      "job_id": 8560747,
+      "stage": "stage1_d2l",
+      "note": "All eight writes and native generation parity completed; stopped on incorrect outer-wrapper quantization flag audit before evaluation. Preserved failed run; corrected in8560750."
+    },
+    {
+      "job_id": 8560748,
+      "stage": "lift_prepare",
+      "note": "Completed: pinned teacher verified, native runtime imports passed; openai1.90.0 satisfies vLLM0.10.0 metadata."
+    },
+    {
+      "job_id": 8560750,
+      "stage": "stage1_d2l",
+      "note": "Corrected audit inspects actual Linear4bit layers, not stripped outer-model flag; native/cache parity, all reader tensors and source-free/reset logits passed; reading."
+    },
+    {
+      "job_id": 8560821,
+      "stage": "lift_requests",
+      "note": "Completed: all 8 sources, 854 native sentence requests, 531152 input tokens; all fit 16384 with 8000-token output allowance."
+    },
+    {
+      "job_id": 8560851,
+      "stage": "lift_teacher",
+      "note": "Queued four-GPU BF16 pinned72B native teacher;854 source-only requests, full raw response logs and immutable QA caches."
+    },
+    {
+      "job_id": 8560867,
+      "stage": "lift_train_first",
+      "note": "Array index0, source synthetic-dev-00, full5epochs rank128; depends on teacher success."
+    },
+    {
+      "job_id": 8560875,
+      "stage": "lift_train_remaining",
+      "note": "Array indices1-7, concurrency2; first full-source training must succeed; waits for GA GPU job exit to bound concurrency."
+    },
+    {
+      "job_id": 8560868,
+      "stage": "stage1_ga_scoring",
+      "note": "COMPLETED: official natural F1, strict synthetic EM/recognition, gold NLL, paired family contrasts."
+    },
+    {
+      "job_id": 8560869,
+      "stage": "stage1_d2l_scoring",
+      "note": "Automatic official-metric scoring and paired family contrasts after D2L reads."
+    },
+    {
+      "job_id": 8560876,
+      "stage": "stage1_d2l_static_control",
+      "note": "Additional source-independent native head-bias control S; distinct from native reset M0, after primary D2L run."
+    },
+    {
+      "job_id": 8560905,
+      "stage": "stage1_lift",
+      "note": "Matched1092 reads, after all8 full-recipe LIFT source adapters export/reload successfully."
+    },
+    {
+      "job_id": 8560924,
+      "stage": "stage1_lift_scoring",
+      "note": "Official natural scorers, synthetic metrics, family contrasts, post-hoc QA coverage; after LIFT reads."
+    },
+    {
+      "job_id": 8560940,
+      "stage": "stage1_matched_summary",
+      "note": "Collect all three completed method runs plus static control and measured costs after dependent analyses finish."
+    }
+  ],
+  "successful_smoke_run_id": "c19f52f3dae82064106e",
+  "successful_ga_synthetic_run_id": "4b70c3bb4bebcc1fa89a"
+}

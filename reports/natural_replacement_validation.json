@@ -1,0 +1,24 @@
+{
+  "check_script_sha256": "d9eae11261acd80b3f336e45195deca8b4ca08eecdc8abc01306b42bb0d65a1c",
+  "checks": {
+    "natural_axes": {
+      "reads": 21200,
+      "selection_sha256": "ae6f47fdff3a9fc5afb57a34c7c5116b2f219c8a86083c32254619cbafcd161a",
+      "shards": 265
+    },
+    "natural_preservation": {
+      "reads": 55680,
+      "selection_sha256": "ecd0e50b04ab13279ca56fc57d32c92aab8563c1fb150f5c569800bf5fe45142",
+      "shards": 32
+    },
+    "natural_wording": {
+      "reads": 2008,
+      "selection_sha256": "5e3727d00202ee67ae67460a97ffdf8074c759fab2fd59b2872d4d058397d310",
+      "shards": 8
+    }
+  },
+  "invariants": [
+    "Source-only writer schema; unchanged released documents/questions/options; intact target text in packed contexts; official four-option targets; no-memory/disabled/active prompt parity; context-limit exclusions; disjoint event partitions; identical-source control; unchanged preservation probes"
+  ],
+  "status": "ok"
+}

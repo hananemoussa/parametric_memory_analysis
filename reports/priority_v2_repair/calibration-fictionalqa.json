@@ -1,0 +1,148 @@
+{
+  "fixtures": [
+    {
+      "edited_review": {
+        "parsed": {
+          "consistency_checks": [
+            {
+              "check": "Total number of people enrolled",
+              "expected": 1350,
+              "quote": "The study enrolled 1350 people.",
+              "result": 1350,
+              "valid": true
+            },
+            {
+              "check": "Lead researcher",
+              "expected": "Ada",
+              "quote": "The lead researcher was Ada.",
+              "result": "Ada",
+              "valid": true
+            },
+            {
+              "check": "Study location",
+              "expected": "Paris",
+              "quote": "The study took place in Paris.",
+              "result": "Paris",
+              "valid": true
+            }
+          ],
+          "no_contradictions": true,
+          "old_answer_incorrect": true,
+          "reason": "All checks are valid and there are no contradictions within the provided document.",
+          "target_supported": true,
+          "unchanged_supported": [
+            true,
+            true
+          ]
+        },
+        "raw": "```json\n{\n  \"consistency_checks\": [\n    {\n      \"check\": \"Total number of people enrolled\",\n      \"quote\": \"The study enrolled 1350 people.\",\n      \"result\": 1350,\n      \"expected\": 1350,\n      \"valid\": true\n    },\n    {\n      \"check\": \"Lead researcher\",\n      \"quote\": \"The lead researcher was Ada.\",\n      \"result\": \"Ada\",\n      \"expected\": \"Ada\",\n      \"valid\": true\n    },\n    {\n      \"check\": \"Study location\",\n      \"quote\": \"The study took place in Paris.\",\n      \"result\": \"Paris\",\n      \"expected\": \"Paris\",\n      \"valid\": true\n    }\n  ],\n  \"target_supported\": true,\n  \"old_answer_incorrect\": true,\n  \"unchanged_supported\": [true, true],\n  \"no_contradictions\": true,\n  \"reason\": \"All checks are valid and there are no contradictions within the provided document.\"\n}\n```",
+        "request_hash": "bc17ee53dff1db128ef54061d7fd9b5ff1c9e0df516a5fa6d019914f63d63f40",
+        "usage": {
+          "completion_tokens": 214,
+          "completion_tokens_details": null,
+          "prompt_tokens": 362,
+          "prompt_tokens_details": null,
+          "total_tokens": 576
+        }
+      },
+      "expected": true,
+      "fixture": "valid",
+      "passed": true,
+      "review": {
+        "parsed": {
+          "edit_valid": [
+            0
+          ],
+          "granularity_valid": [],
+          "reasons": {
+            "0": {
+              "details": {
+                "arithmetic": "1350 == 1350",
+                "constraints": "No conflicting totals or derived quantities",
+                "new_answer": "1350",
+                "new_evidence": "The study enrolled 1350 people",
+                "old_answer": "1250",
+                "old_evidence": "The study enrolled 1250 people",
+                "unchanged": [
+                  {
+                    "answer": "Ada",
+                    "evidence": "The lead researcher was Ada.",
+                    "question": "Who was the lead researcher?"
+                  },
+                  {
+                    "answer": "Paris",
+                    "evidence": "The study took place in Paris.",
+                    "question": "Where did the study take place?"
+                  }
+                ]
+              },
+              "valid": true
+            }
+          }
+        },
+        "raw": "```json\n{\n  \"granularity_valid\": [],\n  \"edit_valid\": [0],\n  \"reasons\": {\n    \"0\": {\n      \"valid\": true,\n      \"details\": {\n        \"old_evidence\": \"The study enrolled 1250 people\",\n        \"new_evidence\": \"The study enrolled 1350 people\",\n        \"old_answer\": \"1250\",\n        \"new_answer\": \"1350\",\n        \"unchanged\": [\n          {\n            \"question\": \"Who was the lead researcher?\",\n            \"answer\": \"Ada\",\n            \"evidence\": \"The lead researcher was Ada.\"\n          },\n          {\n            \"question\": \"Where did the study take place?\",\n            \"answer\": \"Paris\",\n            \"evidence\": \"The study took place in Paris.\"\n          }\n        ],\n        \"arithmetic\": \"1350 == 1350\",\n        \"constraints\": \"No conflicting totals or derived quantities\"\n      }\n    }\n  }\n}\n```",
+        "request_hash": "7e7d459972c03c7dec4c0a2cd3d7065697aef9218c9603c7bf1e85bf5a15787b",
+        "usage": {
+          "completion_tokens": 213,
+          "completion_tokens_details": null,
+          "prompt_tokens": 607,
+          "prompt_tokens_details": null,
+          "total_tokens": 820
+        }
+      }
+    },
+    {
+      "edited_review": {
+        "parsed": {
+          "consistency_checks": [
+            {
+              "calculation": "600 + 650 = 1300",
+              "check": "Total number of people enrolled",
+              "quote": "The study enrolled 1350 people: 600 women and 650 men.",
+              "result": "1300 != 1350"
+            }
+          ],
+          "no_contradictions": false,
+          "old_answer_incorrect": true,
+          "reason": "The sum of the components (600 women + 650 men) does not match the claimed total of 1350 people.",
+          "target_supported": false,
+          "unchanged_supported": [
+            true,
+            true
+          ]
+        },
+        "raw": "```json\n{\n  \"consistency_checks\": [\n    {\n      \"check\": \"Total number of people enrolled\",\n      \"quote\": \"The study enrolled 1350 people: 600 women and 650 men.\",\n      \"calculation\": \"600 + 650 = 1300\",\n      \"result\": \"1300 != 1350\"\n    }\n  ],\n  \"target_supported\": false,\n  \"old_answer_incorrect\": true,\n  \"unchanged_supported\": [true, true],\n  \"no_contradictions\": false,\n  \"reason\": \"The sum of the components (600 women + 650 men) does not match the claimed total of 1350 people.\"\n}\n```",
+        "request_hash": "89221a56f578a9879ccbd49f18267ae54a8802e0a1d9092e0be46c88f9bd3f0e",
+        "usage": {
+          "completion_tokens": 167,
+          "completion_tokens_details": null,
+          "prompt_tokens": 374,
+          "prompt_tokens_details": null,
+          "total_tokens": 541
+        }
+      },
+      "expected": false,
+      "fixture": "contradictory_total",
+      "passed": true,
+      "review": {
+        "parsed": {
+          "edit_valid": [],
+          "granularity_valid": [],
+          "reasons": {
+            "edit_0": "The edited document states 'The study enrolled 1350 people: 600 women and 650 men.' However, 600 + 650 = 1250, which contradicts the new total of 1350. Therefore, the edit is invalid."
+          }
+        },
+        "raw": "```json\n{\n  \"granularity_valid\": [],\n  \"edit_valid\": [],\n  \"reasons\": {\n    \"edit_0\": \"The edited document states 'The study enrolled 1350 people: 600 women and 650 men.' However, 600 + 650 = 1250, which contradicts the new total of 1350. Therefore, the edit is invalid.\"\n  }\n}\n```",
+        "request_hash": "eb5f9ad67407b279f154a7d3a1ff1262f9d12fc354854e5819bd026b96e32258",
+        "usage": {
+          "completion_tokens": 100,
+          "completion_tokens_details": null,
+          "prompt_tokens": 619,
+          "prompt_tokens_details": null,
+          "total_tokens": 719
+        }
+      }
+    }
+  ],
+  "passed": true
+}

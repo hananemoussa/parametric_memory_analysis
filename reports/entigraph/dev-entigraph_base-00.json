@@ -1,0 +1,26 @@
+{
+  "completed_reads": 932,
+  "config_sha256": "87eec70c98841e510135373298af48b194a7dae7f5ca2bcc398ad44ebafc5a11",
+  "job_id": "8585842",
+  "phase": "dev",
+  "predictions_sha256": "a28bf50fb231bb282c0bb0a35155bb0f5be0e0b2155819fbdf985fa4aa112ff6",
+  "questions": 932,
+  "reads": 932,
+  "role": "entigraph_base",
+  "run_id": "e8069d2b1b4a020bc1a9",
+  "shard": 0,
+  "status": "ok",
+  "summaries": [
+    {
+      "accuracy_all_questions": 0.3798283261802575,
+      "correct": 354,
+      "invalid_rate": 0.0010729613733905241,
+      "native_accuracy_attempted": 0.3802363050483351,
+      "output_limit_rate": 0.001072961373390558,
+      "questions": 932,
+      "valid": 931,
+      "variant": "original"
+    }
+  ],
+  "wall_seconds": 191.92743431497365
+}

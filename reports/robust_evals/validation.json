@@ -1,0 +1,20 @@
+{
+  "checks": [
+    "Source-only writer schema",
+    "Three prompts fully crossed with two readouts on identical tokens",
+    "P/M0/B prompt parity",
+    "Identical question-only prompts across every factual edit and answerability pair",
+    "Every literal edit reconstructs exactly from recorded offsets",
+    "All20 MuSiQue paragraphs preserved; annotations excluded from writer text",
+    "Every prompt and full candidate fits without truncation",
+    "Official paired sufficiency metric rejects always-yes, always-no and operational failure",
+    "Official MC scorer supports the binary likelihood probe"
+  ],
+  "read_status_counts": {
+    "not_applicable": 4672,
+    "scheduled": 26624
+  },
+  "script_sha256": "3852c347d1d164b919a947b60ce9163fb34b69743a69160a4f5e862c3aea6026",
+  "sources": 448,
+  "status": "ok"
+}

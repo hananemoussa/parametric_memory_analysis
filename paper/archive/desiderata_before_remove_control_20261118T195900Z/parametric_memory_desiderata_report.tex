@@ -1,0 +1,823 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=0.8in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{times,microtype,graphicx,booktabs,amsmath,xcolor,longtable,tabularx}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}\setlength{\LTpre}{3pt}\setlength{\LTpost}{4pt}
+\setlength{\tabcolsep}{6pt}\renewcommand{\arraystretch}{1.1}
+\graphicspath{{figures/}}
+\newcommand{\Needspace}[1]{\par\begingroup\dimen0=\pagegoal\advance\dimen0 by -\pagetotal\ifdim\dimen0<#1\newpage\fi\endgroup}
+\newcommand{\setup}{\par\textbf{Setup.} }
+\newcommand{\result}{\par\textbf{Result.}\par}
+\newcommand{\comment}{\par\textbf{Interpretation.} }
+\hypersetup{pdftitle={Parametric memory: seven desiderata and the evidence so far}}
+\begin{document}
+{\LARGE\bfseries Parametric memory:\\seven desiderata and the evidence so far}\par
+\textbf{Consolidated results, November 18, 2026.}
+
+When a model encodes a document into its parameters before seeing the questions, what useful memory properties does it acquire, and at what cost? This document follows the seven axes in the original project plan. Each result is grouped with the property it tests. It replaces the chronological presentation, not the experiments.
+
+\begin{tabularx}{\textwidth}{@{}lX@{}}\toprule
+Desideratum & Question\\\midrule
+\hyperref[axis1]{1. Information retention} & What information remains accessible, including precise details?\\
+\hyperref[axis2]{2. Sensitivity and specificity} & Does memory track factual changes and preserve unrelated facts?\\
+\hyperref[axis3]{3. Capacity and scaling} & What happens with more text, more documents, or different evidence positions?\\
+\hyperref[axis4]{4. Compositionality} & Can memories coexist, and can their information be used together?\\
+\hyperref[axis5]{5. Transfer} & Can the same memory support different questions, formats, and domains?\\
+\hyperref[axis6]{6. Capability preservation} & Does the active memory preserve unrelated abilities?\\
+\hyperref[axis7]{7. Retrieval and efficiency} & When are weights, retrieval, or both useful at a given cost?\\\bottomrule
+\end{tabularx}
+
+\textbf{How to read the results.} GA and D2L use released writers. LIFT uses the official source-derived QA and five-epoch LoRA recipe, ported to Mistral; we train its document adapters ourselves. All three use Mistral-7B-Instruct-v0.2. Writers receive source text, never downstream questions, choices, or answers. The released EntiGraph/Llama comparison is reported separately wherever relevant; it is not ranked against the Mistral methods.
+
+\textbf{Conditions.} ``Memory'' means the correct document adapter with no document text in the question prompt. ``No memory'' means the plain reader. ``Disabled'' means the method wrapper with its source memory off. ``Wrong'' uses an unrelated document adapter. ``Full text'' supplies the document to the plain reader. An ``oracle'' supplies the known relevant document or supporting paragraphs; it is a diagnostic, not deployable retrieval.
+
+\textbf{Scores.} EM is generated-answer exact match. F1 measures answer-token overlap and is displayed on a 0--100 scale. MC accuracy chooses the candidate answer with the highest summed log likelihood; it does not generate an option letter. MC normalized is a secondary length-normalized score. These measures are not interchangeable. Full-text performance is a reading control, not a guaranteed ceiling.
+
+\textbf{Snapshot and uncertainty.} This reorganizes the results already in the companion report: summaries at 18:57 UTC and cost records at 18:58 UTC on November 18. It is not a new live job check. Partial rows state actual contexts/questions; a dash means unavailable or undefined, not zero. Intervals are descriptive 95\% intervals. Document-bootstrap intervals are used for paired comparisons; preservation resamples both document adapters and probe questions. Multiple exploratory contrasts are not simultaneous significance tests. The companion report retains the full tables and earlier snapshots.
+
+\clearpage
+\section{Information retention}\label{axis1}
+\textbf{Desired memory property.} Remember useful information from a source, including precise details, and make it accessible when queried.
+
+\Needspace{10\baselineskip}
+\subsection{Which answers are generated, and which are selected?}
+\setup Each document is encoded once, and its frozen memory answers all associated questions. All three methods use the same benchmark selections.
+\result
+\Needspace{6.75\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lllll}
+\toprule
+\shortstack{Benchmark} & \shortstack{Sources} & \shortstack{Questions} & \shortstack{Answer format} & \shortstack{Main score}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Benchmark} & \shortstack{Sources} & \shortstack{Questions} & \shortstack{Answer format} & \shortstack{Main score}\\
+\midrule\endhead
+\bottomrule\endfoot
+QASPER & 64 papers & 188 & Generation & F1\\
+MultiFieldQA & 64 passages & 64 & Generation & F1\\
+FictionalQA & 64 documents & 320 & Generation + MC & EM / F1 / accuracy\\
+BioCite & 64 contexts & 259 & Generation & EM / F1\\
+Identifier diagnostic & 64 contexts & 512 & Generation & EM\\
+\end{longtable}}
+
+\comment Generation asks the model to produce an answer. MC evaluates candidate answers supplied by the benchmark. A gap between them does not by itself establish whether the writer failed to encode the fact or the reader failed to produce it.
+
+\Needspace{10\baselineskip}
+\subsection{FictionalQA: recognition and generation side by side}
+\setup Use 64 released fictional-event documents and all 320 questions. Each question has four released answer choices. The table uses the released question prompt for both readouts, with identical input tokens before generation or candidate scoring. Chance MC accuracy is 25\%.
+\result
+\Needspace{5.05\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{No-memory MC} & \shortstack{Memory MC} & \shortstack{Memory EM} & \shortstack{Memory F1} & \shortstack{Full-text MC} & \shortstack{Full-text EM}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{No-memory MC} & \shortstack{Memory MC} & \shortstack{Memory EM} & \shortstack{Memory F1} & \shortstack{Full-text MC} & \shortstack{Full-text EM}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 30.3 & 70.3 & 18.1 & 35.6 & 84.4 & 2.8\\
+D2L & 30.6 & 67.2 & 2.5 & 21.2 & 84.4 & 2.8\\
+LIFT & 30.6 & 70.0 & 21.9 & 39.5 & 84.4 & 2.8\\
+\end{longtable}}
+
+\comment All three adapters substantially improve MC accuracy over the roughly 30\% no-memory baseline. Generated-answer EM is much lower, especially for D2L. Even full-text generation has low EM under this prompt, so low EM alone cannot diagnose missing memory. Wording, verbosity, and access to candidate answers matter. The prompt-variation control is grouped under Axis 5; it confirms that prompt mismatch alone does not explain the gap.
+
+\newpage
+
+\Needspace{10\baselineskip}
+\subsection{Natural generated-answer QA and short biographies}
+\setup QASPER has 64 papers and 188 questions; MultiFieldQA has 64 passages and 64 questions. BioCite retention uses 64 released contexts and 259 questions. This BioCite selection differs from the 384-question factual-edit experiment in Axis 2. QASPER and MultiFieldQA use their benchmark answer scoring.
+\result
+\Needspace{5.05\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrr}
+\toprule
+\shortstack{Method} & \shortstack{QASPER F1} & \shortstack{MultiFieldQA F1}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{QASPER F1} & \shortstack{MultiFieldQA F1}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 21.2 & 22.2\\
+D2L & 0.7 & 7.0\\
+LIFT & 26.6 & 34.9\\
+\end{longtable}}
+\textbf{BioCite: generated answers.}
+\Needspace{5.05\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{No-memory EM} & \shortstack{Memory EM} & \shortstack{Memory F1} & \shortstack{Full-text EM} & \shortstack{Full-text F1}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{No-memory EM} & \shortstack{Memory EM} & \shortstack{Memory F1} & \shortstack{Full-text EM} & \shortstack{Full-text F1}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 0.0 & 8.9 & 38.4 & 0.4 & 51.1\\
+D2L & 0.0 & 0.4 & 42.6 & 0.4 & 51.2\\
+LIFT & 0.0 & 84.9 & 90.8 & 0.4 & 51.2\\
+\end{longtable}}
+
+\comment GA and LIFT have stronger generated-answer scores than D2L on the natural QA selections. LIFT also recalls short BioCite facts well. D2L's BioCite F1 is much higher than its EM, and full-text BioCite EM is near zero despite substantial F1. These differences make answer formatting a material limitation of an EM-only interpretation. Scores across these benchmarks should not be averaged into a single memory score.
+
+\Needspace{10\baselineskip}
+\subsection{One retained exact-identifier diagnostic}
+\setup The original locally constructed test has 64 contexts and 512 questions asking for arbitrary exact values. It is retained once to document this particular memorization difficulty.
+\result
+\Needspace{5.05\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lr}
+\toprule
+\shortstack{Method} & \shortstack{Memory exact\\{}match (\%)}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Memory exact\\{}match (\%)}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 0.0\\
+D2L & 0.0\\
+LIFT & 12.5\\
+\end{longtable}}
+Providing the text in the prompt yields approximately 92\% exact match.
+
+\comment This exposes weak exact-value recall in this setting. The near-zero adapter baseline makes it unsuitable for the main sensitivity, scaling, and composition comparisons; those now use natural-language benchmarks.
+
+\paragraph{Separate EntiGraph result.} On 3,677 QuALITY questions from 212 distinct articles, no-context MC accuracy is 39.3\% for Llama-3-8B and 55.7\% for its released EntiGraph checkpoint. The article-weighted gain is 16.3 percentage points [14.4, 18.3]. These articles were available during adaptation. This is one fixed corpus memory, not newly written per-document adapters.
+
+\paragraph{What remains unresolved.} The tests establish task-dependent accessibility, not lossless storage or an inherent representational limit of LoRA. The original controlled coarse-versus-fine precision objective is not fully replaced by comparing different natural benchmarks.
+
+\clearpage
+\section{Sensitivity, specificity, and invariance}\label{axis2}
+\textbf{Desired memory property.} Reflect factual changes, use the particular source, preserve unchanged facts, and ignore changes that should not matter.
+
+\Needspace{10\baselineskip}
+\subsection{Does the answer depend on the right source?}
+\setup FictionalQA uses the same 64 documents and 320 questions as Axis 1. The wrong-adapter control uses a different document. All values below are MC accuracy with the released prompt.
+\result
+\Needspace{5.05\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{No memory} & \shortstack{Disabled} & \shortstack{Correct adapter} & \shortstack{Wrong adapter} & \shortstack{Full text}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{No memory} & \shortstack{Disabled} & \shortstack{Correct adapter} & \shortstack{Wrong adapter} & \shortstack{Full text}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 30.3 & 30.3 & 70.3 & 30.6 & 84.4\\
+D2L & 30.6 & 30.6 & 67.2 & 28.4 & 84.4\\
+LIFT & 30.6 & 30.6 & 70.0 & 29.4 & 84.4\\
+\end{longtable}}
+
+\comment The benefit is specific to the matching document: wrong adapters remain close to the no-memory baseline. This is stronger evidence of source-specific access than comparing only an adapter with the plain model.
+
+\Needspace{10\baselineskip}
+\subsection{Do factual edits change the answer?}
+\setup Use 64 released BioCite contexts, each with six questions: 384 questions. Replace 1, 2 or 3 attributes with other released values of the same attribute, producing 256 source versions including originals. This is a locally constructed intervention on a released dataset. Every version receives a fresh adapter; this does not edit the old adapter in place. All primary runs are complete.
+\result
+\Needspace{10.149999999999999\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Edits} & \shortstack{Changed Q} & \shortstack{Before} & \shortstack{After} & \shortstack{Both correct} & \shortstack{Old after}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Edits} & \shortstack{Changed Q} & \shortstack{Before} & \shortstack{After} & \shortstack{Both correct} & \shortstack{Old after}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 1 & 64 & 15 & 12 & 7 & 0\\
+GA & 2 & 128 & 22 & 17 & 7 & 0\\
+GA & 3 & 192 & 33 & 24 & 9 & 0\\
+D2L & 1 & 64 & 0 & 1 & 0 & 0\\
+D2L & 2 & 128 & 0 & 1 & 0 & 0\\
+D2L & 3 & 192 & 0 & 1 & 0 & 0\\
+LIFT & 1 & 64 & 53 & 59 & 49 & 0\\
+LIFT & 2 & 128 & 112 & 113 & 100 & 0\\
+LIFT & 3 & 192 & 169 & 168 & 150 & 0\\
+\end{longtable}}
+Before/after count correct original/replacement answers. Both requires both successes; old after counts stale original answers.
+
+\comment LIFT starts with 327/384 original answers correct. Its edited-fact EM is 92.2\%, 88.3\%, and 87.5\% after 1, 2, and 3 changes. Among initially correct changed answers, replacement succeeds in 49/53, 100/112, and 150/169 cases. GA is substantially lower, while D2L's near-zero initial EM makes conditional update success undefined. No stale old answers appear in the main LIFT rows.
+
+\newpage
+
+\Needspace{10\baselineskip}
+\subsection{Are unchanged facts preserved?}
+\setup Use the same paired context versions and score only questions about attributes that did not change. Values are counts.
+\result
+\Needspace{10.149999999999999\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Edits} & \shortstack{Unchanged Q} & \shortstack{Before} & \shortstack{After} & \shortstack{Lost} & \shortstack{Gained}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Edits} & \shortstack{Unchanged Q} & \shortstack{Before} & \shortstack{After} & \shortstack{Lost} & \shortstack{Gained}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 1 & 320 & 38 & 42 & 8 & 12\\
+GA & 2 & 256 & 31 & 33 & 9 & 11\\
+GA & 3 & 192 & 20 & 20 & 5 & 5\\
+D2L & 1 & 320 & 1 & 2 & 0 & 1\\
+D2L & 2 & 256 & 1 & 2 & 0 & 1\\
+D2L & 3 & 192 & 1 & 0 & 1 & 0\\
+LIFT & 1 & 320 & 274 & 267 & 32 & 25\\
+LIFT & 2 & 256 & 215 & 203 & 35 & 23\\
+LIFT & 3 & 192 & 158 & 161 & 17 & 20\\
+\end{longtable}}
+
+\comment For LIFT, unchanged accuracy changes by -2.2, -4.7, and +1.6 percentage points after 1, 2, and 3 edits. The last net gain combines 17 losses and 20 gains. A small net change therefore does not mean every untouched fact was preserved. GA likewise has five losses and five gains at three edits despite no net accuracy change.
+
+\Needspace{10\baselineskip}
+\subsection{Irrelevant-text changes and writing randomness}
+\setup Keep a FictionalQA document intact within a 4K context. Reencode identical text or change surrounding PG-19 book text. Separately, train on all 64 original FictionalQA documents with seeds 42/43/44, reusing fixed teacher QA and varying training/data randomness.
+\result
+\Needspace{10.149999999999999\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Source version} & \shortstack{Contexts} & \shortstack{Questions} & \shortstack{Memory MC (\%)}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Source version} & \shortstack{Contexts} & \shortstack{Questions} & \shortstack{Memory MC (\%)}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & Original 4K & 64 & 320 & 66.2\\
+GA & Same text again & 64 & 320 & 66.2\\
+GA & Changed distractor & 64 & 320 & 65.9\\
+D2L & Original 4K & 64 & 320 & 35.3\\
+D2L & Same text again & 64 & 320 & 35.3\\
+D2L & Changed distractor & 64 & 320 & 37.5\\
+LIFT & Original 4K & 12 & 60 & 75.0\\
+LIFT & Same text again & 0 & 0 & --\\
+LIFT & Changed distractor & 0 & 0 & --\\
+\end{longtable}}
+\Needspace{5.05\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrr}
+\toprule
+\shortstack{LIFT seed} & \shortstack{Documents} & \shortstack{Questions} & \shortstack{Released-prompt\\{}MC} & \shortstack{Released-prompt\\{}EM}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{LIFT seed} & \shortstack{Documents} & \shortstack{Questions} & \shortstack{Released-prompt\\{}MC} & \shortstack{Released-prompt\\{}EM}\\
+\midrule\endhead
+\bottomrule\endfoot
+42 & 64 & 320 & 70.0 & 21.9\\
+43 & 64 & 320 & 71.6 & 21.6\\
+44 & 64 & 320 & 70.0 & 21.3\\
+\end{longtable}}
+
+\comment The completed seed runs show that the generation--MC gap persists across training seeds. This measures optimizer variability with a fixed teacher cache, not variability in teacher generation. Missing 4K comparison rows remain pending. The earlier BioCite seed controls cover only eight contexts each and vary initialization with the default Trainer seed; they are not equivalent to these full training repeats.
+
+\paragraph{What remains unresolved.} Automatic full-document FictionalQA span edits were rejected before GPU evaluation because they introduced contradictions or left old values elsewhere. The completed edit conclusion therefore concerns short BioCite contexts. Incremental append/replacement is a different property and is grouped with composition in Axis 4.
+
+\clearpage
+\section{Capacity and context scaling}\label{axis3}
+\textbf{Desired memory property.} Retain accessible information as source text and information load increase, without depending excessively on evidence position.
+
+\Needspace{10\baselineskip}
+\subsection{More irrelevant text around the same document}
+\setup Keep the same 64 target documents and 320 questions. Add disjoint official PG-19 book text, placing the target near the middle. Original documents have 706--1,379 tokens. Scores are MC accuracy. Full-text reads at 64K/128K exceed the reader limit and are unavailable.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Source length} & \shortstack{Contexts} & \shortstack{Questions} & \shortstack{No memory} & \shortstack{Memory} & \shortstack{Full text}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Source length} & \shortstack{Contexts} & \shortstack{Questions} & \shortstack{No memory} & \shortstack{Memory} & \shortstack{Full text}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & Original & 64 & 320 & 30.3 & 70.3 & 84.4\\
+GA & 4K & 64 & 320 & 30.3 & 66.2 & 82.8\\
+GA & 16K & 64 & 320 & 30.3 & 43.4 & 80.6\\
+GA & 32K & 64 & 320 & 30.3 & 36.9 & 80.6\\
+GA & 64K & 64 & 320 & 30.3 & 32.8 & --\\
+GA & 128K & 64 & 320 & 30.3 & 33.4 & --\\
+D2L & Original & 64 & 320 & 30.6 & 67.2 & 84.4\\
+D2L & 4K & 64 & 320 & 30.6 & 35.3 & 82.8\\
+D2L & 16K & 64 & 320 & 30.6 & 28.4 & 80.6\\
+D2L & 32K & 64 & 320 & 30.6 & 29.7 & 80.6\\
+D2L & 64K & 64 & 320 & 30.6 & 28.1 & --\\
+D2L & 128K & 64 & 320 & 30.6 & 29.7 & --\\
+LIFT & Original & 64 & 320 & 30.6 & 70.0 & 84.4\\
+LIFT & 4K & 12 & 60 & 30.0 & 75.0 & 83.3\\
+LIFT & 16K & 0 & 0 & -- & -- & --\\
+LIFT & 32K & 0 & 0 & -- & -- & --\\
+LIFT & 64K & 0 & 0 & -- & -- & --\\
+LIFT & 128K & 0 & 0 & -- & -- & --\\
+\end{longtable}}
+
+\comment Both GA and D2L lose accuracy as surrounding text grows; D2L drops sharply at 4K. Flat scores near the no-memory baseline at long lengths are not evidence of robust memory. LIFT's long-source sweep is still incomplete. PG-19 supplies irrelevant background text, not the target facts or questions.
+
+\begin{center}\includegraphics[width=.84\textwidth]{natural_scaling_nov18.pdf}\end{center}
+
+\newpage
+
+
+\Needspace{10\baselineskip}
+\subsection{Evidence position and document load}
+\setup Position varies within a roughly 16K context. Document load varies at roughly 32K tokens by adding 0, 3 or 15 other released documents. Every complete row asks the same five target questions in each of 64 contexts; background documents are reused from a reserved collection.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Setting} & \shortstack{Contexts} & \shortstack{No memory} & \shortstack{Memory MC} & \shortstack{Full text}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Setting} & \shortstack{Contexts} & \shortstack{No memory} & \shortstack{Memory MC} & \shortstack{Full text}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & Position 10\% & 64 & 30.3 & 44.1 & 82.5\\
+GA & Position 50\% & 64 & 30.3 & 43.4 & 80.6\\
+GA & Position 90\% & 64 & 30.3 & 43.8 & 81.9\\
+GA & 1 document & 64 & 30.3 & 37.8 & 80.6\\
+GA & 4 documents & 64 & 30.3 & 39.4 & 79.1\\
+GA & 16 documents & 64 & 30.3 & 39.7 & 83.7\\
+D2L & Position 10\% & 64 & 30.6 & 30.0 & 82.8\\
+D2L & Position 50\% & 64 & 30.6 & 28.4 & 80.6\\
+D2L & Position 90\% & 64 & 30.6 & 29.1 & 81.9\\
+D2L & 1 document & 64 & 30.6 & 30.3 & 80.6\\
+D2L & 4 documents & 64 & 30.6 & 30.0 & 79.1\\
+D2L & 16 documents & 64 & 30.6 & 27.8 & 83.7\\
+LIFT & Position 10\% & 0 & -- & -- & --\\
+LIFT & Position 50\% & 0 & -- & -- & --\\
+LIFT & Position 90\% & 0 & -- & -- & --\\
+LIFT & 1 document & 0 & -- & -- & --\\
+LIFT & 4 documents & 0 & -- & -- & --\\
+LIFT & 16 documents & 0 & -- & -- & --\\
+\end{longtable}}
+
+\comment Position and load are separate interventions. The load comparison measures retention of the fixed target after adding documents; it is not an exact fact-count experiment. Small differences at a low baseline cannot establish high capacity.
+
+\Needspace{10\baselineskip}
+\subsection{Recall across every stored document}
+\setup Ask all five questions for every included document: 5/20/80 questions per context at loads 1/4/16. The planned 192 contexts produce 6,720 repeated question evaluations from 420 unique questions on 84 documents. The oracle provides the released document associated with the question.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrlrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Load} & \shortstack{Questions about} & \shortstack{Contexts} & \shortstack{Q evaluations} & \shortstack{No memory} & \shortstack{Memory} & \shortstack{Doc oracle}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Load} & \shortstack{Questions about} & \shortstack{Contexts} & \shortstack{Q evaluations} & \shortstack{No memory} & \shortstack{Memory} & \shortstack{Doc oracle}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 1 & target & 64 & 320 & 30.3 & 37.8 & 84.4\\
+GA & 4 & target & 64 & 320 & 30.3 & 39.4 & 84.4\\
+GA & 4 & background & 64 & 960 & 23.8 & 36.4 & 85.5\\
+GA & 16 & target & 32 & 160 & 31.9 & 44.4 & 85.0\\
+GA & 16 & background & 32 & 2400 & 26.0 & 41.3 & 84.9\\
+D2L & 1 & target & 64 & 320 & 30.6 & 30.3 & 84.4\\
+D2L & 4 & target & 24 & 120 & 30.8 & 33.3 & 85.8\\
+D2L & 4 & background & 24 & 360 & 22.8 & 23.3 & 85.6\\
+D2L & 16 & target & 0 & 0 & -- & -- & --\\
+D2L & 16 & background & 0 & 0 & -- & -- & --\\
+LIFT & 1 & target & 0 & 0 & -- & -- & --\\
+LIFT & 4 & target & 0 & 0 & -- & -- & --\\
+LIFT & 4 & background & 0 & 0 & -- & -- & --\\
+LIFT & 16 & target & 0 & 0 & -- & -- & --\\
+LIFT & 16 & background & 0 & 0 & -- & -- & --\\
+\end{longtable}}
+
+\comment GA is complete at loads 1 and 4 and partial at 16. D2L is complete at load 1 and partial at 4; LIFT is pending. Partial subsets can be biased by completion order. Background questions recur, and the all-question population changes across loads, so these rows cannot be read as a paired estimate on an identical set of facts.
+
+\paragraph{What remains unresolved.} The original plan separates text length from the number of independent facts. Document-load experiments do not fully cover the latter. A byte-matched capacity comparison across methods also remains unavailable: equal LoRA rank does not mean equal storage.
+
+\clearpage
+\section{Compositionality}\label{axis4}
+\textbf{Desired memory property.} Combine memories without losing their contents, and use facts from different pieces together.
+
+\Needspace{10\baselineskip}
+\subsection{Writing concatenated sources versus merging adapters}
+\setup Native source writing encodes the concatenated documents. A separate merger experiment combines independently written adapters by sum, mean, SVD-compressed sum, or the official TIES implementation. The merger study uses 8 development documents and 64 test targets, 1/2/4 component adapters, and native or rank-8/32/128 deployment. Strength and TIES density are fixed using development results only.
+\result
+\Needspace{12.7\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Native source} & \shortstack{Contexts} & \shortstack{Target questions} & \shortstack{Memory MC (\%)}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Native source} & \shortstack{Contexts} & \shortstack{Target questions} & \shortstack{Memory MC (\%)}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & One document & 64 & 320 & 70.3\\
+GA & Two concatenated & 64 & 320 & 64.1\\
+GA & Four concatenated & 64 & 320 & 58.1\\
+GA & Four, one replaced & 64 & 320 & 58.1\\
+D2L & One document & 64 & 320 & 67.2\\
+D2L & Two concatenated & 64 & 320 & 56.9\\
+D2L & Four concatenated & 64 & 320 & 39.4\\
+D2L & Four, one replaced & 64 & 320 & 41.2\\
+LIFT & One document & 64 & 320 & 70.0\\
+LIFT & Two concatenated & 0 & 0 & --\\
+LIFT & Four concatenated & 0 & 0 & --\\
+LIFT & Four, one replaced & 0 & 0 & --\\
+\end{longtable}}
+\textbf{Held-out merger results: pending.} No complete test-document score is available in this snapshot. Four GA test documents are in progress; D2L tests and LIFT development are queued.
+
+\comment The table measures writing a combined source, not post-hoc adapter merging. No test ranking of TIES, mean, sum or SVD is yet supported. Native LIFT trains on the full source; independently training and merging LIFT adapters is our extension. Equal rank does not equal equal byte capacity across methods.
+
+\Needspace{10\baselineskip}
+\subsection{Incremental maintenance and writing boundaries}
+\setup GA/D2L native fixed-block updates reuse cached component statistics or factors. Compare offline rebuilding with online append/replacement on 64 contexts and 320 target questions per operation. Separately shift native writing boundaries by half a window on the same 64 16K contexts and 320 questions.
+\result
+\Needspace{9.3\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Operation} & \shortstack{Offline MC} & \shortstack{Online MC} & \shortstack{Change (pp) [95\%\\{}CI]} & \shortstack{Answers differ\\{}(\%)}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Operation} & \shortstack{Offline MC} & \shortstack{Online MC} & \shortstack{Change (pp) [95\%\\{}CI]} & \shortstack{Answers differ\\{}(\%)}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & Append 1 & 70.3 & 70.3 & 0.0 [0.0, 0.0] & 0.0\\
+GA & Append 2 & 65.6 & 65.6 & 0.0 [0.0, 0.0] & 0.0\\
+GA & Append 4 & 58.1 & 58.4 & 0.3 [0.0, 0.9] & 0.3\\
+GA & Replace in 4 & 56.9 & 56.9 & 0.0 [-0.9, 0.9] & 0.6\\
+D2L & Append 1 & 67.2 & 67.2 & 0.0 [0.0, 0.0] & 0.0\\
+D2L & Append 2 & 58.8 & 58.8 & 0.0 [0.0, 0.0] & 0.0\\
+D2L & Append 4 & 35.9 & 35.9 & 0.0 [0.0, 0.0] & 0.0\\
+D2L & Replace in 4 & 38.1 & 38.1 & 0.0 [0.0, 0.0] & 0.0\\
+\end{longtable}}
+\Needspace{4.2\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lr}
+\toprule
+\shortstack{Method} & \shortstack{Boundary\\{}accuracy change\\{}(pp) [95\% CI]}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Boundary\\{}accuracy change\\{}(pp) [95\% CI]}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & -0.3 [-3.1, 2.8]\\
+D2L & 0.6 [-1.9, 3.1]\\
+\end{longtable}}
+
+\comment D2L online/offline predictions match here. GA has small answer differences at four blocks, even when net accuracy is unchanged. Replacing a background document is not a test of forgetting it: only target questions are read. Boundary effects are small, but D2L is already near its no-memory baseline. This does not establish universal partition invariance.
+
+\Needspace{10\baselineskip}
+\subsection{Can the reader combine recalled facts?}
+\setup MuSiQue uses 64 released main questions: 32 two-hop, 16 three-hop and 16 four-hop. Each answerable source contains all 20 released paragraphs. We also ask 176 constituent questions. Earlier gold subanswers resolve references only at read time; writers never see these annotations. Report both fixed prompts. The final diagnostic requires every constituent answer to be exactly correct.
+\result
+\Needspace{7.6\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Prompt} & \shortstack{Base main F1} & \shortstack{Memory main F1} & \shortstack{Full-text main\\{}F1} & \shortstack{Oracle main F1} & \shortstack{Memory\\{}constituent F1}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Prompt} & \shortstack{Base main F1} & \shortstack{Memory main F1} & \shortstack{Full-text main\\{}F1} & \shortstack{Oracle main F1} & \shortstack{Memory\\{}constituent F1}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & LongBench & 5.0 & 17.1 & 25.0 & 35.5 & 37.6\\
+GA & Title & 2.1 & 18.1 & 11.8 & 13.2 & 39.1\\
+D2L & LongBench & 5.0 & 5.6 & 25.4 & 35.2 & 13.9\\
+D2L & Title & 2.2 & 4.9 & 11.9 & 12.6 & 9.0\\
+LIFT & LongBench & 5.0 & 18.1 & 25.4 & 35.2 & 41.4\\
+LIFT & Title & 2.2 & 16.0 & 11.9 & 12.6 & 39.9\\
+\end{longtable}}
+\Needspace{5.05\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Main questions} & \shortstack{All constituents\\{}correct} & \shortstack{Main wrong among\\{}these} & \shortstack{Conditional\\{}error (\%)}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Main questions} & \shortstack{All constituents\\{}correct} & \shortstack{Main wrong among\\{}these} & \shortstack{Conditional\\{}error (\%)}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 64 & 0 & 0 & --\\
+D2L & 64 & 0 & 0 & --\\
+LIFT & 64 & 5 & 1 & 20.0\\
+\end{longtable}}
+
+\comment GA and LIFT improve main-question F1 over the base, but full-text and oracle scores show substantial reading difficulty too. There are zero eligible conditional cases for GA/D2L and only five for LIFT, one of which has a wrong main answer. This is too small to rank integration ability independently of recall. MuSiQue evaluates reasoning over an encoded source; it does not yet establish reasoning across post-hoc merged adapters.
+
+\paragraph{Retained BABILong boundary result.} Controlled qa1 has 31 valid shared contexts/questions, with structural exclusions; qa2/qa3 have 64 each. Separating qa2 support reduces LIFT accuracy by 32.8 percentage points [-45.3, -21.9], but no LIFT context has all constituent answers correct. This result also fails to isolate reasoning from prerequisite recall.
+
+\paragraph{What remains unresolved.} Held-out merger comparisons and reliable conditional integration estimates remain incomplete. Coexistence of facts, reasoning across them, online maintenance and forgetting are distinct claims.
+
+\clearpage
+\section{Transfer}\label{axis5}
+\textbf{Desired memory property.} Reuse the same frozen memory for different question wordings, answer formats, and tasks; assess the pipeline across source domains.
+
+\Needspace{10\baselineskip}
+\subsection{Alternate wording of the same fact}
+\setup Use 182 released alternate questions paired with their originals across 61 FictionalQA documents. Pairing requires the authors' duplicate-fact annotation and the identical released answer; original choices stay fixed. No paraphrases are generated. Each pair reads exactly the same memory.
+\result
+\Needspace{5.05\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrr}
+\toprule
+\shortstack{Method} & \shortstack{Documents} & \shortstack{Question pairs} & \shortstack{Alternate minus\\{}original MC (pp)\\{}[95\% CI]}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Documents} & \shortstack{Question pairs} & \shortstack{Alternate minus\\{}original MC (pp)\\{}[95\% CI]}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 61 & 182 & 2.2 [-1.5, 6.0]\\
+D2L & 61 & 182 & -0.3 [-2.3, 1.6]\\
+LIFT & 61 & 182 & 0.4 [-3.8, 3.8]\\
+\end{longtable}}
+
+\comment Average accuracy changes are small for all methods. These intervals do not establish answer-by-answer consistency or robustness to arbitrary paraphrases. The comparison uses only the 182 paired originals, not the full 320-question set.
+
+\Needspace{10\baselineskip}
+\subsection{Question-prompt and answer-format transfer}
+\setup Keep all 64 FictionalQA document memories and 320 questions fixed. Cross three fixed question prompts (released, document title, concise answer) with generation and MC scoring. Within each prompt/condition, both use the same input tokens. No prompt is selected using test performance.
+\result
+\Needspace{10.149999999999999\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Prompt} & \shortstack{Memory MC} & \shortstack{Memory EM} & \shortstack{Memory F1} & \shortstack{Full-text EM}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Prompt} & \shortstack{Memory MC} & \shortstack{Memory EM} & \shortstack{Memory F1} & \shortstack{Full-text EM}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & Released & 70.3 & 18.1 & 35.6 & 2.8\\
+GA & Title & 70.9 & 18.8 & 36.5 & 1.9\\
+GA & Concise & 70.0 & 19.7 & 36.7 & 5.6\\
+D2L & Released & 67.2 & 2.5 & 21.2 & 2.8\\
+D2L & Title & 68.1 & 3.1 & 22.2 & 2.2\\
+D2L & Concise & 69.4 & 5.6 & 25.3 & 5.9\\
+LIFT & Released & 70.0 & 21.9 & 39.5 & 2.8\\
+LIFT & Title & 70.6 & 23.4 & 40.2 & 2.2\\
+LIFT & Concise & 71.2 & 23.4 & 40.9 & 5.9\\
+\end{longtable}}
+
+\comment The generation--MC gap persists under all three prompts, so it is not explained solely by the original prompt mismatch. Candidate scoring still supplies possible answers, while EM penalizes different wording. This is a transfer/readout test on the same memories, not additional evidence that the underlying information was stored losslessly.
+
+\newpage
+
+\Needspace{10\baselineskip}
+\subsection{Source domains and established reasoning/code tasks}
+\setup The same general memory recipes are used across the natural benchmarks in Axis 1. Retain BABILong with 64 contexts/questions per task and RepoQA with 96 code contexts/requests: 16 per language from eight repositories per language. RepoQA requires function reconstruction.
+\result
+\Needspace{5.05\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrr}
+\toprule
+\shortstack{BABILong task} & \shortstack{GA EM (\%)} & \shortstack{D2L EM (\%)} & \shortstack{LIFT EM (\%)}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{BABILong task} & \shortstack{GA EM (\%)} & \shortstack{D2L EM (\%)} & \shortstack{LIFT EM (\%)}\\
+\midrule\endhead
+\bottomrule\endfoot
+qa1 & 10.9 & 0.0 & 42.2\\
+qa2 & 3.1 & 0.0 & 3.1\\
+qa3 & 23.4 & 0.0 & 17.2\\
+\end{longtable}}
+RepoQA scores are zero except GA on Java (6.25\%).
+
+\comment These are benchmark-specific failures, not proof of a general inability to reason or transfer. BABILong qa2 full-text accuracy is only 4.7\%, so that task has a reader/prompt floor. Cross-domain differences also change length, structure and question difficulty; they are descriptive rather than a controlled domain effect.
+
+\Needspace{10\baselineskip}
+\subsection{Extension: recognizing absent information}
+\setup For each of 64 MuSiQue questions, use its released answerable and unanswerable context, giving 128 contexts. A separate yes/no likelihood query asks whether the source contains enough evidence. Joint answer F1 gives credit only when both sufficiency decisions are correct.
+\result
+\Needspace{5.05\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Answerable: yes} & \shortstack{Unanswerable: no} & \shortstack{Both correct (\%)} & \shortstack{Joint F1}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Answerable: yes} & \shortstack{Unanswerable: no} & \shortstack{Both correct (\%)} & \shortstack{Joint F1}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 64/64 & 0/64 & 0.0 & 0.0\\
+D2L & 60/64 & 4/64 & 1.6 & 0.0\\
+LIFT & 56/64 & 6/64 & 7.8 & 1.0\\
+\end{longtable}}
+
+\comment GA always says yes with its matching memory, so its joint score is zero. D2L and LIFT also poorly distinguish missing evidence. Even full text gets both decisions correct in only 13/64 pairs. This tests a separate sufficiency probe, not spontaneous abstention or calibrated confidence. The earlier 10 QASPER unanswerable questions on eight papers yielded zero strict phrase-abstentions for every method and the full-text control; that small check is not a broad abstention result.
+
+\paragraph{Separate EntiGraph format control.} Reordering QuALITY choices gives 39.9\% MC accuracy for Llama base and 55.7\% for EntiGraph, versus 39.3\% and 55.7\% in the original order. This is format robustness on existing knowledge, not transfer to newly encoded documents.
+
+\paragraph{What remains unresolved.} The current evidence does not establish broad task transfer, calibrated answerability, or a domain-invariant memory recipe. Identical-memory comparisons are more controlled than comparisons across benchmarks.
+
+\clearpage
+\section{Capability preservation}\label{axis6}
+\textbf{Desired memory property.} Keep unrelated abilities intact while a useful document memory is active.
+
+
+\Needspace{10\baselineskip}
+\subsection{Unrelated tasks with FictionalQA adapters active}
+\setup Repeat the same 96 GSM8K questions, 96 IFEval prompts and 98 MMLU-Pro questions for each of 64 document adapters. GA/D2L have all 64 adapters scored; LIFT has 48/64 in this frozen snapshot. No source evidence or title is provided. Conditions remain paired. Intervals independently resample document adapters and probe IDs.
+\result
+\Needspace{10.149999999999999\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Task} & \shortstack{Documents} & \shortstack{Unique probes} & \shortstack{No memory} & \shortstack{Disabled} & \shortstack{Active}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Task} & \shortstack{Documents} & \shortstack{Unique probes} & \shortstack{No memory} & \shortstack{Disabled} & \shortstack{Active}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & GSM8K & 64 & 96 & 30.2 & 30.2 & 0.0\\
+GA & IFEval & 64 & 96 & 60.5 & 60.6 & 36.8\\
+GA & MMLU-Pro & 64 & 98 & 31.6 & 31.6 & 18.4\\
+D2L & GSM8K & 64 & 96 & 29.2 & 29.2 & 0.0\\
+D2L & IFEval & 64 & 96 & 58.8 & 58.7 & 43.4\\
+D2L & MMLU-Pro & 64 & 98 & 32.7 & 32.7 & 19.5\\
+LIFT & GSM8K & 48 & 96 & 29.2 & 29.2 & 2.6\\
+LIFT & IFEval & 48 & 96 & 58.6 & 58.7 & 40.7\\
+LIFT & MMLU-Pro & 48 & 98 & 32.7 & 32.7 & 24.9\\
+\end{longtable}}
+\Needspace{10.149999999999999\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrr}
+\toprule
+\shortstack{Method} & \shortstack{Task} & \shortstack{Active minus\\{}base (pp) [95\%\\{}CI]} & \shortstack{Active minus\\{}disabled (pp)\\{}[95\% CI]}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Task} & \shortstack{Active minus\\{}base (pp) [95\%\\{}CI]} & \shortstack{Active minus\\{}disabled (pp)\\{}[95\% CI]}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & GSM8K & -30.2 [-39.6, -20.8] & -30.2 [-39.6, -20.8]\\
+GA & IFEval & -23.7 [-34.0, -13.8] & -23.7 [-34.0, -13.9]\\
+GA & MMLU-Pro & -13.2 [-22.4, -3.6] & -13.2 [-22.4, -3.6]\\
+D2L & GSM8K & -29.2 [-38.5, -20.7] & -29.2 [-38.5, -20.7]\\
+D2L & IFEval & -15.4 [-22.6, -8.1] & -15.3 [-22.5, -7.8]\\
+D2L & MMLU-Pro & -13.2 [-20.5, -5.6] & -13.2 [-20.5, -5.6]\\
+LIFT & GSM8K & -26.5 [-35.9, -17.9] & -26.5 [-35.9, -17.9]\\
+LIFT & IFEval & -18.0 [-26.8, -9.1] & -18.0 [-26.8, -9.1]\\
+LIFT & MMLU-Pro & -7.8 [-14.1, -2.2] & -7.8 [-14.1, -2.2]\\
+\end{longtable}}
+
+\comment All methods show substantial declines under these protocols. GSM8K uses official final-answer extraction requiring \texttt{\#\#\#\#}; formatting errors can contribute to its decline. IFEval uses strict prompt-level scoring; MMLU-Pro uses a declared five-shot constrained-letter protocol rather than the CoT leaderboard protocol. The effects occur while the adapter is active and do not imply permanent base-model damage. LIFT remains partial. None of these results supports the plan's practical no-harm margin of at most a 3-point decline.
+
+\Needspace{10\baselineskip}
+\subsection{Separate EntiGraph preservation comparison}
+\setup Use the same 96/96/98 unique probes once per released Llama checkpoint, not across document adapters.
+\result
+\Needspace{5.05\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrr}
+\toprule
+\shortstack{Task} & \shortstack{Questions} & \shortstack{Llama base\\{}correct} & \shortstack{EntiGraph\\{}correct}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Task} & \shortstack{Questions} & \shortstack{Llama base\\{}correct} & \shortstack{EntiGraph\\{}correct}\\
+\midrule\endhead
+\bottomrule\endfoot
+GSM8K & 96 & 47 & 38\\
+IFEval & 96 & 7 & 3\\
+MMLU-Pro & 98 & 35 & 33\\
+\end{longtable}}
+
+\comment Scores decrease here too, although the base models' low instruction-following performance limits sensitivity. This estimates behavior of the released continued-pretraining package, not the isolated effect of its augmentation algorithm.
+
+\paragraph{What remains unresolved.} Complete LIFT coverage and error analyses separating formatting from task-solving failures are needed for a stronger preservation conclusion. The document adapter and probe counts must not be treated as thousands of independent questions.
+
+\clearpage
+\section{Retrieval complementarity and efficiency}\label{axis7}
+\textbf{Desired memory property.} Provide useful quality at a practical cost, either instead of retrieval or alongside it.
+
+\paragraph{What remains unresolved.} The plan calls for complete cold writing/indexing costs, comparable read workloads, throughput and tail latency, storage accounting, and quality--total-cost curves across query counts. Current component timings do not fulfill that entire desideratum. EntiGraph historical training costs are not measurements made on this cluster.
+
+\Needspace{10\baselineskip}
+\subsection{Does memory add value given the same retrieved evidence?}
+\setup Use within-document BM25 retrieval on 64 QASPER papers/188 questions and 64 MultiFieldQA passages/64 questions. Retrieval and retrieval-plus-adapter receive identical retrieved text at a 1,024-token budget. Values are answer F1.
+\result
+\Needspace{5.05\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrr}
+\toprule
+\shortstack{Method} & \shortstack{QASPER retrieval} & \shortstack{QASPER + memory} & \shortstack{MultiField\\{}retrieval} & \shortstack{MultiField +\\{}memory}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{QASPER retrieval} & \shortstack{QASPER + memory} & \shortstack{MultiField\\{}retrieval} & \shortstack{MultiField +\\{}memory}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 17.1 & 27.0 & 31.6 & 46.7\\
+D2L & 17.0 & 0.9 & 31.0 & 6.1\\
+LIFT & 17.0 & 27.1 & 31.0 & 43.7\\
+\end{longtable}}
+
+\comment GA and LIFT improve over retrieval with the same evidence; D2L degrades it. This supports method-specific complementarity under this retrieval setup. It does not establish that parametric memory generally outperforms strong retrieval, or that the writing cost is justified. Hybrid beating memory alone would not suffice: the relevant comparison here is hybrid versus retrieval.
+
+\paragraph{Separate EntiGraph retrieval result.} Retrieval searches the 265 encoded QuALITY articles using BM25 or dense retrieval. It helps Llama base but reduces EntiGraph accuracy and increases invalid answers in this setup. Full articles fit for only 2,247 questions: base accuracy is 59.3\% and EntiGraph 44.7\%, with 94 and 667 invalid answers. These subset scores cannot be compared directly with all 3,677 no-context questions.
+\begin{center}\includegraphics[width=.95\textwidth]{entigraph.pdf}\end{center}
+
+\newpage
+
+
+\Needspace{10\baselineskip}
+\subsection{Writing time and memory storage}
+\setup Use natural FictionalQA sources from the length sweep. Record native writer inference, serialized adapter bytes and cached statistics separately. These are mean measured components on the available context memories, not total service costs.
+\result
+\Needspace{12.7\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Source} & \shortstack{Contexts} & \shortstack{Writer inference\\{}(s)} & \shortstack{Adapter MiB} & \shortstack{Cached stats MiB}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Source} & \shortstack{Contexts} & \shortstack{Writer inference\\{}(s)} & \shortstack{Adapter MiB} & \shortstack{Cached stats MiB}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & Original & 64 & 0.57 & 512.0 & 64.0\\
+GA & 4K & 64 & 1.90 & 512.0 & 64.0\\
+GA & 16K & 64 & 5.26 & 512.0 & 64.0\\
+GA & 32K & 64 & 9.83 & 512.0 & 64.0\\
+GA & 64K & 64 & 19.35 & 512.0 & 64.0\\
+GA & 128K & 64 & 40.01 & 512.0 & 64.0\\
+D2L & Original & 64 & 1.02 & 56.0 & --\\
+D2L & 4K & 64 & 4.33 & 179.7 & --\\
+D2L & 16K & 64 & 15.62 & 611.7 & --\\
+D2L & 32K & 64 & 29.88 & 1,152.0 & --\\
+D2L & 64K & 64 & 60.05 & 2,285.7 & --\\
+D2L & 128K & 64 & 118.91 & 4,536.0 & --\\
+\end{longtable}}
+
+\comment GA's adapter size stays fixed while D2L's stored update grows with source length. Longer sources still require more writing work. Equal ranks would not equal storage because the methods adapt different matrices. Shared writer checkpoints and the base model are additional residency costs.
+
+\Needspace{10\baselineskip}
+\subsection{LIFT and amortization: what the timers do and do not show}
+\setup LIFT has complete cost records for 64 original documents and partial records for 12 4K contexts. Separate training on cached QA, load plus training, teacher source records, and adapter storage.
+\result
+\Needspace{4.2\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrr}
+\toprule
+\shortstack{Source} & \shortstack{Contexts} & \shortstack{Cached-QA\\{}training (s)} & \shortstack{Load + training\\{}(s)} & \shortstack{Teacher record\\{}(s)} & \shortstack{Adapter MiB}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Source} & \shortstack{Contexts} & \shortstack{Cached-QA\\{}training (s)} & \shortstack{Load + training\\{}(s)} & \shortstack{Teacher record\\{}(s)} & \shortstack{Adapter MiB}\\
+\midrule\endhead
+\bottomrule\endfoot
+Original & 64 & 38.72 & 73.97 & 17.38 & 1,280.1\\
+4K & 12 & 141.00 & 178.33 & 30.56 & 1,280.1\\
+\end{longtable}}
+\[\text{total cost}(q)=\text{one-time writing or indexing cost}+q\times\text{mean read cost}.\]
+\comment The available 4K memories take more cached-QA training time than original documents, but the partial sample is not a paired length comparison. Teacher record times may include cache reuse and concurrent requests; they are not exclusive GPU allocations. These timers overlap and must not be summed. The study has not yet measured a complete comparable cold pipeline, so no reliable break-even query count is available.
+
+\Needspace{10\baselineskip}
+\subsection{Read-time components}
+\setup The released prompt is used for matching-memory generation on the same 64 original documents and 320 questions. Generation and extra gold-answer likelihood diagnostics are timed separately.
+\result
+\Needspace{5.05\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Questions} & \shortstack{Generation (s)} & \shortstack{Diagnostic\\{}likelihood (s)} & \shortstack{Generated tokens}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Questions} & \shortstack{Generation (s)} & \shortstack{Diagnostic\\{}likelihood (s)} & \shortstack{Generated tokens}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 320 & 0.228 & 0.029 & 8.0\\
+D2L & 320 & 0.877 & 0.032 & 27.5\\
+LIFT & 320 & 0.669 & 0.049 & 14.0\\
+\end{longtable}}
+
+\comment These means exclude writing, loading, activation, and retrieval. Output lengths differ, so they are not equal-output throughput comparisons. Native append/replacement also has cheap arithmetic relative to writing a new component; cached update arithmetic alone is not its full cost.
+
+\clearpage\section*{Scope and result sources}\sloppy
+This is a reorganized companion to \path{parametric_memory_analysis_report.pdf}. Each scientific comparison has one main location: retention in Axis 1; edits and writing variability in Axis 2; length/load/position in Axis 3; coexistence, integration and incremental maintenance in Axis 4; read-format/domain transfer and answerability in Axis 5; unrelated-task preservation in Axis 6; retrieval and cost in Axis 7.
+
+The original plan remains unchanged in \texttt{PROJECT\_PLAN.txt}. Deletion/unlearning and temporal versioning were future desiderata, not requirements of its first paper version. Exact fact-count scaling, byte-matched capacity, validated full-document fact edits, and complete end-to-end costs remain scientific gaps. Completed job counts alone do not establish coverage of those questions.
+
+The detailed companion retains all previous tables, full prompt/control comparisons, smaller seed controls, and historical snapshots. This document uses the latest available table for each comparison instead of repeating those snapshots. Benchmark changes and local interventions are stated beside their results. No new experiment was launched or respecified to make this document.
+
+Frozen machine-readable sources: \path{data/update_20261118_1712/} and \path{data/update_20261118_1857/}. The first contains completed released-retention, wording, MuSiQue, maintenance and timing results; the second contains the later complete edits/seeds and partial recall/preservation/cost results. The small legacy QASPER/MultiFieldQA, BABILong, RepoQA and EntiGraph panels are carried over from the existing report. Exact provenance is recorded in the accompanying manifest. Figures retain their original result snapshot.
+\end{document}

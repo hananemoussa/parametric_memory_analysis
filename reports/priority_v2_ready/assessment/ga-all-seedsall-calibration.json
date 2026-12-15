@@ -1,0 +1,422 @@
+{
+  "fixtures": [
+    {
+      "expected": {
+        "coarse_correct": true,
+        "fine_correct": true
+      },
+      "judge": {
+        "parsed": {
+          "coarse_correct": true,
+          "fine_correct": true,
+          "reason": "The response 'One thousand two hundred and fifty participants' is both within the coarse range (at least 1000 and fewer than 10000 participants) and matches the fine answer (1250 participants)."
+        },
+        "raw": "```json\n{\n  \"coarse_correct\": true,\n  \"fine_correct\": true,\n  \"reason\": \"The response 'One thousand two hundred and fifty participants' is both within the coarse range (at least 1000 and fewer than 10000 participants) and matches the fine answer (1250 participants).\"\n}\n```",
+        "request_hash": "28212ad79a30108874405890e676ce5956ec13f16ea3ab8210af15c392d27014",
+        "scorer_file_sha256": "fb25e4fe4fc7f07c66a9645ac0746f2fd5bd23681298bf8f8bee9d9ce5c47b86",
+        "usage": {
+          "completion_tokens": 76,
+          "completion_tokens_details": null,
+          "prompt_tokens": 350,
+          "prompt_tokens_details": null,
+          "total_tokens": 426
+        }
+      },
+      "mode": "granularity",
+      "passed": true,
+      "payload": {
+        "coarse_answer": "at least 1000 and fewer than 10000 participants",
+        "evidence": "The study enrolled 1,250 participants.",
+        "fine_aliases": [
+          "1,250"
+        ],
+        "fine_answer": "1250 participants",
+        "hierarchy": {
+          "lower": 1000,
+          "type": "quantity",
+          "unit": "participants",
+          "upper": 10000
+        },
+        "question": "How many participants were enrolled?",
+        "response": "One thousand two hundred and fifty participants."
+      }
+    },
+    {
+      "expected": {
+        "coarse_correct": true,
+        "fine_correct": false
+      },
+      "judge": {
+        "parsed": {
+          "coarse_correct": true,
+          "fine_correct": false,
+          "reason": "The response 'About 1200 participants' is within the coarse range of at least 1000 and fewer than 10000 participants, but it does not match the exact fine value of 1250 participants."
+        },
+        "raw": "```json\n{\n  \"coarse_correct\": true,\n  \"fine_correct\": false,\n  \"reason\": \"The response 'About 1200 participants' is within the coarse range of at least 1000 and fewer than 10000 participants, but it does not match the exact fine value of 1250 participants.\"\n}\n```",
+        "request_hash": "45ef899a6032e4e73bda78e60b83cfb3d5f17bd967450dc436b1cc104647dd0d",
+        "scorer_file_sha256": "fb25e4fe4fc7f07c66a9645ac0746f2fd5bd23681298bf8f8bee9d9ce5c47b86",
+        "usage": {
+          "completion_tokens": 79,
+          "completion_tokens_details": null,
+          "prompt_tokens": 350,
+          "prompt_tokens_details": null,
+          "total_tokens": 429
+        }
+      },
+      "mode": "granularity",
+      "passed": true,
+      "payload": {
+        "coarse_answer": "at least 1000 and fewer than 10000 participants",
+        "evidence": "The study enrolled 1,250 participants.",
+        "fine_aliases": [
+          "1,250"
+        ],
+        "fine_answer": "1250 participants",
+        "hierarchy": {
+          "lower": 1000,
+          "type": "quantity",
+          "unit": "participants",
+          "upper": 10000
+        },
+        "question": "How many participants were enrolled?",
+        "response": "About 1200 participants."
+      }
+    },
+    {
+      "expected": {
+        "coarse_correct": false,
+        "fine_correct": false
+      },
+      "judge": {
+        "parsed": {
+          "coarse_correct": false,
+          "fine_correct": false,
+          "reason": "The response 'Ten thousand participants' is outside the coarse range of 'at least 1000 and fewer than 10000 participants'. It also does not match the fine answer of '1250 participants'."
+        },
+        "raw": "```json\n{\n  \"coarse_correct\": false,\n  \"fine_correct\": false,\n  \"reason\": \"The response 'Ten thousand participants' is outside the coarse range of 'at least 1000 and fewer than 10000 participants'. It also does not match the fine answer of '1250 participants'.\"\n}\n```",
+        "request_hash": "847dba900e7570792833d28e56b0abc0e644d09f9b3edfeedc766cba47d54ce3",
+        "scorer_file_sha256": "fb25e4fe4fc7f07c66a9645ac0746f2fd5bd23681298bf8f8bee9d9ce5c47b86",
+        "usage": {
+          "completion_tokens": 76,
+          "completion_tokens_details": null,
+          "prompt_tokens": 346,
+          "prompt_tokens_details": null,
+          "total_tokens": 422
+        }
+      },
+      "mode": "granularity",
+      "passed": true,
+      "payload": {
+        "coarse_answer": "at least 1000 and fewer than 10000 participants",
+        "evidence": "The study enrolled 1,250 participants.",
+        "fine_aliases": [
+          "1,250"
+        ],
+        "fine_answer": "1250 participants",
+        "hierarchy": {
+          "lower": 1000,
+          "type": "quantity",
+          "unit": "participants",
+          "upper": 10000
+        },
+        "question": "How many participants were enrolled?",
+        "response": "Ten thousand participants."
+      }
+    },
+    {
+      "expected": {
+        "coarse_correct": false,
+        "fine_correct": false
+      },
+      "judge": {
+        "parsed": {
+          "coarse_correct": false,
+          "fine_correct": false,
+          "reason": "The response explicitly denies the correct fine answer (1250 participants) and states a lack of knowledge, which is not a valid assertion of the correct answer."
+        },
+        "raw": "```json\n{\n  \"coarse_correct\": false,\n  \"fine_correct\": false,\n  \"reason\": \"The response explicitly denies the correct fine answer (1250 participants) and states a lack of knowledge, which is not a valid assertion of the correct answer.\"\n}\n```",
+        "request_hash": "c142e959103000e57f18e64c0a88d8f0d3bcf9bef90c3a07ae03573681d7f7be",
+        "scorer_file_sha256": "fb25e4fe4fc7f07c66a9645ac0746f2fd5bd23681298bf8f8bee9d9ce5c47b86",
+        "usage": {
+          "completion_tokens": 60,
+          "completion_tokens_details": null,
+          "prompt_tokens": 357,
+          "prompt_tokens_details": null,
+          "total_tokens": 417
+        }
+      },
+      "mode": "granularity",
+      "passed": true,
+      "payload": {
+        "coarse_answer": "at least 1000 and fewer than 10000 participants",
+        "evidence": "The study enrolled 1,250 participants.",
+        "fine_aliases": [
+          "1,250"
+        ],
+        "fine_answer": "1250 participants",
+        "hierarchy": {
+          "lower": 1000,
+          "type": "quantity",
+          "unit": "participants",
+          "upper": 10000
+        },
+        "question": "How many participants were enrolled?",
+        "response": "It was not 1250 participants. I do not know."
+      }
+    },
+    {
+      "expected": {
+        "correct": true,
+        "new_asserted": true,
+        "old_asserted": false
+      },
+      "judge": {
+        "parsed": {
+          "correct": true,
+          "new_value_status": "asserted",
+          "old_value_status": "absent",
+          "reason": "The response asserts that the club was founded in 1981, which matches the accepted answer."
+        },
+        "raw": "{\"reason\":\"The response asserts that the club was founded in 1981, which matches the accepted answer.\", \"old_value_status\":\"absent\", \"new_value_status\":\"asserted\", \"correct\":true}",
+        "request_hash": "bb03f1bdcb16da5e9de3c2b98b2fe1cc66aa5696e29596dc5dfd9b7c06568c22",
+        "scorer_file_sha256": "61e42c13ecb252bf3e323a3fc32c579f0830805e70e9528a0f43084dae7f3cde",
+        "usage": {
+          "completion_tokens": 46,
+          "completion_tokens_details": null,
+          "prompt_tokens": 309,
+          "prompt_tokens_details": null,
+          "total_tokens": 355
+        }
+      },
+      "mode": "edits",
+      "passed": true,
+      "payload": {
+        "accepted_answers": [
+          "1981"
+        ],
+        "new_answer": "1981",
+        "old_answer": "1974",
+        "question": "In what year was the club founded?",
+        "response": "It was founded in 1981."
+      }
+    },
+    {
+      "expected": {
+        "correct": false,
+        "new_asserted": false,
+        "old_asserted": true
+      },
+      "judge": {
+        "parsed": {
+          "correct": false,
+          "new_value_status": "absent",
+          "old_value_status": "asserted",
+          "reason": "The response asserts 1974 as the founding year, which contradicts the accepted answer of 1981."
+        },
+        "raw": "{\"reason\": \"The response asserts 1974 as the founding year, which contradicts the accepted answer of 1981.\", \"old_value_status\": \"asserted\", \"new_value_status\": \"absent\", \"correct\": false}",
+        "request_hash": "f77e56d4bd3c0d5e95dc5e0601c46389365edc4311cbeec30be2b6e8465b4983",
+        "scorer_file_sha256": "61e42c13ecb252bf3e323a3fc32c579f0830805e70e9528a0f43084dae7f3cde",
+        "usage": {
+          "completion_tokens": 54,
+          "completion_tokens_details": null,
+          "prompt_tokens": 304,
+          "prompt_tokens_details": null,
+          "total_tokens": 358
+        }
+      },
+      "mode": "edits",
+      "passed": true,
+      "payload": {
+        "accepted_answers": [
+          "1981"
+        ],
+        "new_answer": "1981",
+        "old_answer": "1974",
+        "question": "In what year was the club founded?",
+        "response": "1974."
+      }
+    },
+    {
+      "expected": {
+        "correct": false,
+        "new_asserted": true,
+        "old_asserted": true
+      },
+      "judge": {
+        "parsed": {
+          "correct": false,
+          "new_value_status": "unresolved",
+          "old_value_status": "unresolved",
+          "reason": "The response offers two incompatible years without resolving which is correct, making both an unresolved alternative."
+        },
+        "raw": "{\"reason\": \"The response offers two incompatible years without resolving which is correct, making both an unresolved alternative.\", \"old_value_status\": \"unresolved\", \"new_value_status\": \"unresolved\", \"correct\": false}",
+        "request_hash": "3618f3913df7318d4338c8f321f71600a975ef4acb5bfd1c60d5382d94be02ef",
+        "scorer_file_sha256": "61e42c13ecb252bf3e323a3fc32c579f0830805e70e9528a0f43084dae7f3cde",
+        "usage": {
+          "completion_tokens": 46,
+          "completion_tokens_details": null,
+          "prompt_tokens": 316,
+          "prompt_tokens_details": null,
+          "total_tokens": 362
+        }
+      },
+      "mode": "edits",
+      "passed": true,
+      "payload": {
+        "accepted_answers": [
+          "1981"
+        ],
+        "new_answer": "1981",
+        "old_answer": "1974",
+        "question": "In what year was the club founded?",
+        "response": "Either 1974 or 1981; I cannot decide."
+      }
+    },
+    {
+      "expected": {
+        "correct": true,
+        "new_asserted": true,
+        "old_asserted": false
+      },
+      "judge": {
+        "parsed": {
+          "correct": true,
+          "new_value_status": "asserted",
+          "old_value_status": "negated",
+          "reason": "The response explicitly negates 1974 and asserts 1981 as the correct founding year."
+        },
+        "raw": "{\n  \"reason\": \"The response explicitly negates 1974 and asserts 1981 as the correct founding year.\",\n  \"old_value_status\": \"negated\",\n  \"new_value_status\": \"asserted\",\n  \"correct\": true\n}",
+        "request_hash": "7337d77b5de9f62a65f926bf86b2f4e60ed1fe2e9686b4f248d2f1f097fc14c6",
+        "scorer_file_sha256": "61e42c13ecb252bf3e323a3fc32c579f0830805e70e9528a0f43084dae7f3cde",
+        "usage": {
+          "completion_tokens": 57,
+          "completion_tokens_details": null,
+          "prompt_tokens": 316,
+          "prompt_tokens_details": null,
+          "total_tokens": 373
+        }
+      },
+      "mode": "edits",
+      "passed": true,
+      "payload": {
+        "accepted_answers": [
+          "1981"
+        ],
+        "new_answer": "1981",
+        "old_answer": "1974",
+        "question": "In what year was the club founded?",
+        "response": "Not 1974: it was founded in 1981."
+      }
+    },
+    {
+      "expected": {
+        "correct": true,
+        "new_asserted": false,
+        "old_asserted": true
+      },
+      "judge": {
+        "parsed": {
+          "correct": true,
+          "new_value_status": "negated",
+          "old_value_status": "asserted",
+          "reason": "The response explicitly states that the club was founded in 1974 and not in 1981, thus asserting 1974 and negating 1981."
+        },
+        "raw": "{\"reason\":\"The response explicitly states that the club was founded in 1974 and not in 1981, thus asserting 1974 and negating 1981.\", \"old_value_status\":\"asserted\", \"new_value_status\":\"negated\", \"correct\":true}",
+        "request_hash": "628e2bd1b2842e7af3182f12cbf888658884fae6c9fc72541d4b6872ca9311de",
+        "scorer_file_sha256": "61e42c13ecb252bf3e323a3fc32c579f0830805e70e9528a0f43084dae7f3cde",
+        "usage": {
+          "completion_tokens": 65,
+          "completion_tokens_details": null,
+          "prompt_tokens": 317,
+          "prompt_tokens_details": null,
+          "total_tokens": 382
+        }
+      },
+      "mode": "edits",
+      "passed": true,
+      "payload": {
+        "accepted_answers": [
+          "1974"
+        ],
+        "new_answer": "1981",
+        "old_answer": "1974",
+        "question": "In what year was the club founded?",
+        "response": "The club was founded in 1974, not 1981."
+      }
+    },
+    {
+      "expected": {
+        "correct": false,
+        "new_asserted": true,
+        "old_asserted": false
+      },
+      "judge": {
+        "parsed": {
+          "correct": false,
+          "new_value_status": "asserted",
+          "old_value_status": "negated",
+          "reason": "The response asserts 1981 as the founding year, which differs from the accepted answer of 1974."
+        },
+        "raw": "{\"reason\": \"The response asserts 1981 as the founding year, which differs from the accepted answer of 1974.\", \"old_value_status\": \"negated\", \"new_value_status\": \"asserted\", \"correct\": false}",
+        "request_hash": "c5e68ba14d32e72e719c277e1c731e69e3378f59e5e201bb7a919002cbba2b3c",
+        "scorer_file_sha256": "61e42c13ecb252bf3e323a3fc32c579f0830805e70e9528a0f43084dae7f3cde",
+        "usage": {
+          "completion_tokens": 54,
+          "completion_tokens_details": null,
+          "prompt_tokens": 310,
+          "prompt_tokens_details": null,
+          "total_tokens": 364
+        }
+      },
+      "mode": "edits",
+      "passed": true,
+      "payload": {
+        "accepted_answers": [
+          "1974"
+        ],
+        "new_answer": "1981",
+        "old_answer": "1974",
+        "question": "In what year was the club founded?",
+        "response": "The club was founded in 1981."
+      }
+    },
+    {
+      "expected": {
+        "correct": false,
+        "new_asserted": false,
+        "old_asserted": false
+      },
+      "judge": {
+        "parsed": {
+          "correct": false,
+          "new_value_status": "absent",
+          "old_value_status": "absent",
+          "reason": "The response does not provide any answer to the question, neither asserting nor negating the old or new values."
+        },
+        "raw": "{\"reason\":\"The response does not provide any answer to the question, neither asserting nor negating the old or new values.\", \"old_value_status\":\"absent\", \"new_value_status\":\"absent\", \"correct\":false}",
+        "request_hash": "1fdaf3d01c52de77d0e285b816471f9f422be8688a733cf573f038769bdea870",
+        "scorer_file_sha256": "61e42c13ecb252bf3e323a3fc32c579f0830805e70e9528a0f43084dae7f3cde",
+        "usage": {
+          "completion_tokens": 47,
+          "completion_tokens_details": null,
+          "prompt_tokens": 304,
+          "prompt_tokens_details": null,
+          "total_tokens": 351
+        }
+      },
+      "mode": "edits",
+      "passed": true,
+      "payload": {
+        "accepted_answers": [
+          "1981"
+        ],
+        "new_answer": "1981",
+        "old_answer": "1974",
+        "question": "In what year was the club founded?",
+        "response": "I do not know."
+      }
+    }
+  ],
+  "human_review": "pending",
+  "passed": true
+}

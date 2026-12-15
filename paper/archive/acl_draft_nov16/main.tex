@@ -1,0 +1,266 @@
+\documentclass[11pt]{article}
+\usepackage[preprint]{acl}
+\usepackage{times}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage{url}
+\graphicspath{{figures/}}
+\hypersetup{pdftitle={Understanding Memory Through Parameter Updates},pdfsubject={ACL-style analysis report; frozen November 16 results}}
+\title{Understanding Memory Through Parameter Updates:\\Retention, Composition, and Interference}
+\author{Working draft for discussion \\ 16 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Writing information into model parameters offers a reusable alternative to providing the same source at every query. Yet task improvements alone do not establish whether a memory preserves precise facts, composes with other memories, or leaves unrelated capabilities intact. We analyze these properties across Generative Adapter, Doc-to-LoRA, and a LIFT-LoRA implementation on a shared Mistral backbone, with a separate EntiGraph checkpoint study. Our first evaluation round uses 64 source families for most interventions and retains invalid outputs and source-level writing failures. Generative Adapter and LIFT improve natural-language question answering in several conditions, but exact synthetic recall remains between 0\% and 12.5\%. LIFT loses retained facts under increased fact load and memory composition; all three active-memory recipes degrade unrelated-task performance. EntiGraph improves closed-book accuracy from 39.3\% to 55.7\%, while retrieval reduces its accuracy. Output validity and teacher coverage substantially constrain interpretation. These results motivate evaluating parametric memory as a collection of distinct properties rather than a single downstream score.
+\end{abstract}
+
+\section{Introduction}
+A document can influence a language model through the prompt, retrieved passages, or an update to its parameters. Parameter-based memory is attractive when the same information must be reused across many queries: the source can be processed once, and its influence activated when needed. Recent approaches generate adapters in a forward pass \citep{chen2025generative,charakorn2026doctolora}, optimize source-specific adapters \citep{mao2026liftnovelframeworkenhancing}, or continue pretraining on synthetic expansions of a corpus \citep{yang2024syntheticcontinuedpretraining}.
+
+These approaches demonstrate useful adaptation, but adaptation and memory are not interchangeable evaluation targets. A model may answer more questions about a document without retaining its precise identifiers. It may recover facts from one adapter but lose them when several adapters are combined. It may improve source-specific answers while interfering with unrelated tasks. Each behavior matters to a system that uses parameter updates as reusable memory.
+
+We therefore ask: \emph{what information survives writing, how selectively does it survive, and what happens when the resulting memory is reused?} Our analysis separates retention, sensitivity to source changes, scaling, composition, transfer, capability preservation, and retrieval complementarity. We compare matched source families and use memory-off, wrong-memory, full-context, and evidence-oracle controls to distinguish source-specific benefits from general changes in behavior.
+
+The study has two panels. Panel A compares Generative Adapter (GA), Doc-to-LoRA (D2L), and LIFT-LoRA using a common Mistral reader. Panel B examines the released EntiGraph checkpoint and its Llama base model. These panels answer different questions and are never pooled into a cross-method leaderboard.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{specificity.pdf}
+\caption{\textbf{Source-specific gains depend on the task.} Primary natural QA scores for correct memory, wrong memory, and memory disabled; 64 source families per dataset. Filled/open points denote correct/wrong memory; crosses denote memory disabled. See Table~\ref{tab:primary} for synthetic retention.}
+\label{fig:specificity}
+\end{figure}
+
+The first round reveals a separation between useful natural-language adaptation and dependable factual memory. GA and LIFT provide natural QA benefits, including gains on top of retrieval. Exact synthetic recall is substantially weaker, and LIFT composition loses facts that its isolated memories can recover. Activating any of the three Panel A recipes also reduces performance on unrelated probes. However, several negative results occur alongside malformed outputs or incomplete teacher supervision. We treat these as properties of the evaluated pipeline, without equating them with the representational capacity of low-rank updates.
+
+Our contributions are threefold: (1) a source-isolated evaluation matrix with paired interventions and explicit failure accounting; (2) an empirical analysis spanning memory creation, reuse, composition, and interference; and (3) diagnostics connecting observed scores to readout validity, supervision coverage, and measured storage and runtime. All 47 registered method--axis cells have now been processed. This draft reports those experiments while distinguishing completed execution from remaining analysis deliverables.
+
+\section{Evaluating Parametric Memory}
+\subsection{Memory creation and use}
+For source $s$, writer $W$ produces memory $m_s=W(s)$. A reader then answers question $q$ with $m_s$ active. The writer receives the source alone: downstream questions, answers, and annotated evidence remain in separate evaluation files. We seal and hash the memory before reading, restore the clean reader between conditions, and do not reuse query-dependent key--value caches across examples.
+
+\paragraph{Panel A.} The common reader is Mistral-7B-Instruct-v0.2. We use the official pretrained GA and D2L checkpoints rather than retraining their hypernetworks. GA preserves native sequential 1,024-token processing and statistics. D2L preserves its affixed, balanced 512-token chunks, native context quantization, and head-bias-once combination. Compatibility wrappers and their numerical checks are documented separately from scientific interventions.
+
+LIFT requires local training. For each source, we train a fresh rank-128 LoRA with scaling parameter 256 on all linear modules, using the official general-QA recipe: the pinned Qwen2.5-72B-Instruct teacher, five QA generations per sentence, learning rate $5\times10^{-5}$, batch size four, and five epochs. The official data processing, masking, padding, shuffling, and stopping callback are retained. Moving this recipe to Mistral and its prompt template is an explicit local port, not an exact reproduction of a published Mistral result. We compare complete recipes, which differ in supervision, effective capacity, and runtime; the comparison does not identify the causal effect of hypernetwork versus optimization-based writing.
+
+\paragraph{Panel B.} We evaluate the released EntiGraph checkpoint against Meta-Llama-3-8B on QuALITY \citep{pang-etal-2022-quality}. The checkpoint's corpus contains 265 unique article texts represented by 266 metadata records. The evaluation contains 3,677 questions from 213 test records, corresponding to 212 unique text families. These articles are known to the adaptation corpus; the experiment is not unseen-source generalization. New-source writing, source edits, and alternative mergers are unavailable for a fixed released checkpoint.
+
+\subsection{Conditions and controls}
+We distinguish the clean base reader (B), memory disabled through the method's reader path (M0), correct memory without source text (P), matched wrong memory (W), full source in context (C), and annotated evidence in context (O). Wrong memories use a frozen matched derangement. M0 controls for differences between execution paths; it is the preferred paired baseline for memory activation.
+
+Retrieval-only (R) and hybrid retrieval plus memory (H) use identical retrieved evidence and prompts. BM25 and the official BGE-M3 implementation \citep{chen2024bgem3} are evaluated at reader budgets of 512, 1,024, and 2,048 tokens. Retrieval queries exclude gold answers and evidence annotations. Panel B searches the entire 265-text corpus rather than routing directly to the gold article. Contexts that exceed the declared reader limit remain explicitly unavailable; they are not silently shortened.
+
+\subsection{Sources and interventions}
+\paragraph{Retention.} Primary synthetic sources contain 32 controlled records in approximately 4K tokens. Eight queried records per family separate categorical information from an arbitrary exact value. Generation, multiple-choice recognition, and gold-answer negative log likelihood (NLL) probe different readouts of the same memory. Natural evaluation uses 64 source families each from QASPER \citep{dasigi-etal-2021-dataset} and MultiFieldQA from LongBench \citep{bai2024longbench}. We use official scoring implementations where available and document local wrappers and derivatives.
+
+\paragraph{Sensitivity and scaling.} Paired variants change one fact, change irrelevant text, or repeat the identical write. The edited record is counterbalanced across families. Distractor length varies from approximately 4K to 128K tokens while retaining fixed queried facts. The 64K and 128K conditions extend disjoint PG-19 validation distractors with disjoint official training books, an explicitly authorized dataset extension. Fact-load conditions use 32, 128, and 512 records; fixed-anchor questions are analyzed separately from uniformly sampled probes. Position moves a designated target to 10\%, 50\%, or 90\% of its source. Fixed-length block variants isolate partitioning and boundary effects.
+
+\paragraph{Composition.} Each family contains four blocks with eight facts per block and two queried facts per block. We compare one, two, and four combined memories to matched isolated memories. Sum, mean, SVD-sum, and TIES \citep{yadav2023ties} use pinned official implementations where available; TIES calls the authors' code. Development-only selection uses eight families; the test sweep uses 64. We report unrestricted composition and rank caps of 8, 32, and 128. Singleton deployment through the same composition path separates compression or deployment loss from the effect of combining memories. Applying these mergers to LIFT source memories is a local analysis extension.
+
+\paragraph{Transfer and integration.} We evaluate paraphrases, two-fact questions, answerability probes, BABILong qa1/qa2/qa3 \citep{NEURIPS2024_babilong}, and RepoQA \citep{repoqa}. Ordinary BABILong uses 64 instances per task. The controlled qa1 experiment uses the 31 approved shared instances satisfying both writers' boundary constraints; structurally excluded candidates are recorded. Controlled qa2 and qa3 retain 64 instances. RepoQA covers eight source families per language across six languages. These smaller language-specific strata should not be mistaken for 64 independent sources each.
+
+\paragraph{Preservation and extensions.} We apply 96 GSM8K \citep{cobbe2021gsm8k}, 96 IFEval \citep{zhou2023ifeval}, and 98 reduced MMLU-Pro \citep{wang2024mmlu} probes with 64 memories active in turn. GSM8K and IFEval use official scorers; MMLU-Pro uses a declared candidate-likelihood derivative. Additional runs evaluate incremental full recomputation, native maintenance where supported, and LIFT optimizer seeds 43 and 44 with fixed teacher data. Unsupported native LIFT partition/warm-start interventions remain not applicable.
+
+\subsection{Aggregation and uncertainty}
+We average questions within each source family, then average families. Paired contrasts use 10,000 family-bootstrap resamples. Preservation uses crossed memory/probe resampling to reflect the reuse of the same probes across memories. Panel B intervals describe questions or article families for a fixed checkpoint pair, not variation over independent training runs. Scores are shown on a 0--100 scale; differences are percentage points (pp), or F1 points for natural QA.
+
+Invalid answers and exhausted native teacher failures remain incorrect in unconditional quality estimates. Infrastructure failures are tracked separately and receive bounded, provenance-preserving recovery. Conditional diagnostics and timing summaries state their denominators. We interpret the many comparisons descriptively; individual 95\% intervals do not provide simultaneous family-wise error control.
+
+\section{Results and Analysis}
+\subsection{Natural QA gains do not establish exact recall}
+\begin{table*}[t]
+\centering\input{generated/primary.tex}
+\caption{\textbf{Primary memory-only performance.} Category and Value are exact generated-answer accuracy; Choice is exact-value multiple-choice accuracy. QASPER and MFQA report family-macro F1. Every dataset has 64 source families; synthetic conditions have eight queried records per family. Invalid outputs and source-level failures remain incorrect. Scores are percentages or F1 multiplied by 100.}
+\label{tab:primary}
+\end{table*}
+GA and LIFT produce useful natural QA behavior, while D2L performs poorly under the declared reader protocol (Table~\ref{tab:primary}). Correct-memory comparisons with memory-off and wrong-memory controls further distinguish source-specific gains from general changes in response behavior (Figure~\ref{fig:specificity}). LIFT reaches 26.6 F1 on QASPER and 34.9 on MultiFieldQA; GA reaches 21.2 and 22.2.
+
+Exact synthetic recall is much weaker. GA and D2L recover no full values, while LIFT recovers 12.5\%. The full-context control recovers approximately 92\%, showing that the reader can solve this task when given the source under that condition. This is a gap in the writing-and-reading pipeline, not evidence that low-rank parameters cannot represent the facts.
+
+\paragraph{Readout validity changes the interpretation.} Exact-value generation is invalid for 97.7\% of GA outputs, 100\% of D2L outputs, and 27.1\% of LIFT outputs. Recognition does not uniformly solve the problem: GA's value-choice outputs are almost always valid, but accuracy is 10.9\%, near the 12.5\% chance baseline for eight choices. D2L's choice outputs remain mostly invalid. LIFT's category generation is worse than its exact-value generation, so these results do not support a general coarse-to-fine retention hierarchy. Appendix~\ref{app:diagnostics} reports validity and NLL alongside accuracy.
+
+\paragraph{Teacher coverage constrains LIFT recall.} A post-hoc join with the sealed primary teacher data finds supervision coverage for 285 of 512 queried synthetic facts. All 64 correctly recovered facts are among those covered: accuracy is 22.5\% on covered facts and 0\% on 227 uncovered facts. Coverage is observational and may correlate with fact difficulty; it is not a randomized supervision intervention. Nevertheless, the result shows why unconditional failure cannot be interpreted solely as loss during parameter storage. The conditional analysis supplements rather than replaces the unconditional 12.5\% score.
+
+Natural answer type also matters. LIFT reaches 31.8 F1 on QASPER questions labeled extractive-only and 12.7 on abstractive-only questions. These strata involve 47 and 18 source families, respectively, with overlapping source membership and different questions. The difference is descriptive, not a causal effect of answer type.
+
+\subsection{Fact load and position expose retention losses}
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{scaling.pdf}
+\caption{\textbf{Retention depends on information load and location.} Fixed-anchor exact-value accuracy under distractor length and fact load, and accuracy on the designated moved target under position changes. Curves use 64 paired source families; shaded bands are family-bootstrap 95\% intervals. Long-source LIFT quality includes native teacher failures. GA and D2L lie at the generation floor, limiting comparisons of robustness.}
+\label{fig:scaling}
+\end{figure*}
+Increasing distractor length from 4K to 32K does not produce a clear LIFT change on fixed anchors: accuracy moves from 12.5\% to 12.9\%, a paired difference of $+0.4$ pp (95\% CI $[-3.5,4.5]$). At 128K it falls to 2.9\%. Five long-source teacher failures contribute to that endpoint, so this is combined pipeline degradation rather than a clean measurement of storage capacity.
+
+Increasing the number of facts is more consistently harmful. LIFT fixed-anchor accuracy falls from 12.9\% at 32 facts to 5.5\% at 512 facts, a difference of $-7.4$ pp (CI $[-11.7,-3.1]$). Because the queried anchors stay fixed, this contrast avoids conflating load with a different sample of questions. Position also matters: the moved target is recovered in 42.2\% of early placements versus 15.6\% of late placements, a difference of $-26.6$ pp (CI $[-40.6,-12.5]$). These effects need not arise from the same stage; source position may influence teacher generation as well as subsequent training.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{4pt}\input{generated/sensitivity.tex}
+\caption{\textbf{Factual edit outcomes.} Joint requires correct old and updated answers in their respective memories. Locality is the change on unchanged anchors. Stale and New measure exact old/new answers after rewriting; 64 counterbalanced families. All values are percentages or pp.}
+\label{tab:edits}
+\end{table}
+
+Factual edits provide only limited evidence of successful updating (Table~\ref{tab:edits}). LIFT answers the updated target correctly in 14.1\% of families, but joint original-and-updated success is only 6.25\%. No method emits the exact stale value after rewriting. That absence is not proof of successful replacement: most updated answers are also wrong. LIFT's mean locality change is zero (CI $[-3.8,3.6]$), while low initial recall limits the sensitivity of this test. Identical-write score changes are zero on average, and the two additional optimizer seeds produce changes below one pp with intervals spanning zero. Score stability should not be confused with token-level prediction identity.
+
+GA and D2L's generation floors prevent strong claims about invariance under length, load, position, partitioning, or native maintenance. An unchanged zero score is not evidence that the underlying memory is robust.
+
+\subsection{Composition loses facts recovered in isolation}
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{composition.pdf}
+\caption{\textbf{Combining LIFT memories reduces recall.} Paired change from isolated memory on the same queried facts, with 64 families per configuration. Rank-8 curves overlap; its singleton loss exposes compression effects before composition. Complete estimates and intervals, including unrestricted rank and rank 32, are in the accompanying data.}
+\label{fig:composition}
+\end{figure}
+At rank 128, merging four LIFT blocks loses 19.5 pp under mean (CI $[-23.2,-16.0]$), 17.6 pp under sum or SVD-sum (CI $[-21.3,-13.9]$), and 17.0 pp under TIES (CI $[-20.5,-13.5]$), relative to the corresponding isolated memories. Thus all evaluated rules substantially reduce retention in this setting. TIES has a smaller point loss here, but this comparison does not establish that it is universally preferable.
+
+The singleton control is essential. At rank 128, a single LIFT memory incurs no recall loss through the common deployment path. At rank 8, even the singleton loses 25 pp. Low-rank composition curves therefore combine compression loss with interference from additional memories. The unrestricted four-block losses are 19.5 pp for mean, 18.0 for sum/SVD-sum, and 16.0 for TIES; removing the rank cap does not eliminate the problem. GA and D2L's near-zero isolated exact recall makes their merger curves uninformative about preserved factual content.
+
+\subsection{Integration requires functioning atomic controls}
+Ordinary BABILong qa1 accuracy is 42.2\% for LIFT, 10.9\% for GA, and 0\% for D2L. On qa2, both GA and LIFT reach only 3.1\%; even full context reaches just 4.7\%. This weak reader control limits interpretation of qa2 failure as a memory-specific integration deficit. On qa3, GA reaches 23.4\% and LIFT 17.2\% (Appendix~\ref{app:transfer}).
+
+The controlled qa2 placement contrast for LIFT is $-32.8$ pp (CI $[-45.3,-21.9]$). However, the all-atomic-correct subset is empty in both controlled placements for LIFT across the tested tasks. Integration conditioned on successful retrieval of every prerequisite is therefore undefined. We report the unconditional contrast but cannot cleanly attribute it to reasoning across retained facts. The approved 31-family qa1 subset additionally has limited precision and structural selection.
+
+Paraphrase transfer changes LIFT exact recall by $-1.2$ pp (CI $[-2.9,0.4]$), without a clear effect. The two-fact probe reports 55.5\% for GA and 24.6\% for LIFT while its context and oracle controls score zero. This control discrepancy remains unresolved and prevents using that probe as affirmative evidence of compositional reasoning. RepoQA scores are near zero across the evaluated language strata, providing little headroom for fine-grained method comparison.
+
+\subsection{Retrieval and memory can be complementary}
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{retrieval.pdf}
+\caption{\textbf{Memory can help on top of identical evidence.} Hybrid minus retrieval-only F1 at the frozen 1,024-token BM25 budget. Error bars are paired family-bootstrap 95\% intervals over 64 families. Other budgets and dense retrieval remain separate conditions in the result files.}
+\label{fig:retrieval}
+\end{figure}
+With 1,024-token BM25 retrieval, GA raises QASPER F1 from 17.1 to 27.0 and MultiFieldQA from 31.6 to 46.7. LIFT raises these scores from 17.0 to 27.1 and from 31.0 to 43.7. All four paired intervals exclude zero. Since the evidence is identical within each contrast, these gains demonstrate complementary behavior under the selected protocol.
+
+D2L instead reduces F1 by 16.1 points on QASPER and 24.9 on MultiFieldQA. Parameter activation is therefore not automatically helpful when evidence is available. We present the predeclared BM25 budget as a readable comparison, not a test-selected optimum; all BM25 and dense budgets are retained in the released tables.
+
+\subsection{Active memories interfere with unrelated tasks}
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{preservation.pdf}
+\caption{\textbf{Source memories do not preserve unrelated performance under this activation protocol.} Paired memory-on minus memory-off scores. Intervals use crossed memory/probe resampling over 64 memories and 96/96/98 probes. The dotted line marks the $-3$ pp no-material-harm margin. These results concern active-memory behavior, not irreversible erasure of the base model.}
+\label{fig:preservation}
+\end{figure*}
+Across Panel A, GSM8K performance falls from approximately 29--30\% with memory disabled to at most 0.12\% with memory active. IFEval strict accuracy falls from 60.4\% to 35.0\% for GA, 58.6\% to 13.7\% for D2L, and 58.7\% to 25.9\% for LIFT. Reduced MMLU-Pro accuracy falls from 31.6\% to 23.4\%, 32.7\% to 11.2\%, and 32.7\% to 16.4\%, respectively.
+
+None meets the declared no-material-harm criterion, which requires the lower confidence bound to exceed $-3$ pp. These are functional interference results with an unrelated source memory active. They do not imply permanent loss: the base model is restored when memory is disabled. Output format, response style, and task interpretation may contribute to the reductions alongside changes in task competence. The practical conclusion is nevertheless direct: always activating these source-specific updates is not supported by the preservation results.
+
+\section{EntiGraph: A Separate Checkpoint Study}
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{entigraph.pdf}
+\caption{\textbf{EntiGraph improves closed-book QA but does not benefit from these retrieval conditions.} All 3,677 questions are retained. Dotted lines in the accuracy panel show closed-book performance; solid/dashed curves show BM25/dense retrieval. Invalid outputs remain incorrect and are shown separately. This Llama checkpoint panel is not directly comparable to Panel A.}
+\label{fig:entigraph}
+\end{figure*}
+EntiGraph answers 2,049 of 3,677 original-order questions correctly (55.7\%), compared with 1,445 (39.3\%) for the base checkpoint. The article-family macro paired gain is 16.3 pp (CI $[14.4,18.3]$). Rotating answer options leaves adapted performance nearly unchanged at 2,047 correct, reducing concern that this gain depends only on the original option ordering.
+
+Retrieval changes the picture. Across the tested budgets and retrievers, base accuracy rises to approximately 47--50\%, while adapted accuracy is approximately 50--52\%, below its own closed-book score (Figure~\ref{fig:entigraph}). The adapted model's advantage is therefore smaller when both readers receive evidence. This is an interaction between the released checkpoint and the tested evidence/prompt protocol, not evidence that retrieval and continued pretraining are inherently incompatible.
+
+Full-source controls are eligible for only 2,247 questions; 1,430 exceed the context limit. On the eligible subset, base accuracy is approximately 59.3\% and adapted accuracy 44.7\%. Invalid outputs increase from 94 to 667, including 443 adapted outputs hitting the generation limit. These matched-subset results should not be compared directly to the 3,677-question closed-book totals. Their failure pattern also cautions against interpreting the difference solely as poorer comprehension of the supplied source.
+
+Preservation provides no general no-harm guarantee. Base-to-adapted correct counts are 47 to 38 on 96 GSM8K probes, 7 to 3 on 96 IFEval probes, and 35 to 33 on 98 reduced MMLU-Pro probes. The very low instruction-following baseline limits that probe's sensitivity. The intervals describe this checkpoint pair; they do not estimate variation over independent continued-pretraining runs.
+
+\section{Storage and Runtime}
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth]{storage_writing.pdf}
+\caption{\textbf{Storage and writing phases scale differently across recipes.} Medians over available source memories. GA and D2L times measure writing inference; LIFT times measure training with cached teacher QA. Teacher generation, model loading, and retrieval indexing are excluded, so these are not end-to-end costs. LIFT has 62 valid memories at 64K and 59 at 128K; unconditional quality retains all 64 families.}
+\label{fig:cost}
+\end{figure*}
+Serialized D2L updates grow from approximately 180 MiB at 4K to 4,536 MiB at 128K. GA and LIFT remain approximately 512 and 1,280 MiB, respectively. A small nominal per-chunk rank therefore does not imply a fixed deployed memory footprint after combining a long source.
+
+Median recorded writing-phase times at 4K are 1.43 seconds for GA, 4.29 for D2L, and 140.14 for LIFT. At 128K they are 39.53, 119.09, and 5,055.55 seconds. These measurements concern different writing operations and available successful memories. LIFT excludes teacher generation; all three exclude cold loading and retrieval indexing. Hardware and execution paths are not fully matched, so the values are deployment observations rather than a hardware-independent speed ranking.
+
+Dedicated reading profiles use five warmups, 30 repetitions, 64 fixed greedy decoding steps, and batch sizes one and four. At batch one without prefix reuse, the measured base, full-context, and retrieval-only times are 1.607, 1.914, and 1.642 seconds; memory-only times are 1.847 for GA, 1.986 for D2L, and 3.019 for LIFT. Fixed-step timing separates runtime from variable answer lengths, but does not itself measure useful answers per second.
+
+A complete amortization comparison requires
+\begin{equation}
+T(q)=T_{\mathrm{write/index}}+q\,T_{\mathrm{read}},
+\end{equation}
+with matched quality, hardware, and all preparation costs. The current records do not close that accounting, particularly for teacher generation and historical EntiGraph pretraining. We therefore do not claim an end-to-end break-even query count. EntiGraph cost profiling also uses a separately labeled Transformers/SDPA deployment rather than its native vLLM scoring path; prefix reuse changed greedy outputs in two of 12 development comparisons, precluding an exact quality-preserving optimization claim.
+
+\section{Discussion}
+\paragraph{Useful adaptation is only one memory property.} Natural QA and hybrid gains show that a source update can help a reader. Exact recall, locality, composition, and unrelated-task preservation ask additional questions. The same LIFT recipe that helps natural QA loses facts under composition and interferes with general probes. A single average across these axes would conceal the behaviors that determine whether a memory is appropriate for an application.
+
+\paragraph{Failures must be assigned to the whole pipeline before individual stages.} LIFT's teacher coverage gives a concrete example: 44.3\% of primary queried facts lack detected supervision, and none is recovered. Generation validity provides another: a strict exact-answer task can fail even when a reader emits related text. These observations motivate separating exposure, encoding, and readout. They do not justify removing difficult examples or selecting a more favorable test prompt after seeing results.
+
+\paragraph{Composition and activation are distinct deployment risks.} A merger can destroy facts that isolated adapters recover; an intact source memory can still interfere with an unrelated task. Selective activation and memory routing are plausible responses, but neither has been validated by these experiments. Similarly, the slightly smaller TIES point loss is insufficient to recommend a universal merger rule. Rank, singleton deployment, and source composition must remain explicit parts of the comparison.
+
+\paragraph{More examples will not repair every weak axis.} Larger samples can narrow intervals for informative contrasts such as load, position, and hybrid gains. They will not resolve a generation floor, an empty atomic-success subset, or a failing context control. Those conditions require separately developed and validated readout protocols before another frozen test release. The present round identifies both promising effects and measurements that currently lack interpretive headroom.
+
+\section{Related Work}
+Low-rank adaptation \citep{hu2022lora} provides a parameter-efficient mechanism for modifying pretrained models. GA and D2L amortize adapter creation through learned generators \citep{chen2025generative,charakorn2026doctolora}; LIFT optimizes on synthetic source-derived supervision \citep{mao2026liftnovelframeworkenhancing}; EntiGraph expands a corpus for continued pretraining \citep{yang2024syntheticcontinuedpretraining}. Our comparison examines the behavior of these released recipes and declared ports, not capacity-matched alternatives.
+
+Long-context benchmarks test retrieval, document understanding, and integration in different ways \citep{bai2024longbench,hsieh2024ruler,NEURIPS2024_babilong,repoqa}. We reuse official datasets and scorers while separating controlled memory interventions from benchmark performance. QASPER and QuALITY add naturally authored questions whose demands differ from arbitrary exact-value recall \citep{dasigi-etal-2021-dataset,pang-etal-2022-quality}.
+
+Model merging addresses interference between parameter updates. TIES explicitly resolves disagreements among updates \citep{yadav2023ties}. Applying it to independently written source memories introduces a retention-oriented evaluation: the relevant baseline is what each isolated memory already recovers. Singleton and rank controls are needed to distinguish merging from compression.
+
+\section{Conclusion}
+This first analysis round finds useful natural QA and retrieval-complementary behavior alongside weak exact recall, composition losses, and interference with unrelated tasks. EntiGraph provides a strong closed-book improvement in its separate checkpoint setting, but its retrieval and preservation results are less favorable. Teacher coverage, output validity, and functioning controls are necessary to interpret these effects. The completed evaluation matrix supports a multidimensional account of parametric memory; it does not support a single best-method ranking or a claim that all original analysis deliverables are finished.
+
+\section*{Limitations}
+This is a working analysis report, not a submission-ready account of every deliverable in the original plan. The registered evaluation units are processed, but complete end-to-end quality--cost curves, a fuller error taxonomy with representative examples, and some additional diagnostic summaries remain unfinished.
+
+Methods differ in rank, supervision, context processing, and runtime despite the common Panel A reader. The LIFT Mistral recipe is a local backbone/template port. D2L retains native context quantization and uses declared chunk microbatching and CPU combination; exact identity to a full-batch quantized run is not claimed. Low scores should be interpreted within these implementation boundaries.
+
+Strict output formats and weak context/oracle controls limit several tasks. Conditional strata are post-hoc descriptive diagnostics and may reflect differences in difficulty. Confidence intervals do not correct for the full set of explored axes. Most tests use 64 families, and the 31-family controlled qa1 and eight-family per-language RepoQA strata are smaller. Additional LIFT seeds hold teacher data fixed and do not measure the variability of the entire pipeline.
+
+A bounded exposure audit finds no exact normalized or sampled 64-word matches between 128 frozen natural sources and 57,169 readable released GA SFT examples, including 11,888 decoded MetaICL examples. It excludes 910 tokenized auxiliary files and does not clear pretraining or D2L exposure. We therefore make no general unseen-source claim. Panel B intentionally evaluates a corpus available to its adapted checkpoint.
+
+\section*{Ethics Statement}
+The study uses public benchmark material and released models, with source provenance and access restrictions retained. It introduces no new human-subject collection. The observed failures do not establish privacy, deletion, or unlearning guarantees; in particular, failure to produce a fact under one prompt does not show that the fact is absent from model parameters. Any reuse should respect the original dataset and model licenses.
+
+\bibliography{references}
+\clearpage
+\appendix
+\section{Implementation and Reproducibility}
+The project maintains 18 pinned official repositories as reference implementations. The authoritative record is \path{configs/implementation_registry.json}, with model/data locks and per-run hashes. Local code performs source construction, isolation, caching, runtime compatibility, intervention orchestration, and declared scoring derivatives. GA and D2L use released hypernetwork checkpoints. LIFT source adapters are trained locally. TIES calls the pinned authors' implementation; official adapter operations are used where available.
+
+For GA, a validated 128K execution port slices merge columns and omits unused source-writing outputs while retaining native hidden-state computation, MLPs, chunking, statistics, and SVD. Exported factors are bit-identical at the 16K gate; the full 128K write passes separately. A proposed MLP tiling change failed equivalence and is not used.
+
+D2L uses the official preprocessing and generation path with chunk microbatch one, original padding/masks, and official CPU combination with head bias applied once. Native versus cached factors and read tokens match under this declared execution policy on three development sources. This check does not imply identity with a different full-batch quantized policy.
+
+LIFT preserves the official teacher and five-epoch general-QA recipe. Native Qwen export/reload validation is separate from the Mistral port. Exhausted teacher failures are retained rather than receiving test-driven regeneration. One cache serialization repair escaped Unicode line separators without changing any parsed QA objects. Infrastructure OOM retries preserve successful reads and archive replaced failure records; they do not change the scientific recipe or sample selection.
+
+EntiGraph's controlled comparison uses frozen greedy decoding with a 600-token allowance selected through development validity checks. Native temperature-0.1, eight-sample, 300-token compatibility checks remain distinct. Retrieval evidence is sealed before paired reads. The released checkpoint is not retrained here.
+
+\paragraph{Paper artifacts.} The accompanying source package contains the frozen aggregate, coverage snapshot, diagnostic data, figure values, generated tables, and hashes of consumed result files. \texttt{build\_assets.py} regenerates the figures and tables within the project. \texttt{latexmk -pdf main.tex} builds the manuscript from its supplied assets. Snapshot time is 2026-11-17 04:20:54 UTC (November 16 in the project timezone). The original project plan is preserved unchanged.
+
+\section{Readout and Supervision Diagnostics}\label{app:diagnostics}
+\begin{table*}[t]
+\centering\input{generated/granularity.tex}
+\caption{\textbf{Readout failures are not interchangeable with storage failures.} Primary synthetic P condition; 64 families and eight queried records per family. Accuracy and invalid-output rate are percentages. NLL is the mean gold-answer token negative log likelihood over successful inference rows, including rows with invalid generated answers; it is not restricted to format-valid output. Choice has no corresponding NLL entry in this table.}
+\label{tab:granularity}
+\end{table*}
+Table~\ref{tab:granularity} separates accuracy, parse validity, and a likelihood-based diagnostic. These measurements answer different questions and should not be collapsed. Exact numeric-suffix accuracy is 0\%, 0\%, and 12.5\% for GA, D2L, and LIFT, respectively, matching full-value accuracy in the memory-only condition; full-context suffix accuracy is 93.4\%. High invalid rates make generated-answer accuracy a poor standalone estimate of recoverable content. Conversely, GA's valid but near-chance value recognition means format failure alone does not explain all of its synthetic results.
+
+Oracle evidence is not uniformly a strong control. Category-generation oracle performance is only approximately 7.6--7.8\%, compared with roughly 90\% for full context. Full-value oracle performance is approximately 69\%, compared with roughly 92\% for full context. Prompt/evidence presentation can therefore change behavior substantially even when relevant information is present. This limits mechanistic interpretation of negative P-versus-O contrasts.
+
+The teacher-coverage join uses the sealed primary synthetic source/QA records and exact queried facts. Its fact-level denominators are 285 covered and 227 uncovered. Covered facts occur across all 64 families; uncovered facts across 61. These conditional denominators differ from the family-macro primary analysis, so the 22.5\% covered-fact accuracy must not be substituted for an unconditional method score.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}\input{generated/natural_strata.tex}
+\caption{\textbf{QASPER answer-type strata.} Family-macro F1 within each question stratum. A source may contribute to multiple strata, so family counts do not sum to 64. Differences are descriptive and confounded with question difficulty.}
+\end{table}
+
+\section{Transfer, Preservation, and Coverage}\label{app:transfer}
+\begin{table}[t]
+\centering\input{generated/babilong.tex}
+\caption{\textbf{Ordinary BABILong accuracy.} P condition, 64 instances per task. These are separate from the controlled placement experiments and their atomic prerequisite probes.}
+\end{table}
+\begin{table*}[t]
+\centering\input{generated/preservation.tex}
+\caption{\textbf{Absolute preservation scores.} Memory disabled $\to$ active memory, averaged over the registered memories and probes. Intervals for the paired differences appear in Figure~\ref{fig:preservation}. MMLU-Pro is the reduced candidate-likelihood evaluation, not a full benchmark leaderboard score.}
+\end{table*}
+The controlled qa1 subset preserves the approved 31 valid shared instances; structural exclusions are not model errors. GA and D2L have different native boundaries, and satisfying both at fixed text length is restrictive. LIFT reads the corresponding whole source; it is not assigned an invented native chunk boundary. The controlled experiments therefore need both source-placement and method-specific interpretation.
+
+RepoQA has little signal under the evaluated protocol: scores are zero except a 6.25 point GA Java result. Each language contains only eight source families, and the score follows the declared benchmark aggregation. This is insufficient to rank general code-memory ability.
+
+Answerability outputs use a declared lexical abstention parser and retain false-answer fields. We do not report calibrated uncertainty or risk--coverage guarantees without an appropriate confidence score. Likewise, native maintenance results at an exact-recall floor cannot establish lossless update behavior. Incremental full recomputation is distinct from an unsupported LIFT warm-start intervention.
+
+Execution coverage is 47/47 registered cells, including retained scientific teacher failures. LIFT primary, variants, benchmarks, retrieval, read extensions, and controlled integrations contain respectively 2, 5, 3, 2, 1, and 1 partially failed execution shards; these counts are operational units, not independent family counts. Their affected examples remain in unconditional quality denominators. No unresolved infrastructure failure was found at the final queue audit. This distinction prevents presenting processed failures as successful memories.
+
+\section{Cost Interpretation and Remaining Analysis}
+\begin{table}[t]
+\centering\input{generated/read_cost.tex}
+\caption{\textbf{Illustrative batch-one read timing.} Seconds for 64 fixed greedy steps without prefix reuse, after warmup; 30 repetitions. Conditions and execution paths differ as described in the main text. These are not end-to-end query costs.}
+\end{table}
+The storage figure measures serialized updates, not every retained auxiliary artifact or the shared reader checkpoint. GA statistics and source/caching artifacts may add deployment storage beyond the update itself. A complete comparison should specify what must remain resident, what can be reconstructed, and which costs are shared across memories.
+
+Remaining analysis includes joining teacher generation, indexing, cold loading, and reading under a matched deployment specification; adding complete quality--cost/capacity curves; publishing prediction-change diagnostics; and selecting representative error examples by declared categories. These analyses can build on the completed evaluation artifacts. Any revised readout protocol should be developed and frozen separately before a new test release.
+\end{document}

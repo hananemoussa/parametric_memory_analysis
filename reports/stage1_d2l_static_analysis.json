@@ -1,0 +1,91 @@
+{
+  "run_id": "f5b1328ac0817385f33f",
+  "scope": "eight-source development pilot, not test-set conclusions",
+  "scorer_hashes": {
+    "longbench": "e22e2a2662e0f7e683137fa3541f64edb6a801e9138d16d2f3459a6ab9941323",
+    "qasper": "781aba7cd8e524bef4f0a1b4bf3504e5b02cb1d8d5bf32a8f0a89dfa83e86bfe"
+  },
+  "status_counts": {
+    "ok": 137
+  },
+  "table": [
+    {
+      "answer_type": "natural",
+      "condition": "S",
+      "dataset": "multifieldqa",
+      "failed": 0,
+      "gold_answer_nll_mean": null,
+      "invalid": 0,
+      "metric": "answer_f1",
+      "n": 2,
+      "score": 0.22332015810276679,
+      "unavailable": 0,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "natural",
+      "condition": "S",
+      "dataset": "qasper",
+      "failed": 0,
+      "gold_answer_nll_mean": null,
+      "invalid": 0,
+      "metric": "answer_f1",
+      "n": 7,
+      "score": 0.041023460666317804,
+      "unavailable": 0,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "category",
+      "condition": "S",
+      "dataset": "synthetic",
+      "failed": 0,
+      "gold_answer_nll_mean": null,
+      "invalid": 32,
+      "metric": "choice_accuracy",
+      "n": 32,
+      "score": 0.0,
+      "unavailable": 0,
+      "variant": "choice"
+    },
+    {
+      "answer_type": "category",
+      "condition": "S",
+      "dataset": "synthetic",
+      "failed": 0,
+      "gold_answer_nll_mean": 11.690094992518425,
+      "invalid": 32,
+      "metric": "exact_match",
+      "n": 32,
+      "score": 0.0,
+      "unavailable": 0,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "value",
+      "condition": "S",
+      "dataset": "synthetic",
+      "failed": 0,
+      "gold_answer_nll_mean": null,
+      "invalid": 32,
+      "metric": "choice_accuracy",
+      "n": 32,
+      "score": 0.0,
+      "unavailable": 0,
+      "variant": "choice"
+    },
+    {
+      "answer_type": "value",
+      "condition": "S",
+      "dataset": "synthetic",
+      "failed": 0,
+      "gold_answer_nll_mean": 4.9574360847473145,
+      "invalid": 32,
+      "metric": "exact_match",
+      "n": 32,
+      "score": 0.0,
+      "unavailable": 0,
+      "variant": "generation"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "created_utc": "2026-11-15T23:57:50.105747+00:00",
+  "changes": [
+    {
+      "job": "8591160_6",
+      "dependency": "afterok:8590736_21",
+      "reason": "Only missing source-run report is from this active shard; runner verifies all sealed block handles before reading evaluation data."
+    },
+    {
+      "job": "8591160_7",
+      "dependency": "afterok:8590736_22",
+      "reason": "Only missing source-run report is from this active shard; runner verifies all sealed block handles before reading evaluation data."
+    },
+    {
+      "job": "8591160_11",
+      "dependency": "afterok:8590737_30",
+      "reason": "Only missing source-run report is from this active shard; runner verifies all sealed block handles before reading evaluation data."
+    }
+  ],
+  "scientific_settings_unchanged": true
+}

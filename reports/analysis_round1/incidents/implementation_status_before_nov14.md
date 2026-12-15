@@ -1,0 +1,73 @@
+# Implementation status — all-axis analysis round, 13 November 2026
+
+Canonical project: `/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis`.
+The original plan remains unchanged: SHA256 `e015260e885a2c5e5df80502b7ef21677621cac86c93f61d535a6ed0929e0b41`.
+The user's all-axis, approximately64-family authorization supersedes the original staged pilot budget. Development results remain separate from test results.
+
+## Evaluation coverage
+
+All PanelA evaluation axes now have preparation/execution/analysis paths and submitted jobs. This means queued pipelines, not completed results or passed GPU gates. `analysis_round1_pipeline.json` records exact active/superseded IDs and repairs; inspect live Slurm state and per-shard reports.
+
+- Primary:64 synthetic families,64QASPER,64MultiFieldQA. B/M0/P/W/C/O, generation/recognition/NLL, paraphrase transfer, native BM25 R/H512/1024/2048.
+- Variants:64families×16 additional sources: factual/irrelevant edits, identical re-encoding, four independent4Kblocks,16K/32K/64K/128K length,128/512fact load,10/50/90% anchor position. Shorter baselines are reused.
+- Composition:all64families;1/2/4blocks; sum,mean,rank-truncated sum,TIES; native capacity and ranks8/32/128. Official PEFT deployment, exact QR/SVD, unchanged authors'TIES functions over complete canonical parameter vectors including untouched zeros. Eight reserved development families select global strength andTIESdensity before test. Sum and rank-truncated sum at the same fixed rank are operator aliases; mean differs by scaling. FP32 deployment is a declared port with singleton controls. Real-adapter GPU deployment gate passed for GA, D2L and LIFT; maximum layer relativeL2 was0,3.04e-7,0 respectively. Scientific merger sweeps remain queued.
+- Official benchmarks:64BABILong instances/task forqa1/qa2/qa3;96RepoQA tasks across48repository clusters. All36GA benchmark shards completed:192BABILong and96RepoQA sources. RepoQA retains native constructor/prompt/scorer and explicit8192output budget.
+- Controlled integration:31qa1 families and64each forqa2/qa3 (user approved31sharedqa1instances with structural exclusions), within/across source placements, original joint questions and deterministic atomic event probes. Exact token count, distractor bytes/order, and fact atoms/order are preserved; boundaries audited against native GA/D2L framing. All318source placements are prepared;61qa1structural search exclusions retained. Ordinary officialqa1evaluation remains64. The independent byte check passes all318; full native-tokenization seal passed after correcting an audit-only separator-length assumption. Source text was not changed. Forqa1, across means one sentence straddles boundaries. LIFT uses matched relocated sources without claiming native block partitioning. Structural exclusions are pre-model and reported. Dependent evals are queued.
+- Preservation:64memories balanced4/16/32K;98MMLUPro,96GSM8K,96IFEval. Official scoring/templates; constrained MMLU letter likelihood is explicitly a derivative. Crossed memory/probe intervals.
+- Retrieval:official BGE-M3 episode and distractor-library dense retrieval, library BM25, identical R/H evidence at512/1024/2048. Real-tokenizer packing parity passed.
+- Read-only extensions:two-fact comparisons, absent random keys, QASPER answerability. Lexical abstention is a diagnostic, not calibrated confidence.
+- Incremental:192new full-recomputation sources (64families×append2blocks/editedblock0/editedfull4blocks). GA/D2L native fixed-block online/offline accumulation and append/replace maintenance queued. These are distinguished from globally rebalanced full-source recomputation. LIFT native incremental warm-start is unsupported; fresh recomputation is included.
+- Partition robustness:64identical16Ksources; half-window boundary shift. All-token coverage passed for native GA/D2L. Edge-block count/capacity changes are recorded. LIFT native full-source has no external writing partition, marked not_applicable.
+- Optimizer variation:additional seeds43/44 for64families×original/factual/irrelevant/identical;512full LIFT trainings with fixed teacher QA caches.
+- Cost:isolated batch1/4 prefill/decode, warmups/repeats, cold process load, full-context/retrieval prefix-KV reuse and amortization over1/10/100/1000queries; base/GA/LIFT cost jobs completed; replacementD2Lcost job queued behind its execution gate. GA writer parameters remain resident and are explicitly reported.
+- LIFT supervision coverage:post-seal exact-value occurrence in teacher questions/answers, without filtering any data. Automatic aggregation is implemented.
+
+## Remaining gates and external blocker
+
+EntiGraph's specified Meta-Llama-3-8B access is now verified at the pinned revision after user approval. Both pinned checkpoints downloaded and hashed; base4shards and adapted7shards, with immutable configs/entigraph_weights.lock.json. The local PanelB pipeline calls unchanged official formatting/inference/parsing/voting, retains raw unfinished samples, and reports unconditional as well as native attempted accuracy. Its frozen mapping has53dev/213test article records (266records,265unique text families),932dev and3677test questions. No cross-split duplicate text family exists. All9218original/reordered prompts fit native8192context (maximum1094prompt tokens plus300output). Closed-book and option-transfer test array8573016 is dependency queued behind paired dev8573013/8573014 and output-budget gate8573015; both dev jobs are released; native0.1temperature/eight-sample compatibility uses64fixed dev questions. Retrieval, preservation and dedicated cost axes for PanelB are still separate pending work, not claimed complete or launched here.
+
+D2L initially OOMed on40GBGPUs. Failed records are retained under original result IDs and `analysis_round1/incidents/d2l-40gb-oom`. Recovery uses80GBquad GPUs, the authors' iterative inference switch, local independent chunk-row microbatch1 and native CPU combination with head bias once. A development native/cache parity gate must pass before recovery jobs run. Its first attempt failed in local settings JSON parsing, after factor comparison; the constructor argument is corrected. Gate8572687 passed on80GBA100 with equal native/cache generated tokens; dependentD2Ljobs are eligible and awaiting priority/resources. No sources or official neural recipes were shortened.
+
+The separate nativeQwen3LIFT check completed five prescribed epochs but failed export/reload equality. The second check still failed numerical equality after removing the Accelerate wrapper. Inspection found pinned Liger patches Qwen3q/k RMSNorm only for newly constructed models, not existing model instances; reload now uses the original norm class before the same native instance patch. Correctedcheck8572688 is queued; do not claim native-backbone validation passed. The prior completed matched-Mistral LIFT export checks remain separate evidence.
+
+Long PG19 native sentence requests exceeded16Kteacher serving context. Variant teacher preparation has completed1,024sources and744,543native requests using32K, preserving native sentence segmentation, original prompts and8000output allowance. Verified source-only request construction is reused. Benchmark/controlledBABILong teacher serving likewise uses32K; shorter streams retain16K. An over32Krequest remains a failure rather than silently changing the recipe.
+
+## Data, provenance and validation
+
+User-approved official PG19 training extension is sealed in `manifests/analysis_round1/haystacks_extended.json`:36training books and64disjoint family streams, with original validation prefixes retained. Only64K/128Kconditions need the extension. Original facts/questions stay fixed.
+
+Eighteen pinned upstream Git repositories were checked clean. `configs/implementation_registry.json` distinguishes official code/checkpoints, local wrappers/constructions/scoring derivatives, and fresh source-specific LIFT training. Released-writer exposure on natural sources is not cleared; do not call it unseen-source generalization.
+
+53CPU invariant tests pass, including official-PEFT effective-operator deployment/unload and streamed globalTIES equivalence. Python syntax and all Slurm shell scripts checked. Real-model GPU gates are additional requirements, not implied by these CPU checks.
+
+## Reporting, workload and operations
+
+`python scripts/summarize_analysis_round.py` rebuilds completed frozen test results, family-paired cross-axis contrasts, crossed preservation intervals, merger singleton comparisons, native maintenance contrasts, conditional integration denominators, cost records and LIFT supervision coverage. It never fills missing cells. GPU jobs may still fail; conditional completed-run scores must be read with completion counts. November16/17CPU write-up jobs are scheduled.
+
+`python scripts/forecast_analysis_round.py` produces `workload_forecast_analysis_round1.json`:2,062native source writes per method before64GA/D2Lpartition writes;2,574fresh LIFT trainings including512optimizer repeats. Variant teacher counts are sealed; controlledBABILongteacher request preparation is complete; allscopes total1,141,287sealed native requests before cross-source reuse. Forecasts use measured development costs, explicitly exclude queue/preemption and several other costs, and have not been validated on long-source LIFT training. The3–4day target is for an honest first write-up, not a guarantee that all cells finish.
+
+Use preemptible-quad for80GB/memory-heavy jobs and4GPUteacher serving; lightweight jobs also use preemptible-nextgen. Slurm's per-user submission limit required grouping families into workers; no family counts were reduced. Large weights, environments, raw teacher logs and restart predictions use PAS2836scratch. Persistent manifests, completed JSONLs, archives and provenance remain in the project. Prior ESSinode interruption is recorded; no unbounded retry loop exists.
+
+Completed development per-read restart caches have verified compressed ESSarchives plus scratch copies exposed at the original paths; consolidated predictions/scores are unchanged. Transient per-source training progress uses scratch and is snapshot-archived during each write-up. Full completed training records remain in persistent source handle pointers. See `completed_prediction_cache_archives.json` and `analysis_round1/training_progress_archive.json`.
+
+## Recovery and observed results — latest check13November2026
+
+60scored frozen-test shards are complete:GAprimary24/24 (192sources),GAbenchmarks36/36 (288sources). GAvariants and primaryLIFTteacher are running; most other work awaits scheduler priority/dependencies. No complete GA/D2L/LIFT scientific comparison exists yet. The regenerated `analysis_round1_writeup.json` and `.md` contain all completed results and intervals.
+
+GA full-value generation is0/512 on synthetic sources versus471/512 with full context. QASPER family-macroF1 is.2121 versus.0880memory-off;MultiFieldQA.2217 versus.1380. These are preliminary within-GA observations, not a method ranking.
+
+Dense retrieval failed because the original asset filter omitted root.bin/.pt weights. All three pinned weight files are now downloaded and hashed in `configs/dense_retriever_weights.lock.json`. The local wrapper translates only the official loader dtype keyword for Transformers4.51. DenseGPUindex8572798 and retrieval dependencies are resubmitted; GPUexecution still unverified.
+
+PrimaryLIFTteacher shard12 exhausted the unchanged native retries on qasper-1807.08089 after five sources succeeded. The failure report is preserved, and a persistent writer_error is sealed for that source. Local source-level isolation retains the failure without extra retries; training skips it and evaluation emits failed memory rows while keeping source-free/full-context controls. Recovery8572857 reuses completed caches and processes the two unreached sources. Trainingtask8568286_12 and seed dependencies are repaired through completionbarrier8572859. All other teacher scopes now use the same failure isolation; a600second native-worker drain bounds concurrency, otherwise the shard stops. Official recipes, prompts and retry limits remain unchanged.
+
+Controlled seal8572872 precedes GA8572873,D2L8572874 and LIFTrequest8572876/teacher8572877/train-read8572878. QA1userapproval and all superseded jobs are retained in the pipeline ledger. Full native-tokenization and byte-conservation audits passed for all318sources.
+
+EntiGraph automatic paired summaryjob8573017 follows the test array. See `reports/entigraph_pipeline.json` for exact jobs, weights and validation evidence. Jobs are submitted/released, not yet completed scientific results.
+
+## Latest monitoring and repairs —13November2026evening
+
+63scored testshards now complete:60fullysuccessful GAprimary/benchmark shards plus3partiallycompleted GAvariant shards (6families,96sources,90valid memories). All6GA128Kmemories hit an80GB OOM in the official merge's31GiB broadcast temporary. Original failedrecords remain preserved. The local feature-tiled execution wrapper calls the unchanged authors merge, only for largeBF16tensors. CPUequivalence tests pass; FP32 uses the original path because tiling changed lowbits. GPUgate8574990 requires bit-identical16Kfactors and full128Kshapeexecution before any scientific use. Remaining GAvariantjobs and bounded recovery8574991 depend on the gate. Recovery reuses only identical-manifest/prompt/memory valid predictions, preserves original rows/hashes, and retries failedsource writes under an explicit execution-port recipe. Sources, questions, samplecounts and neural algorithms are unchanged.
+
+All8GAcomposition-development source batches finished; merger selection sweeps are pending. PrimaryLIFT has157/192sealed source teacher caches and0trained study memories;19wholeteacher shards completed, with one retained failedsource and two unreached sources awaiting the dedicated recovery. Controlledteacher preparation completed318sources. EntiGraph has no results yet; both devjobs are queued.
+
+There were no running jobs at this check; priority/resources are the immediate bottleneck. Pending native-check/cost time requests were shortened using measured earlier durations; EntiGraph and dense index wall-time requests were also narrowed for backfill without reducing questions or samples. `reports/scheduling_update_20261113.json` retains prior requests and reasons. Slurm estimates improved to tonight for dense retrieval/nativeLIFTcheck and early14November for EntiGraph development; these are changing scheduler estimates, not promises. No additional duplicate jobs or unbounded retries were launched.

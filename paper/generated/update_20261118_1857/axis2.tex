@@ -1,0 +1,198 @@
+
+\clearpage
+\section*{Axis 2 --- Completed factual-edit results}
+\textbf{New --- November 18, 2026, 18:57 UTC results.}\par
+\textbf{What we test.} Can a memory created from an edited context answer with the new facts?
+\setup All three methods now cover the same 64 released BioCite contexts and 384 questions. There are four versions of each context: original and 1, 2 or 3 changed attributes. Each version receives a freshly trained or generated adapter; this is not an in-place edit of the old adapter. The initial-accuracy table uses all 384 original questions.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Contexts} & \shortstack{Questions} & \shortstack{Correct} & \shortstack{EM (\%)} & \shortstack{F1}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Contexts} & \shortstack{Questions} & \shortstack{Correct} & \shortstack{EM (\%)} & \shortstack{F1}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 64 & 384 & 53 & 13.8 & 37.0\\
+D2L & 64 & 384 & 1 & 0.3 & 36.2\\
+LIFT & 64 & 384 & 327 & 85.2 & 92.6\\
+\end{longtable}}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Edits} & \shortstack{Changed Q} & \shortstack{Before} & \shortstack{After} & \shortstack{Both} & \shortstack{Old after}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Edits} & \shortstack{Changed Q} & \shortstack{Before} & \shortstack{After} & \shortstack{Both} & \shortstack{Old after}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 1 & 64 & 15 & 12 & 7 & 0\\
+GA & 2 & 128 & 22 & 17 & 7 & 0\\
+GA & 3 & 192 & 33 & 24 & 9 & 0\\
+D2L & 1 & 64 & 0 & 1 & 0 & 0\\
+D2L & 2 & 128 & 0 & 1 & 0 & 0\\
+D2L & 3 & 192 & 0 & 1 & 0 & 0\\
+LIFT & 1 & 64 & 53 & 59 & 49 & 0\\
+LIFT & 2 & 128 & 112 & 113 & 100 & 0\\
+LIFT & 3 & 192 & 169 & 168 & 150 & 0\\
+\end{longtable}}
+Before and after count correct original answers before editing and correct replacement answers afterward. Both requires both successes. Old after counts answers that still give the original value. All entries are counts, except where marked.
+
+\comment LIFT initially answers 327/384 questions correctly (85.2\% EM). After one, two and three changes, it answers 59/64, 113/128 and 168/192 changed questions correctly. No stale original answers occur in these LIFT rows. This is substantially more informative than the identifier diagnostic. D2L remains at a near-zero starting baseline, so its edit scores cannot establish reliable update behavior. These completed tables supersede the earlier partial LIFT rows.
+
+\clearpage
+\section*{Axis 2 --- Conditional edit success}
+\textbf{New --- November 18, 2026, 18:57 UTC results.}\par
+\textbf{What we test.} When an original answer was correct, does the new memory give the replacement answer?
+\setup Condition on questions about changed facts that were answered correctly before editing. The primary seed 42 uses 64 contexts. Earlier BioCite seeds 43 and 44 each use only eight contexts and vary initialization with the default Trainer seed. All of these runs are now complete.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrr}
+\toprule
+\shortstack{Method / seed} & \shortstack{Edits} & \shortstack{Contexts} & \shortstack{Initially\\{}correct Q} & \shortstack{Success (\%)} & \shortstack{95\% interval}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method / seed} & \shortstack{Edits} & \shortstack{Contexts} & \shortstack{Initially\\{}correct Q} & \shortstack{Success (\%)} & \shortstack{95\% interval}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA / 42 & 1 & 64 & 15 & 46.7 & [22.7, 73.3]\\
+GA / 42 & 2 & 64 & 22 & 31.8 & [12.9, 53.9]\\
+GA / 42 & 3 & 64 & 33 & 27.3 & [13.8, 41.7]\\
+D2L / 42 & 1 & 64 & 0 & -- & --\\
+D2L / 42 & 2 & 64 & 0 & -- & --\\
+D2L / 42 & 3 & 64 & 0 & -- & --\\
+LIFT / 42 & 1 & 64 & 53 & 92.5 & [84.6, 98.2]\\
+LIFT / 42 & 2 & 64 & 112 & 89.3 & [83.6, 94.4]\\
+LIFT / 42 & 3 & 64 & 169 & 88.8 & [84.0, 93.4]\\
+LIFT / 43 & 1 & 8 & 6 & 100.0 & [100.0, 100.0]\\
+LIFT / 43 & 2 & 8 & 11 & 81.8 & [55.6, 100.0]\\
+LIFT / 43 & 3 & 8 & 17 & 100.0 & [100.0, 100.0]\\
+LIFT / 44 & 1 & 8 & 8 & 100.0 & [100.0, 100.0]\\
+LIFT / 44 & 2 & 8 & 16 & 100.0 & [100.0, 100.0]\\
+LIFT / 44 & 3 & 8 & 23 & 95.7 & [86.4, 100.0]\\
+\end{longtable}}
+
+\comment LIFT succeeds on 49/53, 100/112 and 150/169 initially correct changed questions: 92.5\%, 89.3\% and 88.8\%. The smaller seed controls are not additional 64-context experiments. A dash means an undefined conditional score when no original answer was correct. Intervals are descriptive paired context-bootstrap intervals.
+
+\clearpage
+\section*{Axis 2 --- Unchanged facts after editing}
+\textbf{New --- November 18, 2026, 18:57 UTC results.}\par
+\textbf{What we test.} Does changing some attributes preserve answers about the other attributes?
+\setup Use the same paired context versions and unchanged questions. Lost and gained are counts, so a small net change does not hide answer turnover.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrrr}
+\toprule
+\shortstack{Method / seed} & \shortstack{Edits} & \shortstack{Unchanged Q} & \shortstack{Before} & \shortstack{After} & \shortstack{Lost} & \shortstack{Gained}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method / seed} & \shortstack{Edits} & \shortstack{Unchanged Q} & \shortstack{Before} & \shortstack{After} & \shortstack{Lost} & \shortstack{Gained}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA / 42 & 1 & 320 & 38 & 42 & 8 & 12\\
+GA / 42 & 2 & 256 & 31 & 33 & 9 & 11\\
+GA / 42 & 3 & 192 & 20 & 20 & 5 & 5\\
+D2L / 42 & 1 & 320 & 1 & 2 & 0 & 1\\
+D2L / 42 & 2 & 256 & 1 & 2 & 0 & 1\\
+D2L / 42 & 3 & 192 & 1 & 0 & 1 & 0\\
+LIFT / 42 & 1 & 320 & 274 & 267 & 32 & 25\\
+LIFT / 42 & 2 & 256 & 215 & 203 & 35 & 23\\
+LIFT / 42 & 3 & 192 & 158 & 161 & 17 & 20\\
+LIFT / 43 & 1 & 40 & 27 & 32 & 2 & 7\\
+LIFT / 43 & 2 & 32 & 22 & 25 & 2 & 5\\
+LIFT / 43 & 3 & 24 & 16 & 18 & 2 & 4\\
+LIFT / 44 & 1 & 40 & 34 & 32 & 5 & 3\\
+LIFT / 44 & 2 & 32 & 26 & 24 & 4 & 2\\
+LIFT / 44 & 3 & 24 & 19 & 17 & 3 & 1\\
+\end{longtable}}
+
+\comment For LIFT seed 42, unchanged accuracy changes by -2.2, -4.7 and +1.6 percentage points after one, two and three edits. At three edits, the net gain of three answers combines 17 losses and 20 gains. Successful replacement of changed facts therefore does not guarantee preservation of every unchanged answer.
+
+\clearpage
+\section*{Axis 2 --- Completed LIFT training repeats}
+\textbf{New --- November 18, 2026, 18:57 UTC results.}\par
+\textbf{What we test.} How much does training randomness affect recall for the same source?
+\setup Seeds 42, 43 and 44 now each cover all 64 FictionalQA documents and 320 questions, using fixed teacher QA and the full training recipe. These repeats change both training and data randomization. Prompts and read conditions remain fixed.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrrr}
+\toprule
+\shortstack{Seed} & \shortstack{Prompt} & \shortstack{Documents} & \shortstack{Questions} & \shortstack{MC (\%)} & \shortstack{EM (\%)} & \shortstack{F1}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Seed} & \shortstack{Prompt} & \shortstack{Documents} & \shortstack{Questions} & \shortstack{MC (\%)} & \shortstack{EM (\%)} & \shortstack{F1}\\
+\midrule\endhead
+\bottomrule\endfoot
+42 & Released & 64 & 320 & 70.0 & 21.9 & 39.5\\
+42 & Title & 64 & 320 & 70.6 & 23.4 & 40.2\\
+42 & Concise & 64 & 320 & 71.2 & 23.4 & 40.9\\
+43 & Released & 64 & 320 & 71.6 & 21.6 & 38.8\\
+43 & Title & 64 & 320 & 71.2 & 21.9 & 39.2\\
+43 & Concise & 64 & 320 & 70.9 & 23.8 & 40.9\\
+44 & Released & 64 & 320 & 70.0 & 21.3 & 39.0\\
+44 & Title & 64 & 320 & 70.0 & 21.6 & 40.1\\
+44 & Concise & 64 & 320 & 69.4 & 22.8 & 40.7\\
+\end{longtable}}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lllr}
+\toprule
+\shortstack{Seeds} & \shortstack{Prompt} & \shortstack{Metric} & \shortstack{Difference (pp)\\{}[95\% CI]}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Seeds} & \shortstack{Prompt} & \shortstack{Metric} & \shortstack{Difference (pp)\\{}[95\% CI]}\\
+\midrule\endhead
+\bottomrule\endfoot
+43 vs 42 & Concise & Generation F1 & 0.0 [-2.7, 2.9]\\
+43 vs 42 & Concise & MC & -0.3 [-3.8, 3.4]\\
+43 vs 42 & Title & Generation F1 & -1.0 [-3.7, 1.9]\\
+43 vs 42 & Title & MC & 0.6 [-2.8, 4.4]\\
+43 vs 42 & Released & Generation F1 & -0.7 [-3.4, 2.1]\\
+43 vs 42 & Released & MC & 1.6 [-2.2, 5.3]\\
+44 vs 42 & Concise & Generation F1 & -0.2 [-3.5, 3.2]\\
+44 vs 42 & Concise & MC & -1.9 [-5.6, 1.9]\\
+44 vs 42 & Title & Generation F1 & -0.2 [-3.5, 3.0]\\
+44 vs 42 & Title & MC & -0.6 [-4.4, 2.8]\\
+44 vs 42 & Released & Generation F1 & -0.5 [-3.7, 2.6]\\
+44 vs 42 & Released & MC & -0.0 [-4.1, 3.8]\\
+\end{longtable}}
+
+\comment With the released prompt, MC accuracy is 70.0\%, 71.6\% and 70.0\%; generated-answer EM is 21.9\%, 21.6\% and 21.3\%. The recognition--generation gap persists across all three seeds. The comparisons now use the full matched sample; earlier partial seed means should not be used for this comparison. Teacher-sampling variability is not measured.
+
+\clearpage
+\section*{Axis 2 --- Prediction differences across training seeds}
+\textbf{New --- November 18, 2026, 18:57 UTC results.}\par
+\textbf{What we test.} Can similar mean scores conceal different individual answers?
+\setup Compare each extra seed with seed 42 on the same 320 questions from 64 documents. A generated-text difference is literal inequality, including changes in wording. MC differences indicate a different chosen option.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lllrr}
+\toprule
+\shortstack{Seeds} & \shortstack{Prompt} & \shortstack{Answer type} & \shortstack{Questions} & \shortstack{Different\\{}answers (\%) [95\%\\{}CI]}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Seeds} & \shortstack{Prompt} & \shortstack{Answer type} & \shortstack{Questions} & \shortstack{Different\\{}answers (\%) [95\%\\{}CI]}\\
+\midrule\endhead
+\bottomrule\endfoot
+43 vs 42 & Concise & Generated text & 320 & 64.4 [58.8, 69.7]\\
+43 vs 42 & Concise & MC choice & 320 & 15.0 [11.6, 18.8]\\
+43 vs 42 & Title & Generated text & 320 & 65.0 [59.4, 70.6]\\
+43 vs 42 & Title & MC choice & 320 & 15.0 [11.2, 19.1]\\
+43 vs 42 & Released & Generated text & 320 & 65.0 [59.4, 70.9]\\
+43 vs 42 & Released & MC choice & 320 & 15.0 [11.6, 18.8]\\
+44 vs 42 & Concise & Generated text & 320 & 65.3 [59.4, 70.9]\\
+44 vs 42 & Concise & MC choice & 320 & 16.2 [12.5, 20.0]\\
+44 vs 42 & Title & Generated text & 320 & 65.9 [60.0, 71.6]\\
+44 vs 42 & Title & MC choice & 320 & 15.9 [12.5, 19.7]\\
+44 vs 42 & Released & Generated text & 320 & 65.9 [60.0, 71.9]\\
+44 vs 42 & Released & MC choice & 320 & 16.9 [13.4, 20.6]\\
+\end{longtable}}
+
+\comment Small changes in average accuracy do not imply identical predictions. Generated-text disagreement can include harmless phrasing differences, whereas changed MC choices are less sensitive to answer wording. The intervals resample documents and are exploratory.

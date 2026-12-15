@@ -1,0 +1,51 @@
+
+\clearpage
+\section*{Axis 6 --- Natural-document capability preservation}
+\textbf{New} --- \textit{Results added November 18, 2026. Earlier material is retained.}
+\setup Use exactly the same 96 GSM8K questions,96 IFEval prompts and 98 MMLU-Pro questions for every document adapter. Score final-answer EM, strict prompt-level instruction following, and the declared constrained-letter MMLU-Pro protocol. Values are percentages; brackets are 95\% crossed-bootstrap intervals.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Task} & \shortstack{Docs} & \shortstack{Unique Q} & \shortstack{No memory} & \shortstack{Disabled} & \shortstack{Active}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Task} & \shortstack{Docs} & \shortstack{Unique Q} & \shortstack{No memory} & \shortstack{Disabled} & \shortstack{Active}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & GSM8K & 64 & 96 & 30.2 & 30.2 & 0.0\\
+GA & IFEval & 64 & 96 & 60.5 & 60.6 & 36.8\\
+GA & MMLU-Pro & 64 & 98 & 31.6 & 31.6 & 18.4\\
+D2L & GSM8K & 64 & 96 & 29.2 & 29.2 & 0.0\\
+D2L & IFEval & 64 & 96 & 58.8 & 58.7 & 43.4\\
+D2L & MMLU-Pro & 64 & 98 & 32.7 & 32.7 & 19.5\\
+LIFT (partial) & GSM8K & 26 & 96 & 29.2 & 29.2 & 2.4\\
+LIFT (partial) & IFEval & 26 & 96 & 58.7 & 58.8 & 40.2\\
+LIFT (partial) & MMLU-Pro & 26 & 98 & 32.7 & 32.7 & 24.7\\
+\end{longtable}}
+
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrr}
+\toprule
+\shortstack{Method} & \shortstack{Task} & \shortstack{Docs} & \shortstack{Active minus\\{}base (pp) [95\%\\{}CI]} & \shortstack{Active minus\\{}disabled (pp)\\{}[95\% CI]}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Task} & \shortstack{Docs} & \shortstack{Active minus\\{}base (pp) [95\%\\{}CI]} & \shortstack{Active minus\\{}disabled (pp)\\{}[95\% CI]}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & GSM8K & 64 & -30.2 [-39.6, -20.8] & -30.2 [-39.6, -20.8]\\
+GA & IFEval & 64 & -23.7 [-34.0, -13.8] & -23.7 [-34.0, -13.9]\\
+GA & MMLU-Pro & 64 & -13.2 [-22.4, -3.6] & -13.2 [-22.4, -3.6]\\
+D2L & GSM8K & 64 & -29.2 [-38.5, -20.7] & -29.2 [-38.5, -20.7]\\
+D2L & IFEval & 64 & -15.4 [-22.6, -8.1] & -15.3 [-22.5, -7.8]\\
+D2L & MMLU-Pro & 64 & -13.2 [-20.5, -5.6] & -13.2 [-20.5, -5.6]\\
+LIFT (partial) & GSM8K & 26 & -26.8 [-35.6, -18.4] & -26.8 [-35.6, -18.4]\\
+LIFT (partial) & IFEval & 26 & -18.5 [-27.8, -9.5] & -18.5 [-27.8, -9.5]\\
+LIFT (partial) & MMLU-Pro & 26 & -8.0 [-14.5, -1.8] & -8.0 [-14.5, -1.8]\\
+\end{longtable}}
+
+Intervals cross-resample memory documents and unique probe IDs within each task, keeping conditions paired. They do not treat the repeated probes as independent questions. All 64 GA/D2L document adapters are complete. LIFT uses only the completed document adapters shown.
+
+\comment The official GSM8K scorer requires the final-answer marker \texttt{\#\#\#\#}; its failures can include answer-format errors, not just arithmetic errors. The completed GA/D2L runs show substantial declines under the stated scoring protocols, including roughly 30 percentage points on GSM8K. This is behavior under an active adapter, not permanent damage to the pretrained model. LIFT is partial. The earlier context-only intervals are superseded for these uncertainty statements by the crossed intervals shown here.

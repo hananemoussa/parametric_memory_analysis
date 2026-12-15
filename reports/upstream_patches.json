@@ -1,0 +1,22 @@
+{
+  "ga": {
+    "revision": "1fb05e310418c361a855250a55cd0aa628980417",
+    "native_patch_bytes": 0,
+    "native_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "d2l": {
+    "revision": "baa85db4d5df9b29d618af432d6ebf28b3ad5a29",
+    "native_patch_bytes": 0,
+    "native_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "lift": {
+    "revision": "31fd7bc7d8e62fe9e2ec90936766ce7b5c96224b",
+    "native_patch_bytes": 0,
+    "native_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "entigraph": {
+    "revision": "d56a84e2da0b1de2680c2e7aaf7d60f699563ab5",
+    "native_patch_bytes": 0,
+    "native_patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

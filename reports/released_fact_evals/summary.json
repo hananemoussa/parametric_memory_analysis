@@ -1,0 +1,3404 @@
+{
+  "counts": {
+    "conditions": [
+      "B",
+      "M0",
+      "P",
+      "W",
+      "C"
+    ],
+    "contexts_by_dataset": {
+      "biocite": 64,
+      "fictionalqa": 64
+    },
+    "data_modifications": "None: released source text, question text, gold answers, and MC choices unchanged. No new contexts, distractors, biographies or evaluation questions generated.",
+    "dataset_lock_hash": "b3674cad6b348cafd4014dd12affaaa79ab51bc69544ea35da38e2e0236648a1",
+    "evaluation_manifest_hash": "c3240737550c6fce8b9bd9d4151d23e34df7441f7005816f448404efa3a0c740",
+    "fictionalqa_blind_subset_questions": 170,
+    "fictionalqa_styles": {
+      "blog": 13,
+      "corporate": 13,
+      "encyclopedia": 13,
+      "news": 13,
+      "social": 12
+    },
+    "metrics": "BioCite official normalized EM/F1; FictionalQA official harness acc/character-normalized acc_norm; supplementary generation EM/F1 and gold NLL. All rows plus separately labelled released blind_grade_avg<=0.25 exact-question-deduplicated subset.",
+    "protocol": "Our source-only memory experiment on released benchmarks; not reproduction of their training or citation experiments. BioCite contexts mix facts about several people. FictionalQA March2026 improved MCQ release, not the original paper MCQ results.",
+    "question_count": 579,
+    "questions_by_dataset": {
+      "biocite": 259,
+      "fictionalqa": 320
+    },
+    "read_rows_per_method": 4495,
+    "seed": 20261117,
+    "selection": "Hash order fixed before model execution; BioCite out-of-domain QA contexts; 64 distinct FictionalQA events, styles round-robin, one released document per event; every linked question retained.",
+    "shards": 16,
+    "source_count": 128,
+    "source_manifest_hash": "010b03ca15d2660d3c31107364f6ab5631566a14bc4c8d8eb87e666f615a0008",
+    "source_token_range": {
+      "biocite": [
+        17,
+        98
+      ],
+      "fictionalqa": [
+        706,
+        1379
+      ]
+    }
+  },
+  "coverage": [
+    {
+      "expected_rows": 4495,
+      "expected_shards": 16,
+      "method": "ga",
+      "scored_rows": 4495,
+      "states": {
+        "ok": 16
+      }
+    },
+    {
+      "expected_rows": 4495,
+      "expected_shards": 16,
+      "method": "d2l",
+      "scored_rows": 4495,
+      "states": {
+        "ok": 16
+      }
+    },
+    {
+      "expected_rows": 4495,
+      "expected_shards": 16,
+      "method": "lift",
+      "scored_rows": 4495,
+      "states": {
+        "ok": 16
+      }
+    }
+  ],
+  "limitations": [
+    "BioCite contexts are 17–98 tokens and FictionalQA documents 706–1379 tokens; this tests retention, not long-context scaling.",
+    "BioCite source-only writing and QA assessment are our memory protocol, not the original attribution experiment.",
+    "FictionalQA uses the authors March2026 improved MCQ release with Mistral chat framing.",
+    "LIFT generates training QA from source text using the unchanged official recipe; benchmark QA never reaches a writer.",
+    "NLL averages exclude failed reads; quality accuracy/F1 includes failed reads as zero."
+  ],
+  "status": "processed",
+  "table": [
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.017844893471116625,
+        0.027747856507637253
+      ],
+      "context_macro_mean": 0.022168846873252452,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.0226117957164412,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        8.157862183575638,
+        9.330773961868003
+      ],
+      "context_macro_mean": 8.784663332956665,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 8.766346934389963,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.017844893471116625,
+        0.027747856507637253
+      ],
+      "context_macro_mean": 0.022168846873252452,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.0226117957164412,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        8.157862183575638,
+        9.330773961868003
+      ],
+      "context_macro_mean": 8.784663332956665,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 8.766346934389963,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.053055832088933136,
+        0.1250115313653136
+      ],
+      "context_macro_mean": 0.06994047619047619,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0888030888030888,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.35080666416543366,
+        0.4165895150504436
+      ],
+      "context_macro_mean": 0.3774658033798417,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.38449060021373155,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        3.3721828966624456,
+        4.288451095614971
+      ],
+      "context_macro_mean": 4.022556317067512,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 3.786930784868304,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.07894339914111602,
+        0.1137755761090418
+      ],
+      "context_macro_mean": 0.0934822459957304,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.09614031190767149,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        5.362552525019229,
+        6.414292087162753
+      ],
+      "context_macro_mean": 6.034195231656959,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 5.88566036848417,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.012097998563406027
+      ],
+      "context_macro_mean": 0.003125,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.003861003861003861,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.49437783014550774,
+        0.5268977710063852
+      ],
+      "context_macro_mean": 0.5081473283871734,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.5107565540249646,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        5.402545822280422,
+        6.490399993928106
+      ],
+      "context_macro_mean": 5.988692060375242,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 5.947002825000621,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.014688895780851441,
+        0.022107425051346854
+      ],
+      "context_macro_mean": 0.01830360009251784,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.01830360009251784,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.011688464247188748,
+        0.019932836564413876
+      ],
+      "context_macro_mean": 0.015591772727951758,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.015685530523141637,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        9.475054558926065,
+        10.172521734339336
+      ],
+      "context_macro_mean": 9.81508996889698,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 9.81508996889698,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        9.428541088258743,
+        10.343377330263715
+      ],
+      "context_macro_mean": 9.70420805222303,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 9.863656365130128,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.25625,
+        0.353125
+      ],
+      "context_macro_mean": 0.303125,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "acc",
+      "question_weighted_mean": 0.303125,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.2372807876947193,
+        0.3657329192546583
+      ],
+      "context_macro_mean": 0.29973544973544974,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "acc",
+      "question_weighted_mean": 0.3,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.21554687500000003,
+        0.3
+      ],
+      "context_macro_mean": 0.25625,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.25625,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.1453464011952709,
+        0.27058823529411763
+      ],
+      "context_macro_mean": 0.20793650793650792,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.20588235294117646,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.014688895780851441,
+        0.022107425051346854
+      ],
+      "context_macro_mean": 0.01830360009251784,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.01830360009251784,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.011688464247188748,
+        0.019932836564413876
+      ],
+      "context_macro_mean": 0.015591772727951758,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.015685530523141637,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        9.475054558926065,
+        10.172521734339336
+      ],
+      "context_macro_mean": 9.81508996889698,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 9.81508996889698,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        9.428541088258743,
+        10.343377330263715
+      ],
+      "context_macro_mean": 9.70420805222303,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 9.863656365130128,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.25625,
+        0.353125
+      ],
+      "context_macro_mean": 0.303125,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "acc",
+      "question_weighted_mean": 0.303125,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.2372807876947193,
+        0.3657329192546583
+      ],
+      "context_macro_mean": 0.29973544973544974,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "acc",
+      "question_weighted_mean": 0.3,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.21554687500000003,
+        0.3
+      ],
+      "context_macro_mean": 0.25625,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.25625,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.1453464011952709,
+        0.27058823529411763
+      ],
+      "context_macro_mean": 0.20793650793650792,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.20588235294117646,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.14375,
+        0.234375
+      ],
+      "context_macro_mean": 0.1875,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.1875,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.1257468669218939,
+        0.2469879518072289
+      ],
+      "context_macro_mean": 0.20555555555555557,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.18235294117647058,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.3172255194663706,
+        0.41228455369100925
+      ],
+      "context_macro_mean": 0.3650533202177939,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.36505332021779396,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.2922916920973279,
+        0.41787421219131743
+      ],
+      "context_macro_mean": 0.38447067625743486,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.35371376387630254,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        3.471956103406345,
+        3.9378441467356815
+      ],
+      "context_macro_mean": 3.7065112299267904,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 3.706511229926791,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        3.5506430049386744,
+        4.231161577458155
+      ],
+      "context_macro_mean": 3.7006415401885078,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 3.8773950109116733,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.646875,
+        0.75625
+      ],
+      "context_macro_mean": 0.703125,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "acc",
+      "question_weighted_mean": 0.703125,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.5680315471045808,
+        0.731000548245614
+      ],
+      "context_macro_mean": 0.6592592592592593,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "acc",
+      "question_weighted_mean": 0.6529411764705882,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.609375,
+        0.71875
+      ],
+      "context_macro_mean": 0.665625,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.665625,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.5642280625945245,
+        0.7195476460578557
+      ],
+      "context_macro_mean": 0.6547619047619048,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.6411764705882353,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.009375
+      ],
+      "context_macro_mean": 0.003125,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.003125,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.021970937459835485,
+        0.04909671631950015
+      ],
+      "context_macro_mean": 0.03465207301358207,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.034652073013582065,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.012954114809499869,
+        0.0363877350677299
+      ],
+      "context_macro_mean": 0.02041680726578948,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.023890844445477084,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        5.926965443180446,
+        6.4506301853863635
+      ],
+      "context_macro_mean": 6.181231238775039,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 6.181231238775039,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        6.181994625842276,
+        6.848193856998691
+      ],
+      "context_macro_mean": 6.384211378561877,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 6.50197316305978,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.25625,
+        0.359375
+      ],
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "acc",
+      "question_weighted_mean": 0.30625,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.15642021648044693,
+        0.2774566473988439
+      ],
+      "context_macro_mean": 0.20449735449735448,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "acc",
+      "question_weighted_mean": 0.21764705882352942,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.24375,
+        0.33125
+      ],
+      "context_macro_mean": 0.28750000000000003,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.2875,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.16666666666666666,
+        0.2840909090909091
+      ],
+      "context_macro_mean": 0.21375661375661373,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.2235294117647059,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.003125,
+        0.0375
+      ],
+      "context_macro_mean": 0.018750000000000003,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.01875,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.05591819992968466
+      ],
+      "context_macro_mean": 0.021164021164021163,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.023529411764705882,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.19102834581954717,
+        0.23841253538665608
+      ],
+      "context_macro_mean": 0.21429052513323885,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.21429052513323885,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.1985339394824531,
+        0.26667117023552905
+      ],
+      "context_macro_mean": 0.2326307207560808,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.23171131121315608,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        5.463953352033333,
+        6.256257263938108
+      ],
+      "context_macro_mean": 5.850839491612503,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 5.850839491612504,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        5.246444090572424,
+        6.429778126319143
+      ],
+      "context_macro_mean": 5.556775748944357,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 5.817208419151109,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.796875,
+        0.8875
+      ],
+      "context_macro_mean": 0.84375,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "acc",
+      "question_weighted_mean": 0.84375,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.7916666666666666,
+        0.9119579609400861
+      ],
+      "context_macro_mean": 0.8822751322751322,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "acc",
+      "question_weighted_mean": 0.8529411764705882,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.71875,
+        0.821875
+      ],
+      "context_macro_mean": 0.771875,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.771875,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.7011478635682159,
+        0.8400122699386502
+      ],
+      "context_macro_mean": 0.7936507936507935,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "ga",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.7705882352941177,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.017770812024694226,
+        0.02761156274163215
+      ],
+      "context_macro_mean": 0.022065075099153692,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.022554691302472184,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        8.166420404888173,
+        9.339250646436598
+      ],
+      "context_macro_mean": 8.791817635141651,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 8.774218598829501,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.017770812024694226,
+        0.02761156274163215
+      ],
+      "context_macro_mean": 0.022065075099153692,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.022554691302472184,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        8.166420404888173,
+        9.339250646436598
+      ],
+      "context_macro_mean": 8.791817635141651,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 8.774218598829501,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.012448132780082987
+      ],
+      "context_macro_mean": 0.00390625,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.003861003861003861,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.39990586286957913,
+        0.4514060238711132
+      ],
+      "context_macro_mean": 0.4318992381004354,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.42552081664717284,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        3.4448341051919695,
+        4.142575538548629
+      ],
+      "context_macro_mean": 3.8226974073425133,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 3.7926432876513587,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.06145449451516999,
+        0.08493951752383717
+      ],
+      "context_macro_mean": 0.07333082848543669,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.07367572747857104,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        6.086951062736533,
+        7.019569683923664
+      ],
+      "context_macro_mean": 6.6017230021976125,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 6.567043841342817,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.012097998563406027
+      ],
+      "context_macro_mean": 0.003125,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.003861003861003861,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.4960333580395801,
+        0.5290372245423087
+      ],
+      "context_macro_mean": 0.5093983104018328,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.5122902152970062,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        5.4009099464444,
+        6.488328291998993
+      ],
+      "context_macro_mean": 5.989905214412683,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 5.947251850690512,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.014676477135658242,
+        0.021436979161851423
+      ],
+      "context_macro_mean": 0.0180194654120541,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.0180194654120541,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.011525427653007849,
+        0.019259330223483587
+      ],
+      "context_macro_mean": 0.015299376246929956,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.015407244880274657,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        9.475765162731747,
+        10.174354466025248
+      ],
+      "context_macro_mean": 9.816682414928358,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 9.816682414928357,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        9.424703120817298,
+        10.342858272791844
+      ],
+      "context_macro_mean": 9.7041118395726,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 9.864196686259396,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.259375,
+        0.353125
+      ],
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "acc",
+      "question_weighted_mean": 0.30625,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.24203821656050956,
+        0.37268948030505533
+      ],
+      "context_macro_mean": 0.3156084656084656,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "acc",
+      "question_weighted_mean": 0.3058823529411765,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.215625,
+        0.303125
+      ],
+      "context_macro_mean": 0.259375,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.259375,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.15083209934710912,
+        0.2744018328341178
+      ],
+      "context_macro_mean": 0.21322751322751324,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.21176470588235294,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.014676477135658242,
+        0.021436979161851423
+      ],
+      "context_macro_mean": 0.0180194654120541,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.0180194654120541,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.011525427653007849,
+        0.019259330223483587
+      ],
+      "context_macro_mean": 0.015299376246929956,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.015407244880274657,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        9.475765162731747,
+        10.174354466025248
+      ],
+      "context_macro_mean": 9.816682414928358,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 9.816682414928357,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        9.424703120817298,
+        10.342858272791844
+      ],
+      "context_macro_mean": 9.7041118395726,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 9.864196686259396,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.259375,
+        0.353125
+      ],
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "acc",
+      "question_weighted_mean": 0.30625,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.24203821656050956,
+        0.37268948030505533
+      ],
+      "context_macro_mean": 0.3156084656084656,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "acc",
+      "question_weighted_mean": 0.3058823529411765,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.215625,
+        0.303125
+      ],
+      "context_macro_mean": 0.259375,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.259375,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.15083209934710912,
+        0.2744018328341178
+      ],
+      "context_macro_mean": 0.21322751322751324,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.21176470588235294,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.009375,
+        0.053125
+      ],
+      "context_macro_mean": 0.03125,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.03125,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.012268068232829568,
+        0.08862170442634838
+      ],
+      "context_macro_mean": 0.041005291005291,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.047058823529411764,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.19804397873017882,
+        0.2481857988811273
+      ],
+      "context_macro_mean": 0.22238107419050618,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.2223810741905062,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.19039003889740158,
+        0.26943992355598856
+      ],
+      "context_macro_mean": 0.22925364232993078,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.2286297512966822,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        6.1998408619826035,
+        6.897789831755721
+      ],
+      "context_macro_mean": 6.546793975447493,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 6.546793975447493,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        6.012022186834104,
+        7.045208270793297
+      ],
+      "context_macro_mean": 6.264847527447142,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 6.512106031879545,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.615625,
+        0.725
+      ],
+      "context_macro_mean": 0.671875,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "acc",
+      "question_weighted_mean": 0.671875,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.6145029202640935,
+        0.7592592592592593
+      ],
+      "context_macro_mean": 0.6933862433862433,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "acc",
+      "question_weighted_mean": 0.6882352941176471,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.55625,
+        0.66875
+      ],
+      "context_macro_mean": 0.6125,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.6125,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.5414364640883977,
+        0.7030417547568709
+      ],
+      "context_macro_mean": 0.6341269841269841,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.6176470588235294,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.02213255064416829,
+        0.03879436421111053
+      ],
+      "context_macro_mean": 0.03009029863653466,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.030090298636534663,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.011244337990439808,
+        0.026278845027861493
+      ],
+      "context_macro_mean": 0.016334208174800014,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.018438680008322647,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        8.670119650666567,
+        9.269467731848133
+      ],
+      "context_macro_mean": 8.961707072558799,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 8.961707072558799,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        8.622803529804719,
+        9.440069541953768
+      ],
+      "context_macro_mean": 8.917848468685849,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 9.035421400132522,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.240625,
+        0.35
+      ],
+      "context_macro_mean": 0.29374999999999996,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "acc",
+      "question_weighted_mean": 0.29375,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.18022984977610862,
+        0.3149311036569323
+      ],
+      "context_macro_mean": 0.2362433862433862,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "acc",
+      "question_weighted_mean": 0.24705882352941178,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.234375,
+        0.33125
+      ],
+      "context_macro_mean": 0.284375,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.284375,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.19275949953660798,
+        0.3157894736842105
+      ],
+      "context_macro_mean": 0.2447089947089947,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.2529411764705882,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.00625,
+        0.040625
+      ],
+      "context_macro_mean": 0.021875000000000002,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.021875,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.005681818181818182,
+        0.06395348837209303
+      ],
+      "context_macro_mean": 0.026455026455026454,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.029411764705882353,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.19163549449479733,
+        0.2425034798528352
+      ],
+      "context_macro_mean": 0.2164761206568894,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.2164761206568894,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.20250993566976172,
+        0.27374216603841245
+      ],
+      "context_macro_mean": 0.23723061931792713,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.23650511012951286,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        5.4657591506788625,
+        6.255853951534957
+      ],
+      "context_macro_mean": 5.851336357762074,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 5.851336357762074,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        5.248133721680841,
+        6.431175906422293
+      ],
+      "context_macro_mean": 5.558507188042674,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 5.818275938027378,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.796875,
+        0.8875
+      ],
+      "context_macro_mean": 0.84375,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "acc",
+      "question_weighted_mean": 0.84375,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.7916666666666666,
+        0.9119579609400861
+      ],
+      "context_macro_mean": 0.8822751322751322,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "acc",
+      "question_weighted_mean": 0.8529411764705882,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.71875,
+        0.821875
+      ],
+      "context_macro_mean": 0.771875,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.771875,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.7011478635682159,
+        0.8400122699386502
+      ],
+      "context_macro_mean": 0.7936507936507935,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "d2l",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.7705882352941177,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.017770812024694226,
+        0.02761156274163215
+      ],
+      "context_macro_mean": 0.022065075099153692,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.022554691302472184,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        8.166420404888173,
+        9.339250646436598
+      ],
+      "context_macro_mean": 8.791817635141651,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 8.774218598829501,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.017770812024694226,
+        0.02761156274163215
+      ],
+      "context_macro_mean": 0.022065075099153692,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.022554691302472184,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        8.166420404888173,
+        9.339250646436598
+      ],
+      "context_macro_mean": 8.791817635141651,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 8.774218598829501,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.805145500997009,
+        0.8934449604188742
+      ],
+      "context_macro_mean": 0.8408482142857143,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.8494208494208494,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.8795147467642604,
+        0.935564462634584
+      ],
+      "context_macro_mean": 0.9019525071282883,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.9079110829110828,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        2.879352303184351,
+        3.523392025674295
+      ],
+      "context_macro_mean": 3.2593407083207264,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 3.181638629037546,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.09514609415691035,
+        0.141279587520638
+      ],
+      "context_macro_mean": 0.11462589057560515,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.11716834213517098,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        6.253926736122994,
+        7.412356420563537
+      ],
+      "context_macro_mean": 6.880235527754289,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 6.832874207980595,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.012097998563406027
+      ],
+      "context_macro_mean": 0.003125,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.003861003861003861,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.4960333580395801,
+        0.5290372245423087
+      ],
+      "context_macro_mean": 0.5093983104018328,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.5122902152970062,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        5.4009099464444,
+        6.488328291998993
+      ],
+      "context_macro_mean": 5.989905214412683,
+      "contexts": 64,
+      "dataset": "biocite",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 5.947251850690512,
+      "questions": 259,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.014676477135658242,
+        0.021436979161851423
+      ],
+      "context_macro_mean": 0.0180194654120541,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.0180194654120541,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.011525427653007849,
+        0.019259330223483587
+      ],
+      "context_macro_mean": 0.015299376246929956,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.015407244880274657,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        9.475765162731747,
+        10.174354466025248
+      ],
+      "context_macro_mean": 9.816682414928358,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 9.816682414928357,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        9.424703120817298,
+        10.342858272791844
+      ],
+      "context_macro_mean": 9.7041118395726,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 9.864196686259396,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.259375,
+        0.353125
+      ],
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "acc",
+      "question_weighted_mean": 0.30625,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.24203821656050956,
+        0.37268948030505533
+      ],
+      "context_macro_mean": 0.3156084656084656,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "acc",
+      "question_weighted_mean": 0.3058823529411765,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.215625,
+        0.303125
+      ],
+      "context_macro_mean": 0.259375,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.259375,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "B",
+      "context_bootstrap_ci95": [
+        0.15083209934710912,
+        0.2744018328341178
+      ],
+      "context_macro_mean": 0.21322751322751324,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.21176470588235294,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "context_macro_mean": 0.0,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.014676477135658242,
+        0.021436979161851423
+      ],
+      "context_macro_mean": 0.0180194654120541,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.0180194654120541,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.011525427653007849,
+        0.019259330223483587
+      ],
+      "context_macro_mean": 0.015299376246929956,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.015407244880274657,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        9.475765162731747,
+        10.174354466025248
+      ],
+      "context_macro_mean": 9.816682414928358,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 9.816682414928357,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        9.424703120817298,
+        10.342858272791844
+      ],
+      "context_macro_mean": 9.7041118395726,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 9.864196686259396,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.259375,
+        0.353125
+      ],
+      "context_macro_mean": 0.30625,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "acc",
+      "question_weighted_mean": 0.30625,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.24203821656050956,
+        0.37268948030505533
+      ],
+      "context_macro_mean": 0.3156084656084656,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "acc",
+      "question_weighted_mean": 0.3058823529411765,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.215625,
+        0.303125
+      ],
+      "context_macro_mean": 0.259375,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.259375,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "M0",
+      "context_bootstrap_ci95": [
+        0.15083209934710912,
+        0.2744018328341178
+      ],
+      "context_macro_mean": 0.21322751322751324,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.21176470588235294,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.18125,
+        0.2875
+      ],
+      "context_macro_mean": 0.234375,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.234375,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.15252998314996533,
+        0.29072189922480607
+      ],
+      "context_macro_mean": 0.24841269841269842,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.21764705882352942,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.3481853136179482,
+        0.4589258939910528
+      ],
+      "context_macro_mean": 0.40247494438327913,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.4024749443832791,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.319115348684225,
+        0.4625583299554661
+      ],
+      "context_macro_mean": 0.42286214631278146,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.38943005628793514,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        4.325152568967555,
+        4.925690017925972
+      ],
+      "context_macro_mean": 4.621872464088432,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 4.621872464088431,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        4.221027738807944,
+        5.144945795659419
+      ],
+      "context_macro_mean": 4.443948018116266,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 4.677026631999084,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.646875,
+        0.7532031249999996
+      ],
+      "context_macro_mean": 0.7,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "acc",
+      "question_weighted_mean": 0.7,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.6130904377880185,
+        0.7572297089304648
+      ],
+      "context_macro_mean": 0.6973544973544973,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "acc",
+      "question_weighted_mean": 0.6823529411764706,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.571875,
+        0.684375
+      ],
+      "context_macro_mean": 0.628125,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.628125,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "P",
+      "context_bootstrap_ci95": [
+        0.5325703144190617,
+        0.6800180722891566
+      ],
+      "context_macro_mean": 0.6275132275132275,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.6058823529411764,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.015625
+      ],
+      "context_macro_mean": 0.00625,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.00625,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.0,
+        0.01875
+      ],
+      "context_macro_mean": 0.015873015873015872,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.0058823529411764705,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.03967964866390457,
+        0.0727757770439263
+      ],
+      "context_macro_mean": 0.05536918789158112,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.05536918789158113,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.022636238589299067,
+        0.05584980131924091
+      ],
+      "context_macro_mean": 0.046631808600207325,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.03775255888267695,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        6.262794133260213,
+        6.8168913412522345
+      ],
+      "context_macro_mean": 6.543672988674596,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 6.543672988674596,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        6.47396406770662,
+        7.253616348022971
+      ],
+      "context_macro_mean": 6.719865451899686,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 6.846125325324044,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.246875,
+        0.359375
+      ],
+      "context_macro_mean": 0.303125,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "acc",
+      "question_weighted_mean": 0.303125,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.15204678362573099,
+        0.2721518987341772
+      ],
+      "context_macro_mean": 0.21455026455026455,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "acc",
+      "question_weighted_mean": 0.21176470588235294,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.221875,
+        0.321875
+      ],
+      "context_macro_mean": 0.271875,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.271875,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "W",
+      "context_bootstrap_ci95": [
+        0.13450292397660818,
+        0.24141419174805642
+      ],
+      "context_macro_mean": 0.18174603174603174,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.18823529411764706,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.00625,
+        0.040625
+      ],
+      "context_macro_mean": 0.021875000000000002,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.021875,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.005681818181818182,
+        0.06395348837209303
+      ],
+      "context_macro_mean": 0.026455026455026454,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "exact_match",
+      "question_weighted_mean": 0.029411764705882353,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.19163549449479733,
+        0.2425034798528352
+      ],
+      "context_macro_mean": 0.2164761206568894,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.2164761206568894,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.20250993566976172,
+        0.27374216603841245
+      ],
+      "context_macro_mean": 0.23723061931792713,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "answer_f1",
+      "question_weighted_mean": 0.23650511012951286,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        5.4657591506788625,
+        6.255853951534957
+      ],
+      "context_macro_mean": 5.851336357762074,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 5.851336357762074,
+      "questions": 320,
+      "subset": "all",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        5.248133721680841,
+        6.431175906422293
+      ],
+      "context_macro_mean": 5.558507188042674,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "gold_answer_nll_mean",
+      "question_weighted_mean": 5.818275938027378,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "generation"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.796875,
+        0.8875
+      ],
+      "context_macro_mean": 0.84375,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "acc",
+      "question_weighted_mean": 0.84375,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.7916666666666666,
+        0.9119579609400861
+      ],
+      "context_macro_mean": 0.8822751322751322,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "acc",
+      "question_weighted_mean": 0.8529411764705882,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.71875,
+        0.821875
+      ],
+      "context_macro_mean": 0.771875,
+      "contexts": 64,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.771875,
+      "questions": 320,
+      "subset": "all",
+      "variant": "multiple_choice"
+    },
+    {
+      "condition": "C",
+      "context_bootstrap_ci95": [
+        0.7011478635682159,
+        0.8400122699386502
+      ],
+      "context_macro_mean": 0.7936507936507935,
+      "contexts": 63,
+      "dataset": "fictionalqa",
+      "failed_questions": 0,
+      "method": "lift",
+      "metric": "acc_norm",
+      "question_weighted_mean": 0.7705882352941177,
+      "questions": 170,
+      "subset": "blind_sub_thresh_ex_dedup",
+      "variant": "multiple_choice"
+    }
+  ],
+  "updated_utc": "2026-11-18T17:11:37.280057+00:00"
+}

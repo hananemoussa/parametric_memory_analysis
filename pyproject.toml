@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "parametric-memory-analysis"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = []
+[project.scripts]
+memory-study = "memory_study.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

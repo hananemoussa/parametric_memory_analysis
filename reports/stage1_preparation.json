@@ -1,0 +1,110 @@
+{
+  "evaluation_hash": "f5079a62cfcffc57a63a63fcc05491f7f5c2c15b6300a5be1c91ff197b61204b",
+  "exclusions": [
+    {
+      "dataset": "qasper",
+      "id": "1812.10479",
+      "reason": "source-length eligibility or no answerable questions",
+      "tokens": 18678
+    },
+    {
+      "dataset": "qasper",
+      "id": "1804.00720",
+      "reason": "source-length eligibility or no answerable questions",
+      "tokens": 4615
+    },
+    {
+      "dataset": "qasper",
+      "id": "1601.02403",
+      "reason": "source-length eligibility or no answerable questions",
+      "tokens": 22534
+    },
+    {
+      "dataset": "qasper",
+      "id": "1705.01214",
+      "reason": "source-length eligibility or no answerable questions",
+      "tokens": 20268
+    },
+    {
+      "dataset": "qasper",
+      "id": "1903.07406",
+      "reason": "source-length eligibility or no answerable questions",
+      "tokens": 3596
+    },
+    {
+      "dataset": "qasper",
+      "id": "2003.03014",
+      "reason": "source-length eligibility or no answerable questions",
+      "tokens": 21718
+    },
+    {
+      "dataset": "qasper",
+      "id": "2003.04866",
+      "reason": "source-length eligibility or no answerable questions",
+      "tokens": 26381
+    },
+    {
+      "dataset": "multifieldqa",
+      "id": "c7ad556387e8215bae3f8ccd30ba35e0093218fe48168718",
+      "reason": "source-length eligibility",
+      "tokens": 16644
+    },
+    {
+      "dataset": "multifieldqa",
+      "id": "0da7747b164232cac911a34f6d0421028b27db0ce70e26a7",
+      "reason": "source-length eligibility",
+      "tokens": 16433
+    },
+    {
+      "dataset": "multifieldqa",
+      "id": "2646315b4135b08675c4ab2110dc544058659b9b6aab4752",
+      "reason": "source-length eligibility",
+      "tokens": 17655
+    }
+  ],
+  "exposure": "Upstream training-family metadata audited; exact/near overlap with unreleased writer examples unknown. No unseen-source claim. QASPER source includes title, abstract, sections, paragraph text and caption text.",
+  "questions": 73,
+  "questions_per_dataset": {
+    "multifieldqa": 2,
+    "qasper": 7,
+    "synthetic": 64
+  },
+  "selection": "hash-ranked eight dev candidates within source-length strata per benchmark; two same-stratum closest-length dev candidates per natural benchmark, independent of scores",
+  "source_count": 8,
+  "source_hash": "f47e611f490dce8016a51361632a243cf9842480f290775aa622ba259fc76467",
+  "sources": [
+    {
+      "source_id": "synthetic-dev-00",
+      "tokens": 4096
+    },
+    {
+      "source_id": "synthetic-dev-01",
+      "tokens": 4096
+    },
+    {
+      "source_id": "synthetic-dev-02",
+      "tokens": 4096
+    },
+    {
+      "source_id": "synthetic-dev-03",
+      "tokens": 4096
+    },
+    {
+      "source_id": "qasper-1905.10851",
+      "tokens": 5957
+    },
+    {
+      "source_id": "qasper-2003.08385",
+      "tokens": 6279
+    },
+    {
+      "source_id": "multifieldqa-e5f8ab50660959dc413d",
+      "tokens": 1827
+    },
+    {
+      "source_id": "multifieldqa-8f503ace2ceb70e5aa65",
+      "tokens": 1781
+    }
+  ],
+  "status": "prepared"
+}

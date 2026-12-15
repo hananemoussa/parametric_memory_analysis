@@ -1,0 +1,125 @@
+{
+  "snapshot_utc": "2026-11-20T01:05:44.735528+00:00",
+  "finished_at_snapshot": 1145,
+  "by_evaluation": {
+    "2/4 joined documents (Axes 3/4)": 196,
+    "1/2/4 queried facts (Axis 3)": 184,
+    "Distractor length and position (Axis 3)": 385,
+    "Fresh same-text write (Axes 2/6)": 143,
+    "MuSiQue independent pieces and combined controls (Axis 4)": 167,
+    "Irrelevant edit (Axis 2)": 59,
+    "1/2/3 relevant edits (Axis 2)": 11
+  },
+  "by_dataset": [
+    {
+      "evaluation": "2/4 joined documents (Axes 3/4)",
+      "dataset": "QASPER",
+      "count": 61
+    },
+    {
+      "evaluation": "1/2/4 queried facts (Axis 3)",
+      "dataset": "FictionalQA",
+      "count": 72
+    },
+    {
+      "evaluation": "2/4 joined documents (Axes 3/4)",
+      "dataset": "FictionalQA",
+      "count": 69
+    },
+    {
+      "evaluation": "Distractor length and position (Axis 3)",
+      "dataset": "FictionalQA",
+      "count": 116
+    },
+    {
+      "evaluation": "Distractor length and position (Axis 3)",
+      "dataset": "MultiFieldQA",
+      "count": 134
+    },
+    {
+      "evaluation": "2/4 joined documents (Axes 3/4)",
+      "dataset": "MultiFieldQA",
+      "count": 66
+    },
+    {
+      "evaluation": "Fresh same-text write (Axes 2/6)",
+      "dataset": "FictionalQA",
+      "count": 48
+    },
+    {
+      "evaluation": "1/2/4 queried facts (Axis 3)",
+      "dataset": "QASPER",
+      "count": 55
+    },
+    {
+      "evaluation": "MuSiQue independent pieces and combined controls (Axis 4)",
+      "dataset": "MuSiQue",
+      "count": 167
+    },
+    {
+      "evaluation": "Fresh same-text write (Axes 2/6)",
+      "dataset": "QASPER",
+      "count": 48
+    },
+    {
+      "evaluation": "Fresh same-text write (Axes 2/6)",
+      "dataset": "MultiFieldQA",
+      "count": 47
+    },
+    {
+      "evaluation": "1/2/4 queried facts (Axis 3)",
+      "dataset": "MultiFieldQA",
+      "count": 57
+    },
+    {
+      "evaluation": "Irrelevant edit (Axis 2)",
+      "dataset": "MultiFieldQA",
+      "count": 24
+    },
+    {
+      "evaluation": "Irrelevant edit (Axis 2)",
+      "dataset": "FictionalQA",
+      "count": 20
+    },
+    {
+      "evaluation": "Distractor length and position (Axis 3)",
+      "dataset": "QASPER",
+      "count": 135
+    },
+    {
+      "evaluation": "Irrelevant edit (Axis 2)",
+      "dataset": "QASPER",
+      "count": 15
+    },
+    {
+      "evaluation": "1/2/3 relevant edits (Axis 2)",
+      "dataset": "MultiFieldQA",
+      "count": 5
+    },
+    {
+      "evaluation": "1/2/3 relevant edits (Axis 2)",
+      "dataset": "FictionalQA",
+      "count": 3
+    },
+    {
+      "evaluation": "1/2/3 relevant edits (Axis 2)",
+      "dataset": "QASPER",
+      "count": 3
+    }
+  ],
+  "musique_detail": {
+    "individual paragraphs": 135,
+    "combined supporting paragraphs": 32
+  },
+  "planned": {
+    "Fresh same-text write (Axes 2/6)": 192,
+    "MuSiQue independent pieces and combined controls (Axis 4)": 240,
+    "Distractor length and position (Axis 3)": 768,
+    "1/2/4 queried facts (Axis 3)": 336,
+    "Irrelevant edit (Axis 2)": 110,
+    "2/4 joined documents (Axes 3/4)": 384,
+    "Original source": 2,
+    "1/2/3 relevant edits (Axis 2)": 24
+  },
+  "note": "Reconstructed completed adapter membership from terminal status-file modification timestamps at the prior status snapshot."
+}

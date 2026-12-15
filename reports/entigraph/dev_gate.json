@@ -1,0 +1,27 @@
+{
+  "completion_diagnostics": [
+    {
+      "all_invalid_counted_in_denominator": true,
+      "initial_output_limit_questions": 0,
+      "previously_truncated_now_valid": 0,
+      "remaining_length_limited": 1,
+      "role": "entigraph_base"
+    },
+    {
+      "all_invalid_counted_in_denominator": true,
+      "initial_output_limit_questions": 4,
+      "previously_truncated_now_valid": 2,
+      "remaining_length_limited": 4,
+      "role": "entigraph"
+    }
+  ],
+  "config_sha256": "87eec70c98841e510135373298af48b194a7dae7f5ca2bcc398ad44ebafc5a11",
+  "development_runs": [
+    "e8069d2b1b4a020bc1a9",
+    "77dfb70e4d366ef2e48f"
+  ],
+  "max_new_tokens": 600,
+  "reason": "600token task-wide budget justified by valid completions truncated at300; remaining failures counted incorrect",
+  "status": "ok",
+  "test_scores_accessed": false
+}

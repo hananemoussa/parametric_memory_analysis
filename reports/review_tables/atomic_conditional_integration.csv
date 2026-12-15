@@ -1,0 +1,73 @@
+all_atomic_correct_denominator,ci95,completed_families,condition,dataset,interpretation,joint_accuracy_given_all_atomic_correct,method,placement
+0,,31,M0,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,,ga,across
+0,,31,M0,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,,ga,within
+3,"[1.0, 1.0]",31,P,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,1.0,ga,across
+3,"[1.0, 1.0]",31,P,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,1.0,ga,within
+5,"[0.0, 1.0]",31,C,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,0.6,ga,across
+4,"[0.0, 1.0]",31,C,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,0.5,ga,within
+0,,31,O,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,,ga,across
+0,,31,O,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,,ga,within
+0,,64,M0,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,ga,across
+0,,64,M0,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,ga,within
+0,,64,P,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,ga,across
+0,,64,P,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,ga,within
+0,,64,C,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,ga,across
+0,,64,C,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,ga,within
+0,,64,O,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,ga,across
+0,,64,O,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,ga,within
+0,,64,M0,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,ga,across
+0,,64,M0,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,ga,within
+0,,64,P,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,ga,across
+0,,64,P,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,ga,within
+0,,64,C,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,ga,across
+0,,64,C,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,ga,within
+0,,64,O,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,ga,across
+0,,64,O,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,ga,within
+0,,31,M0,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,,d2l,across
+0,,31,M0,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,,d2l,within
+0,,31,P,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,,d2l,across
+0,,31,P,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,,d2l,within
+5,"[0.0, 1.0]",31,C,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,0.6,d2l,across
+4,"[0.0, 1.0]",31,C,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,0.5,d2l,within
+0,,31,O,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,,d2l,across
+0,,31,O,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,,d2l,within
+0,,64,M0,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,d2l,across
+0,,64,M0,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,d2l,within
+0,,64,P,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,d2l,across
+0,,64,P,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,d2l,within
+0,,64,C,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,d2l,across
+0,,64,C,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,d2l,within
+0,,64,O,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,d2l,across
+0,,64,O,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,d2l,within
+0,,64,M0,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,d2l,across
+0,,64,M0,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,d2l,within
+0,,64,P,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,d2l,across
+0,,64,P,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,d2l,within
+0,,64,C,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,d2l,across
+0,,64,C,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,d2l,within
+0,,64,O,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,d2l,across
+0,,64,O,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,d2l,within
+0,,31,M0,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,,lift,across
+0,,31,M0,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,,lift,within
+0,,31,P,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,,lift,across
+0,,31,P,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,,lift,within
+5,"[0.0, 1.0]",31,C,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,0.6,lift,across
+4,"[0.0, 1.0]",31,C,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,0.5,lift,within
+0,,31,O,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,,lift,across
+0,,31,O,babilong/qa1,Descriptive conditional subset; not a causal integration estimate,,lift,within
+0,,64,M0,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,lift,across
+0,,64,M0,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,lift,within
+0,,64,P,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,lift,across
+0,,64,P,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,lift,within
+0,,64,C,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,lift,across
+0,,64,C,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,lift,within
+0,,64,O,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,lift,across
+0,,64,O,babilong/qa2,Descriptive conditional subset; not a causal integration estimate,,lift,within
+0,,64,M0,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,lift,across
+0,,64,M0,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,lift,within
+0,,64,P,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,lift,across
+0,,64,P,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,lift,within
+0,,64,C,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,lift,across
+0,,64,C,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,lift,within
+0,,64,O,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,lift,across
+0,,64,O,babilong/qa3,Descriptive conditional subset; not a causal integration estimate,,lift,within

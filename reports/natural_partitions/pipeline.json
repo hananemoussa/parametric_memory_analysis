@@ -1,0 +1,24 @@
+{
+  "scope": "64 FictionalQA+PG19 contexts,320 official MC questions; unchanged16K context with shifted writing boundaries",
+  "jobs": {
+    "ga": {
+      "job_id": "8646294",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "slurm/natural_partitions.sbatch",
+        "ga"
+      ]
+    },
+    "d2l": {
+      "job_id": "8646295",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "slurm/natural_partitions.sbatch",
+        "d2l"
+      ]
+    }
+  },
+  "created_utc": "2026-11-18T05:59:37.504335+00:00"
+}

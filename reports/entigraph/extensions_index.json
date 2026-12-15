@@ -1,0 +1,34 @@
+{
+  "R_H_parity": "Both roles consume the same CPU-packed sealed prompt/evidence rows",
+  "chunks": 3497,
+  "code": {
+    "scripts/prepare_entigraph_extensions.py": "6c3fed23251d84bf9487120d3a1466f23b222801031b11e760c3bca425fc74c0"
+  },
+  "config_sha256": "7619089733339c0ef02701a3bba195aa12e95217d39ad66a999037043f4ddb66",
+  "corpus_scope": "entire encoded corpus; exact duplicate text indexed once",
+  "dense_model": "BAAI/bge-m3",
+  "dense_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "dense_weight_lock_sha256": "3ea1170aa14db456c2a0f21e212b49a43215b6e5251e1d1e394382c5ef6e524b",
+  "embedding_bytes": 7161856,
+  "hardware": "NVIDIA A100-SXM4-80GB",
+  "index_artifacts": {
+    "chunks.json": "9136f7c2ca5b77ddcf813f9c773c96714d8ba3358ef92dae8ae97c0258c72ec0",
+    "passage_embeddings.npy": "69570ee11eb895157da2520257889b049d674f8e84a368ac0b821221fc9f5b5a",
+    "query_embeddings.npy": "2e4aaaf10c3f7fd2dbf0cc5542580c262e9d8888973e931ef9037cb31dbd0dc0",
+    "rankings.json": "06fa3610ff5aa79e2e9a4d5548652190921a933926661b65b155d95d34677b38",
+    "source_tokens.npy": "a172a88d3549e7babea0be328f16fb2153bfdf991f2ad78015aa336820036be2"
+  },
+  "index_seconds": 10.007146004936658,
+  "query_count": 4609,
+  "query_fields": [
+    "question"
+  ],
+  "query_seconds": 1.798202842939645,
+  "question_sha256": "2bdb5ad6eb8744038edf74f63547f0fede663f3001ab94553dd46c7b8c4fd0ab",
+  "ranking_seconds": 37.66079268907197,
+  "settings_selection": "Frozen plan values only; no closed-book test scores used",
+  "source_articles": 265,
+  "source_records": 266,
+  "source_sha256": "be70688f3cb16beb31ab7ff0a1bca2996cbf0194a7d14917846536294659306a",
+  "status": "index_ready"
+}

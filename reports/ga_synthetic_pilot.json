@@ -1,0 +1,94 @@
+{
+  "completed_predictions": 512,
+  "hardware": "NVIDIA A100-SXM4-80GB",
+  "memory_hashes": {
+    "synthetic-dev-00": "f0014cb270e55f81bba5489b6c7f7647ab655872a9053802d96890a156d38566",
+    "synthetic-dev-01": "73758c12f92a76f812289d31f111b597e22a4f412ed69e6241a914415972fa02",
+    "synthetic-dev-02": "5bbf21607b4cb7338dd8d65e10791e1c3655d9b741e4d91a9639bf9069d5ce11",
+    "synthetic-dev-03": "ecfc0c4850dc7affcd6489be8ab3c1c49bc94df5d8f795a5029363837c2e77bd"
+  },
+  "memory_unchanged": true,
+  "memory_writes_completed": 4,
+  "planned_predictions": 512,
+  "planned_writes": 4,
+  "remaining": "D2L/LIFT and natural-source components pending; this is not the complete matched Stage 1 pilot.",
+  "retrieval_hybrid_identical_evidence": true,
+  "run_id": "4b70c3bb4bebcc1fa89a",
+  "scope": "stage1_ga_synthetic_component",
+  "status": "ok",
+  "summary": [
+    {
+      "category_correct": 0,
+      "completed": 64,
+      "condition": "B",
+      "exact_match_correct": 0,
+      "invalid_output": 64,
+      "n": 64,
+      "value_correct": 0
+    },
+    {
+      "category_correct": 26,
+      "completed": 64,
+      "condition": "C",
+      "exact_match_correct": 52,
+      "invalid_output": 6,
+      "n": 64,
+      "value_correct": 26
+    },
+    {
+      "category_correct": 2,
+      "completed": 64,
+      "condition": "O",
+      "exact_match_correct": 26,
+      "invalid_output": 38,
+      "n": 64,
+      "value_correct": 24
+    },
+    {
+      "category_correct": 14,
+      "completed": 64,
+      "condition": "R",
+      "exact_match_correct": 29,
+      "invalid_output": 33,
+      "n": 64,
+      "value_correct": 15
+    },
+    {
+      "category_correct": 0,
+      "completed": 64,
+      "condition": "M0",
+      "exact_match_correct": 0,
+      "invalid_output": 64,
+      "n": 64,
+      "value_correct": 0
+    },
+    {
+      "category_correct": 0,
+      "completed": 64,
+      "condition": "P",
+      "exact_match_correct": 0,
+      "invalid_output": 58,
+      "n": 64,
+      "value_correct": 0
+    },
+    {
+      "category_correct": 0,
+      "completed": 64,
+      "condition": "W",
+      "exact_match_correct": 0,
+      "invalid_output": 57,
+      "n": 64,
+      "value_correct": 0
+    },
+    {
+      "category_correct": 23,
+      "completed": 64,
+      "condition": "H",
+      "exact_match_correct": 39,
+      "invalid_output": 15,
+      "n": 64,
+      "value_correct": 16
+    }
+  ],
+  "writer_failures": {}
+}

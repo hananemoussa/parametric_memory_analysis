@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "panel": "B",
+  "evidence_budgets": [
+    512,
+    1024,
+    2048
+  ],
+  "max_new_tokens": 600,
+  "retrieval_shards": 8,
+  "retrievers": [
+    "official_rank_bm25",
+    "official_BGE_M3"
+  ],
+  "corpus": "all265unique encoded source articles",
+  "query": "question text only",
+  "preservation_probe_manifest": "manifests/analysis_round1/preservation/probes.jsonl",
+  "preservation_prompt": "unchanged frozen probe question text, native base tokenizer BOS; no chat or instruction tuning",
+  "cost": {
+    "batch_sizes": [
+      1,
+      4
+    ],
+    "warmups": 5,
+    "repeats": 30,
+    "decode_tokens": 64
+  },
+  "no_test_tuning": true
+}

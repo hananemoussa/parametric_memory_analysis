@@ -1,0 +1,24 @@
+{
+  "status": "ok",
+  "snapshot": {
+    "directory": "data/six_axis_update_20261119T165042Z",
+    "created_utc": "20261119T165042Z",
+    "score_rows": 220162,
+    "inputs": 14574
+  },
+  "checks": [
+    "composition comparisons paired over identical questions and counts",
+    "old failed GA runs excluded",
+    "composition scores all successful",
+    "two MuSiQue examples consistently paired",
+    "complete 64-document GA/D2L scaling",
+    "cost matched on 62/63/64 documents",
+    "independent native-composition mean recomputed",
+    "syntax checked"
+  ],
+  "pages": 17,
+  "pdf_sha256": "d27d941846683c7e52e7ab058a646c76e8c3b2747092e85a9360a9496d0d93d9",
+  "published_utc": "2026-11-19T17:00:26.340697+00:00",
+  "layout": "no overfull boxes; composition page visually reviewed",
+  "old_reports_preserved": true
+}

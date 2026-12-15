@@ -1,0 +1,12 @@
+{
+  "base_weight_index_shards_present": 4,
+  "duplicate_text_families_across_dev_test": [],
+  "max_new_tokens": 300,
+  "maximum_prompt_tokens": 1094,
+  "metadata_only_no_article_body": true,
+  "model_context": 8192,
+  "original_and_rotated_prompt_count": 9218,
+  "question_count": 4609,
+  "status": "ok",
+  "exact_duplicate_questions_within_text_family": 0
+}

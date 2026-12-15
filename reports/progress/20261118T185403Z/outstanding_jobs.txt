@@ -1,0 +1,20 @@
+Outstanding-job check — 2026-11-18 18:54 UTC
+
+Queue: 21 running and 299 pending Slurm tasks (arrays expanded; not independent experiments).
+No failed jobs or unsatisfiable dependencies found. The two canceled legacy-sized arrays were deliberately replaced by the bounded batch jobs already recorded in the launch ledger; they are not new failures.
+
+Newly finished
+- LIFT BioCite 0/1/2/3 edits: 32/32 main batches complete.
+- Earlier eight-context BioCite repeats: 4/4 batches for each extra seed complete.
+- FictionalQA LIFT optimization seeds 43 and 44:64/64 documents each complete.
+
+Outstanding scientific work
+- LIFT natural context evaluations: 28/265 scored batches. Three training/evaluation workers are running. Two full 72B teacher workers are running; 6/32 teacher workers have completed. Ready downstream tasks wait for scheduler priority; later ones retain the appropriate teacher dependency.
+- LIFT preservation: 24/32 scored batches; 4 running and 4 queued.
+- All-stored-document recall: GA 20/24 scored batches with its last 4 running; D2L 11/24 scored with 4 running; LIFT 0/24, awaiting source memories.
+- Held-out merger tests: GA 4/64 target-document jobs running, each 45/49 configurations processed at the check. D2L 64 test jobs are ready and queued. LIFT development is ready and queued; its test jobs wait for development selection.
+
+Runtime checks
+The teacher server is accepting requests, LIFT training steps are advancing, and read prediction counts are increasing. The slow GA merger phase is actively constructing the large official-TIES inputs, not stalled. Scheduler priorities and bounded concurrency are the remaining operational constraints.
+
+Refreshed live summaries and saved this dated snapshot. No retries or scientific-setting changes were required. The PDF is still its separately frozen result snapshot; this check does not silently replace its results.

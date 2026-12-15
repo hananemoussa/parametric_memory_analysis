@@ -1,0 +1,90 @@
+{
+  "checks": [
+    {
+      "batched_seconds": 0.5723855780088343,
+      "budget": 17,
+      "evidence_and_spans_byte_equal": true,
+      "old_seconds": 0.00040056402212940156,
+      "source_id": "round1-synthetic-000"
+    },
+    {
+      "batched_seconds": 0.5220386420260184,
+      "budget": 512,
+      "evidence_and_spans_byte_equal": true,
+      "old_seconds": 0.5623643750150222,
+      "source_id": "round1-synthetic-000"
+    },
+    {
+      "batched_seconds": 1.099934501980897,
+      "budget": 1024,
+      "evidence_and_spans_byte_equal": true,
+      "old_seconds": 1.5635170610039495,
+      "source_id": "round1-synthetic-000"
+    },
+    {
+      "batched_seconds": 2.692928717995528,
+      "budget": 2048,
+      "evidence_and_spans_byte_equal": true,
+      "old_seconds": 4.20448250399204,
+      "source_id": "round1-synthetic-000"
+    },
+    {
+      "batched_seconds": 0.5407922450103797,
+      "budget": 17,
+      "evidence_and_spans_byte_equal": true,
+      "old_seconds": 0.0007131609891075641,
+      "source_id": "qasper-1705.10272"
+    },
+    {
+      "batched_seconds": 0.5279944210196845,
+      "budget": 512,
+      "evidence_and_spans_byte_equal": true,
+      "old_seconds": 0.5902425840031356,
+      "source_id": "qasper-1705.10272"
+    },
+    {
+      "batched_seconds": 1.101856145018246,
+      "budget": 1024,
+      "evidence_and_spans_byte_equal": true,
+      "old_seconds": 1.6723603660066146,
+      "source_id": "qasper-1705.10272"
+    },
+    {
+      "batched_seconds": 1.5214143969933502,
+      "budget": 2048,
+      "evidence_and_spans_byte_equal": true,
+      "old_seconds": 3.016441379004391,
+      "source_id": "qasper-1705.10272"
+    },
+    {
+      "batched_seconds": 0.5213846529950388,
+      "budget": 17,
+      "evidence_and_spans_byte_equal": true,
+      "old_seconds": 0.0009883489983621985,
+      "source_id": "multifieldqa-efd3c94ac27f4998120b"
+    },
+    {
+      "batched_seconds": 0.5182743949990254,
+      "budget": 512,
+      "evidence_and_spans_byte_equal": true,
+      "old_seconds": 0.5719695559819229,
+      "source_id": "multifieldqa-efd3c94ac27f4998120b"
+    },
+    {
+      "batched_seconds": 1.3531292359984946,
+      "budget": 1024,
+      "evidence_and_spans_byte_equal": true,
+      "old_seconds": 1.4390706680133007,
+      "source_id": "multifieldqa-efd3c94ac27f4998120b"
+    },
+    {
+      "batched_seconds": 1.313635145983426,
+      "budget": 2048,
+      "evidence_and_spans_byte_equal": true,
+      "old_seconds": 1.7495736470154952,
+      "source_id": "multifieldqa-efd3c94ac27f4998120b"
+    }
+  ],
+  "implementation_sha256": "226576cc74b3058f0bf09f2b69a66bffabd0370bf9815fa5de613f69df170ed7",
+  "status": "ok"
+}

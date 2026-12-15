@@ -1,0 +1,30 @@
+{
+  "compatibility_passed": true,
+  "completed_predictions": 1092,
+  "hardware": "NVIDIA A100-SXM4-80GB",
+  "memories_verified_unchanged": true,
+  "memory_hashes": {
+    "multifieldqa-8f503ace2ceb70e5aa65": "84482f54d65c52fc6ab658f93a51d615339a7bb83dd40eeb6f7ea7f6ef91fa3c",
+    "multifieldqa-e5f8ab50660959dc413d": "7ce46d6e00c634711e6df745256a126cc703a8e3c5e99688c73cc3f8e843d3a9",
+    "qasper-1905.10851": "9bb58b09b819c6dd1d159a761949e37d6a80c89dbce82ff4f4f482c7743c5f0e",
+    "qasper-2003.08385": "2008b2b458b99fb39680ba36f213e6b1f07d60af9e14de95d3e71dccaf4e6a8d",
+    "synthetic-dev-00": "f0014cb270e55f81bba5489b6c7f7647ab655872a9053802d96890a156d38566",
+    "synthetic-dev-01": "73758c12f92a76f812289d31f111b597e22a4f412ed69e6241a914415972fa02",
+    "synthetic-dev-02": "5bbf21607b4cb7338dd8d65e10791e1c3655d9b741e4d91a9639bf9069d5ce11",
+    "synthetic-dev-03": "ecfc0c4850dc7affcd6489be8ab3c1c49bc94df5d8f795a5029363837c2e77bd"
+  },
+  "method": "ga",
+  "phase": "complete",
+  "planned_reads": 1092,
+  "processed_rows": 1096,
+  "run_id": "50fbf86560c75914897b",
+  "slurm_job_id": "8560746",
+  "status": "ok",
+  "status_counts": {
+    "not_applicable": 4,
+    "ok": 1092
+  },
+  "write_and_load_seconds": 56.69265683309641,
+  "writer_failures": {},
+  "written_sources": 8
+}

@@ -1,0 +1,272 @@
+{
+  "completed": [
+    {
+      "run_id": "c89807ea7dc5c2f3596a",
+      "scope": "scaling",
+      "shard": 0,
+      "source_ids": [
+        "qasper-1705.10272--six-distractor12288-position0.5",
+        "qasper-1705.10272--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "aa47e2d26e100de73996",
+      "scope": "scaling",
+      "shard": 13,
+      "source_ids": [
+        "qasper-1708.05521--six-distractor4096-position0.0",
+        "qasper-1708.05521--six-distractor4096-position1.0"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "f2cd7848fe456febec45",
+      "scope": "scaling",
+      "shard": 28,
+      "source_ids": [
+        "qasper-1806.09652--six-distractor12288-position0.5",
+        "qasper-1806.09652--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "1722a1d80660bc2886a8",
+      "scope": "scaling",
+      "shard": 48,
+      "source_ids": [
+        "qasper-1910.13793--six-distractor12288-position0.5",
+        "qasper-1910.13793--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "0eac868d22d1d4763418",
+      "scope": "scaling",
+      "shard": 61,
+      "source_ids": [
+        "qasper-1908.05758--six-distractor4096-position0.0",
+        "qasper-1908.05758--six-distractor4096-position1.0"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "63f1532f32c652696405",
+      "scope": "scaling",
+      "shard": 74,
+      "source_ids": [
+        "qasper-1807.08089--six-distractor12288-position0.5",
+        "qasper-1807.08089--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "6736e3bf8fcf3603db27",
+      "scope": "scaling",
+      "shard": 82,
+      "source_ids": [
+        "qasper-1603.00957--six-distractor12288-position0.5",
+        "qasper-1603.00957--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "0efcdf54eb1c8af1f53c",
+      "scope": "scaling",
+      "shard": 98,
+      "source_ids": [
+        "qasper-1612.00866--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "7d8ec8601e6872b3ee08",
+      "scope": "scaling",
+      "shard": 113,
+      "source_ids": [
+        "qasper-1601.03313--six-distractor4096-position0.0",
+        "qasper-1601.03313--six-distractor4096-position1.0"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "c124bf88913507c27e05",
+      "scope": "scaling",
+      "shard": 122,
+      "source_ids": [
+        "qasper-1612.03762--six-distractor12288-position0.5",
+        "qasper-1612.03762--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "386a9f97d815bfeb4446",
+      "scope": "scaling",
+      "shard": 136,
+      "source_ids": [
+        "multifieldqa-051aec49ce6abbd24bf9--six-distractor12288-position0.5",
+        "multifieldqa-051aec49ce6abbd24bf9--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "051d19b430a0a8120da5",
+      "scope": "scaling",
+      "shard": 146,
+      "source_ids": [
+        "multifieldqa-3a511c076d89e2620369--six-distractor12288-position0.5",
+        "multifieldqa-3a511c076d89e2620369--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "e0442708e9af59af22a9",
+      "scope": "scaling",
+      "shard": 158,
+      "source_ids": [
+        "multifieldqa-838abaab05d168b86ec4--six-distractor12288-position0.5",
+        "multifieldqa-838abaab05d168b86ec4--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "37d005c5efe551a734b3",
+      "scope": "scaling",
+      "shard": 170,
+      "source_ids": [
+        "multifieldqa-dbad8e6ddfb17caf8a12--six-distractor12288-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "5044eff04e77bbe99b92",
+      "scope": "scaling",
+      "shard": 178,
+      "source_ids": [
+        "multifieldqa-6d36463502bee6e0097a--six-distractor12288-position0.5",
+        "multifieldqa-6d36463502bee6e0097a--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "87efbeee21d073c9da84",
+      "scope": "scaling",
+      "shard": 188,
+      "source_ids": [
+        "multifieldqa-3fdcfb34d91c05f0935a--six-distractor12288-position0.5",
+        "multifieldqa-3fdcfb34d91c05f0935a--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "71fadc18380c92ea9e61",
+      "scope": "scaling",
+      "shard": 204,
+      "source_ids": [
+        "multifieldqa-0aa7b0a931f7b86dd6f9--six-distractor12288-position0.5",
+        "multifieldqa-0aa7b0a931f7b86dd6f9--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "b512aa23ba821d9db392",
+      "scope": "scaling",
+      "shard": 224,
+      "source_ids": [
+        "multifieldqa-b0f3bf8fcfb2e3f88df4--six-distractor12288-position0.5",
+        "multifieldqa-b0f3bf8fcfb2e3f88df4--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "20768a9cc9590f11b8e5",
+      "scope": "scaling",
+      "shard": 241,
+      "source_ids": [
+        "multifieldqa-af7fea83094ed6a6c02a--six-distractor4096-position1.0"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "25248b9609006740c9f3",
+      "scope": "scaling",
+      "shard": 258,
+      "source_ids": [
+        "rf-fictionalqa-event_031_style_corporate_num_001--six-distractor12288-position0.5",
+        "rf-fictionalqa-event_031_style_corporate_num_001--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "f6add8d6ac78578b463c",
+      "scope": "scaling",
+      "shard": 274,
+      "source_ids": [
+        "rf-fictionalqa-event_091_style_social_num_002--six-distractor12288-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "cd1fd4b0ec16e62bcbab",
+      "scope": "scaling",
+      "shard": 292,
+      "source_ids": [
+        "rf-fictionalqa-event_008_style_news_num_003--six-distractor12288-position0.5",
+        "rf-fictionalqa-event_008_style_news_num_003--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "e2689154a833c14616fe",
+      "scope": "scaling",
+      "shard": 303,
+      "source_ids": [
+        "rf-fictionalqa-event_041_style_news_num_003--six-distractor4096-position0.0",
+        "rf-fictionalqa-event_041_style_news_num_003--six-distractor4096-position1.0"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "76fbbed66d2cd1188cf8",
+      "scope": "scaling",
+      "shard": 315,
+      "source_ids": [
+        "rf-fictionalqa-event_064_style_social_num_000--six-distractor4096-position0.0",
+        "rf-fictionalqa-event_064_style_social_num_000--six-distractor4096-position1.0"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "c20f07688cae774eef12",
+      "scope": "scaling",
+      "shard": 331,
+      "source_ids": [
+        "rf-fictionalqa-event_012_style_encyclopedia_num_001--six-distractor4096-position0.0",
+        "rf-fictionalqa-event_012_style_encyclopedia_num_001--six-distractor4096-position1.0"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "8daa495ee33a992e968c",
+      "scope": "scaling",
+      "shard": 351,
+      "source_ids": [
+        "rf-fictionalqa-event_072_style_encyclopedia_num_000--six-distractor4096-position0.0",
+        "rf-fictionalqa-event_072_style_encyclopedia_num_000--six-distractor4096-position1.0"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "8ff681c8565c3c1a8c28",
+      "scope": "scaling",
+      "shard": 366,
+      "source_ids": [
+        "rf-fictionalqa-event_077_style_blog_num_001--six-distractor12288-position0.5",
+        "rf-fictionalqa-event_077_style_blog_num_001--six-distractor4096-position0.5"
+      ],
+      "status": "ok"
+    }
+  ],
+  "job_id": "8676731",
+  "selection": "20261120T011701Z"
+}

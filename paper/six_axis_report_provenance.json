@@ -1,0 +1,30 @@
+{
+  "built_utc": "2026-11-19T16:59:52.221449+00:00",
+  "scope": "User-approved QASPER/MultiFieldQA/FictionalQA; MuSiQue composition only; no transfer analysis",
+  "sources": {
+    "paper/six_axis_inputs.tex": "2b8a0211aab118d94d0a937fbe89a1ba810cb75e65f5ed40f23cd0805537d423",
+    "paper/data/results_snapshot.json": "3c439ab0f48df0a4f2c4565893913d5e030a1f588124110f1ae6cdff3a54b47b",
+    "paper/build_six_axis_report.py": "1ef5024bb8d6bf2eac89208253bc9f9f8a1599fc626398afe6d258b9f1c414bd"
+  },
+  "result_snapshot": "20261118T224925Z",
+  "snapshot_manifest": {
+    "created_utc": "20261118T224925Z",
+    "directory": "data/six_axis_20261118T224925Z",
+    "files": {
+      "composition.json": "ce1362ef913df27e88262183d38c708c97a5949a81559c70d58e40cdd135a702",
+      "natural.json": "a02c86e9dc24ec8bf2c7851ee165539480f8ed1bada13bf889ce6b5d9e072616",
+      "boundary_cost.json": "a605ca2dc8d48d39c0fd045dd18c8a15d5a1b052354b361f402ab4014f5ad925",
+      "robust.json": "22d871b1dd0d67274fec347abef8c2f9cb9cf94747970887a39d327f7f0d9375",
+      "edits.json": "dcf1c11ff32b8b8b799a2076b7339dd73dd9804899bad77ceb7dd879aee063f7"
+    },
+    "original_report_unchanged": true
+  },
+  "new_result_snapshot": {
+    "directory": "data/six_axis_update_20261119T165042Z",
+    "created_utc": "20261119T165042Z",
+    "score_rows": 220162,
+    "inputs": 14574
+  },
+  "new_result_builder_sha256": "2fff24f42ba6d9fc2db79ac7e53353957a74ad1781be2444ab7f5e4788f45ba5",
+  "pipeline_sha256": "187f4e24b95b0804b4732d319eeac33f3a4c39f050f436bf131c750e81f50458"
+}

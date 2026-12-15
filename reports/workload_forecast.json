@@ -1,0 +1,58 @@
+{
+  "budget": {
+    "account": "PAS2836",
+    "full_sweep_enabled": false,
+    "ga_smoke": {
+      "cpus": 8,
+      "gpus": 1,
+      "hours": 1,
+      "memory_gb": 96
+    },
+    "infrastructure_retries": "Explicitly recorded in reports/slurm_jobs.json; no retry loop",
+    "initial_jobs_only": true,
+    "max_concurrent_jobs": 2,
+    "max_gpu_hours_requested": 1,
+    "note": "Deployment starting limits, not scientific hyperparameters. Preemption mode CANCEL; rerun manually using exact cache keys.",
+    "partition_requested": "preemptive-quad",
+    "partition_resolved": "preemptible-quad",
+    "prepare": {
+      "cpus": 4,
+      "gpus": 0,
+      "hours": 2,
+      "memory_gb": 32
+    },
+    "teacher_download_enabled": false
+  },
+  "config_hash": "b1166a9d4fecc8be5cd80b744cccda48f2dfea943c01a3bca39e8a0a5e0a9038",
+  "device_hours_estimate": null,
+  "estimate_blocker": "Requires measured native/pilot timings and exact token counts",
+  "later_lift_writes": {
+    "stage2": 72,
+    "stage3_additional": 144,
+    "stage4_blocks": 32,
+    "stage4_seed_repeats": 16,
+    "total_excluding_development": 264
+  },
+  "stage0": {
+    "initial_gpu_job_limit_hours": 1,
+    "smoke_questions": 8,
+    "smoke_sources": 2
+  },
+  "stage1": {
+    "lift_teacher_requests": null,
+    "lift_training_tokens": null,
+    "long_source_profile": "additional required development write, not included in eight-source pilot",
+    "natural_question_count": "Unresolved until frozen selection",
+    "read_formula": "sum over actual source questions and eligible conditions; B/C/O/R shared, M0/P/W/H per method",
+    "reads": null,
+    "sources": {
+      "multifieldqa": 2,
+      "qasper": 2,
+      "synthetic_4k": 4
+    },
+    "total_writes_three_methods": 24,
+    "writes_per_method": 8
+  },
+  "status": "planned_not_measured",
+  "storage_estimate_bytes": null
+}

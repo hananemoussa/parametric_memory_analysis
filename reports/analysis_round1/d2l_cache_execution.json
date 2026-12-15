@@ -1,0 +1,58 @@
+{
+  "fixtures": [
+    {
+      "full_batch_diagnostic": {
+        "native_cache_tokens_equal": true,
+        "source_chunks": 9
+      },
+      "memory_hash": "d4b1f3f3bf1a011f9d7d3ec418db15802a1b0ee754da75cb016ffe356338d635",
+      "same_execution_exact_checks": {
+        "fresh_same_execution_factors_bit_equal": true,
+        "full_batch_numerical_identity_claimed": false,
+        "native_cache_tokens_equal": true,
+        "native_reference_execution": "official generate, chunkmicrobatch1 and official CPUcombine; matching sealed writer",
+        "source_chunks": 9,
+        "validation_port_sha256": "c76d83246d05d038e91ee84d89856a4270d2e2d0e265ae78c5f942cc391f32ef"
+      },
+      "source_id": "synthetic-dev-00"
+    },
+    {
+      "full_batch_diagnostic": {
+        "native_cache_tokens_equal": true,
+        "source_chunks": 9
+      },
+      "memory_hash": "83157be27b130b414771c33f4d3d856126ee208b34f8bee4255d5308189c7e40",
+      "same_execution_exact_checks": {
+        "fresh_same_execution_factors_bit_equal": true,
+        "full_batch_numerical_identity_claimed": false,
+        "native_cache_tokens_equal": true,
+        "native_reference_execution": "official generate, chunkmicrobatch1 and official CPUcombine; matching sealed writer",
+        "source_chunks": 9,
+        "validation_port_sha256": "c76d83246d05d038e91ee84d89856a4270d2e2d0e265ae78c5f942cc391f32ef"
+      },
+      "source_id": "synthetic-dev-01"
+    },
+    {
+      "full_batch_diagnostic": {
+        "native_cache_tokens_equal": true,
+        "source_chunks": 9
+      },
+      "memory_hash": "45afbdc92dbc9d7c135520ddb274545dd3a906b3db83c201ac09c559d0cd478b",
+      "same_execution_exact_checks": {
+        "fresh_same_execution_factors_bit_equal": true,
+        "full_batch_numerical_identity_claimed": false,
+        "native_cache_tokens_equal": true,
+        "native_reference_execution": "official generate, chunkmicrobatch1 and official CPUcombine; matching sealed writer",
+        "source_chunks": 9,
+        "validation_port_sha256": "c76d83246d05d038e91ee84d89856a4270d2e2d0e265ae78c5f942cc391f32ef"
+      },
+      "source_id": "synthetic-dev-02"
+    }
+  ],
+  "hardware": "NVIDIA A100-SXM4-80GB",
+  "interpretation": "Exact fresh factors and read tokens required under declared microbatch1/CPUmerge. Full-batch quantized execution is not claimed bit-identical.",
+  "job_id": "8585745",
+  "port_sha256": "c76d83246d05d038e91ee84d89856a4270d2e2d0e265ae78c5f942cc391f32ef",
+  "status": "ok",
+  "writer_sha256": "182bab32cfa5066f2726bcae3dbb1a62697ccdfb877a9b89dfa46352e6a6d93e"
+}

@@ -1,0 +1,74 @@
+{
+  "estimated_gpu_hours": null,
+  "input_tokens": 531152,
+  "maximum_output_tokens": 6832000,
+  "note": "Counts are exact; runtime awaits measurement. No downstream questions/options/golds accessed.",
+  "requests": 854,
+  "source_count": 8,
+  "sources": [
+    {
+      "cache_key": "68ee4bac230743afb450951f4dcfbd8b95564827d6e9a9b8f6c23af33f35be77",
+      "directory": "/fs/ess/PAS2836/parametric_memory_analysis/artifacts/lift_teacher/synthetic-dev-00/68ee4bac230743afb450951f4dcfbd8b95564827d6e9a9b8f6c23af33f35be77",
+      "input_tokens": 27143,
+      "sentences": 38,
+      "source_hash": "30deb77650645282dc665ff8ea5c18b36a6a6ba292f2589fa32e511668a812ad",
+      "source_id": "synthetic-dev-00"
+    },
+    {
+      "cache_key": "22a2ffaeba7538abf4966c5efe99701aa63cb592acd1d97ca39c285dd7cdd892",
+      "directory": "/fs/ess/PAS2836/parametric_memory_analysis/artifacts/lift_teacher/synthetic-dev-01/22a2ffaeba7538abf4966c5efe99701aa63cb592acd1d97ca39c285dd7cdd892",
+      "input_tokens": 76019,
+      "sentences": 111,
+      "source_hash": "8af71146af4c152c11f7a7a537b0df23c2d42a52cd3bdc7aa5c13f637dd921db",
+      "source_id": "synthetic-dev-01"
+    },
+    {
+      "cache_key": "7b18b94978b42dc82c28126a6f3ba82a491ca961ebe90a86fa451ce44683d0a8",
+      "directory": "/fs/ess/PAS2836/parametric_memory_analysis/artifacts/lift_teacher/synthetic-dev-02/7b18b94978b42dc82c28126a6f3ba82a491ca961ebe90a86fa451ce44683d0a8",
+      "input_tokens": 64706,
+      "sentences": 98,
+      "source_hash": "c046e1c1454ad00cae680edc736cfc02bf904b99cc7c2231786c90d0f3664b4e",
+      "source_id": "synthetic-dev-02"
+    },
+    {
+      "cache_key": "e0a02305b3046bded9539b3b57b39c1e6e1c75cda6b7ef2f462a4013af166c23",
+      "directory": "/fs/ess/PAS2836/parametric_memory_analysis/artifacts/lift_teacher/synthetic-dev-03/e0a02305b3046bded9539b3b57b39c1e6e1c75cda6b7ef2f462a4013af166c23",
+      "input_tokens": 62893,
+      "sentences": 91,
+      "source_hash": "b87f1862957e8635c4b8dd59e20de0ae4ce4ebee27c72e73ea890361f740a6ea",
+      "source_id": "synthetic-dev-03"
+    },
+    {
+      "cache_key": "6d29028184619a8b9a0b8e59fe756b5621f7d2c3679703a646bebea1b1089c5f",
+      "directory": "/fs/ess/PAS2836/parametric_memory_analysis/artifacts/lift_teacher/qasper-1905.10851/6d29028184619a8b9a0b8e59fe756b5621f7d2c3679703a646bebea1b1089c5f",
+      "input_tokens": 114276,
+      "sentences": 200,
+      "source_hash": "dfa1f37ceda0b2158e544d19e79c9295dac87b28ff0df64f1a7f67b61a0aeee8",
+      "source_id": "qasper-1905.10851"
+    },
+    {
+      "cache_key": "c5b8c83e35086b71df1b1cc9c8edcb82c81025ae306aca9553d10fc1885443e3",
+      "directory": "/fs/ess/PAS2836/parametric_memory_analysis/artifacts/lift_teacher/qasper-2003.08385/c5b8c83e35086b71df1b1cc9c8edcb82c81025ae306aca9553d10fc1885443e3",
+      "input_tokens": 137295,
+      "sentences": 240,
+      "source_hash": "4caec9042158c528db76fe16e36fb1a79874be3fdc1311ae0ca1cdca71a6c2ef",
+      "source_id": "qasper-2003.08385"
+    },
+    {
+      "cache_key": "c807c30bf83e78372517d242477d20547e229d35df898cf13f96f789e560ea89",
+      "directory": "/fs/ess/PAS2836/parametric_memory_analysis/artifacts/lift_teacher/multifieldqa-e5f8ab50660959dc413d/c807c30bf83e78372517d242477d20547e229d35df898cf13f96f789e560ea89",
+      "input_tokens": 24444,
+      "sentences": 38,
+      "source_hash": "c520ac53816f78adcba864a751e11accafb93c3e1888702659f7c5cc0389a60d",
+      "source_id": "multifieldqa-e5f8ab50660959dc413d"
+    },
+    {
+      "cache_key": "15609063c16f64ced02738440edef3b04900243e816be62f071fc9a3071c5625",
+      "directory": "/fs/ess/PAS2836/parametric_memory_analysis/artifacts/lift_teacher/multifieldqa-8f503ace2ceb70e5aa65/15609063c16f64ced02738440edef3b04900243e816be62f071fc9a3071c5625",
+      "input_tokens": 24376,
+      "sentences": 38,
+      "source_hash": "5f6f92a28f5e73b60e39f153c232989927095ac4a2f579289a7e4b5ad2be23ba",
+      "source_id": "multifieldqa-8f503ace2ceb70e5aa65"
+    }
+  ]
+}

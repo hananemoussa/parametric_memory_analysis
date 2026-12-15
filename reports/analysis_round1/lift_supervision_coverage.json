@@ -1,0 +1,10 @@
+{
+  "completed_source_caches": 1319,
+  "coverage_file_sha256": "316ea2bde4281bbf0d75fff93f1e1e43d5580c1ccddd87abdbd575e8dd115e1c",
+  "definition": "Exact complete value substring in native syntheticQA answers, computed after sealed training. Does not prove learning; no source/QA filtering.",
+  "fact_rows": 11192,
+  "pending_or_unavailable_sources": 9,
+  "seed_variation": "Optimizer replicates reuse the same source-specific QA cache; teacher-generation variability is not estimated.",
+  "test_facts": 11032,
+  "test_facts_covered_in_teacher_answer": 6840
+}

@@ -1,0 +1,36 @@
+{
+  "completed_reads": 1828,
+  "config_sha256": "87eec70c98841e510135373298af48b194a7dae7f5ca2bcc398ad44ebafc5a11",
+  "job_id": "8585982",
+  "phase": "test",
+  "predictions_sha256": "1e67ccb2ba7993fdda25a2c941bf7dfde66127b88e10626e4b4d94e81c441be3",
+  "questions": 914,
+  "reads": 1828,
+  "role": "entigraph",
+  "run_id": "3c47c6c63cb0fba7d0d0",
+  "shard": 1,
+  "status": "ok",
+  "summaries": [
+    {
+      "accuracy_all_questions": 0.5667396061269147,
+      "correct": 518,
+      "invalid_rate": 0.006564551422319487,
+      "native_accuracy_attempted": 0.5704845814977973,
+      "output_limit_rate": 0.006564551422319475,
+      "questions": 914,
+      "valid": 908,
+      "variant": "original"
+    },
+    {
+      "accuracy_all_questions": 0.5568927789934355,
+      "correct": 509,
+      "invalid_rate": 0.007658643326039383,
+      "native_accuracy_attempted": 0.5611907386990077,
+      "output_limit_rate": 0.006564551422319475,
+      "questions": 914,
+      "valid": 907,
+      "variant": "option_rotation"
+    }
+  ],
+  "wall_seconds": 296.8173338989727
+}

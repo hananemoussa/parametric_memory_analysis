@@ -1,0 +1,847 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=0.8in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{times,microtype,graphicx,booktabs,amsmath,xcolor,longtable,tabularx}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}\setlength{\LTpre}{3pt}\setlength{\LTpost}{4pt}
+\setlength{\tabcolsep}{6pt}\renewcommand{\arraystretch}{1.1}
+\graphicspath{{figures/}}
+\newcommand{\Needspace}[1]{\par\begingroup\dimen0=\pagegoal\advance\dimen0 by -\pagetotal\ifdim\dimen0<#1\newpage\fi\endgroup}
+\newcommand{\setup}{\par\textbf{Setup.} }
+\newcommand{\result}{\par\textbf{Result.}\par}
+\newcommand{\comment}{\par\textbf{Interpretation.} }
+\hypersetup{pdftitle={Parametric memory: six axes and requested experiments}}
+\begin{document}
+{\LARGE\bfseries Parametric memory: six evaluation axes}\par
+\textbf{Requested experiments and available results — November 19, 2026.}
+
+The main benchmarks are QASPER (64 papers, 188 questions), MultiFieldQA
+(64 contexts, 64 questions), and FictionalQA (64 documents, 320 questions).
+MuSiQue is used for composition. Transfer analysis is excluded.
+GA and D2L use released writers; LIFT uses the official source-derived QA and
+five-epoch training recipe, with our documented Mistral port. All three read
+with Mistral-7B-Instruct-v0.2. No evaluation answers or questions enter writing.
+
+\textbf{Conditions.} No memory: the original reader. Memory: the correct
+adapter, without source text in the prompt. Wrong: an adapter from another
+document. Full text: the original reader given the document. Retrieval:
+retrieved text only. Hybrid: the adapter plus exactly the same retrieved text.
+
+\textbf{Reading the results.} Scores are percentages; F1 is token overlap on
+a 0--100 scale. MC selects the answer with greatest candidate log likelihood.
+Strict EM requires the whole normalized generated answer to match a reference.
+It often rejects correct sentence-form answers in these runs and must not be
+read as semantic accuracy. Missing results are labelled explicitly, never zero.
+Existing tables retain their actual sample sizes. Newly completed results are
+included in the refreshed snapshot; the accompanying provenance records each input.
+\textbf{New} labels the added results; \textbf{Still missing} identifies unfinished comparisons.
+Automatically constructed questions and edits are provisional until reviewed. New tables use a fixed snapshot from November 19, 2026, 11:50 EST, average over questions, and retain failed writes as zero. Partial comparisons use only the same completed questions in every displayed condition; unavailable context lengths are excluded explicitly. No new confidence intervals or significance claims are reported.
+\section{Information retention}
+\Needspace{14\baselineskip}
+\subsection{Does parametric memory retain the information it was meant to encode?}
+\par\textbf{New: November 19 results.} All initial QA runs are finished. These are generated-answer F1 scores with the new short-answer prompt. Each row compares exactly the same questions across the three conditions. Failed memory writes count as zero; an over-limit full-text question is omitted from all three cells in its row.
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrrr}\toprule
+Benchmark & Method & Docs & Questions & No memory & Memory & Full text\\\midrule
+\endhead
+QASPER & GA & 63 & 187 & 10.8 & 28.0 & 29.5\\
+QASPER & D2L & 63 & 187 & 11.0 & 0.9 & 29.1\\
+QASPER & LIFT & 63 & 187 & 11.0 & 24.6 & 29.1\\
+MultiFieldQA & GA & 64 & 64 & 17.8 & 19.7 & 47.1\\
+MultiFieldQA & D2L & 64 & 64 & 17.6 & 8.2 & 46.6\\
+MultiFieldQA & LIFT & 64 & 64 & 17.6 & 34.0 & 46.6\\
+FictionalQA & GA & 64 & 320 & 4.5 & 37.4 & 38.7\\
+FictionalQA & D2L & 64 & 320 & 4.4 & 24.4 & 38.7\\
+FictionalQA & LIFT & 64 & 320 & 4.4 & 40.1 & 38.7\\
+\bottomrule\end{longtable}}
+\comment FictionalQA memories retain useful information. On scientific documents, GA and LIFT improve over the plain reader, while D2L performs poorly in this direct-answer setting. F1 is word overlap, so this table alone does not establish answer correctness. LIFT has failed writes for two source documents (four QASPER questions and one MultiFieldQA question); these remain in the denominator.
+\Needspace{12\baselineskip}
+\par\textbf{Earlier results (November 18; previous protocols).} These tables are retained for reference and are not pooled with the new results.
+
+\setup Encode each benchmark document and answer its associated questions using the frozen adapter. The following QASPER and MultiFieldQA scores use benchmark F1.
+\result
+\Needspace{7.6\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrr}
+\toprule
+\shortstack{Dataset} & \shortstack{Method} & \shortstack{No-memory F1} & \shortstack{Memory F1} & \shortstack{Full-text F1}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Dataset} & \shortstack{Method} & \shortstack{No-memory F1} & \shortstack{Memory F1} & \shortstack{Full-text F1}\\
+\midrule\endhead
+\bottomrule\endfoot
+QASPER & GA & 8.8 & 21.2 & 22.8\\
+QASPER & D2L & 8.7 & 0.7 & 22.7\\
+QASPER & LIFT & 8.7 & 26.6 & 22.7\\
+MultiFieldQA & GA & 13.8 & 22.2 & 35.9\\
+MultiFieldQA & D2L & 13.9 & 7.0 & 36.1\\
+MultiFieldQA & LIFT & 13.9 & 34.9 & 36.1\\
+\end{longtable}}
+Scores average within each source and then equally across sources. QASPER no-memory/memory scores cover 64 papers and 188 questions; full text is available for 63 papers and 187 questions. One full-text question is unavailable, not scored as zero. MultiFieldQA uses all 64 passages/questions. LIFT memory scores retain four failed QASPER reads and one failed MultiFieldQA read in their denominators. Controls are shown as measured in each method run rather than collapsed across runs.
+
+
+\comment These results show document-QA performance, but F1 can also penalize verbosity. Full-text and adapter conditions must be compared on the same available questions.
+
+\setup Use 64 released fictional-event documents and all 320 questions. Each question has four released answer choices. The table uses the released question prompt for both readouts, with identical input tokens before generation or candidate scoring. Chance MC accuracy is 25\%.
+\result
+\Needspace{5.05\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{No-memory MC} & \shortstack{Memory MC} & \shortstack{Memory EM} & \shortstack{Memory F1} & \shortstack{Full-text MC} & \shortstack{Full-text EM}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{No-memory MC} & \shortstack{Memory MC} & \shortstack{Memory EM} & \shortstack{Memory F1} & \shortstack{Full-text MC} & \shortstack{Full-text EM}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 30.3 & 70.3 & 18.1 & 35.6 & 84.4 & 2.8\\
+D2L & 30.6 & 67.2 & 2.5 & 21.2 & 84.4 & 2.8\\
+LIFT & 30.6 & 70.0 & 21.9 & 39.5 & 84.4 & 2.8\\
+\end{longtable}}
+
+\comment FictionalQA adapters improve recognition over no memory. Its generation scores need the scoring correction described below.
+\Needspace{14\baselineskip}
+\subsection{Can it encode useful information at different levels of granularity?}
+\par\textbf{New: November 19 results.} Coarse and fine questions refer to the same source statement and use the same original adapter. Each pair contributes two questions. Scores are F1; only complete coarse/fine pairs with both memory and full-text results are compared. Questions are automatically constructed and screened, with human review pending.
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrrrr}\toprule
+Benchmark & Method & Docs & Pairs & Mem. coarse & Mem. fine & Text coarse & Text fine\\\midrule
+\endhead
+QASPER & GA & 37 & 55 & 21.9 & 20.0 & 31.8 & 35.8\\
+QASPER & D2L & 37 & 55 & 2.5 & 0.5 & 32.3 & 36.0\\
+QASPER & LIFT & 37 & 55 & 36.8 & 43.6 & 32.3 & 36.0\\
+MultiFieldQA & GA & 41 & 42 & 24.2 & 20.3 & 32.4 & 43.7\\
+MultiFieldQA & D2L & 41 & 42 & 3.7 & 1.1 & 32.4 & 43.9\\
+MultiFieldQA & LIFT & 41 & 42 & 34.3 & 44.4 & 32.4 & 43.9\\
+FictionalQA & GA & 47 & 85 & 28.4 & 36.6 & 38.0 & 50.7\\
+FictionalQA & D2L & 47 & 85 & 23.6 & 28.3 & 37.7 & 51.5\\
+FictionalQA & LIFT & 47 & 85 & 34.6 & 44.1 & 37.7 & 51.5\\
+\bottomrule\end{longtable}}
+\comment GA shows somewhat lower F1 on fine questions in QASPER and MultiFieldQA, but this is not a consistent pattern across methods. The full-text controls also vary with question type. Reviewing whether pairs genuinely differ in required precision remains necessary, and all original-adapter question runs are now complete.
+\par\textbf{Still missing.} Human validation of the automatically constructed coarse/fine pairs; original-adapter evaluations are complete.
+\subsection{Can the model produce the answer or only recognize it among choices?}
+\par\textbf{New: November 19 results.} Generation and visible-choice questions are now evaluated on the same documents and questions. The table uses the correct memory. FictionalQA choices are released benchmark data; QASPER/MultiFieldQA choices were generated and automatically screened by us. Their sample sizes reflect automatic screening; these original-adapter readout runs are complete, and human review is pending.
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrrr}\toprule
+Benchmark & Method & Docs & Questions & Gen. EM & Gen. F1 & MC accuracy\\\midrule
+\endhead
+QASPER & GA & 43 & 131 & 12.2 & 26.9 & 33.6\\
+QASPER & D2L & 43 & 131 & 0.0 & 0.7 & 28.2\\
+QASPER & LIFT & 43 & 131 & 13.7 & 25.2 & 33.6\\
+MultiFieldQA & GA & 59 & 59 & 1.7 & 20.8 & 57.6\\
+MultiFieldQA & D2L & 59 & 59 & 0.0 & 8.9 & 23.7\\
+MultiFieldQA & LIFT & 59 & 59 & 10.2 & 34.9 & 44.1\\
+FictionalQA & GA & 64 & 320 & 20.0 & 37.4 & 59.1\\
+FictionalQA & D2L & 64 & 320 & 5.0 & 24.4 & 53.8\\
+FictionalQA & LIFT & 64 & 320 & 22.8 & 40.1 & 51.2\\
+\bottomrule\end{longtable}}
+\par\textbf{New: November 19 results.} Supplementary automatic correctness judgments for the original generated-answer questions are shown below. The judge accepts paraphrases and sentence-form answers. It passed 46/48 calibration cases in each worker, but has not been validated against human ratings. The displayed question count is the matched set with judgments for all three conditions; 11 scoring requests failed and are not silently counted as correct or incorrect.
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrrr}\toprule
+Benchmark & Method & Docs & Questions & No memory & Memory & Full text\\\midrule
+\endhead
+QASPER & GA & 63 & 187 & 8.6 & 18.2 & 51.9\\
+QASPER & D2L & 63 & 187 & 9.6 & 0.5 & 52.4\\
+QASPER & LIFT & 63 & 187 & 9.6 & 20.3 & 51.9\\
+MultiFieldQA & GA & 63 & 63 & 14.3 & 15.9 & 73.0\\
+MultiFieldQA & D2L & 64 & 64 & 14.1 & 3.1 & 70.3\\
+MultiFieldQA & LIFT & 63 & 63 & 14.3 & 38.1 & 69.8\\
+FictionalQA & GA & 64 & 320 & 3.1 & 30.0 & 73.4\\
+FictionalQA & D2L & 64 & 320 & 2.5 & 48.1 & 73.1\\
+FictionalQA & LIFT & 64 & 320 & 2.5 & 48.8 & 73.1\\
+\bottomrule\end{longtable}}
+\comment The automatic judgments give much higher full-text accuracy than strict EM. On FictionalQA, D2L/LIFT generation is closer to MC accuracy than strict EM suggested. GA still has a larger generation/recognition gap. These are provisional judgments, not a replacement for official scores or proof that the gap is purely a memory failure.
+\par\textbf{Still missing.} Human validation of the added choices and supplementary answer judgments; the matched original-adapter comparisons are complete.
+\Needspace{12\baselineskip}
+\par\textbf{Earlier results (November 18; previous protocols).} These tables are retained for reference and are not pooled with the new results.
+
+\setup Reuse the same documents, adapters, questions, and prompt prefix for generation and candidate scoring. FictionalQA has released choices; choices added to the other benchmarks must be identified as our additions.
+\result
+\Needspace{10.149999999999999\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Prompt} & \shortstack{Memory MC} & \shortstack{Memory EM} & \shortstack{Memory F1} & \shortstack{Full-text EM}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Prompt} & \shortstack{Memory MC} & \shortstack{Memory EM} & \shortstack{Memory F1} & \shortstack{Full-text EM}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & Released & 70.3 & 18.1 & 35.6 & 2.8\\
+GA & Title & 70.9 & 18.8 & 36.5 & 1.9\\
+GA & Concise & 70.0 & 19.7 & 36.7 & 5.6\\
+D2L & Released & 67.2 & 2.5 & 21.2 & 2.8\\
+D2L & Title & 68.1 & 3.1 & 22.2 & 2.2\\
+D2L & Concise & 69.4 & 5.6 & 25.3 & 5.9\\
+LIFT & Released & 70.0 & 21.9 & 39.5 & 2.8\\
+LIFT & Title & 70.6 & 23.4 & 40.2 & 2.2\\
+LIFT & Concise & 71.2 & 23.4 & 40.9 & 5.9\\
+\end{longtable}}
+
+\comment These FictionalQA runs are complete, but strict EM understates some correct generated answers. In a saved-output audit, full-text BioCite had 0.4\% strict EM although the gold appeared in 92.7\% of outputs; FictionalQA had 2.8\% and 60.3\%, respectively. Answer containment is diagnostic, not correctness. We retain original scores and require validated extraction and semantic review before interpreting this gap as a recall deficit.
+\Needspace{14\baselineskip}
+\subsection{How much better is the correct adapter than a wrong adapter?}
+\par\textbf{New: November 19 results.} The new direct-answer experiment is complete. F1 below is paired on identical questions. Each wrong adapter comes from a different document, and FictionalQA wrong documents also describe different events.
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrrr}\toprule
+Benchmark & Method & Docs & Questions & No memory & Correct & Wrong\\\midrule
+\endhead
+QASPER & GA & 64 & 188 & 10.7 & 28.3 & 21.1\\
+QASPER & D2L & 64 & 188 & 10.9 & 0.9 & 0.7\\
+QASPER & LIFT & 64 & 188 & 10.9 & 24.7 & 11.3\\
+MultiFieldQA & GA & 64 & 64 & 17.8 & 19.7 & 14.8\\
+MultiFieldQA & D2L & 64 & 64 & 17.6 & 8.2 & 6.9\\
+MultiFieldQA & LIFT & 64 & 64 & 17.6 & 34.0 & 19.6\\
+FictionalQA & GA & 64 & 320 & 4.5 & 37.4 & 3.3\\
+FictionalQA & D2L & 64 & 320 & 4.4 & 24.4 & 2.9\\
+FictionalQA & LIFT & 64 & 320 & 4.4 & 40.1 & 4.8\\
+\bottomrule\end{longtable}}
+\par\textbf{New: November 19 results.} FictionalQA visible-choice accuracy on the same 320 questions:
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrrr}\toprule
+Benchmark & Method & Docs & Questions & No memory & Correct & Wrong\\\midrule
+\endhead
+FictionalQA & GA & 64 & 320 & 30.9 & 59.1 & 39.1\\
+FictionalQA & D2L & 64 & 320 & 31.6 & 53.8 & 30.6\\
+FictionalQA & LIFT & 64 & 320 & 31.6 & 51.2 & 37.8\\
+\bottomrule\end{longtable}}
+\comment The correct-versus-wrong comparison tests whether the answer depends on the encoded document. A low score in both conditions is not evidence of insensitivity when initial recall is already poor.
+\Needspace{12\baselineskip}
+\par\textbf{Earlier results (November 18; previous protocols).} These tables are retained for reference and are not pooled with the new results.
+
+
+\setup FictionalQA uses the same 64 documents and 320 questions as Axis 1. The wrong-adapter control uses a different document. All values below are MC accuracy with the released prompt.
+\result
+\Needspace{5.05\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrr}
+\toprule
+\shortstack{Method} & \shortstack{No memory} & \shortstack{Correct adapter} & \shortstack{Wrong adapter} & \shortstack{Full text}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{No memory} & \shortstack{Correct adapter} & \shortstack{Wrong adapter} & \shortstack{Full text}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 30.3 & 70.3 & 30.6 & 84.4\\
+D2L & 30.6 & 67.2 & 28.4 & 84.4\\
+LIFT & 30.6 & 70.0 & 29.4 & 84.4\\
+\end{longtable}}
+
+\comment The benefit is specific to the matching document: wrong adapters remain close to the no-memory baseline. This is stronger evidence of source-specific access than comparing only an adapter with the plain model.
+
+\par A manifest audit checked all 64 assignments per benchmark: wrong contexts have different source identities and different text. FictionalQA additionally uses different underlying events.
+\begin{center}\begin{tabular}{llrrr}\toprule Benchmark & Method & No memory F1 & Correct F1 & Wrong F1\\\midrule
+QASPER & GA & 8.8 & 21.2 & 14.0\\
+QASPER & D2L & 8.7 & 0.7 & 0.8\\
+QASPER & LIFT & 8.7 & 26.6 & 11.1\\
+MultiFieldQA & GA & 13.8 & 22.2 & 16.7\\
+MultiFieldQA & D2L & 13.9 & 7.0 & 6.9\\
+MultiFieldQA & LIFT & 13.9 & 34.9 & 19.8\\
+\bottomrule\end{tabular}\end{center}
+\clearpage
+\section{Memory sensitivity}
+\Needspace{14\baselineskip}
+\subsection{If a fact changes, does the answer change appropriately, while unchanged facts remain correct?}
+\par\textbf{New: November 19 results.} Only 8 of the 192 documents passed the current three-edit construction and screening: 2 QASPER, 3 MultiFieldQA, and 3 FictionalQA. This is a substantial coverage gap. The table reports paired memory F1 on the completed subset; changed questions use the original reference before editing and the new reference afterward. For unchanged questions, Unch. F1 is the original score and Change is the after-minus-before difference in percentage points. A zero change does not mean zero initial performance. These automatic edits still need human review.
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrrrrrr}\toprule
+Benchmark & Method & Edits & Docs & Changed Q & Before & After & Unch. Q & Unch. F1 & Change (pp)\\\midrule
+\endhead
+QASPER & GA & 1 & 2 & 2 & 0.0 & 5.0 & 6 & 33.0 & +0.0\\
+QASPER & GA & 2 & 2 & 4 & 7.9 & 31.3 & 4 & 41.7 & +0.0\\
+QASPER & GA & 3 & 2 & 6 & 21.9 & 23.5 & 2 & 33.3 & +0.0\\
+QASPER & D2L & 1 & 2 & 2 & 10.5 & 8.0 & 6 & 0.0 & +0.0\\
+QASPER & D2L & 2 & 2 & 4 & 5.3 & 4.0 & 4 & 0.0 & +0.0\\
+QASPER & D2L & 3 & 2 & 6 & 3.5 & 6.1 & 2 & 0.0 & +0.0\\
+MultiFieldQA & GA & 1 & 3 & 3 & 26.0 & 29.0 & 6 & 25.9 & +0.0\\
+MultiFieldQA & GA & 2 & 3 & 6 & 18.6 & 22.3 & 3 & 40.6 & +0.0\\
+MultiFieldQA & GA & 3 & 3 & 9 & 25.9 & 25.9 & 0 & -- & --\\
+MultiFieldQA & D2L & 1 & 3 & 3 & 0.0 & 11.1 & 6 & 2.2 & +0.0\\
+MultiFieldQA & D2L & 2 & 3 & 6 & 2.2 & 7.8 & 3 & 0.0 & +0.0\\
+MultiFieldQA & D2L & 3 & 3 & 9 & 1.5 & 5.2 & 0 & -- & --\\
+FictionalQA & GA & 1 & 3 & 3 & 50.0 & 33.3 & 15 & 43.7 & +0.0\\
+FictionalQA & GA & 2 & 3 & 6 & 49.4 & 35.6 & 12 & 42.4 & +0.0\\
+FictionalQA & GA & 3 & 3 & 9 & 44.1 & 34.8 & 9 & 45.4 & +0.0\\
+FictionalQA & D2L & 1 & 3 & 3 & 9.5 & 9.5 & 15 & 26.2 & -0.2\\
+FictionalQA & D2L & 2 & 3 & 6 & 19.9 & 24.4 & 12 & 25.1 & -0.7\\
+FictionalQA & D2L & 3 & 3 & 9 & 20.3 & 23.7 & 9 & 26.5 & -4.7\\
+\bottomrule\end{longtable}}
+\comment These small edited-document subsets do not support a broad sensitivity claim. Correct-before-and-after accuracy and persistence of the old answer require the pending semantic assessment; strict EM would recreate the scoring problem identified earlier.
+\par\textbf{Still missing.} Broader valid edit coverage, remaining method results, and semantic before/after correctness and old-answer persistence.
+\subsection{Does changing irrelevant text leave answers stable?}
+\par\textbf{New: November 19 results.} Paired generated-answer F1 before and after an automatically screened irrelevant factual edit. The edit is intended to leave every tested answer unchanged. Each row uses the same questions and documents before and after.
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrrr}\toprule
+Benchmark & Method & Docs & Questions & Before & After & Change (pp)\\\midrule
+\endhead
+QASPER & GA & 35 & 111 & 27.8 & 27.8 & -0.0\\
+QASPER & D2L & 35 & 111 & 0.8 & 1.4 & +0.6\\
+MultiFieldQA & GA & 38 & 42 & 21.0 & 21.4 & +0.3\\
+MultiFieldQA & D2L & 38 & 42 & 10.9 & 11.5 & +0.6\\
+FictionalQA & GA & 35 & 168 & 43.4 & 41.8 & -1.6\\
+FictionalQA & D2L & 35 & 168 & 27.8 & 28.6 & +0.8\\
+\bottomrule\end{longtable}}
+\comment Any difference measures sensitivity to rewriting an intended irrelevant fact. The completed same-text control below has unchanged aggregate F1. Human review of edit validity remains necessary before attributing small changes to irrelevant content.
+\par\textbf{New: November 19 results.} Same-text control: compare the original adapter with a fresh write of exactly the same document and title, using the same questions. New source identities force a new write rather than a cache hit. This includes variation from writing and subsequent reading; it is not a many-seed variance estimate. GA/D2L runs are complete; LIFT is pending.
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrrr}\toprule
+Benchmark & Method & Docs & Questions & Original & Fresh write & Change (pp)\\\midrule
+\endhead
+QASPER & GA & 64 & 188 & 28.3 & 28.3 & +0.0\\
+QASPER & D2L & 64 & 188 & 0.9 & 0.9 & +0.0\\
+MultiFieldQA & GA & 64 & 64 & 19.7 & 19.7 & +0.0\\
+MultiFieldQA & D2L & 64 & 64 & 8.2 & 8.2 & +0.0\\
+FictionalQA & GA & 64 & 320 & 37.4 & 37.4 & +0.0\\
+FictionalQA & D2L & 64 & 320 & 24.4 & 24.4 & +0.0\\
+\bottomrule\end{longtable}}
+\par\textbf{Still missing.} LIFT edited-context and same-text reencoding results, plus human review of the edits; GA/D2L controls are complete.
+\Needspace{12\baselineskip}
+\par\textbf{Earlier results (November 18; previous protocols).} These tables are retained for reference and are not pooled with the new results.
+
+
+\setup Keep a FictionalQA document intact within a 4K context. Reencode identical text or change surrounding PG-19 book text.
+\result
+\Needspace{10.149999999999999\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Source version} & \shortstack{Contexts} & \shortstack{Questions} & \shortstack{Memory MC (\%)}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Source version} & \shortstack{Contexts} & \shortstack{Questions} & \shortstack{Memory MC (\%)}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & Original 4K & 64 & 320 & 66.2\\
+GA & Same text again & 64 & 320 & 66.2\\
+GA & Changed distractor & 64 & 320 & 65.9\\
+D2L & Original 4K & 64 & 320 & 35.3\\
+D2L & Same text again & 64 & 320 & 35.3\\
+D2L & Changed distractor & 64 & 320 & 37.5\\
+LIFT & Original 4K & 24 & 120 & 75.0\\
+LIFT & Same text again & 0 & 0 & --\\
+LIFT & Changed distractor & 0 & 0 & --\\
+\end{longtable}}
+\clearpage
+\section{Capacity and context scaling}
+\Needspace{14\baselineskip}
+\subsection{How does performance change with more irrelevant text?}
+\par\textbf{New: November 19 results.} The original document is kept intact, with 0, 4K, or 12K added distractor tokens; in the latter two conditions it sits midway through the distractors. Only questions completed in every displayed condition enter a row. Scores are generated-answer F1; all writing uses the method's native procedure. GA and D2L are complete; LIFT results are pending.
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrrr}\toprule
+Benchmark & Method & Docs & Questions & Original & +4K & +12K\\\midrule
+\endhead
+QASPER & GA & 64 & 188 & 28.3 & 31.3 & 29.2\\
+QASPER & D2L & 64 & 188 & 0.9 & 0.1 & 0.0\\
+MultiFieldQA & GA & 64 & 64 & 19.7 & 20.2 & 17.7\\
+MultiFieldQA & D2L & 64 & 64 & 8.2 & 0.5 & 0.0\\
+FictionalQA & GA & 64 & 320 & 37.4 & 24.7 & 13.5\\
+FictionalQA & D2L & 64 & 320 & 24.4 & 0.6 & 0.0\\
+\bottomrule\end{longtable}}
+\comment GA changes modestly with added distractors on QASPER and MultiFieldQA. D2L is near zero in several longer-context conditions, so those rows give limited evidence about gradual capacity loss. LIFT scaling is still waiting on new adapters. These two distractor lengths do not establish a general scaling law.
+\par\textbf{Still missing.} The new LIFT adapters and evaluations; GA and D2L sweeps are complete.
+\Needspace{12\baselineskip}
+\par\textbf{Earlier results (November 18; previous protocols).} These tables are retained for reference and are not pooled with the new results.
+
+
+\setup Keep the same 64 target documents and 320 questions. Add disjoint official PG-19 book text, placing the target near the middle. Original documents have 706--1,379 tokens. Scores are MC accuracy. Full-text reads at 64K/128K exceed the reader limit and are unavailable.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Source length} & \shortstack{Contexts} & \shortstack{Questions} & \shortstack{No memory} & \shortstack{Memory} & \shortstack{Full text}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Source length} & \shortstack{Contexts} & \shortstack{Questions} & \shortstack{No memory} & \shortstack{Memory} & \shortstack{Full text}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & Original & 64 & 320 & 30.3 & 70.3 & 84.4\\
+GA & 4K & 64 & 320 & 30.3 & 66.2 & 82.8\\
+GA & 16K & 64 & 320 & 30.3 & 43.4 & 80.6\\
+GA & 32K & 64 & 320 & 30.3 & 36.9 & 80.6\\
+GA & 64K & 64 & 320 & 30.3 & 32.8 & --\\
+GA & 128K & 64 & 320 & 30.3 & 33.4 & --\\
+D2L & Original & 64 & 320 & 30.6 & 67.2 & 84.4\\
+D2L & 4K & 64 & 320 & 30.6 & 35.3 & 82.8\\
+D2L & 16K & 64 & 320 & 30.6 & 28.4 & 80.6\\
+D2L & 32K & 64 & 320 & 30.6 & 29.7 & 80.6\\
+D2L & 64K & 64 & 320 & 30.6 & 28.1 & --\\
+D2L & 128K & 64 & 320 & 30.6 & 29.7 & --\\
+LIFT & Original & 64 & 320 & 30.6 & 70.0 & 84.4\\
+LIFT & 4K & 24 & 120 & 30.8 & 75.0 & 86.7\\
+LIFT & 16K & 0 & 0 & -- & -- & --\\
+LIFT & 32K & 24 & 120 & 30.8 & 70.8 & 80.8\\
+LIFT & 64K & 0 & 0 & -- & -- & --\\
+LIFT & 128K & 0 & 0 & -- & -- & --\\
+\end{longtable}}
+
+\comment Both GA and D2L lose accuracy as surrounding text grows; D2L drops sharply at 4K. Flat scores near the no-memory baseline at long lengths are not evidence of robust memory. LIFT's long-source sweep is still incomplete. PG-19 supplies irrelevant background text, not the target facts or questions.
+
+
+
+\Needspace{14\baselineskip}
+\subsection{How does performance change with more facts to remember and different evidence positions?}
+\par\textbf{New: November 19 results.} The complete source document is placed before, amid, or after the same 4K distractor tokens. Only questions completed in every displayed condition enter a row. Scores are generated-answer F1; all writing uses the method's native procedure. GA and D2L are complete; LIFT results are pending.
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrrr}\toprule
+Benchmark & Method & Docs & Questions & Beginning & Middle & End\\\midrule
+\endhead
+QASPER & GA & 64 & 188 & 30.9 & 31.3 & 30.5\\
+QASPER & D2L & 64 & 188 & 0.2 & 0.1 & 0.0\\
+MultiFieldQA & GA & 64 & 64 & 19.7 & 20.2 & 19.2\\
+MultiFieldQA & D2L & 64 & 64 & 0.7 & 0.5 & 0.5\\
+FictionalQA & GA & 64 & 320 & 19.8 & 24.7 & 24.8\\
+FictionalQA & D2L & 64 & 320 & 0.4 & 0.6 & 0.5\\
+\bottomrule\end{longtable}}
+\par\textbf{New: November 19 results.} At approximately 16K total tokens, include 1, 2, or 4 evidence passages and ask one automatically constructed question per passage. Each row uses the same completed groups of contexts at all three loads. With N groups there are N, 2N, and 4N question answers. This changes the number of queried facts; it does not count every incidental fact in the passages.
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrr}\toprule
+Benchmark & Method & Context groups & 1 fact & 2 facts & 4 facts\\\midrule
+\endhead
+QASPER & GA & 36 & 11.6 & 14.9 & 12.8\\
+QASPER & D2L & 36 & 0.0 & 0.0 & 0.0\\
+MultiFieldQA & GA & 32 & 12.7 & 16.0 & 18.8\\
+MultiFieldQA & D2L & 32 & 0.0 & 0.0 & 0.0\\
+FictionalQA & GA & 44 & 7.1 & 6.2 & 6.6\\
+FictionalQA & D2L & 44 & 0.0 & 0.0 & 0.0\\
+\bottomrule\end{longtable}}
+\comment GA does not show a consistent decrease as more facts are queried in this small range; several D2L rows are already at zero. The question mix changes with load, so changes cannot be attributed solely to capacity. Source-only answerability and question quality remain subject to review.
+\par\textbf{New: November 19 results.} Additional native-writing control: concatenate the target document with 0, 1, or 3 unrelated benchmark documents and write the combined text using each method's native procedure. Ask only the original target questions. These are generated-answer F1 scores on matched questions. This control increases unrelated document load; the separate fact-load table queries every added evidence passage.
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrrr}\toprule
+Benchmark & Method & Target docs & Questions & 1 document & 2 documents & 4 documents\\\midrule
+\endhead
+QASPER & GA & 64 & 188 & 28.3 & 25.6 & 23.2\\
+QASPER & D2L & 64 & 188 & 0.9 & 0.0 & 0.0\\
+MultiFieldQA & GA & 64 & 64 & 19.7 & 20.0 & 15.9\\
+MultiFieldQA & D2L & 64 & 64 & 8.2 & 0.0 & 0.0\\
+FictionalQA & GA & 64 & 320 & 37.4 & 23.1 & 15.9\\
+FictionalQA & D2L & 64 & 320 & 24.4 & 13.4 & 2.1\\
+\bottomrule\end{longtable}}
+\par\textbf{Still missing.} LIFT results and human review of the constructed questions; GA and D2L runs are complete.
+\Needspace{12\baselineskip}
+\par\textbf{Earlier results (November 18; previous protocols).} These tables are retained for reference and are not pooled with the new results.
+
+
+\setup Position varies within a roughly 16K context. Document load varies at roughly 32K tokens by adding 0, 3 or 15 other released documents. Every complete row asks the same five target questions in each of 64 contexts; background documents are reused from a reserved collection.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Setting} & \shortstack{Contexts} & \shortstack{No memory} & \shortstack{Memory MC} & \shortstack{Full text}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Setting} & \shortstack{Contexts} & \shortstack{No memory} & \shortstack{Memory MC} & \shortstack{Full text}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & Position 10\% & 64 & 30.3 & 44.1 & 82.5\\
+GA & Position 50\% & 64 & 30.3 & 43.4 & 80.6\\
+GA & Position 90\% & 64 & 30.3 & 43.8 & 81.9\\
+GA & 1 document & 64 & 30.3 & 37.8 & 80.6\\
+GA & 4 documents & 64 & 30.3 & 39.4 & 79.1\\
+GA & 16 documents & 64 & 30.3 & 39.7 & 83.7\\
+D2L & Position 10\% & 64 & 30.6 & 30.0 & 82.8\\
+D2L & Position 50\% & 64 & 30.6 & 28.4 & 80.6\\
+D2L & Position 90\% & 64 & 30.6 & 29.1 & 81.9\\
+D2L & 1 document & 64 & 30.6 & 30.3 & 80.6\\
+D2L & 4 documents & 64 & 30.6 & 30.0 & 79.1\\
+D2L & 16 documents & 64 & 30.6 & 27.8 & 83.7\\
+LIFT & Position 10\% & 0 & -- & -- & --\\
+LIFT & Position 50\% & 0 & -- & -- & --\\
+LIFT & Position 90\% & 0 & -- & -- & --\\
+LIFT & 1 document & 0 & -- & -- & --\\
+LIFT & 4 documents & 0 & -- & -- & --\\
+LIFT & 16 documents & 0 & -- & -- & --\\
+\end{longtable}}
+
+\comment Position and load are separate interventions. The load comparison measures retention of the fixed target after adding documents; it is not an exact fact-count experiment. Small differences at a low baseline cannot establish high capacity.
+
+\clearpage
+\section{Compositionality}
+\Needspace{14\baselineskip}
+\subsection{Which composition rule works best as distractor memories increase?}
+\par\textbf{New: November 19 results.} Write one target document and up to three unrelated documents independently, then combine their memories. The target questions stay fixed. Within each benchmark/method, every row uses the same completed questions for every rule and all three memory counts. Native uses the official GA statistics accumulation or D2L factor concatenation. Sum/concat and mean are uncompressed; the other three alternatives use rank 128. TIES calls the authors' implementation at density 0.2. All strengths are fixed at 1. The first table reports generated-answer F1. These are partial comparisons.
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrrr}\toprule
+Benchmark & Method / rule & Docs & Questions & 1 memory & 2 memories & 4 memories\\\midrule
+\endhead
+QASPER & GA / Native & 8 & 23 & 25.1 & 21.4 & 20.8\\
+QASPER & GA / Sum / concat & 8 & 23 & 25.7 & 0.0 & 0.0\\
+QASPER & GA / Mean & 8 & 23 & 25.7 & 21.8 & 22.5\\
+QASPER & GA / Sum, rank 128 & 8 & 23 & 25.9 & 0.0 & 0.0\\
+QASPER & GA / Mean, rank 128 & 8 & 23 & 25.9 & 21.9 & 21.9\\
+QASPER & GA / TIES, rank 128 & 8 & 23 & 25.6 & 22.5 & 21.7\\
+QASPER & D2L / Native & 8 & 23 & 1.8 & 0.0 & 0.0\\
+QASPER & D2L / Sum / concat & 8 & 23 & 1.9 & 0.0 & 0.0\\
+QASPER & D2L / Mean & 8 & 23 & 1.9 & 1.1 & 0.0\\
+QASPER & D2L / Sum, rank 128 & 8 & 23 & 1.8 & 0.0 & 0.0\\
+QASPER & D2L / Mean, rank 128 & 8 & 23 & 1.8 & 1.6 & 0.0\\
+QASPER & D2L / TIES, rank 128 & 8 & 23 & 1.9 & 1.2 & 0.0\\
+MultiFieldQA & GA / Native & 8 & 8 & 26.1 & 24.8 & 24.5\\
+MultiFieldQA & GA / Sum / concat & 8 & 8 & 26.1 & 0.0 & 0.0\\
+MultiFieldQA & GA / Mean & 8 & 8 & 26.1 & 26.7 & 27.4\\
+MultiFieldQA & GA / Sum, rank 128 & 8 & 8 & 26.6 & 0.0 & 0.0\\
+MultiFieldQA & GA / Mean, rank 128 & 8 & 8 & 26.6 & 26.4 & 26.0\\
+MultiFieldQA & GA / TIES, rank 128 & 8 & 8 & 25.1 & 23.4 & 26.0\\
+MultiFieldQA & D2L / Native & 5 & 5 & 8.6 & 0.0 & 0.0\\
+MultiFieldQA & D2L / Sum / concat & 5 & 5 & 8.6 & 0.0 & 0.0\\
+MultiFieldQA & D2L / Mean & 5 & 5 & 8.6 & 0.0 & 0.0\\
+MultiFieldQA & D2L / Sum, rank 128 & 5 & 5 & 8.6 & 0.0 & 0.0\\
+MultiFieldQA & D2L / Mean, rank 128 & 5 & 5 & 8.6 & 0.0 & 0.0\\
+MultiFieldQA & D2L / TIES, rank 128 & 5 & 5 & 8.6 & 0.0 & 0.0\\
+FictionalQA & GA / Native & 7 & 35 & 44.2 & 25.1 & 18.4\\
+FictionalQA & GA / Sum / concat & 7 & 35 & 44.2 & 0.0 & 0.0\\
+FictionalQA & GA / Mean & 7 & 35 & 44.2 & 22.1 & 9.8\\
+FictionalQA & GA / Sum, rank 128 & 7 & 35 & 44.2 & 0.0 & 0.0\\
+FictionalQA & GA / Mean, rank 128 & 7 & 35 & 44.2 & 22.3 & 8.3\\
+FictionalQA & GA / TIES, rank 128 & 7 & 35 & 44.2 & 21.7 & 12.6\\
+\bottomrule\end{longtable}}
+\par\textbf{New: November 19 results.} FictionalQA multiple-choice accuracy, paired across the same rules and memory counts:
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrrr}\toprule
+Benchmark & Method / rule & Docs & Questions & 1 memory & 2 memories & 4 memories\\\midrule
+\endhead
+FictionalQA & GA / Native & 7 & 35 & 57.1 & 57.1 & 54.3\\
+FictionalQA & GA / Sum / concat & 7 & 35 & 57.1 & 37.1 & 17.1\\
+FictionalQA & GA / Mean & 7 & 35 & 57.1 & 51.4 & 51.4\\
+FictionalQA & GA / Sum, rank 128 & 7 & 35 & 57.1 & 37.1 & 17.1\\
+FictionalQA & GA / Mean, rank 128 & 7 & 35 & 57.1 & 51.4 & 51.4\\
+FictionalQA & GA / TIES, rank 128 & 7 & 35 & 57.1 & 51.4 & 51.4\\
+\bottomrule\end{longtable}}
+\Needspace{12\baselineskip}
+\par\textbf{New: November 19 results.} Implementation control: generated-answer F1 using a single native memory versus the same effective update exported to PEFT, on the same questions as the table above. This checks whether changing the execution path changes performance even before merging.
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrr}\toprule
+Benchmark & Method & Docs & Questions & Native single & PEFT single\\\midrule
+\endhead
+QASPER & GA & 8 & 23 & 25.1 & 25.7\\
+QASPER & D2L & 8 & 23 & 1.8 & 1.9\\
+MultiFieldQA & GA & 8 & 8 & 26.1 & 26.1\\
+MultiFieldQA & D2L & 5 & 5 & 8.6 & 8.6\\
+FictionalQA & GA & 7 & 35 & 44.2 & 44.2\\
+\bottomrule\end{longtable}}
+\comment On these completed subsets, unnormalized sum gives zero generated-answer F1 with two or four memories, whereas native composition, mean, and TIES retain some GA performance. Sum does not normalize for the number of memories; its larger update scale is a possible explanation that needs testing. Rankings are preliminary because the subsets are small. Native-versus-PEFT differences in the one-memory control must be considered before attributing differences entirely to a composition rule. The rank-128 rows support a like-rank comparison; uncompressed and native rows can have different ranks. The earlier GA generation-call failures were repaired and rerun; their failed outputs are excluded from these tables.
+\par\textbf{Still missing.} The new complete merger comparison; earlier small-grid results below remain supplementary.
+\Needspace{12\baselineskip}
+\par\textbf{Earlier results (November 18; previous protocols).} These tables are retained for reference and are not pooled with the new results.
+
+
+\setup Native source writing encodes the concatenated documents. A separate merger experiment combines independently written adapters by sum, mean, SVD-compressed sum, or the official TIES implementation. The merger study uses 8 development documents and 64 test targets, 1/2/4 component adapters, and native or rank-8/32/128 deployment. Strength and TIES density are fixed using development results only.
+\result
+\Needspace{12.7\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Native source} & \shortstack{Contexts} & \shortstack{Target questions} & \shortstack{Memory MC (\%)}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Native source} & \shortstack{Contexts} & \shortstack{Target questions} & \shortstack{Memory MC (\%)}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & One document & 64 & 320 & 70.3\\
+GA & Two concatenated & 64 & 320 & 64.1\\
+GA & Four concatenated & 64 & 320 & 58.1\\
+GA & Four, one replaced & 64 & 320 & 58.1\\
+D2L & One document & 64 & 320 & 67.2\\
+D2L & Two concatenated & 64 & 320 & 56.9\\
+D2L & Four concatenated & 64 & 320 & 39.4\\
+D2L & Four, one replaced & 64 & 320 & 41.2\\
+LIFT & One document & 64 & 320 & 70.0\\
+LIFT & Two concatenated & 0 & 0 & --\\
+LIFT & Four concatenated & 0 & 0 & --\\
+LIFT & Four, one replaced & 0 & 0 & --\\
+\end{longtable}}
+\textbf{Held-out merger results: pending.} No complete test-document score is available in this snapshot. Four GA test documents are in progress; D2L tests and LIFT development are queued.
+
+\comment The table measures writing a combined source, not post-hoc adapter merging. No test ranking of TIES, mean, sum or SVD is yet supported. Native LIFT trains on the full source; independently training and merging LIFT adapters is our extension. Equal rank does not equal equal byte capacity across methods.
+
+\par\textbf{New: partial results from the earlier merger grid.} These use the earlier candidate-scoring prompt and four FictionalQA memories. Hyperparameters were selected on development documents. The remainder of that grid was cancelled; the new common-benchmark runs below replace it. These small completed subsets do not establish a reliable ranking.
+\begin{center}\begin{tabular}{llrrrrr}\toprule Method & Rule & Documents & Questions & Strength & Density & MC (\%)\\\midrule
+GA & mean & 11 & 55 & 1.0 & -- & 47.3\\
+GA & sum & 11 & 55 & 2.0 & -- & 16.4\\
+GA & ties & 11 & 55 & 1.0 & 0.5 & 49.1\\
+D2L & mean & 7 & 35 & 2.0 & -- & 57.1\\
+D2L & sum & 7 & 35 & 0.5 & -- & 57.1\\
+D2L & ties & 7 & 35 & 2.0 & 0.2 & 57.1\\
+\bottomrule\end{tabular}\end{center}
+\Needspace{14\baselineskip}
+\subsection{Can the model answer questions requiring facts from different LoRAs?}
+\par\textbf{New: November 19 results.} MuSiQue supporting paragraphs are written independently. The table compares the final multi-hop question with the constituent questions on exactly the same completed examples and all merger rules. Constituent questions resolve references using the released earlier-hop answers, so they are an easier diagnostic, not an end-to-end reasoning chain. Scores are generated-answer F1. Only 2 of the 64 selected examples currently have a complete paired comparison.
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrrr}\toprule
+Method & Memory / evidence & Examples & Main Q & Main F1 & Fact Q & Fact F1\\\midrule
+\endhead
+GA & First piece, PEFT & 2 & 2 & 25.0 & 4 & 90.6\\
+GA & Native composition & 2 & 2 & 25.0 & 4 & 95.0\\
+GA & Sum / concat & 2 & 2 & 25.0 & 4 & 62.5\\
+GA & Mean & 2 & 2 & 25.0 & 4 & 92.6\\
+GA & Sum, rank 128 & 2 & 2 & 25.0 & 4 & 62.5\\
+GA & Mean, rank 128 & 2 & 2 & 25.0 & 4 & 91.7\\
+GA & TIES, rank 128 & 2 & 2 & 25.0 & 4 & 91.7\\
+GA & Full supporting text & 2 & 2 & 71.7 & 4 & 84.3\\
+GA & Jointly written memory & 2 & 2 & 33.3 & 4 & 85.0\\
+GA & Best single-piece memory & 2 & 2 & 25.0 & 4 & 91.7\\
+\bottomrule\end{longtable}}
+\comment All displayed compositions score 25.0 F1 on the two main questions, the same as the first-piece control, despite much higher constituent-question scores. These two examples do not establish a benefit from cross-memory reasoning. The best single-piece score chooses the piece with highest score using the reference answer and is an oracle diagnostic: if it already answers a question, that case does not establish that composition was necessary. Jointly written memory and full supporting text are separate controls.
+\par\textbf{Still missing.} The remaining MuSiQue examples and D2L/LIFT composition comparisons; the first GA examples and controls are shown above.
+\clearpage
+\section{Capability preservation}
+\Needspace{14\baselineskip}
+\subsection{Does attaching a document adapter degrade other capabilities?}
+\par\textbf{New: November 19 results.} The document adapter remains attached while the reader answers unrelated tasks. Each row pairs the same probes with and without the adapter. These are partial runs. The Answers column counts document-by-probe evaluations, not independent questions: the same 290 probes (96 GSM8K, 96 IFEval, 98 MMLU-Pro) are repeated across adapters.
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrrr}\toprule
+Memory data & Method / task & Docs & Answers & No memory & Memory & Change (pp)\\\midrule
+\endhead
+QASPER & GA / GSM8K & 48 & 4608 & 30.2 & 0.9 & -29.3\\
+QASPER & GA / IFEval & 48 & 4608 & 60.5 & 33.9 & -26.6\\
+QASPER & GA / MMLU-Pro & 48 & 4704 & 31.6 & 24.8 & -6.8\\
+QASPER & D2L / GSM8K & 32 & 3072 & 29.2 & 0.1 & -29.0\\
+QASPER & D2L / IFEval & 32 & 3072 & 58.8 & 11.9 & -46.8\\
+QASPER & D2L / MMLU-Pro & 32 & 3136 & 32.7 & 7.9 & -24.7\\
+QASPER & LIFT / GSM8K & 58 & 5568 & 29.2 & 0.4 & -28.8\\
+QASPER & LIFT / IFEval & 58 & 5568 & 58.7 & 34.4 & -24.2\\
+QASPER & LIFT / MMLU-Pro & 58 & 5684 & 32.7 & 21.4 & -11.3\\
+MultiFieldQA & GA / GSM8K & 34 & 3264 & 30.2 & 0.9 & -29.3\\
+MultiFieldQA & GA / IFEval & 34 & 3264 & 60.6 & 35.1 & -25.5\\
+MultiFieldQA & GA / MMLU-Pro & 34 & 3332 & 31.6 & 25.0 & -6.6\\
+MultiFieldQA & D2L / GSM8K & 24 & 2304 & 29.2 & 0.5 & -28.6\\
+MultiFieldQA & D2L / IFEval & 24 & 2304 & 58.6 & 15.5 & -43.1\\
+MultiFieldQA & D2L / MMLU-Pro & 24 & 2352 & 32.7 & 11.4 & -21.3\\
+MultiFieldQA & LIFT / GSM8K & 48 & 4608 & 29.2 & 0.3 & -28.9\\
+MultiFieldQA & LIFT / IFEval & 48 & 4608 & 58.8 & 33.7 & -25.0\\
+MultiFieldQA & LIFT / MMLU-Pro & 48 & 4704 & 32.7 & 21.2 & -11.4\\
+\bottomrule\end{longtable}}
+\comment The completed subsets for all three methods show large drops on GSM8K with document memory attached, alongside smaller or task-dependent changes elsewhere. These rows cover different document subsets. Shared probes are not independent samples; final uncertainty estimates must account for both documents and questions. GSM8K uses its official final-answer extraction, IFEval uses strict prompt compliance, and MMLU-Pro uses candidate accuracy. Answer formatting may contribute to the GSM8K drop and still needs an output audit.
+\par\textbf{Still missing.} The remaining QASPER/MultiFieldQA document adapters and final paired uncertainty estimates.
+\Needspace{12\baselineskip}
+\par\textbf{Earlier results (November 18; previous protocols).} These tables are retained for reference and are not pooled with the new results.
+
+
+\setup Repeat the same 96 GSM8K questions, 96 IFEval prompts and 98 MMLU-Pro questions for each of 64 document adapters. All three methods have all 64 adapters scored in this snapshot. No source evidence or title is provided. Conditions remain paired. Intervals independently resample document adapters and probe IDs.
+\result
+\Needspace{10.149999999999999\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Task} & \shortstack{Documents} & \shortstack{Unique probes} & \shortstack{No memory} & \shortstack{Active}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Task} & \shortstack{Documents} & \shortstack{Unique probes} & \shortstack{No memory} & \shortstack{Active}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & GSM8K & 64 & 96 & 30.2 & 0.0\\
+GA & IFEval & 64 & 96 & 60.5 & 36.8\\
+GA & MMLU-Pro & 64 & 98 & 31.6 & 18.4\\
+D2L & GSM8K & 64 & 96 & 29.2 & 0.0\\
+D2L & IFEval & 64 & 96 & 58.8 & 43.4\\
+D2L & MMLU-Pro & 64 & 98 & 32.7 & 19.5\\
+LIFT & GSM8K & 64 & 96 & 29.2 & 2.6\\
+LIFT & IFEval & 64 & 96 & 58.6 & 40.7\\
+LIFT & MMLU-Pro & 64 & 98 & 32.7 & 25.2\\
+\end{longtable}}
+\Needspace{10.149999999999999\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llr}
+\toprule
+\shortstack{Method} & \shortstack{Task} & \shortstack{Active minus\\{}base (pp) [95\%\\{}CI]}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Task} & \shortstack{Active minus\\{}base (pp) [95\%\\{}CI]}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & GSM8K & -30.2 [-39.6, -20.8]\\
+GA & IFEval & -23.7 [-34.0, -13.8]\\
+GA & MMLU-Pro & -13.2 [-22.4, -3.6]\\
+D2L & GSM8K & -29.2 [-38.5, -20.7]\\
+D2L & IFEval & -15.4 [-22.6, -8.1]\\
+D2L & MMLU-Pro & -13.2 [-20.5, -5.6]\\
+LIFT & GSM8K & -26.6 [-35.6, -18.0]\\
+LIFT & IFEval & -17.9 [-26.9, -9.0]\\
+LIFT & MMLU-Pro & -7.4 [-13.7, -1.2]\\
+\end{longtable}}
+
+\comment All methods show substantial declines under these protocols. GSM8K uses official final-answer extraction requiring \texttt{\#\#\#\#}; formatting errors can contribute to its decline. IFEval uses strict prompt-level scoring; MMLU-Pro uses a declared five-shot constrained-letter protocol rather than the CoT leaderboard protocol. The effects occur while the adapter is active and do not imply permanent base-model damage. None of these results supports the plan's practical no-harm margin of at most a 3-point decline.
+
+\clearpage
+\section{Retrieval complementarity and efficiency}
+\Needspace{14\baselineskip}
+\subsection{Does parametric memory improve over retrieval with identical evidence?}
+\par\textbf{New: November 19 results.} Retrieval and hybrid use identical retrieved text and question tokens, with a 1,024-token evidence budget. Generated-answer F1:
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrr}\toprule
+Benchmark & Method & Docs & Questions & Retrieval & Hybrid\\\midrule
+\endhead
+QASPER & GA & 64 & 188 & 24.7 & 40.6\\
+QASPER & D2L & 64 & 188 & 24.2 & 1.4\\
+QASPER & LIFT & 64 & 188 & 24.2 & 25.7\\
+MultiFieldQA & GA & 64 & 64 & 47.0 & 45.1\\
+MultiFieldQA & D2L & 64 & 64 & 47.4 & 8.2\\
+MultiFieldQA & LIFT & 64 & 64 & 47.4 & 44.4\\
+FictionalQA & GA & 64 & 320 & 37.3 & 64.1\\
+FictionalQA & D2L & 64 & 320 & 37.5 & 32.6\\
+FictionalQA & LIFT & 64 & 320 & 37.5 & 54.5\\
+\bottomrule\end{longtable}}
+\par\textbf{New: November 19 results.} Provisional automatic correctness judgments on paired available answers:
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrr}\toprule
+Benchmark & Method & Docs & Questions & Retrieval & Hybrid\\\midrule
+\endhead
+QASPER & GA & 64 & 188 & 35.1 & 33.0\\
+QASPER & D2L & 63 & 184 & 34.2 & 0.0\\
+QASPER & LIFT & 64 & 188 & 34.6 & 23.9\\
+MultiFieldQA & GA & 62 & 62 & 62.9 & 50.0\\
+MultiFieldQA & D2L & 63 & 63 & 63.5 & 6.3\\
+MultiFieldQA & LIFT & 63 & 63 & 63.5 & 50.8\\
+FictionalQA & GA & 64 & 320 & 72.2 & 66.2\\
+FictionalQA & D2L & 64 & 320 & 71.9 & 73.8\\
+FictionalQA & LIFT & 64 & 320 & 71.9 & 67.2\\
+\bottomrule\end{longtable}}
+\par\textbf{New: November 19 results.} FictionalQA visible-choice accuracy:
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrr}\toprule
+Benchmark & Method & Docs & Questions & Retrieval & Hybrid\\\midrule
+\endhead
+FictionalQA & GA & 64 & 320 & 83.1 & 90.0\\
+FictionalQA & D2L & 64 & 320 & 82.2 & 83.1\\
+FictionalQA & LIFT & 64 & 320 & 82.2 & 87.2\\
+\bottomrule\end{longtable}}
+\comment The answer depends on the readout and metric. FictionalQA MC benefits from GA/LIFT memory, but automatic generation judgments do not show the same gain. D2L hybrid is particularly weak on QASPER and MultiFieldQA. F1 gains alone should not be interpreted as gains in semantic correctness.
+\par\textbf{Still missing.} Human validation of the automatic generation judgments; the initial lexical and FictionalQA MC comparisons are complete.
+\Needspace{12\baselineskip}
+\par\textbf{Earlier results (November 18; previous protocols).} These tables are retained for reference and are not pooled with the new results.
+
+
+\setup Use within-document BM25 retrieval on 64 QASPER papers/188 questions and 64 MultiFieldQA passages/64 questions. Retrieval and retrieval-plus-adapter receive identical retrieved text at a 1,024-token budget. Values are answer F1.
+\result
+\Needspace{5.05\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrr}
+\toprule
+\shortstack{Method} & \shortstack{QASPER retrieval} & \shortstack{QASPER + memory} & \shortstack{MultiField\\{}retrieval} & \shortstack{MultiField +\\{}memory}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{QASPER retrieval} & \shortstack{QASPER + memory} & \shortstack{MultiField\\{}retrieval} & \shortstack{MultiField +\\{}memory}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 17.1 & 27.0 & 31.6 & 46.7\\
+D2L & 17.0 & 0.9 & 31.0 & 6.1\\
+LIFT & 17.0 & 27.1 & 31.0 & 43.7\\
+\end{longtable}}
+
+\comment GA and LIFT improve over retrieval with the same evidence; D2L degrades it. This supports method-specific complementarity under this retrieval setup. It does not establish that parametric memory generally outperforms strong retrieval, or that the writing cost is justified. Hybrid beating memory alone would not suffice: the relevant comparison here is hybrid versus retrieval.
+
+\Needspace{14\baselineskip}
+\subsection{How do quality, writing cost, storage, and repeated-query cost compare?}
+\par\textbf{New: November 19 results.} All serving jobs have finished: 766 successful method/document runs and two unavailable LIFT adapters. Paired measurements on A100 80GB GPUs: one fixed question per document, five warmups, 30 repeats, batch size one, and 64 forced output steps. Values are medians across document-level medians, in seconds. Prefix caching is off in this table. Within each benchmark, every method and condition uses the same documents with all measurements available. The intersection excludes the two unavailable LIFT adapters and a full-text input exceeding the context limit.
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrr}\toprule
+Benchmark & Method / condition & Docs & Total s & Prefill s & Decode s\\\midrule
+\endhead
+FictionalQA & Reader / No memory & 64 & 1.606 & 0.025 & 1.580\\
+FictionalQA & Reader / Full text & 64 & 1.677 & 0.086 & 1.591\\
+FictionalQA & Reader / Retrieval & 64 & 1.678 & 0.087 & 1.592\\
+FictionalQA & D2L / Hybrid & 64 & 2.051 & 0.096 & 1.955\\
+FictionalQA & D2L / Memory & 64 & 1.979 & 0.032 & 1.947\\
+FictionalQA & GA / Hybrid & 64 & 1.853 & 0.092 & 1.761\\
+FictionalQA & GA / Memory & 64 & 1.793 & 0.029 & 1.764\\
+FictionalQA & LIFT / Hybrid & 64 & 3.084 & 0.163 & 2.923\\
+FictionalQA & LIFT / Memory & 64 & 2.987 & 0.048 & 2.938\\
+MultiFieldQA & Reader / No memory & 63 & 1.611 & 0.025 & 1.586\\
+MultiFieldQA & Reader / Full text & 63 & 2.214 & 0.525 & 1.689\\
+MultiFieldQA & Reader / Retrieval & 63 & 1.686 & 0.090 & 1.596\\
+MultiFieldQA & D2L / Hybrid & 63 & 2.067 & 0.109 & 1.958\\
+MultiFieldQA & D2L / Memory & 63 & 1.979 & 0.032 & 1.947\\
+MultiFieldQA & GA / Hybrid & 63 & 1.861 & 0.095 & 1.766\\
+MultiFieldQA & GA / Memory & 63 & 1.798 & 0.029 & 1.769\\
+MultiFieldQA & LIFT / Hybrid & 63 & 3.089 & 0.172 & 2.916\\
+MultiFieldQA & LIFT / Memory & 63 & 2.984 & 0.048 & 2.936\\
+QASPER & Reader / No memory & 62 & 1.607 & 0.025 & 1.581\\
+QASPER & Reader / Full text & 62 & 2.119 & 0.473 & 1.651\\
+QASPER & Reader / Retrieval & 62 & 1.682 & 0.090 & 1.592\\
+QASPER & D2L / Hybrid & 62 & 2.064 & 0.107 & 1.954\\
+QASPER & D2L / Memory & 62 & 1.977 & 0.032 & 1.945\\
+QASPER & GA / Hybrid & 62 & 1.856 & 0.095 & 1.761\\
+QASPER & GA / Memory & 62 & 1.794 & 0.029 & 1.764\\
+QASPER & LIFT / Hybrid & 62 & 3.092 & 0.172 & 2.920\\
+QASPER & LIFT / Memory & 62 & 2.981 & 0.048 & 2.933\\
+\bottomrule\end{longtable}}
+\comment GA memory reads are faster than full-text reads on QASPER and MultiFieldQA in this fixed-output workload, while LIFT memory reads are slower. Short FictionalQA full-text reads are already cheap. These are GPU serving components. They exclude writing, teacher generation, training, retrieval/index construction, adapter activation, and model loading. Equal output length makes the timing workload comparable, but it is not a natural-response latency estimate. End-to-end amortization remains incomplete.
+\par\textbf{New: November 19 results.} Reader-only prefix reuse: the 100-query values below are extrapolated from 30 measured repeats of one query, plus one prefix-construction cost divided by 100. They estimate repeated use of the same cached document/retrieved prefix; distinct-question workloads remain unmeasured. The final column checks exact agreement of all 64 forced output tokens with the uncached run.
+{\small\setlength{\tabcolsep}{4pt}\begin{longtable}{llrrrr}\toprule
+Benchmark & Condition & Docs & No cache (s) & Cached, 100 (s) & 64-token match (\%)\\\midrule
+\endhead
+QASPER & Full text & 62 & 2.119 & 1.688 & 67.7\\
+QASPER & Retrieval & 62 & 1.682 & 1.618 & 61.3\\
+MultiFieldQA & Full text & 63 & 2.214 & 1.734 & 74.6\\
+MultiFieldQA & Retrieval & 63 & 1.686 & 1.623 & 71.4\\
+FictionalQA & Full text & 64 & 1.677 & 1.618 & 67.2\\
+FictionalQA & Retrieval & 64 & 1.678 & 1.618 & 73.4\\
+\bottomrule\end{longtable}}
+\comment Prefix reuse reduces the measured serving time, but the 64-token sequences are not always identical. Differences may occur after the answer-ending token because timing forces 64 steps; natural-answer agreement has not been assessed. These timings therefore do not yet establish a quality-preserving speedup.
+\par\textbf{Still missing.} Full writing and LIFT teacher/training costs, and end-to-end break-even query counts; serving measurements are complete for available adapters.
+\Needspace{12\baselineskip}
+\par\textbf{Earlier results (November 18; previous protocols).} These tables are retained for reference and are not pooled with the new results.
+
+
+\setup Use natural FictionalQA sources from the length sweep. Record native writer inference, serialized adapter bytes and cached statistics separately. These are mean measured components on the available context memories, not total service costs.
+\result
+\Needspace{12.7\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Source} & \shortstack{Contexts} & \shortstack{Writer inference\\{}(s)} & \shortstack{Adapter MiB} & \shortstack{Cached stats MiB}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Source} & \shortstack{Contexts} & \shortstack{Writer inference\\{}(s)} & \shortstack{Adapter MiB} & \shortstack{Cached stats MiB}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & Original & 64 & 0.57 & 512.0 & 64.0\\
+GA & 4K & 64 & 1.90 & 512.0 & 64.0\\
+GA & 16K & 64 & 5.26 & 512.0 & 64.0\\
+GA & 32K & 64 & 9.83 & 512.0 & 64.0\\
+GA & 64K & 64 & 19.35 & 512.0 & 64.0\\
+GA & 128K & 64 & 40.01 & 512.0 & 64.0\\
+D2L & Original & 64 & 1.02 & 56.0 & --\\
+D2L & 4K & 64 & 4.33 & 179.7 & --\\
+D2L & 16K & 64 & 15.62 & 611.7 & --\\
+D2L & 32K & 64 & 29.88 & 1,152.0 & --\\
+D2L & 64K & 64 & 60.05 & 2,285.7 & --\\
+D2L & 128K & 64 & 118.91 & 4,536.0 & --\\
+\end{longtable}}
+
+\comment GA's adapter size stays fixed while D2L's stored update grows with source length. Longer sources still require more writing work. Equal ranks would not equal storage because the methods adapt different matrices. Shared writer checkpoints and the base model are additional residency costs.
+
+
+\setup LIFT has complete cost records for 64 original documents and partial 4K-context records (counts are given in the table). Separate training on cached QA, load plus training, teacher source records, and adapter storage.
+\result
+\Needspace{4.2\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrr}
+\toprule
+\shortstack{Source} & \shortstack{Contexts} & \shortstack{Cached-QA\\{}training (s)} & \shortstack{Load + training\\{}(s)} & \shortstack{Teacher record\\{}(s)} & \shortstack{Adapter MiB}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Source} & \shortstack{Contexts} & \shortstack{Cached-QA\\{}training (s)} & \shortstack{Load + training\\{}(s)} & \shortstack{Teacher record\\{}(s)} & \shortstack{Adapter MiB}\\
+\midrule\endhead
+\bottomrule\endfoot
+Original & 64 & 38.72 & 73.97 & 17.38 & 1,280.1\\
+4K & 24 & 149.50 & 186.11 & 41.27 & 1,280.1\\
+\end{longtable}}
+\[\text{total cost}(q)=\text{one-time writing or indexing cost}+q\times\text{mean read cost}.\]
+\comment The available 4K memories take more cached-QA training time than original documents, but the partial sample is not a paired length comparison. Teacher record times may include cache reuse and concurrent requests; they are not exclusive GPU allocations. These timers overlap and must not be summed. The study has not yet measured a complete comparable cold pipeline, so no reliable break-even query count is available.
+
+
+\setup The released prompt is used for matching-memory generation on the same 64 original documents and 320 questions. Generation and extra gold-answer likelihood diagnostics are timed separately.
+\result
+\Needspace{5.05\baselineskip}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Questions} & \shortstack{Generation (s)} & \shortstack{Diagnostic\\{}likelihood (s)} & \shortstack{Generated tokens}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Questions} & \shortstack{Generation (s)} & \shortstack{Diagnostic\\{}likelihood (s)} & \shortstack{Generated tokens}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 320 & 0.228 & 0.029 & 8.0\\
+D2L & 320 & 0.877 & 0.032 & 27.5\\
+LIFT & 320 & 0.669 & 0.049 & 14.0\\
+\end{longtable}}
+
+\comment These means exclude writing, loading, activation, and retrieval. Output lengths differ, so they are not equal-output throughput comparisons. Native append/replacement also has cheap arithmetic relative to writing a new component; cached update arithmetic alone is not its full cost.
+
+\par\textit{Launch record: 29 submitted job groups on preemptible partitions. Preparation and validation dependencies are explicit. Full job IDs and exclusions are recorded in the project's six-axis pipeline ledger.}
+\end{document}

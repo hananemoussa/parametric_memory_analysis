@@ -1,0 +1,168 @@
+{
+  "completed": [
+    {
+      "run_id": "d3853e0f11ecf1695ed1",
+      "scope": "coldwrite",
+      "shard": 2,
+      "source_ids": [
+        "qasper-1911.04873--six-cold-write-cost"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "70ece235e012d35adfc3",
+      "scope": "coldwrite",
+      "shard": 12,
+      "source_ids": [
+        "qasper-1804.08000--six-cold-write-cost"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "ee81c15a7d03b8645dc5",
+      "scope": "coldwrite",
+      "shard": 24,
+      "source_ids": [
+        "qasper-1910.13793--six-cold-write-cost"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "7efcb588e5a6957cd156",
+      "scope": "coldwrite",
+      "shard": 36,
+      "source_ids": [
+        "qasper-1909.00437--six-cold-write-cost"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "72a3671bdbc006a0e06e",
+      "scope": "coldwrite",
+      "shard": 48,
+      "source_ids": [
+        "qasper-1912.00342--six-cold-write-cost"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "13c860fc5650aa35875b",
+      "scope": "coldwrite",
+      "shard": 57,
+      "source_ids": [
+        "qasper-1709.06365--six-cold-write-cost"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "33771c6fcce3c2ef0b01",
+      "scope": "coldwrite",
+      "shard": 68,
+      "source_ids": [
+        "multifieldqa-051aec49ce6abbd24bf9--six-cold-write-cost"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "2d545138368df8e77ec7",
+      "scope": "coldwrite",
+      "shard": 77,
+      "source_ids": [
+        "multifieldqa-7ca29b5f6d323bedb67f--six-cold-write-cost"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "5915b8ba7ea06b5bd539",
+      "scope": "coldwrite",
+      "shard": 91,
+      "source_ids": [
+        "multifieldqa-cbac30a4e572e1e97428--six-cold-write-cost"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "988253a3157f57f95d6a",
+      "scope": "coldwrite",
+      "shard": 101,
+      "source_ids": [
+        "multifieldqa-4f30068e4605b0a6e287--six-cold-write-cost"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "a3651778c15b059df1d6",
+      "scope": "coldwrite",
+      "shard": 112,
+      "source_ids": [
+        "multifieldqa-b0f3bf8fcfb2e3f88df4--six-cold-write-cost"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "92c60cf8804f863970e8",
+      "scope": "coldwrite",
+      "shard": 122,
+      "source_ids": [
+        "multifieldqa-b0c7243c52e5dfa9e49a--six-cold-write-cost"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "692d22797d72ee6e56b1",
+      "scope": "coldwrite",
+      "shard": 132,
+      "source_ids": [
+        "rf-fictionalqa-event_073_style_social_num_001--six-cold-write-cost"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "b607931f4c7b290d24de",
+      "scope": "coldwrite",
+      "shard": 143,
+      "source_ids": [
+        "rf-fictionalqa-event_007_style_blog_num_001--six-cold-write-cost"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "69c71bcb37bcf8166ded",
+      "scope": "coldwrite",
+      "shard": 155,
+      "source_ids": [
+        "rf-fictionalqa-event_054_style_encyclopedia_num_001--six-cold-write-cost"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "352bb5b8626d16fc19dd",
+      "scope": "coldwrite",
+      "shard": 165,
+      "source_ids": [
+        "rf-fictionalqa-event_012_style_encyclopedia_num_001--six-cold-write-cost"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "f85aef0fcd44a577d735",
+      "scope": "coldwrite",
+      "shard": 174,
+      "source_ids": [
+        "rf-fictionalqa-event_083_style_corporate_num_000--six-cold-write-cost"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "bbc35714e4deae9e41bc",
+      "scope": "coldwrite",
+      "shard": 184,
+      "source_ids": [
+        "rf-fictionalqa-event_000_style_corporate_num_000--six-cold-write-cost"
+      ],
+      "status": "ok"
+    }
+  ],
+  "job_id": "8677522",
+  "selection": "20261120T011701Z"
+}

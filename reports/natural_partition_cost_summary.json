@@ -1,0 +1,1830 @@
+{
+  "boundary": [
+    {
+      "ci95": [
+        0.371875,
+        0.49375
+      ],
+      "contexts": 64,
+      "mean": 0.43437500000000007,
+      "method": "ga",
+      "metric": "native_accuracy",
+      "observations": 320
+    },
+    {
+      "ci95": [
+        0.36875,
+        0.4907031249999997
+      ],
+      "contexts": 64,
+      "mean": 0.43125,
+      "method": "ga",
+      "metric": "shifted_accuracy",
+      "observations": 320
+    },
+    {
+      "ci95": [
+        -0.03125,
+        0.028125
+      ],
+      "contexts": 64,
+      "mean": -0.003125000000000002,
+      "method": "ga",
+      "metric": "shifted_minus_native",
+      "observations": 320
+    },
+    {
+      "ci95": [
+        0.24062499999999998,
+        0.33125000000000004
+      ],
+      "contexts": 64,
+      "mean": 0.284375,
+      "method": "d2l",
+      "metric": "native_accuracy",
+      "observations": 320
+    },
+    {
+      "ci95": [
+        0.24375000000000002,
+        0.3375
+      ],
+      "contexts": 64,
+      "mean": 0.290625,
+      "method": "d2l",
+      "metric": "shifted_accuracy",
+      "observations": 320
+    },
+    {
+      "ci95": [
+        -0.018750000000000003,
+        0.03125
+      ],
+      "contexts": 64,
+      "mean": 0.00625,
+      "method": "d2l",
+      "metric": "shifted_minus_native",
+      "observations": 320
+    }
+  ],
+  "boundary_coverage": [
+    {
+      "expected_questions": 320,
+      "matched_questions": 320,
+      "method": "ga",
+      "paired_questions_with_failure": 0,
+      "states": {
+        "ok": 16
+      }
+    },
+    {
+      "expected_questions": 320,
+      "matched_questions": 320,
+      "method": "d2l",
+      "paired_questions_with_failure": 0,
+      "states": {
+        "ok": 16
+      }
+    }
+  ],
+  "cost_components": [
+    {
+      "ci95": [
+        536890326.0,
+        536890326.0
+      ],
+      "contexts": 64,
+      "mean": 536890326.0,
+      "method": "ga",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        67125346.0,
+        67125346.0
+      ],
+      "contexts": 64,
+      "mean": 67125346.0,
+      "method": "ga",
+      "metric": "statistics_bytes",
+      "observations": 64,
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        0.4252293433395266,
+        0.7339009527251505
+      ],
+      "contexts": 64,
+      "mean": 0.5697560199023428,
+      "method": "ga",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        1.687808138390028,
+        2.009707487265939
+      ],
+      "contexts": 64,
+      "mean": 1.841456432980067,
+      "method": "ga",
+      "metric": "write_total_seconds",
+      "observations": 64,
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        16405948704.2,
+        16436466448.4
+      ],
+      "contexts": 64,
+      "mean": 16421029200.0,
+      "method": "ga",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        536890326.0,
+        536890326.0
+      ],
+      "contexts": 64,
+      "mean": 536890326.0,
+      "method": "ga",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "length4096"
+    },
+    {
+      "ci95": [
+        67125346.0,
+        67125346.0
+      ],
+      "contexts": 64,
+      "mean": 67125346.0,
+      "method": "ga",
+      "metric": "statistics_bytes",
+      "observations": 64,
+      "setting": "length4096"
+    },
+    {
+      "ci95": [
+        1.6099131916545162,
+        2.1963430293608326
+      ],
+      "contexts": 64,
+      "mean": 1.898893310382391,
+      "method": "ga",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "length4096"
+    },
+    {
+      "ci95": [
+        2.967413109226038,
+        3.578479873102128
+      ],
+      "contexts": 64,
+      "mean": 3.27056302780602,
+      "method": "ga",
+      "metric": "write_total_seconds",
+      "observations": 64,
+      "setting": "length4096"
+    },
+    {
+      "ci95": [
+        18193896064.0,
+        18193919107.2
+      ],
+      "contexts": 64,
+      "mean": 18193904000.0,
+      "method": "ga",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "length4096"
+    },
+    {
+      "ci95": [
+        536890326.0,
+        536890326.0
+      ],
+      "contexts": 64,
+      "mean": 536890326.0,
+      "method": "ga",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "length16384"
+    },
+    {
+      "ci95": [
+        67125346.0,
+        67125346.0
+      ],
+      "contexts": 64,
+      "mean": 67125346.0,
+      "method": "ga",
+      "metric": "statistics_bytes",
+      "observations": 64,
+      "setting": "length16384"
+    },
+    {
+      "ci95": [
+        4.962553172347009,
+        5.566791127972328
+      ],
+      "contexts": 64,
+      "mean": 5.258524067407961,
+      "method": "ga",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "length16384"
+    },
+    {
+      "ci95": [
+        6.334256889830442,
+        6.94913756881756
+      ],
+      "contexts": 64,
+      "mean": 6.630279317669647,
+      "method": "ga",
+      "metric": "write_total_seconds",
+      "observations": 64,
+      "setting": "length16384"
+    },
+    {
+      "ci95": [
+        25289187328.0,
+        25289187328.0
+      ],
+      "contexts": 64,
+      "mean": 25289187328.0,
+      "method": "ga",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "length16384"
+    },
+    {
+      "ci95": [
+        536890326.0,
+        536890326.0
+      ],
+      "contexts": 64,
+      "mean": 536890326.0,
+      "method": "ga",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "length32000"
+    },
+    {
+      "ci95": [
+        67125346.0,
+        67125346.0
+      ],
+      "contexts": 64,
+      "mean": 67125346.0,
+      "method": "ga",
+      "metric": "statistics_bytes",
+      "observations": 64,
+      "setting": "length32000"
+    },
+    {
+      "ci95": [
+        9.557713528061765,
+        10.121329443522393
+      ],
+      "contexts": 64,
+      "mean": 9.831422688279417,
+      "method": "ga",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "length32000"
+    },
+    {
+      "ci95": [
+        10.897255402137853,
+        11.489368212185093
+      ],
+      "contexts": 64,
+      "mean": 11.185349227953793,
+      "method": "ga",
+      "metric": "write_total_seconds",
+      "observations": 64,
+      "setting": "length32000"
+    },
+    {
+      "ci95": [
+        34558193664.0,
+        34558193664.0
+      ],
+      "contexts": 64,
+      "mean": 34558193664.0,
+      "method": "ga",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "length32000"
+    },
+    {
+      "ci95": [
+        536890326.0,
+        536890326.0
+      ],
+      "contexts": 64,
+      "mean": 536890326.0,
+      "method": "ga",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "length64000"
+    },
+    {
+      "ci95": [
+        67125346.0,
+        67125346.0
+      ],
+      "contexts": 64,
+      "mean": 67125346.0,
+      "method": "ga",
+      "metric": "statistics_bytes",
+      "observations": 64,
+      "setting": "length64000"
+    },
+    {
+      "ci95": [
+        19.054985347034005,
+        19.656608568652473
+      ],
+      "contexts": 64,
+      "mean": 19.346547475547595,
+      "method": "ga",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "length64000"
+    },
+    {
+      "ci95": [
+        20.423993487052485,
+        21.033032258232982
+      ],
+      "contexts": 64,
+      "mean": 20.722841950702332,
+      "method": "ga",
+      "metric": "write_total_seconds",
+      "observations": 64,
+      "setting": "length64000"
+    },
+    {
+      "ci95": [
+        53783970816.0,
+        53783970816.0
+      ],
+      "contexts": 64,
+      "mean": 53783970816.0,
+      "method": "ga",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "length64000"
+    },
+    {
+      "ci95": [
+        536890326.0,
+        536890326.0
+      ],
+      "contexts": 64,
+      "mean": 536890326.0,
+      "method": "ga",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "length128000"
+    },
+    {
+      "ci95": [
+        67125346.0,
+        67125346.0
+      ],
+      "contexts": 64,
+      "mean": 67125346.0,
+      "method": "ga",
+      "metric": "statistics_bytes",
+      "observations": 64,
+      "setting": "length128000"
+    },
+    {
+      "ci95": [
+        39.711162865138604,
+        40.31961719053155
+      ],
+      "contexts": 64,
+      "mean": 40.013079444333016,
+      "method": "ga",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "length128000"
+    },
+    {
+      "ci95": [
+        41.104886297323254,
+        41.72272643928535
+      ],
+      "contexts": 64,
+      "mean": 41.40804696998839,
+      "method": "ga",
+      "metric": "write_total_seconds",
+      "observations": 64,
+      "setting": "length128000"
+    },
+    {
+      "ci95": [
+        62492360704.0,
+        62492360704.0
+      ],
+      "contexts": 64,
+      "mean": 62492360704.0,
+      "method": "ga",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "length128000"
+    },
+    {
+      "ci95": [
+        536890326.0,
+        536890326.0
+      ],
+      "contexts": 64,
+      "mean": 536890326.0,
+      "method": "ga",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "position10"
+    },
+    {
+      "ci95": [
+        67125346.0,
+        67125346.0
+      ],
+      "contexts": 64,
+      "mean": 67125346.0,
+      "method": "ga",
+      "metric": "statistics_bytes",
+      "observations": 64,
+      "setting": "position10"
+    },
+    {
+      "ci95": [
+        4.9723264878747955,
+        5.580201942688131
+      ],
+      "contexts": 64,
+      "mean": 5.2705538737291135,
+      "method": "ga",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "position10"
+    },
+    {
+      "ci95": [
+        6.33415295028874,
+        6.959696266422543
+      ],
+      "contexts": 64,
+      "mean": 6.639996056411292,
+      "method": "ga",
+      "metric": "write_total_seconds",
+      "observations": 64,
+      "setting": "position10"
+    },
+    {
+      "ci95": [
+        25289187328.0,
+        25289187328.0
+      ],
+      "contexts": 64,
+      "mean": 25289187328.0,
+      "method": "ga",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "position10"
+    },
+    {
+      "ci95": [
+        536890326.0,
+        536890326.0
+      ],
+      "contexts": 64,
+      "mean": 536890326.0,
+      "method": "ga",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "position90"
+    },
+    {
+      "ci95": [
+        67125346.0,
+        67125346.0
+      ],
+      "contexts": 64,
+      "mean": 67125346.0,
+      "method": "ga",
+      "metric": "statistics_bytes",
+      "observations": 64,
+      "setting": "position90"
+    },
+    {
+      "ci95": [
+        4.965573020593331,
+        5.547037726187796
+      ],
+      "contexts": 64,
+      "mean": 5.251188310693124,
+      "method": "ga",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "position90"
+    },
+    {
+      "ci95": [
+        6.32734706389391,
+        6.936716915579063
+      ],
+      "contexts": 64,
+      "mean": 6.630677623563315,
+      "method": "ga",
+      "metric": "write_total_seconds",
+      "observations": 64,
+      "setting": "position90"
+    },
+    {
+      "ci95": [
+        25289187328.0,
+        25289187328.0
+      ],
+      "contexts": 64,
+      "mean": 25289187328.0,
+      "method": "ga",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "position90"
+    },
+    {
+      "ci95": [
+        536890326.0,
+        536890326.0
+      ],
+      "contexts": 64,
+      "mean": 536890326.0,
+      "method": "ga",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "load4"
+    },
+    {
+      "ci95": [
+        67125346.0,
+        67125346.0
+      ],
+      "contexts": 64,
+      "mean": 67125346.0,
+      "method": "ga",
+      "metric": "statistics_bytes",
+      "observations": 64,
+      "setting": "load4"
+    },
+    {
+      "ci95": [
+        9.60460668375747,
+        10.245468612183481
+      ],
+      "contexts": 64,
+      "mean": 9.914490412034866,
+      "method": "ga",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "load4"
+    },
+    {
+      "ci95": [
+        10.986936280713246,
+        11.638791637049064
+      ],
+      "contexts": 64,
+      "mean": 11.304113336690534,
+      "method": "ga",
+      "metric": "write_total_seconds",
+      "observations": 64,
+      "setting": "load4"
+    },
+    {
+      "ci95": [
+        34558193664.0,
+        34558193664.0
+      ],
+      "contexts": 64,
+      "mean": 34558193664.0,
+      "method": "ga",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "load4"
+    },
+    {
+      "ci95": [
+        536890326.0,
+        536890326.0
+      ],
+      "contexts": 64,
+      "mean": 536890326.0,
+      "method": "ga",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "load16"
+    },
+    {
+      "ci95": [
+        67125346.0,
+        67125346.0
+      ],
+      "contexts": 64,
+      "mean": 67125346.0,
+      "method": "ga",
+      "metric": "statistics_bytes",
+      "observations": 64,
+      "setting": "load16"
+    },
+    {
+      "ci95": [
+        9.586377349246277,
+        10.167353850377605
+      ],
+      "contexts": 64,
+      "mean": 9.869019179872339,
+      "method": "ga",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "load16"
+    },
+    {
+      "ci95": [
+        10.938591934115436,
+        11.546012506979434
+      ],
+      "contexts": 64,
+      "mean": 11.234031027072433,
+      "method": "ga",
+      "metric": "write_total_seconds",
+      "observations": 64,
+      "setting": "load16"
+    },
+    {
+      "ci95": [
+        34558193664.0,
+        34558193664.0
+      ],
+      "contexts": 64,
+      "mean": 34558193664.0,
+      "method": "ga",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "load16"
+    },
+    {
+      "ci95": [
+        536890326.0,
+        536890326.0
+      ],
+      "contexts": 64,
+      "mean": 536890326.0,
+      "method": "ga",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "load1"
+    },
+    {
+      "ci95": [
+        67125346.0,
+        67125346.0
+      ],
+      "contexts": 64,
+      "mean": 67125346.0,
+      "method": "ga",
+      "metric": "statistics_bytes",
+      "observations": 64,
+      "setting": "load1"
+    },
+    {
+      "ci95": [
+        9.591183782351994,
+        10.19101658703222
+      ],
+      "contexts": 64,
+      "mean": 9.883464137742067,
+      "method": "ga",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "load1"
+    },
+    {
+      "ci95": [
+        10.938731880051147,
+        11.557558947143843
+      ],
+      "contexts": 64,
+      "mean": 11.239602232218203,
+      "method": "ga",
+      "metric": "write_total_seconds",
+      "observations": 64,
+      "setting": "load1"
+    },
+    {
+      "ci95": [
+        34558193664.0,
+        34558193664.0
+      ],
+      "contexts": 64,
+      "mean": 34558193664.0,
+      "method": "ga",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "load1"
+    },
+    {
+      "ci95": [
+        536890326.0,
+        536890326.0
+      ],
+      "contexts": 64,
+      "mean": 536890326.0,
+      "method": "ga",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "identical"
+    },
+    {
+      "ci95": [
+        67125346.0,
+        67125346.0
+      ],
+      "contexts": 64,
+      "mean": 67125346.0,
+      "method": "ga",
+      "metric": "statistics_bytes",
+      "observations": 64,
+      "setting": "identical"
+    },
+    {
+      "ci95": [
+        1.579392656972925,
+        2.1507672991795177
+      ],
+      "contexts": 64,
+      "mean": 1.8611175462897336,
+      "method": "ga",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "identical"
+    },
+    {
+      "ci95": [
+        2.9450968393922836,
+        3.5392666910990327
+      ],
+      "contexts": 64,
+      "mean": 3.2378933582299396,
+      "method": "ga",
+      "metric": "write_total_seconds",
+      "observations": 64,
+      "setting": "identical"
+    },
+    {
+      "ci95": [
+        18193896064.0,
+        18193919107.2
+      ],
+      "contexts": 64,
+      "mean": 18193904000.0,
+      "method": "ga",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "identical"
+    },
+    {
+      "ci95": [
+        536890326.0,
+        536890326.0
+      ],
+      "contexts": 64,
+      "mean": 536890326.0,
+      "method": "ga",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "irrelevant"
+    },
+    {
+      "ci95": [
+        67125346.0,
+        67125346.0
+      ],
+      "contexts": 64,
+      "mean": 67125346.0,
+      "method": "ga",
+      "metric": "statistics_bytes",
+      "observations": 64,
+      "setting": "irrelevant"
+    },
+    {
+      "ci95": [
+        1.6272707432947642,
+        2.35273153314248
+      ],
+      "contexts": 64,
+      "mean": 1.9682839071820126,
+      "method": "ga",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "irrelevant"
+    },
+    {
+      "ci95": [
+        2.9924516605395524,
+        3.7344873626035673
+      ],
+      "contexts": 64,
+      "mean": 3.339187859273352,
+      "method": "ga",
+      "metric": "write_total_seconds",
+      "observations": 64,
+      "setting": "irrelevant"
+    },
+    {
+      "ci95": [
+        18193895296.0,
+        18193897344.0
+      ],
+      "contexts": 64,
+      "mean": 18193896320.0,
+      "method": "ga",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "irrelevant"
+    },
+    {
+      "ci95": [
+        536890326.0,
+        536890326.0
+      ],
+      "contexts": 64,
+      "mean": 536890326.0,
+      "method": "ga",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "combined2"
+    },
+    {
+      "ci95": [
+        67125346.0,
+        67125346.0
+      ],
+      "contexts": 64,
+      "mean": 67125346.0,
+      "method": "ga",
+      "metric": "statistics_bytes",
+      "observations": 64,
+      "setting": "combined2"
+    },
+    {
+      "ci95": [
+        0.9944959843749416,
+        1.579195289418021
+      ],
+      "contexts": 64,
+      "mean": 1.2825599915404382,
+      "method": "ga",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "combined2"
+    },
+    {
+      "ci95": [
+        2.3307967948136024,
+        2.9408007282273614
+      ],
+      "contexts": 64,
+      "mean": 2.626658617168232,
+      "method": "ga",
+      "metric": "write_total_seconds",
+      "observations": 64,
+      "setting": "combined2"
+    },
+    {
+      "ci95": [
+        16918360162.0,
+        16957768348.8
+      ],
+      "contexts": 64,
+      "mean": 16937682640.0,
+      "method": "ga",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "combined2"
+    },
+    {
+      "ci95": [
+        536890326.0,
+        536890326.0
+      ],
+      "contexts": 64,
+      "mean": 536890326.0,
+      "method": "ga",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "combined4"
+    },
+    {
+      "ci95": [
+        67125346.0,
+        67125346.0
+      ],
+      "contexts": 64,
+      "mean": 67125346.0,
+      "method": "ga",
+      "metric": "statistics_bytes",
+      "observations": 64,
+      "setting": "combined4"
+    },
+    {
+      "ci95": [
+        1.585259469039204,
+        2.2463094642490544
+      ],
+      "contexts": 64,
+      "mean": 1.903227055194293,
+      "method": "ga",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "combined4"
+    },
+    {
+      "ci95": [
+        2.9484952792300647,
+        3.6257842921657697
+      ],
+      "contexts": 64,
+      "mean": 3.2723973448696597,
+      "method": "ga",
+      "metric": "write_total_seconds",
+      "observations": 64,
+      "setting": "combined4"
+    },
+    {
+      "ci95": [
+        17872316412.8,
+        17929058050.6
+      ],
+      "contexts": 64,
+      "mean": 17901674424.0,
+      "method": "ga",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "combined4"
+    },
+    {
+      "ci95": [
+        536890326.0,
+        536890326.0
+      ],
+      "contexts": 64,
+      "mean": 536890326.0,
+      "method": "ga",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "replaced4"
+    },
+    {
+      "ci95": [
+        67125346.0,
+        67125346.0
+      ],
+      "contexts": 64,
+      "mean": 67125346.0,
+      "method": "ga",
+      "metric": "statistics_bytes",
+      "observations": 64,
+      "setting": "replaced4"
+    },
+    {
+      "ci95": [
+        1.5356044216338547,
+        2.1255376952474645
+      ],
+      "contexts": 64,
+      "mean": 1.8268088267377607,
+      "method": "ga",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "replaced4"
+    },
+    {
+      "ci95": [
+        2.8919718442168345,
+        3.504959615044504
+      ],
+      "contexts": 64,
+      "mean": 3.188164169317133,
+      "method": "ga",
+      "metric": "write_total_seconds",
+      "observations": 64,
+      "setting": "replaced4"
+    },
+    {
+      "ci95": [
+        17868227280.4,
+        17920596202.0
+      ],
+      "contexts": 64,
+      "mean": 17894655328.0,
+      "method": "ga",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "replaced4"
+    },
+    {
+      "ci95": [
+        57214360.0,
+        60163480.0
+      ],
+      "contexts": 64,
+      "mean": 58688920.0,
+      "method": "d2l",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        0.9771702408795591,
+        1.068884935770609
+      ],
+      "contexts": 64,
+      "mean": 1.0198946826230895,
+      "method": "d2l",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        24556581784.4,
+        24562710042.4
+      ],
+      "contexts": 64,
+      "mean": 24559712224.0,
+      "method": "d2l",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        187860376.0,
+        188745112.0
+      ],
+      "contexts": 64,
+      "mean": 188450200.0,
+      "method": "d2l",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "length4096"
+    },
+    {
+      "ci95": [
+        4.281916366465464,
+        4.386905298055081
+      ],
+      "contexts": 64,
+      "mean": 4.332788128449465,
+      "method": "d2l",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "length4096"
+    },
+    {
+      "ci95": [
+        24566782464.0,
+        24567642624.0
+      ],
+      "contexts": 64,
+      "mean": 24567069184.0,
+      "method": "d2l",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "length4096"
+    },
+    {
+      "ci95": [
+        640845208.0,
+        641729944.0
+      ],
+      "contexts": 64,
+      "mean": 641435032.0,
+      "method": "d2l",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "length16384"
+    },
+    {
+      "ci95": [
+        15.530832342686391,
+        15.71474153049412
+      ],
+      "contexts": 64,
+      "mean": 15.623719543917105,
+      "method": "d2l",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "length16384"
+    },
+    {
+      "ci95": [
+        24580418048.0,
+        24580648448.0
+      ],
+      "contexts": 64,
+      "mean": 24580494848.0,
+      "method": "d2l",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "length16384"
+    },
+    {
+      "ci95": [
+        1207960984.0,
+        1207960984.0
+      ],
+      "contexts": 64,
+      "mean": 1207960984.0,
+      "method": "d2l",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "length32000"
+    },
+    {
+      "ci95": [
+        29.720623301907143,
+        30.023383797110636
+      ],
+      "contexts": 64,
+      "mean": 29.876343837229342,
+      "method": "d2l",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "length32000"
+    },
+    {
+      "ci95": [
+        24584565120.0,
+        24584601072.0
+      ],
+      "contexts": 64,
+      "mean": 24584585664.0,
+      "method": "d2l",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "length32000"
+    },
+    {
+      "ci95": [
+        2396161432.0,
+        2397046168.0
+      ],
+      "contexts": 64,
+      "mean": 2396751256.0,
+      "method": "d2l",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "length64000"
+    },
+    {
+      "ci95": [
+        59.734784055655496,
+        60.36389237459957
+      ],
+      "contexts": 64,
+      "mean": 60.048625985468334,
+      "method": "d2l",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "length64000"
+    },
+    {
+      "ci95": [
+        24584800768.0,
+        24584862208.0
+      ],
+      "contexts": 64,
+      "mean": 24584821248.0,
+      "method": "d2l",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "length64000"
+    },
+    {
+      "ci95": [
+        4756342200.0,
+        4756342200.0
+      ],
+      "contexts": 64,
+      "mean": 4756342200.0,
+      "method": "d2l",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "length128000"
+    },
+    {
+      "ci95": [
+        118.31162221105963,
+        119.50410500261033
+      ],
+      "contexts": 64,
+      "mean": 118.91239280091395,
+      "method": "d2l",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "length128000"
+    },
+    {
+      "ci95": [
+        24586502656.0,
+        24586502656.0
+      ],
+      "contexts": 64,
+      "mean": 24586502656.0,
+      "method": "d2l",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "length128000"
+    },
+    {
+      "ci95": [
+        640845208.0,
+        641729944.0
+      ],
+      "contexts": 64,
+      "mean": 641435032.0,
+      "method": "d2l",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "position10"
+    },
+    {
+      "ci95": [
+        15.549703979864205,
+        15.729045800239453
+      ],
+      "contexts": 64,
+      "mean": 15.6399092135116,
+      "method": "d2l",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "position10"
+    },
+    {
+      "ci95": [
+        24580418048.0,
+        24580648448.0
+      ],
+      "contexts": 64,
+      "mean": 24580494848.0,
+      "method": "d2l",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "position10"
+    },
+    {
+      "ci95": [
+        640845208.0,
+        641729944.0
+      ],
+      "contexts": 64,
+      "mean": 641435032.0,
+      "method": "d2l",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "position90"
+    },
+    {
+      "ci95": [
+        15.505762186856078,
+        15.667497030041545
+      ],
+      "contexts": 64,
+      "mean": 15.587769136778661,
+      "method": "d2l",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "position90"
+    },
+    {
+      "ci95": [
+        24580418048.0,
+        24580648448.0
+      ],
+      "contexts": 64,
+      "mean": 24580494848.0,
+      "method": "d2l",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "position90"
+    },
+    {
+      "ci95": [
+        1207960984.0,
+        1207960984.0
+      ],
+      "contexts": 64,
+      "mean": 1207960984.0,
+      "method": "d2l",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "load4"
+    },
+    {
+      "ci95": [
+        29.84378484835945,
+        30.193293903863356
+      ],
+      "contexts": 64,
+      "mean": 30.013245839678348,
+      "method": "d2l",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "load4"
+    },
+    {
+      "ci95": [
+        24584559984.0,
+        24584601072.0
+      ],
+      "contexts": 64,
+      "mean": 24584580528.0,
+      "method": "d2l",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "load4"
+    },
+    {
+      "ci95": [
+        1207960984.0,
+        1207960984.0
+      ],
+      "contexts": 64,
+      "mean": 1207960984.0,
+      "method": "d2l",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "load16"
+    },
+    {
+      "ci95": [
+        29.713486876282058,
+        30.025865596850007
+      ],
+      "contexts": 64,
+      "mean": 29.865908704799494,
+      "method": "d2l",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "load16"
+    },
+    {
+      "ci95": [
+        24584549712.0,
+        24584595936.0
+      ],
+      "contexts": 64,
+      "mean": 24584575392.0,
+      "method": "d2l",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "load16"
+    },
+    {
+      "ci95": [
+        1207960984.0,
+        1207960984.0
+      ],
+      "contexts": 64,
+      "mean": 1207960984.0,
+      "method": "d2l",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "load1"
+    },
+    {
+      "ci95": [
+        29.874022255557986,
+        30.25068687048516
+      ],
+      "contexts": 64,
+      "mean": 30.060485338986837,
+      "method": "d2l",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "load1"
+    },
+    {
+      "ci95": [
+        24584565120.0,
+        24584601072.0
+      ],
+      "contexts": 64,
+      "mean": 24584585664.0,
+      "method": "d2l",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "load1"
+    },
+    {
+      "ci95": [
+        187860376.0,
+        188745112.0
+      ],
+      "contexts": 64,
+      "mean": 188450200.0,
+      "method": "d2l",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "identical"
+    },
+    {
+      "ci95": [
+        4.264365054206882,
+        4.351804615977801
+      ],
+      "contexts": 64,
+      "mean": 4.306715998755408,
+      "method": "d2l",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "identical"
+    },
+    {
+      "ci95": [
+        24566782464.0,
+        24567642624.0
+      ],
+      "contexts": 64,
+      "mean": 24567069184.0,
+      "method": "d2l",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "identical"
+    },
+    {
+      "ci95": [
+        188745112.0,
+        188745112.0
+      ],
+      "contexts": 64,
+      "mean": 188745112.0,
+      "method": "d2l",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "irrelevant"
+    },
+    {
+      "ci95": [
+        4.309585744385322,
+        4.401345375040864
+      ],
+      "contexts": 64,
+      "mean": 4.354830865357144,
+      "method": "d2l",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "irrelevant"
+    },
+    {
+      "ci95": [
+        24566782464.0,
+        24566782464.0
+      ],
+      "contexts": 64,
+      "mean": 24566782464.0,
+      "method": "d2l",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "irrelevant"
+    },
+    {
+      "ci95": [
+        94078360.0,
+        97027480.0
+      ],
+      "contexts": 64,
+      "mean": 95552920.0,
+      "method": "d2l",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "combined2"
+    },
+    {
+      "ci95": [
+        1.9428747836440379,
+        2.0462914045846103
+      ],
+      "contexts": 64,
+      "mean": 1.9956394234086474,
+      "method": "d2l",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "combined2"
+    },
+    {
+      "ci95": [
+        24561229891.2,
+        24566367055.6
+      ],
+      "contexts": 64,
+      "mean": 24563752944.0,
+      "method": "d2l",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "combined2"
+    },
+    {
+      "ci95": [
+        157484440.0,
+        162792856.0
+      ],
+      "contexts": 64,
+      "mean": 160138648.0,
+      "method": "d2l",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "combined4"
+    },
+    {
+      "ci95": [
+        3.558220424173089,
+        3.708936848799476
+      ],
+      "contexts": 64,
+      "mean": 3.6325252820370224,
+      "method": "d2l",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "combined4"
+    },
+    {
+      "ci95": [
+        24572794066.4,
+        24575703244.0
+      ],
+      "contexts": 64,
+      "mean": 24574279824.0,
+      "method": "d2l",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "combined4"
+    },
+    {
+      "ci95": [
+        157484440.0,
+        162203032.0
+      ],
+      "contexts": 64,
+      "mean": 159843736.0,
+      "method": "d2l",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "replaced4"
+    },
+    {
+      "ci95": [
+        3.529429629415586,
+        3.6819931718239785
+      ],
+      "contexts": 64,
+      "mean": 3.605831909573226,
+      "method": "d2l",
+      "metric": "write_inference_seconds",
+      "observations": 64,
+      "setting": "replaced4"
+    },
+    {
+      "ci95": [
+        24572597069.6,
+        24575571736.8
+      ],
+      "contexts": 64,
+      "mean": 24574135456.0,
+      "method": "d2l",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "replaced4"
+    },
+    {
+      "ci95": [
+        1342238560.0,
+        1342238560.0
+      ],
+      "contexts": 64,
+      "mean": 1342238560.0,
+      "method": "lift",
+      "metric": "serialized_bytes",
+      "observations": 64,
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        36.347062511449586,
+        41.266138496966846
+      ],
+      "contexts": 64,
+      "mean": 38.722126039968316,
+      "method": "lift",
+      "metric": "training_seconds_cached_qa",
+      "observations": 64,
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        71.00191298747289,
+        76.96107539946628
+      ],
+      "contexts": 64,
+      "mean": 73.97480234497107,
+      "method": "lift",
+      "metric": "load_and_training_seconds",
+      "observations": 64,
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        13.180302323894875,
+        25.51324110661385
+      ],
+      "contexts": 64,
+      "mean": 17.37913081649276,
+      "method": "lift",
+      "metric": "teacher_generation_seconds",
+      "observations": 64,
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        22237017356.0,
+        22390957060.0
+      ],
+      "contexts": 64,
+      "mean": 22309998064.0,
+      "method": "lift",
+      "metric": "peak_allocated_bytes",
+      "observations": 64,
+      "setting": "document"
+    },
+    {
+      "ci95": [
+        1342238560.0,
+        1342238560.0
+      ],
+      "contexts": 24,
+      "mean": 1342238560.0,
+      "method": "lift",
+      "metric": "serialized_bytes",
+      "observations": 24,
+      "setting": "length4096"
+    },
+    {
+      "ci95": [
+        135.41220111506263,
+        165.3949146209116
+      ],
+      "contexts": 24,
+      "mean": 149.49963712258855,
+      "method": "lift",
+      "metric": "training_seconds_cached_qa",
+      "observations": 24,
+      "setting": "length4096"
+    },
+    {
+      "ci95": [
+        172.06031823369358,
+        202.21147889847867
+      ],
+      "contexts": 24,
+      "mean": 186.10763960663584,
+      "method": "lift",
+      "metric": "load_and_training_seconds",
+      "observations": 24,
+      "setting": "length4096"
+    },
+    {
+      "ci95": [
+        29.561330774566642,
+        62.505888331094184
+      ],
+      "contexts": 24,
+      "mean": 41.267259952946915,
+      "method": "lift",
+      "metric": "teacher_generation_seconds",
+      "observations": 24,
+      "setting": "length4096"
+    },
+    {
+      "ci95": [
+        22645127878.4,
+        23884467267.2
+      ],
+      "contexts": 24,
+      "mean": 23111697621.333332,
+      "method": "lift",
+      "metric": "peak_allocated_bytes",
+      "observations": 24,
+      "setting": "length4096"
+    },
+    {
+      "ci95": [
+        1342238560.0,
+        1342238560.0
+      ],
+      "contexts": 23,
+      "mean": 1342238560.0,
+      "method": "lift",
+      "metric": "serialized_bytes",
+      "observations": 23,
+      "setting": "length32000"
+    },
+    {
+      "ci95": [
+        963.8789396025388,
+        1182.551856374959
+      ],
+      "contexts": 23,
+      "mean": 1067.1405437312333,
+      "method": "lift",
+      "metric": "training_seconds_cached_qa",
+      "observations": 23,
+      "setting": "length32000"
+    },
+    {
+      "ci95": [
+        1004.7346409173641,
+        1224.8568769608842
+      ],
+      "contexts": 23,
+      "mean": 1108.90069533214,
+      "method": "lift",
+      "metric": "load_and_training_seconds",
+      "observations": 23,
+      "setting": "length32000"
+    },
+    {
+      "ci95": [
+        199.3788134244039,
+        277.7886462821025
+      ],
+      "contexts": 23,
+      "mean": 235.55455143829687,
+      "method": "lift",
+      "metric": "teacher_generation_seconds",
+      "observations": 23,
+      "setting": "length32000"
+    },
+    {
+      "ci95": [
+        23309143278.191303,
+        29569310502.95652
+      ],
+      "contexts": 23,
+      "mean": 25647478205.217392,
+      "method": "lift",
+      "metric": "peak_allocated_bytes",
+      "observations": 23,
+      "setting": "length32000"
+    }
+  ],
+  "cost_coverage": [
+    {
+      "available_source_memories": 1024,
+      "method": "ga"
+    },
+    {
+      "available_source_memories": 1024,
+      "method": "d2l"
+    },
+    {
+      "available_source_memories": 111,
+      "method": "lift"
+    }
+  ],
+  "limitations": [
+    "Component timings differ in scope; do not sum overlapping timers. Teacher timings may include source/cache accounting and are not a new exclusive allocation estimate.",
+    "End-to-end loading/activation/indexing/amortization and retry allocation remain unmeasured in this summary.",
+    "Serialized bytes and cached native statistics are separate. Rank or adapter-file bytes exclude the writer checkpoint.",
+    "Boundary comparison requires both versions scored; missing native references are not zeros.",
+    "All component results are descriptive on available completed memories; partial results may be biased by completion time."
+  ],
+  "updated_utc": "2026-11-18T22:48:06.228973+00:00"
+}

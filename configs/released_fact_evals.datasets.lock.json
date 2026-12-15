@@ -1,0 +1,23 @@
+{
+  "biocite": {
+    "repo_id": "mkhalifa/BioCite",
+    "revision": "69f8c0da97df4dac81fa94b28596bf614fe7d7c0",
+    "local_path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/.cache/huggingface/hub/datasets--mkhalifa--BioCite/snapshots/69f8c0da97df4dac81fa94b28596bf614fe7d7c0",
+    "files": {
+      "README.md": "76ce325040e41a304d322b8b47089d04fa66e3dceb22fbfda0ddfd462c2053da",
+      "qa/qa_eval_out_of_domain.jsonl": "6db589f726a35bc13e7c3907a35935f9aeca9cb9081863448a44b3b5a95529c7",
+      "pretrain/train.jsonl": "c4f3f89dc8cfc36293bbe859187e38bebaaa52f144b23a494d548f5f39c06450"
+    }
+  },
+  "fictionalqa": {
+    "repo_id": "jwkirchenbauer/fictionalqa",
+    "revision": "131cb74fdc3e601b5e896ed768ad9852ea35a8f9",
+    "local_path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/.cache/huggingface/hub/datasets--jwkirchenbauer--fictionalqa/snapshots/131cb74fdc3e601b5e896ed768ad9852ea35a8f9",
+    "files": {
+      "README.md": "6e6025db0840c781da3ddbd723f63bb3c3946fb2fb12adceb585a0e92202d82c",
+      "fictions/train-00000-of-00001.parquet": "e0807dfddc59374bf22922741c968e5c1a82b73d0923d4e8fea40e1767418040",
+      "fict_qa/train-00000-of-00001.parquet": "c178467bfd7db74b17c2d57333bb8908f881c0e1abfbe216c7db75f0934765b7",
+      "gend_mcq_w_grades_03-01-26/train-00000-of-00001.parquet": "a917d33eba7256467d2a8f554a6ffc48e78bf578c00dcaab8a5752373bff6850"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "stage": "native_smoke",
+  "prior_run_id": "c19f52f3dae82064106e",
+  "instruction": "Return only the requested category name or complete assigned value. Do not include an explanation, quotation marks, or any other text.",
+  "max_new_tokens": 64,
+  "split": "smoke",
+  "memory_write_policy": "reuse_sealed_only"
+}

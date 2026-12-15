@@ -1,0 +1,12 @@
+{
+  "stage": "native_compatibility",
+  "source_lengths_without_special_tokens": [
+    1025,
+    4096,
+    16384
+  ],
+  "seed": 42,
+  "max_window_size": 1024,
+  "fixtures": "artificial implementation fixtures, not study data",
+  "tolerance_policy": "Report measured fixed-seed repeatability and require exact parity for this identical computation path"
+}

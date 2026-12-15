@@ -1,0 +1,8 @@
+8676626|pma-six-lift_ready_composition_assessment|PENDING|Dependency
+8676625|pma-six-lift_ready_answer_assessment|PENDING|Dependency
+8676616|pma-six-lift_ready_composition|PENDING|Priority
+8676615|pma-six-lift_ready_coldwrite|PENDING|Priority
+8676614|pma-six-lift_ready_pieces|PENDING|Priority
+8676613|pma-six-lift_ready_factload|PENDING|Priority
+8676612|pma-six-lift_ready_scaling|PENDING|Priority
+8676611|pma-six-lift_ready_derived|PENDING|Priority

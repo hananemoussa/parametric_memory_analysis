@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "plan_sha256": "e015260e885a2c5e5df80502b7ef21677621cac86c93f61d535a6ed0929e0b41",
+  "models": {
+    "reader": {
+      "repo_id": "mistralai/Mistral-7B-Instruct-v0.2",
+      "revision": "63a8b081895390a26e140280378bc85ec8bce07a"
+    },
+    "ga": {
+      "repo_id": "generative-adaptor/Generative-Adapter-Mistral-7B-Instruct-v0.2",
+      "revision": "dd44e9ee7d0831c0e5553a71268bb286e542e256"
+    },
+    "d2l": {
+      "repo_id": "SakanaAI/doc-to-lora",
+      "revision": "7514da3cf18439265aef805f2a00170199e44456"
+    },
+    "lift_teacher": {
+      "repo_id": "Qwen/Qwen2.5-72B-Instruct",
+      "revision": "495f39366efef23836d0cfae4fbe635880d2be31"
+    },
+    "entigraph": {
+      "repo_id": "zitongyang/llama-3-8b-entigraph-quality",
+      "revision": "05e25760dd3dc1d7390be869ebaacd284a3ae776"
+    },
+    "entigraph_base": {
+      "repo_id": "meta-llama/Meta-Llama-3-8B",
+      "revision": "8cde5ca8380496c9a6cc7ef3a8b46a0372a1d920"
+    }
+  },
+  "code": {
+    "ga": {
+      "url": "https://github.com/chentong0/generative-adapter",
+      "revision": "1fb05e310418c361a855250a55cd0aa628980417"
+    },
+    "d2l": {
+      "url": "https://github.com/SakanaAI/doc-to-lora",
+      "revision": "baa85db4d5df9b29d618af432d6ebf28b3ad5a29"
+    },
+    "lift": {
+      "url": "https://github.com/MuLabPKU/LIFT",
+      "revision": "31fd7bc7d8e62fe9e2ec90936766ce7b5c96224b"
+    },
+    "entigraph": {
+      "url": "https://github.com/ZitongYang/Synthetic_Continued_Pretraining",
+      "revision": "d56a84e2da0b1de2680c2e7aaf7d60f699563ab5"
+    }
+  },
+  "dataset_policy": "Resolve immutable revisions in preparation; never evaluate moving main."
+}

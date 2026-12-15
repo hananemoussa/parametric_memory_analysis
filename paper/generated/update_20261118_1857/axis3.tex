@@ -1,0 +1,35 @@
+
+\clearpage
+\section*{Axis 3 --- Updated recall of all stored documents}
+\textbf{New --- November 18, 2026, 18:57 UTC results.}\par
+\textbf{What we test.} Does a memory retain the other documents as well as the fixed target?
+\setup There are 64 contexts per load (1, 4 or 16 documents), each about 32K tokens. Ask 5, 20 or 80 questions per context. The complete design has 6,720 repeated question evaluations from 420 unique questions on 84 documents. Accuracy is in percent. The oracle supplies the question-associated document.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrlrrrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Load} & \shortstack{Question source} & \shortstack{Contexts} & \shortstack{Q evaluations} & \shortstack{No memory} & \shortstack{Memory} & \shortstack{Full text} & \shortstack{Doc oracle}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Load} & \shortstack{Question source} & \shortstack{Contexts} & \shortstack{Q evaluations} & \shortstack{No memory} & \shortstack{Memory} & \shortstack{Full text} & \shortstack{Doc oracle}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & 1 & target & 64 & 320 & 30.3 & 37.8 & 80.6 & 84.4\\
+GA & 4 & target & 64 & 320 & 30.3 & 39.4 & 79.1 & 84.4\\
+GA & 4 & background & 64 & 960 & 23.8 & 36.4 & 78.9 & 85.5\\
+GA & 16 & target & 32 & 160 & 31.9 & 44.4 & 83.7 & 85.0\\
+GA & 16 & background & 32 & 2400 & 26.0 & 41.3 & 77.2 & 84.9\\
+D2L & 1 & target & 64 & 320 & 30.6 & 30.3 & 80.6 & 84.4\\
+D2L & 4 & target & 24 & 120 & 30.8 & 33.3 & 81.7 & 85.8\\
+D2L & 4 & background & 24 & 360 & 22.8 & 23.3 & 78.3 & 85.6\\
+D2L & 16 & target & 0 & 0 & -- & -- & -- & --\\
+D2L & 16 & background & 0 & 0 & -- & -- & -- & --\\
+LIFT & 1 & target & 0 & 0 & -- & -- & -- & --\\
+LIFT & 4 & target & 0 & 0 & -- & -- & -- & --\\
+LIFT & 4 & background & 0 & 0 & -- & -- & -- & --\\
+LIFT & 16 & target & 0 & 0 & -- & -- & -- & --\\
+LIFT & 16 & background & 0 & 0 & -- & -- & -- & --\\
+\end{longtable}}
+
+\comment D2L now has a complete one-document row and partial four-document rows. GA has complete one- and four-document rows, but only 32/64 contexts at load 16. D2L is close to its no-memory baseline at load one. Partial rows can be biased by completion order; their differences do not establish a capacity trend. LIFT is pending. Reused background questions are not independent observations, and the question population changes across loads.

@@ -1,0 +1,23 @@
+{
+  "created_utc": "2026-11-18T19:59:00.691833+00:00",
+  "scope": "Reorganized companion; prior report unchanged; frozen existing results only",
+  "inputs": {
+    "paper/data/update_20261118_1857/natural.json": "3d364d0534322bbb0315e6173e5f18630643f1ae71876fd6df1911b6ffe56aa9",
+    "paper/data/update_20261118_1857/robust.json": "84871036ff7eb55d651e9f38919be30909985a207411e99530cf5ecb6be1b447",
+    "paper/data/update_20261118_1857/edits.json": "dcf1c11ff32b8b8b799a2076b7339dd73dd9804899bad77ceb7dd879aee063f7",
+    "paper/data/update_20261118_1857/boundary_cost.json": "b4a9913b02d75575e2947549556c8d4e7c9bc0dbde5c4cad0e4f58936c4bbfee",
+    "paper/data/update_20261118_1712/snapshot.json": "3d10a6643cc4e7cc0e2d626cc5b46e603171b8f3f6f50fb67f702d56f752c314",
+    "paper/main.tex": "fe344093f49de6db12773f41d2faa99d98efc42105ced2bdc4b780b890f55d85",
+    "PROJECT_PLAN.txt": "e015260e885a2c5e5df80502b7ef21677621cac86c93f61d535a6ed0929e0b41",
+    "paper/figures/natural_scaling_nov18.pdf": "a7e9fc0e8cd9fa316f242a7883d721c41373896e688a47d9957e7d421b1e4226",
+    "paper/figures/entigraph.pdf": "d7d20cde9bcd7038ad2759d82ede0d78a8bbe488a6053875bd63bc6df2a2c81a"
+  },
+  "builder_sha256": "1408cbb9bc237d12554cf4f2a28ff23cd6c07255df9e26ec631d7c8df6ff7c48",
+  "sections": 7,
+  "primary_result_snapshot_utc": "2026-11-18T18:57:27Z",
+  "pages": 15,
+  "pdf_sha256": "7b1459e827fc69f0b8e2b1f687f19528d215ac8c1e1de11e61adbc89d1fd7c52",
+  "validated_utc": "2026-11-18T19:59:25.135286+00:00",
+  "no_layout_warnings": true,
+  "removed_condition_absent_from_pdf_text": true
+}

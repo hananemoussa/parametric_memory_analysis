@@ -1,0 +1,11 @@
+{
+  "completed_configs": 52,
+  "family_id": "round1-synthetic-015",
+  "job_id": "8595465",
+  "method": "ga",
+  "planned_configs": 52,
+  "processed_rows": 464,
+  "run_id": "0dda4361b5fd8747e592",
+  "split": "test",
+  "status": "ok"
+}

@@ -1,0 +1,33 @@
+Released biography and fictional-document retention evaluations — November 17, 2026
+
+Purpose
+Test whether a source-specific weight update retains unfamiliar facts expressed in ordinary language. These evaluations supplement the earlier random-identifier experiment. They do not replace its results and do not test long-context scaling.
+
+Data
+BioCite (mkhalifa/BioCite), the author release for Source-Aware Training Enables Knowledge Attribution in Language Models: 64 released biographical contexts, 259 released questions from qa_eval_out_of_domain. Each context contains a few facts about several fictional people, not necessarily one complete biography. Contexts are 17–98 common-reader tokens. All associated evaluation questions are retained. Released document text, questions and answers are unchanged.
+FictionalQA (jwkirchenbauer/fictionalqa): 64 released documents from 64 different fictional events, 320 questions. Styles: 13 blog, 13 corporate, 13 encyclopedia, 13 news, 12 social. Contexts are 706–1379 tokens. Each document retains all five released questions. The March 2026 improved four-choice release supplies the options and correct indices; we do not generate answer choices. The authors released this version after their original paper experiments, so these are not scores on the original MCQ version.
+A separate FictionalQA result will cover the 170 selected questions with released blind_grade_avg <= 0.25, deduplicated by exact question input as in the authors' preprocessing. The main result retains all 320 questions. Selection uses fixed hash ordering and a fixed style schedule before model execution; no studied-model score selects examples.
+Data revisions, full-file hashes, selected IDs and source hashes are in configs/released_fact_evals.datasets.lock.json and manifests/released_fact_evals/.
+
+Memory methods and controls
+GA and D2L use the existing pinned official checkpoints, unchanged source-only writer wrappers and compatibility gates. LIFT-LoRA is the existing Mistral port of the official general-QA recipe: Qwen2.5-72B-Instruct teacher, up to five generated training QA per sentence, rank 128, alpha 256, all linear modules, learning rate 5e-5, batch 4, five epochs, fresh initialization for every context. Its generated training QA is part of LIFT, not newly constructed evaluation data. Writers never receive benchmark questions, answers, answer choices or evidence annotations.
+Each dataset runs on all three methods, with five conditions: plain base without source (B), method with memory disabled (M0), correct memory (P), unrelated memory of similar source length from the same dataset (W), and base model with full source text (C). Wrong memories come from different contexts/events and use a deterministic pairing within each eight-context job. No source text is truncated, concatenated with distractors, rewritten or padded.
+There are 4,495 reads per method (13,485 across three methods), including generation and FictionalQA multiple-choice scoring. B and C are repeated inside each method's compatibility-checked run; these are repeated controls, not independent observations.
+
+Scoring
+BioCite uses the pinned authors' answer extraction, normalized exact match and token F1 functions. Gold-answer NLL is an additional diagnostic.
+FictionalQA uses the released question prompt for multiple-choice scoring within the common Mistral chat template; each released candidate answer is scored by summed conditional log probability. We call pinned lm-evaluation-harness code for acc and character-length-normalized acc_norm, matching the metrics in the authors' task YAML. The dependency-light scorer was checked against the ConfigurableTask scorer used by that YAML. Local model-forward/continuation code is required to activate each sealed memory. Generated-answer EM/F1 and NLL are supplementary diagnostics, not official FictionalQA generation scores.
+Summary scripts report denominators, failed reads and context/event bootstrap intervals. Accuracy/F1 includes failed reads as zero. NLL is reported only where available. Do not interpret unfinished shards as completed evaluations.
+
+Implementation and execution
+Official BioCite and FictionalQA repositories are cloned under third_party; exact commits and local-wrapper hashes are recorded in configs/released_fact_evals.code.lock.json. Four new CPU checks passed, covering frozen manifests, writer input separation, official scorer agreement and token-loss alignment. Syntax checks passed before submission. Every GPU run retains the existing reader identity and sealed-memory checks.
+GA array 8645383 and D2L array 8645384 each have 16 jobs, at most four running at once. LIFT request preparation is job 8645382. Teacher array 8645385 has 16 four-GPU jobs, at most two running at once. LIFT training/evaluation array 8645386 has 16 one-GPU jobs, at most six running at once, each dependent only on its corresponding teacher job. Summary job 8645387 runs after the evaluations terminate. GPU partition: preemptible-quad (80GB GPUs). No unbounded retry loop.
+
+Caveats
+This is our source-only memory protocol using existing benchmark data. It is not a reproduction of BioCite's attribution training or FictionalQA's original corpus-training experiment. The short biography contexts make this a basic factual-retention test; performance cannot be read as evidence about long-context capacity. Familiar attribute values can still have language-model priors, which the B/M0/W controls help quantify. A dataset release date alone does not establish absence from every writer's training corpus.
+
+Live records
+reports/released_fact_evals/pipeline.json — submitted jobs and dependency commands.
+reports/released_fact_evals/summary.json and summary.txt — latest aggregate when refreshed.
+reports/released_fact_evals/{ga,d2l,lift}-NNN.json — individual evaluation jobs.
+results/released_fact_evals/ — immutable run manifests, predictions and scored outputs.

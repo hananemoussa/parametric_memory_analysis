@@ -1,0 +1,39 @@
+# Local dependencies and runtime storage
+/.venvs
+/.cache
+/artifacts/
+/logs/
+/third_party/
+/work/
+
+# Experiment data and generated results kept on project storage
+/manifests/
+/runs/
+/results/*/
+/reports/**/*.tar.gz
+/reports/**/*.zip
+/reports/**/*.sqlite
+/reports/**/*.sqlite-*
+/reports/**/annotations/
+/reports/**/lift_training/
+/reports/**/workers/
+/reports/**/*-[0-9][0-9][0-9].json
+/reports/**/*-[0-9][0-9][0-9][0-9].json
+/reports/generated_answer_scoring_audit/rows.jsonl
+/reports/gsm8k_response_audit_20261123/response_audit.jsonl
+/paper/data/
+/paper/**/*_source.zip
+/paper/acl-style-files/
+
+# Build and test outputs
+/build/
+/paper/build/
+/paper/build_desiderata/
+/paper/build_six_axis/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Local research decks
+/osu_nlp_*.pdf

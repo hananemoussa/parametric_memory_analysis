@@ -1,0 +1,84 @@
+{
+  "checked_utc": "2026-11-18T04:55:43.680124+00:00",
+  "jobs": "8645387 pma-released-facts-summary PENDING (Dependency)\n8645385_[0-15%2] pma-released-facts-teacher PENDING (Priority)\n8645384_[4-15%4] pma-released-facts-eval PENDING (JobArrayTaskLimit)\n8645383_[4-15%4] pma-released-facts-eval PENDING (JobArrayTaskLimit)\n8645386_[0-15] pma-released-facts-lift PENDING (Dependency)\n8645383_0 pma-released-facts-eval RUNNING a0010\n8645384_0 pma-released-facts-eval RUNNING a0012\n8645383_1 pma-released-facts-eval RUNNING a0018\n8645383_2 pma-released-facts-eval RUNNING a0012\n8645383_3 pma-released-facts-eval RUNNING a0012\n8645384_1 pma-released-facts-eval RUNNING a0020\n8645384_2 pma-released-facts-eval RUNNING a0007\n8645384_3 pma-released-facts-eval RUNNING a0008\n",
+  "checks": [
+    {
+      "report": "d2l-000.json",
+      "status": "running",
+      "phase": "reading",
+      "written_contexts": 8,
+      "prediction_statuses": {
+        "ok": 7
+      },
+      "compatibility_passed": true
+    },
+    {
+      "report": "d2l-001.json",
+      "status": "running",
+      "phase": "writing",
+      "written_contexts": 8,
+      "prediction_statuses": {},
+      "compatibility_passed": false
+    },
+    {
+      "report": "d2l-002.json",
+      "status": "running",
+      "phase": "reading",
+      "written_contexts": 8,
+      "prediction_statuses": {
+        "ok": 6
+      },
+      "compatibility_passed": true
+    },
+    {
+      "report": "d2l-003.json",
+      "status": "running",
+      "phase": "reading",
+      "written_contexts": 8,
+      "prediction_statuses": {
+        "ok": 4
+      },
+      "compatibility_passed": true
+    },
+    {
+      "report": "ga-000.json",
+      "status": "running",
+      "phase": "reading",
+      "written_contexts": 8,
+      "prediction_statuses": {
+        "ok": 14
+      },
+      "compatibility_passed": true
+    },
+    {
+      "report": "ga-001.json",
+      "status": "running",
+      "phase": "reading",
+      "written_contexts": 8,
+      "prediction_statuses": {
+        "ok": 24
+      },
+      "compatibility_passed": true
+    },
+    {
+      "report": "ga-002.json",
+      "status": "running",
+      "phase": "reading",
+      "written_contexts": 8,
+      "prediction_statuses": {
+        "ok": 10
+      },
+      "compatibility_passed": true
+    },
+    {
+      "report": "ga-003.json",
+      "status": "running",
+      "phase": "reading",
+      "written_contexts": 8,
+      "prediction_statuses": {
+        "ok": 13
+      },
+      "compatibility_passed": true
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+
+\clearpage
+\section*{Axis 7 --- Natural-source writing and storage measurements}
+\textbf{New} --- \textit{Results added November 18, 2026. Earlier material is retained.}
+\setup Report means over available target-context memories; development/background-only documents are excluded. GA timing covers writer inference and D2L timing covers its native iterative writer. Adapter serialization, cached statistics, resident writer checkpoints and the base model are different storage categories. Peaks are recorded process allocations, not isolated adapter workspace.
+\result
+
+\textbf{GA: mean measured components.}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrr}
+\toprule
+\shortstack{Setting} & \shortstack{Contexts} & \shortstack{Writer inference\\{}(s)} & \shortstack{Adapter file\\{}(MiB)} & \shortstack{Cached stats\\{}(MiB)} & \shortstack{Peak allocated\\{}(GiB)}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Setting} & \shortstack{Contexts} & \shortstack{Writer inference\\{}(s)} & \shortstack{Adapter file\\{}(MiB)} & \shortstack{Cached stats\\{}(MiB)} & \shortstack{Peak allocated\\{}(GiB)}\\
+\midrule\endhead
+\bottomrule\endfoot
+Original & 64 & 0.57 & 512.0 & 64.0 & 15.29\\
+4K & 64 & 1.90 & 512.0 & 64.0 & 16.94\\
+16K & 64 & 5.26 & 512.0 & 64.0 & 23.55\\
+32K & 64 & 9.83 & 512.0 & 64.0 & 32.18\\
+64K & 64 & 19.35 & 512.0 & 64.0 & 50.09\\
+128K & 64 & 40.01 & 512.0 & 64.0 & 58.20\\
+Position 10\% & 64 & 5.27 & 512.0 & 64.0 & 23.55\\
+Position 90\% & 64 & 5.25 & 512.0 & 64.0 & 23.55\\
+Load 1 & 64 & 9.88 & 512.0 & 64.0 & 32.18\\
+Load 4 & 64 & 9.91 & 512.0 & 64.0 & 32.18\\
+Load 16 & 64 & 9.87 & 512.0 & 64.0 & 32.18\\
+Identical & 64 & 1.86 & 512.0 & 64.0 & 16.94\\
+Irrelevant & 64 & 1.97 & 512.0 & 64.0 & 16.94\\
+Concat 2 & 64 & 1.28 & 512.0 & 64.0 & 15.77\\
+Concat 4 & 64 & 1.90 & 512.0 & 64.0 & 16.67\\
+Replace 4 & 64 & 1.83 & 512.0 & 64.0 & 16.67\\
+\end{longtable}}
+
+\textbf{D2L: mean measured components.}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrr}
+\toprule
+\shortstack{Setting} & \shortstack{Contexts} & \shortstack{Writer inference\\{}(s)} & \shortstack{Adapter file\\{}(MiB)} & \shortstack{Cached stats\\{}(MiB)} & \shortstack{Peak allocated\\{}(GiB)}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Setting} & \shortstack{Contexts} & \shortstack{Writer inference\\{}(s)} & \shortstack{Adapter file\\{}(MiB)} & \shortstack{Cached stats\\{}(MiB)} & \shortstack{Peak allocated\\{}(GiB)}\\
+\midrule\endhead
+\bottomrule\endfoot
+Original & 64 & 1.02 & 56.0 & -- & 22.87\\
+4K & 64 & 4.33 & 179.7 & -- & 22.88\\
+16K & 64 & 15.62 & 611.7 & -- & 22.89\\
+32K & 64 & 29.88 & 1,152.0 & -- & 22.90\\
+64K & 64 & 60.05 & 2,285.7 & -- & 22.90\\
+128K & 64 & 118.91 & 4,536.0 & -- & 22.90\\
+Position 10\% & 64 & 15.64 & 611.7 & -- & 22.89\\
+Position 90\% & 64 & 15.59 & 611.7 & -- & 22.89\\
+Load 1 & 64 & 30.06 & 1,152.0 & -- & 22.90\\
+Load 4 & 64 & 30.01 & 1,152.0 & -- & 22.90\\
+Load 16 & 64 & 29.87 & 1,152.0 & -- & 22.90\\
+Identical & 64 & 4.31 & 179.7 & -- & 22.88\\
+Irrelevant & 64 & 4.35 & 180.0 & -- & 22.88\\
+Concat 2 & 64 & 2.00 & 91.1 & -- & 22.88\\
+Concat 4 & 64 & 3.63 & 152.7 & -- & 22.89\\
+Replace 4 & 64 & 3.61 & 152.4 & -- & 22.89\\
+\end{longtable}}
+
+\comment These are writing/storage components, not a matched end-to-end cost comparison. Longer source text increases the work of writing even when final adapter size is fixed. Different methods adapt different modules and have different rank/byte budgets. Missing entries are unavailable measurements, not zero cost.
+
+\clearpage
+\section*{Axis 7 --- LIFT training and native update components}
+\textbf{New} --- \textit{Results added November 18, 2026. Earlier material is retained.}
+\setup LIFT follows the full official source-specific QA and five-epoch recipe, ported to Mistral. Native append/replacement timing reuses independently encoded fixed components and excludes restoration of the previous cached state. New-component writing is shown separately from update arithmetic.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{lrrrrr}
+\toprule
+\shortstack{LIFT source} & \shortstack{Contexts} & \shortstack{Training, cached\\{}QA (s)} & \shortstack{Load + training\\{}(s)} & \shortstack{Teacher record\\{}(s)} & \shortstack{Adapter (MiB)}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{LIFT source} & \shortstack{Contexts} & \shortstack{Training, cached\\{}QA (s)} & \shortstack{Load + training\\{}(s)} & \shortstack{Teacher record\\{}(s)} & \shortstack{Adapter (MiB)}\\
+\midrule\endhead
+\bottomrule\endfoot
+Original & 64 & 38.72 & 73.97 & 17.38 & 1,280.1\\
+\end{longtable}}
+
+Teacher record time is the source-level elapsed value stored by the pipeline, not exclusive GPU allocation; source requests can run concurrently and reuse cached sentence responses. Do not sum it across sources as total GPU time. The timers overlap and must not be added.
+
+\textbf{Fixed-block native update costs:64 contexts per row.}
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Operation} & \shortstack{Offline rebuild\\{}(ms)} & \shortstack{Online update\\{}(ms)} & \shortstack{New component\\{}write (s)} & \shortstack{Memory (MiB)}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Operation} & \shortstack{Offline rebuild\\{}(ms)} & \shortstack{Online update\\{}(ms)} & \shortstack{New component\\{}write (s)} & \shortstack{Memory (MiB)}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & Append 1 & 380.2 & 226.2 & 0.57 & 512.0\\
+GA & Append 2 & 265.9 & 222.6 & 1.24 & 512.0\\
+GA & Append 4 & 257.2 & 234.9 & 1.63 & 512.0\\
+GA & Replace 4 & 257.6 & 224.6 & 0.85 & 512.0\\
+D2L & Append 1 & 10.8 & 14.6 & 1.02 & 56.0\\
+D2L & Append 2 & 20.1 & 15.1 & 1.12 & 94.8\\
+D2L & Append 4 & 32.3 & 31.8 & 2.09 & 170.4\\
+D2L & Replace 4 & 27.7 & 29.7 & 1.03 & 168.8\\
+\end{longtable}}
+
+\comment Cached-QA training time is not the cost of creating a LIFT memory from scratch. Likewise, fast native update arithmetic does not make writing the new component free. Reading, model loading, retrieval indexing, retry allocation and amortization are not fully reconciled here; no end-to-end break-even query count is claimed.
+
+\clearpage
+\section*{Axis 7 --- Separated read-time measurements}
+\textbf{New} --- \textit{Results added November 18, 2026. Earlier material is retained.}
+\setup Use the completed matching-adapter generation reads on 64 original FictionalQA documents and 320 questions. Timers synchronize the GPU and separate answer generation from the additional gold-answer likelihood diagnostic. Means weight documents equally.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrr}
+\toprule
+\shortstack{Method} & \shortstack{Prompt} & \shortstack{Questions} & \shortstack{Generation (s)} & \shortstack{Diagnostic\\{}likelihood (s)} & \shortstack{Generated tokens}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Method} & \shortstack{Prompt} & \shortstack{Questions} & \shortstack{Generation (s)} & \shortstack{Diagnostic\\{}likelihood (s)} & \shortstack{Generated tokens}\\
+\midrule\endhead
+\bottomrule\endfoot
+GA & Released & 320 & 0.228 & 0.029 & 8.0\\
+GA & Title & 320 & 0.255 & 0.029 & 8.9\\
+GA & Concise & 320 & 0.203 & 0.029 & 7.1\\
+D2L & Released & 320 & 0.877 & 0.032 & 27.5\\
+D2L & Title & 320 & 0.778 & 0.032 & 24.3\\
+D2L & Concise & 320 & 0.632 & 0.032 & 19.8\\
+LIFT & Released & 320 & 0.669 & 0.049 & 14.0\\
+LIFT & Title & 320 & 0.651 & 0.049 & 13.6\\
+LIFT & Concise & 320 & 0.590 & 0.049 & 12.3\\
+\end{longtable}}
+
+\comment These measurements exclude writing, loading and adapter activation. Output lengths differ across methods/prompts, and jobs run on allocated cluster hardware. They are descriptive read components, not an equal-output throughput benchmark or total service latency.
+
+\clearpage
+\section*{Axis 7 --- Snapshot coverage and interpretation}
+\textbf{New} --- \textit{Results added November 18, 2026. Earlier material is retained.}
+\setup This addition freezes summaries refreshed at 17:11--17:12 UTC on November 18,2026. A completed batch means its outputs have been scored, not that an entire evaluation axis is scientifically complete. Counts below are processing batches and repeated read evaluations, not independent documents/questions.
+\result
+
+{\small\renewcommand{\arraystretch}{1.0}\setlength{\tabcolsep}{5pt}
+\begin{longtable}{llrrrr}
+\toprule
+\shortstack{Evaluation} & \shortstack{Method} & \shortstack{Scored batches} & \shortstack{Planned batches} & \shortstack{Scored reads} & \shortstack{Planned reads}\\
+\midrule\endfirsthead
+\toprule
+\shortstack{Evaluation} & \shortstack{Method} & \shortstack{Scored batches} & \shortstack{Planned batches} & \shortstack{Scored reads} & \shortstack{Planned reads}\\
+\midrule\endhead
+\bottomrule\endfoot
+Natural contexts & GA & 265 & 265 & 20560 & 20560\\
+Natural contexts & D2L & 265 & 265 & 20560 & 20560\\
+Natural contexts & LIFT & 24 & 265 & 1920 & 20560\\
+Alternate wording & GA & 8 & 8 & 2008 & 2008\\
+Alternate wording & D2L & 8 & 8 & 2008 & 2008\\
+Alternate wording & LIFT & 8 & 8 & 2008 & 2008\\
+Preservation & GA & 32 & 32 & 55680 & 55680\\
+Preservation & D2L & 32 & 32 & 55680 & 55680\\
+Preservation & LIFT & 13 & 32 & 22620 & 55680\\
+Prompt + MuSiQue & GA & 24 & 24 & 13824 & 13824\\
+Prompt + MuSiQue & D2L & 24 & 24 & 13824 & 13824\\
+Prompt + MuSiQue & LIFT & 24 & 24 & 13824 & 13824\\
+Prompt + MuSiQue & LIFT seed 43 & 6 & 8 & 7200 & 9600\\
+Prompt + MuSiQue & LIFT seed 44 & 4 & 8 & 4800 & 9600\\
+All-document recall & GA & 20 & 24 & 16640 & 26880\\
+All-document recall & D2L & 0 & 24 & 0 & 26880\\
+All-document recall & LIFT & 0 & 24 & 0 & 26880\\
+BioCite edits & GA seed 42 & 32 & 32 & 9216 & 9216\\
+BioCite edits & D2L seed 42 & 32 & 32 & 9216 & 9216\\
+BioCite edits & LIFT seed 42 & 26 & 32 & 7488 & 9216\\
+BioCite edits & LIFT seed 43 & 3 & 4 & 864 & 1152\\
+BioCite edits & LIFT seed 44 & 0 & 4 & 0 & 1152\\
+\end{longtable}}
+
+\comment No failed read rows appear in the completed main robustness, natural context, native maintenance or boundary sets used here. Pending data are not zeros. Full machine-readable summaries, confidence intervals and source hashes are included in the source package. Remaining scientific gaps include validated full-document fact edits, exact fact-count scaling, byte-matched cross-method capacity, and complete end-to-end cost. The separate EntiGraph results following this addition are unchanged.

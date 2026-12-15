@@ -1,0 +1,49 @@
+Generated-answer scoring audit — November 18, 2026
+
+Finding: whole-response exact match severely understates correct full-text answers on BioCite and FictionalQA. The effect is not a hypothetical caveat: many correct answers receive zero because they are embedded in a sentence. It also affects comparisons between adapters and full-text reading, because answer styles differ.
+
+Scope: 24,219 saved generation predictions across all three methods, original BioCite/FictionalQA, the three-prompt control, MuSiQue answerable main/constituent questions, and original BioCite edit contexts. No model calls, training, rescoring of official result files, or job changes. Saved-score reproduction mismatches: 0.
+
+1. What the current scorer does
+BioCite: pinned authors qa_eval.py normalized EM/F1, after their extract_answer. It lowercases and removes punctuation, articles (a/an/the), and repeated whitespace. EM then compares the entire output with the short reference. It does not strip a subject/verb sentence frame. The official extractor handles A:, ##, and citation tags, not ordinary prose. Our gold strings are already clean. Across the audited outputs, extraction removed no previously present gold answer, and the special yes/no behavior produced no score difference from normalized whole-output equality.
+FictionalQA: MC accuracy uses the released benchmark/harness protocol. Generated-answer EM/F1 is our supplementary readout using the BioCite scorer; it is not an official FictionalQA generation metric. A faithful scorer implementation does not make this supplementary protocol a good semantic-accuracy measure.
+MuSiQue: pinned authors normalized EM/F1, including all released answer aliases, on answerable contexts. Its normalizer also requires the complete answer string for EM.
+QASPER and MultiFieldQA: report benchmark answer F1, not the EM columns discussed here. F1 can also be depressed by extra words; that does not make it equivalent to semantic accuracy.
+
+2. Full-text outputs: observed scores and diagnostic answer containment
+Columns: benchmark / prompt; n; exact match; complete normalized gold token sequence appears in output; output reached 64-token limit. The latter two are diagnostics, not corrected answer accuracy. Full-text runs are repeated under each method label but use the plain reader; they are not three independent experiments. GA-run values are used consistently below.
+biocite / memory_title: n=259; EM=0.4%; reference in response=92.7%; output limit=1.5%
+fictionalqa / official: n=320; EM=2.8%; reference in response=60.3%; output limit=26.2%
+fictionalqa / concise: n=320; EM=5.6%; reference in response=61.9%; output limit=2.2%
+musique / longbench: n=64; EM=12.5%; reference in response=35.9%; output limit=17.2%
+biocite_natural_edits / memory_title: n=384; EM=0.0%; reference in response=92.4%; output limit=2.1%
+
+Example: Q: Where does Nora Mitchell work? Reference: Mastercard. Generated: Nora Mitchell works at Mastercard. Existing EM: 0. This is a correct fact in a sentence.
+Example: Q: In what year did the Great Custard Heist take place? Reference: 1954. Generated: The Great Custard Heist took place in the year 1954. Existing EM: 0.
+Changing only case/punctuation normalization will not fix these cases: that normalization is already present. Taking the first sentence or removing Answer: likewise does not remove the subject/verb frame.
+
+3. Consequences for adapter interpretation
+BioCite, memory-only: GA EM=8.9%, reference containment=41.3%; D2L EM=0.4%, containment=67.2%; LIFT EM=84.9%, containment=89.6%. Full text has EM=0.4% but containment about 92%. These containment values are not semantic accuracy, but they show that EM-only claims of almost no accessible facts for D2L or of LIFT greatly surpassing full text are not justified.
+FictionalQA released-prompt generation: GA memory EM=18.1%, containment=22.5%; D2L 2.5%/37.2%; LIFT 21.9%/44.1%; full text2.8%/60.3%. The rank ordering can change with the diagnostic. Candidate-choice accuracy remains a separate, valid recognition measure; generation-versus-MC gaps cannot be interpreted solely as memory accessibility.
+
+4. Other findings that must not be confused with strict EM
+FictionalQA full-text outputs often reach the 64-token cap (26.3% in the released GA-run prompt;31.9% in the title prompt). A concise prompt reduces this to 2.2%, but EM is still5.6% versus61.9% answer containment. Thus truncation and verbosity matter, but increasing output length alone will not solve exact-match failures.
+Not every low score is a formatting error. MuSiQue has genuine wrong-entity, wrong-date, incomplete and reasoning errors. In a deterministic20-answer qualitative sample,5 match exactly,4 give the right fact with extra words, and11 have another problem. This single-assistant review is diagnostic, not an adjudicated estimate.
+Gold containment is unsafe as a replacement metric. The model may negate the gold, mention it in a wrong relation or list multiple candidates. For example, a MuSiQue question asks where a newspaper is based; the model answers The Washington Post. The accepted alias Washington occurs, but this does not answer the location question.
+A released BioCite example asks In what city does Benicio Fox work? but its source says Benicio Fox lives in Chula Vista. The model distinguishes residence from workplace. Some FictionalQA document versions likewise omit a reference detail: a selected subroutine-therapy blog never states the gold date end of 2021, and a Salt Chasm article does not state the gold use religious site. These are verified case-level source/question-support issues, not a measured prevalence estimate. An answer absent verbatim need not be unsupported; semantic/source review is necessary.
+
+5. What should change in the evaluation and report
+- Keep original official scores and raw predictions for traceability; do not relabel substring containment as accuracy.
+- Describe generation EM as strict whole-response match, and stop using it alone to claim missing information, reader failure or superiority over full text. Treat F1 as token overlap, which is also style-sensitive.
+- For a new generation evaluation, freeze an explicit minimal answer format and gold-blind extraction protocol on disjoint development examples, check that full-text responses obey it, then evaluate all methods and conditions identically. Existing concise prompting is insufficient on its own.
+- Where a benchmark provides answer aliases, use all of them (already done for MuSiQue). Any new alias or semantic-scoring system must be declared and validated consistently, not tuned on individual test predictions.
+- Add an independently reviewed, stratified semantic-correctness audit, with errors separated into correct-but-verbose, equivalent paraphrase, genuinely wrong/incomplete, unsupported source/reference, and truncated output. A model judge, if adopted, requires a frozen rubric and validation against that review.
+- Validate source/question support using released annotations where possible. Preserve current all-question results, document exclusions before future runs, and do not filter based on whether a method answered correctly.
+
+Artifacts: summary.json / summary.csv (all methods/conditions); rows.jsonl (per-answer audit); review_sample.jsonl; review_annotations.jsonl with source text; review_summary.json. Deterministic audit script: scripts/audit_generated_answer_scoring.py. Review annotations were made after scoring and are explicitly qualitative.
+
+Official references (local pinned copies are the implementation authority):
+https://github.com/mukhal/intrinsic-source-citation/blob/141ae91547d62692859f1e8455a7752f7f11d685/utils/qa_eval.py
+https://github.com/mukhal/intrinsic-source-citation/blob/141ae91547d62692859f1e8455a7752f7f11d685/utils/eval.py
+https://github.com/jwkirchenbauer/fictionalqa/tree/0e5ed8d7d57486bf802e2d7f9c439f3e889efc5b/lm_eval
+https://github.com/StonyBrookNLP/musique/blob/main/metrics/answer.py

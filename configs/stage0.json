@@ -1,0 +1,52 @@
+{
+  "study_version": "v1",
+  "panel": "mistral",
+  "stage": "native_smoke",
+  "split_seed": 20261113,
+  "methods": [
+    "ga",
+    "d2l",
+    "lift"
+  ],
+  "artifact_lock": "artifacts.lock.json",
+  "recipe_policy": "official_general_qa_with_documented_mistral_port",
+  "writer_question_access": "forbidden",
+  "reader": {
+    "precision": "bfloat16",
+    "do_sample": false,
+    "reset_conversation_per_question": true
+  },
+  "ga": {
+    "seed": 42,
+    "smoke_merge_strategy": "concat",
+    "max_window_size": 1024
+  },
+  "lift": {
+    "training_seed": 42,
+    "synthetic_questions_per_sentence": 5,
+    "learning_rate": 5e-05,
+    "num_train_epochs": 5,
+    "lora_rank": 128,
+    "lora_alpha": 256,
+    "target_modules": "all-linear",
+    "teacher_cache_required": true
+  },
+  "retrieval": {
+    "kind": "bm25",
+    "chunk_tokens": 512,
+    "overlap_tokens": 64,
+    "evidence_budgets_tokens": [
+      512,
+      1024,
+      2048
+    ],
+    "k1": 1.2,
+    "b": 0.75
+  },
+  "runner": {
+    "resume": true,
+    "dry_run_before_execution": true,
+    "budget_config_required_for_batch": true,
+    "budget_config": "startup_budget.json"
+  }
+}

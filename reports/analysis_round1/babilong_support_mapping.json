@@ -1,0 +1,29 @@
+{
+  "archive_sha256": "50e529ad9c7144a2b176802f7496f5878d53b4e95d93cb0de957517fa84b09b2",
+  "tasks": {
+    "qa1": {
+      "counts": {
+        "ambiguous": 8,
+        "ok": 16,
+        "unmatched": 76
+      },
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/manifests/analysis_round1/babilong_support/qa1.json",
+      "sha256": "f2cbdfee46fb8c4a7c7e63bf796c445580e41a21e51fbd1a48fcc87b625d7d56"
+    },
+    "qa2": {
+      "counts": {
+        "ok": 2,
+        "unmatched": 98
+      },
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/manifests/analysis_round1/babilong_support/qa2.json",
+      "sha256": "4077d805601098983fbcb8c1f25256cc08ded15f592b429d0e0ac9b8c1ee4da4"
+    },
+    "qa3": {
+      "counts": {
+        "unmatched": 100
+      },
+      "path": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/manifests/analysis_round1/babilong_support/qa3.json",
+      "sha256": "899e3d56338bb1a86bddd8ef8861b7b15fc99ff9229d6a8d8b1f855b2e04aa4d"
+    }
+  }
+}

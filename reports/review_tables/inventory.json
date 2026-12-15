@@ -1,0 +1,217 @@
+{
+  "aggregate_generated_utc": "2026-11-17T14:01:52.844184+00:00",
+  "aggregate_sha256": "8aae2ca96efe7dc4af1d93a6670e627ddacb4f7f48a9395906e035105231a70b",
+  "files": [
+    {
+      "file": "benchmarks.csv",
+      "rows": 162,
+      "sha256": "c922ddddb87680e9c0e355077fd133af13cedf9c7d94f612e5a01f4f9fc27989"
+    },
+    {
+      "file": "benchmarks_paired.csv",
+      "rows": 54,
+      "sha256": "dd55e7ddc47c113c827f9022c8086e14a4286961093b6ff1bb48514a0691b6d0"
+    },
+    {
+      "file": "controlled_babilong.csv",
+      "rows": 72,
+      "sha256": "d77b70214806af427036dd3c8e797f41e5a55b474c48b1556aea8bf096e854d3"
+    },
+    {
+      "file": "controlled_babilong_paired.csv",
+      "rows": 18,
+      "sha256": "910ca1749e29ee5ef47120a602a679e49333ecf63b4115d9236b374ed940a691"
+    },
+    {
+      "file": "incremental.csv",
+      "rows": 24,
+      "sha256": "21b144ec391c5b73c3bcdc9baa54890f602238c9386d2be892ecd9643a57ff1a"
+    },
+    {
+      "file": "incremental_paired.csv",
+      "rows": 6,
+      "sha256": "e748a1e57622810b40c5265023d720af768ff33aa93fa5e2fd7bb4fe6713367d"
+    },
+    {
+      "file": "partitions.csv",
+      "rows": 4,
+      "sha256": "ce234fb8e4492abf2e700dc6e2bfdf528988b2dd19b9d01b35d1d289e421ee3c"
+    },
+    {
+      "file": "partitions_paired.csv",
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "preservation.csv",
+      "rows": 27,
+      "sha256": "d78de3184dab06a0a57bba9e788489bc4de3ce9e332146d483621484e7289337"
+    },
+    {
+      "file": "preservation_paired.csv",
+      "rows": 9,
+      "sha256": "d0e3c2fd6cf927d922eb5a7c33857e80ed9c784592f13b08b1d6a0bded4e4ada"
+    },
+    {
+      "file": "primary.csv",
+      "rows": 240,
+      "sha256": "f6394f4cdadeb202da711dfea8dc552aa41210e69649df4e212d4b2bae730e1d"
+    },
+    {
+      "file": "primary_paired.csv",
+      "rows": 96,
+      "sha256": "d35b81271c6dcd64145b5cc32e0f4b90baa49fb9c68159b833055a074e0da785"
+    },
+    {
+      "file": "read_extensions.csv",
+      "rows": 48,
+      "sha256": "65bf99af2d5f356e792e390b0965268bf39dc7bd57e459fead990c38325e42ff"
+    },
+    {
+      "file": "read_extensions_paired.csv",
+      "rows": 12,
+      "sha256": "e302e19be277f03ed2f1e8c6b9390bc27f7e4e460896eeab94960ded0ac33f8e"
+    },
+    {
+      "file": "retrieval.csv",
+      "rows": 216,
+      "sha256": "54f342b7c8d6ecc50bdf41b27e1302e1a552dabbbc0f93b02122c612c9b486cf"
+    },
+    {
+      "file": "retrieval_paired.csv",
+      "rows": 108,
+      "sha256": "ec3a46d8380e817f4e70370296b34c24c83aa1b3a43f6c957636658a4608666d"
+    },
+    {
+      "file": "seeds_seed43.csv",
+      "rows": 2,
+      "sha256": "75483621478bec25945e925521e039a954dbd36207a2ecc8b2b08f958491fd15"
+    },
+    {
+      "file": "seeds_seed43_paired.csv",
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "seeds_seed44.csv",
+      "rows": 2,
+      "sha256": "021e875ea341234c2aff100d658bf537b32f308b607b0b5778213aee80dfece1"
+    },
+    {
+      "file": "seeds_seed44_paired.csv",
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "variants.csv",
+      "rows": 576,
+      "sha256": "d935b5ea664952eaf52651fe83084dc6af69be0b2e9a42bf6a47c4f45df45ce3"
+    },
+    {
+      "file": "variants_paired.csv",
+      "rows": 192,
+      "sha256": "87909f0fab5071de26df7ca15c46100c28c4f71012b2bbbda4c6edad524bd77d"
+    },
+    {
+      "file": "cross_axis_contrasts.csv",
+      "rows": 38,
+      "sha256": "8c207d35cbc9408c2377fac98ae296bac8fae8d9d75373fa2178f7fa4d5f422b"
+    },
+    {
+      "file": "composition.csv",
+      "rows": 144,
+      "sha256": "154936021cd8a6016fe8fc2e04c52e3aaef8a62e0edb411a5877182316c8eb63"
+    },
+    {
+      "file": "native_maintenance.csv",
+      "rows": 24,
+      "sha256": "64bb3cf00d48ecfc9f78b1b043bb588680bc302056e45658fab0cc513594a73a"
+    },
+    {
+      "file": "atomic_conditional_integration.csv",
+      "rows": 72,
+      "sha256": "d9b2938b495b77d3da8b8a229fb62a1a3cbc5fd5b0506bf3c53e241328732a2e"
+    },
+    {
+      "file": "cost_base.csv",
+      "rows": 10,
+      "sha256": "3b3257d727fb589266f700e54aff7647dbbdc184059ca0587ea8c2170f361c5a"
+    },
+    {
+      "file": "cost_d2l.csv",
+      "rows": 2,
+      "sha256": "39ebdb5f5a49aed1926e70a32d9da9a8423580f67dba3a6a38b0529ffc508e11"
+    },
+    {
+      "file": "cost_ga.csv",
+      "rows": 4,
+      "sha256": "907cc97511d99d0f3089d807cf6329b40658936c8f5423e6996ed31dd9757a52"
+    },
+    {
+      "file": "cost_lift.csv",
+      "rows": 4,
+      "sha256": "739b5739b04afef5d1b90265ad48ffff0bb19ed76bc542bed7ab8f2910269a9d"
+    },
+    {
+      "file": "composition_absolute.csv",
+      "rows": 312,
+      "sha256": "e38f4bc480c3fbfaf22ca889b43fbbb211e988cc574e5f0de25740d745a51ef2"
+    },
+    {
+      "file": "maintenance_absolute.csv",
+      "rows": 32,
+      "sha256": "aeffec860453a70c951411f30e97b3eaffa14fa5834cffcf9b7f472143547f69"
+    },
+    {
+      "file": "entigraph_closed_book_paired_article_family_contrasts.csv",
+      "rows": 4,
+      "sha256": "927ac17244dfe31c0ae70c416b64d73dc1a8537351efe66fa48c33cd4cac6380"
+    },
+    {
+      "file": "entigraph_closed_book_progress.csv",
+      "rows": 8,
+      "sha256": "fc5debbacbad21dfc05654cbe09af6346abacce6fdd85a9603cb97250d428a5e"
+    },
+    {
+      "file": "entigraph_closed_book_table.csv",
+      "rows": 4,
+      "sha256": "25a45323a452e571610145f4bac4d0f1755d1c41c055e7a27e9a2b0dd4e4cae1"
+    },
+    {
+      "file": "entigraph_extensions_preservation_paired_contrasts.csv",
+      "rows": 3,
+      "sha256": "8f9a749cd5da9c70b79c8cdec519c33badc8b77f2db70c233e0d033d8e818ad4"
+    },
+    {
+      "file": "entigraph_extensions_preservation_table.csv",
+      "rows": 6,
+      "sha256": "6d966d2f90f94c3506ae76de22f83efbc553207e6ac32aac69e6b7a21e97bf00"
+    },
+    {
+      "file": "entigraph_extensions_progress.csv",
+      "rows": 18,
+      "sha256": "0976426b9245f0e50faee06c302b0965fb78740755c6e195622bf1f04694c28c"
+    },
+    {
+      "file": "entigraph_extensions_retrieval_paired_contrasts.csv",
+      "rows": 21,
+      "sha256": "225bc1d93b1dd158a13497ce1395fa4b9ba446fd2d2134391255874a19a40b84"
+    },
+    {
+      "file": "entigraph_extensions_retrieval_table.csv",
+      "rows": 14,
+      "sha256": "fa8a42b76601b3baaa7588fd9d62750da9068778b7b946d49b17cadd0a4c94ca"
+    },
+    {
+      "file": "cost_entigraph_base.csv",
+      "rows": 14,
+      "sha256": "87847e56447c1a36fae62550cd6890b1320af721ab3f593b17acd44668dc45ba"
+    },
+    {
+      "file": "cost_entigraph.csv",
+      "rows": 14,
+      "sha256": "81d539dff420b7ef83d0e05e48546556261dffbf03a06dd9a8a18e3d7864fa8f"
+    }
+  ],
+  "limits": "Only completed scored records. Consult coverage for incomplete cells and infrastructure recovery. Zero-family contrasts are unavailable, not zero effects. Cost runtimes differ explicitly; KV equivalence limitations remain in reports/entigraph/cost_validation.json."
+}

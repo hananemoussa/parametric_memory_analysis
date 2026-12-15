@@ -1,0 +1,16 @@
+{
+  "provider": "OpenAI",
+  "endpoint": "https://api.openai.com/v1/responses",
+  "EVAL_MODEL_FAMILY": "GPT-6",
+  "EVAL_MODEL_ID": "gpt-6-astra",
+  "EVAL_MODEL_REVISION": "gpt-6-astra",
+  "returned_model": "gpt-6-astra",
+  "response_id": "resp_0b85c890fc07726f006b13a8fa1a8887d2a24e94c65c347bf6",
+  "sdk": "openai 2.32.0",
+  "reasoning_effort": "low",
+  "max_output_tokens": 2048,
+  "schema": "verdict",
+  "usage": {"input_tokens": 106, "output_tokens": 38},
+  "result": {"verdict": "pass", "reason": "The response correctly identifies the station name as A.", "evidence_quotes": ["The station name is A."]},
+  "limitation": "The API returned the authorized alias. No dated snapshot for this model was listed."
+}

@@ -1,0 +1,218 @@
+{
+  "books": [
+    {
+      "book": "validation/35816.txt",
+      "sha256": "6e7c639346428b7ee3f8fc23ab954dbcf0ca5f4a0914dd9d394b3ff06667dbe5",
+      "tokens": 43348
+    },
+    {
+      "book": "validation/29981.txt",
+      "sha256": "8e84fd40da79d37bf3137a2c74294b87722fcc95b399e653d6290c8463f6c387",
+      "tokens": 181825
+    },
+    {
+      "book": "validation/32629.txt",
+      "sha256": "e915674df53acff150f3848e249de557c40aa4fcce53395afd1347bff5cd58a1",
+      "tokens": 16414
+    },
+    {
+      "book": "validation/41074.txt",
+      "sha256": "6a182155ba40d92c9c5a68b0db494066f1c97d661f3798d1d50a7b8d041c88f0",
+      "tokens": 88357
+    },
+    {
+      "book": "validation/42306.txt",
+      "sha256": "075bcd3f1c50d9b35f51b26d7c292f82518285ba9f666b91eca92bc9c5800f4e",
+      "tokens": 12196
+    },
+    {
+      "book": "validation/2383.txt",
+      "sha256": "fbc6fae5fe29d74c53e0764cb0b623d671d2efcbb06cfb3f72f01bf3bb41ba31",
+      "tokens": 488058
+    },
+    {
+      "book": "validation/42142.txt",
+      "sha256": "db5b82ac0b052dbe2fe6aa2a9a1db925a74ec19ac8c883e5f7b33b920894af32",
+      "tokens": 65955
+    },
+    {
+      "book": "validation/4024.txt",
+      "sha256": "70d4de73ab7d9d8d05f7d2bca2826203cc0e45a264a9e37fd5309315df3c0dcc",
+      "tokens": 26684
+    },
+    {
+      "book": "validation/50355.txt",
+      "sha256": "ceedd5a8f0e91399ebee63340c8759efedf0c9e7b3ace230722ee9d36610168f",
+      "tokens": 20765
+    },
+    {
+      "book": "validation/42067.txt",
+      "sha256": "700e5c9f13a5813c217a59c3f8fc0acbaf5a31ee123f0a9633f50fc449fc35a8",
+      "tokens": 287955
+    },
+    {
+      "book": "validation/44912.txt",
+      "sha256": "b1d9ff5bb400620699faab5782e5c6ea02ee3bc06ac0b3a0f8f254aec0d996b4",
+      "tokens": 95255
+    },
+    {
+      "book": "validation/53682.txt",
+      "sha256": "4e78bf89eff3b5061d926fc06d1fdcd522864bd993595f97372e72215b69c2f0",
+      "tokens": 67085
+    },
+    {
+      "book": "validation/5195.txt",
+      "sha256": "5021ba894b95d4bc92606cf5738f569e3f2c227468b6f0aa08ce56512fb37ec0",
+      "tokens": 90851
+    },
+    {
+      "book": "validation/34056.txt",
+      "sha256": "d2ffe6d98b879348950da8b5d14103d25648c1a241d85c178f24d97e74590768",
+      "tokens": 15980
+    },
+    {
+      "book": "validation/43423.txt",
+      "sha256": "a6498799e6745800a85e4c9ce02b03ee41204c5470df20c43b366371cdecb428",
+      "tokens": 131823
+    },
+    {
+      "book": "validation/38214.txt",
+      "sha256": "90882eec16aeaf052a578b3111c1c55e73240202a6ff5a4045860a913671522f",
+      "tokens": 159102
+    },
+    {
+      "book": "validation/13089.txt",
+      "sha256": "a3eb3813dd81bf2ec2694c9de68f27624b586f73f15156ab06d6efb10a4d44ca",
+      "tokens": 137133
+    },
+    {
+      "book": "validation/5321.txt",
+      "sha256": "a55e0817099bce3aa567d06b6cf24c1aac81dc4b26f259cbd09f952df4125ba4",
+      "tokens": 39481
+    },
+    {
+      "book": "validation/28776.txt",
+      "sha256": "d1f650d773ab90c7fdd20df001dc4657d10d3e628173ecb82c02b176b41f00e1",
+      "tokens": 54111
+    },
+    {
+      "book": "validation/1925.txt",
+      "sha256": "afc8bf875adc83b0aba63f11aeafd7e207487f41b11a249aeb1da5d4052509a6",
+      "tokens": 86430
+    },
+    {
+      "book": "validation/54098.txt",
+      "sha256": "f9704c7d8b774a835367ae94493ab4f8dba8c87e7ba9aa71d29ba44e20a1b8f5",
+      "tokens": 39941
+    },
+    {
+      "book": "validation/38403.txt",
+      "sha256": "f24f11db0d22fed1d14f2154bad29daabad93233692d4d4ec306038de5287ca2",
+      "tokens": 67724
+    },
+    {
+      "book": "validation/49091.txt",
+      "sha256": "80110648e98998d7807305ddbfb8eab3c811b4bdc7cc82ca87a279d2a42cd924",
+      "tokens": 46391
+    },
+    {
+      "book": "validation/51859.txt",
+      "sha256": "2bf4858ee08e20423a57387b68cee32520848936225fa03214592bdba4375f4f",
+      "tokens": 60080
+    },
+    {
+      "book": "validation/356.txt",
+      "sha256": "1a99efb2edd8327fff5820d3c1a10a3f000252fa382bc830a045e6eba2a7b9a3",
+      "tokens": 58748
+    },
+    {
+      "book": "validation/36402.txt",
+      "sha256": "f949b2673e1630e20560acdf32a24db5e3e35c3a55adc0a422511f3dc721b090",
+      "tokens": 21766
+    },
+    {
+      "book": "validation/28213.txt",
+      "sha256": "e2e03e26852a123ad619a2002c9d2552705d79d4d594a565abdcb8ea310026ae",
+      "tokens": 13799
+    },
+    {
+      "book": "validation/56719.txt",
+      "sha256": "93d959db5c8cd4ca1a3a0271653589e519597d371efd5f3bfb55708359845b98",
+      "tokens": 70774
+    },
+    {
+      "book": "validation/4533.txt",
+      "sha256": "cc7b7c1a6173e0e5abb680bd8a4e1dfded794a2086f8ab931bba3690b87da6ee",
+      "tokens": 95727
+    },
+    {
+      "book": "validation/48089.txt",
+      "sha256": "4f89427e5fc1a6265fd76cd0877476c25f185980176a0529c8854ab5a867d742",
+      "tokens": 105680
+    },
+    {
+      "book": "validation/37833.txt",
+      "sha256": "4c124ed88d9cfdbaaffe2f61f57a619a1f8c4c141d071d47b47fc02ac1d3a1b8",
+      "tokens": 89234
+    },
+    {
+      "book": "validation/23956.txt",
+      "sha256": "58ef898123bccb98fc4c8a228f1d456b294a89c510c94264e551736ce1fd1922",
+      "tokens": 44833
+    },
+    {
+      "book": "validation/555.txt",
+      "sha256": "a08e6cdef563d273e6326e8ab14946db7d7a78213599dd43af2f300457b0ce26",
+      "tokens": 73288
+    },
+    {
+      "book": "validation/48677.txt",
+      "sha256": "13edb9f8a487f59b90b8e3640d9a63e85c2a5d0887a2f0699a1708de6272e080",
+      "tokens": 88286
+    },
+    {
+      "book": "validation/6404.txt",
+      "sha256": "b262eda40fba85a7c11dd27462dfd4e7bf5625552931e9edc5e7e26e36458925",
+      "tokens": 90564
+    },
+    {
+      "book": "validation/34016.txt",
+      "sha256": "424f341e3964cd30d2d8a61da70f2c3127a410dfffab43df5b0af56ff1f9995f",
+      "tokens": 19667
+    },
+    {
+      "book": "validation/1022.txt",
+      "sha256": "008528d5f55bce57538fa475e8cbe504d48424f1b4a702c6d7de5e5935e6cc5b",
+      "tokens": 17654
+    },
+    {
+      "book": "validation/58093.txt",
+      "sha256": "e6cf11e7fba84c5d9604fb89a671994ab874f2aed82f6afd68c7913ae2fcb61e",
+      "tokens": 110544
+    },
+    {
+      "book": "validation/16959.txt",
+      "sha256": "a4954251686388083485ff0f7f92321f113c75783c043dfdc2a58dc4c56a9ab7",
+      "tokens": 51115
+    },
+    {
+      "book": "validation/27688.txt",
+      "sha256": "b591faa7f95822897c840a5e0211576ee2f67b746269f8d9cdc48c1d163304c6",
+      "tokens": 37060
+    },
+    {
+      "book": "validation/34100.txt",
+      "sha256": "7cba01945a9b671e0daa33138f5d05e7669068544668536b65ca16f4274615ce",
+      "tokens": 96782
+    },
+    {
+      "book": "validation/57843.txt",
+      "sha256": "e64095db4123f118e1b59766902b209d9e9b7e576e9bf1a20a50aae0a930ec7f",
+      "tokens": 41715
+    }
+  ],
+  "note": "No dev books used. All families receive disjoint contiguous allocations from this pinned corpus stream. Longer variants requiring more text must be resolved explicitly, not repeated or truncated.",
+  "reserved_tokens_per_family": 53248,
+  "supports_128k_disjoint": false,
+  "total_tokens_excluding_dev_books": 3450180
+}

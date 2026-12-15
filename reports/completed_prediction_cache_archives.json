@@ -1,0 +1,47 @@
+[
+  {
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/completed_prediction_archives/4b70c3bb4bebcc1fa89a.zip",
+    "archive_sha256": "4e204d7c40b4174c2fe9bc4f8afc6502eb92d5d06e76cd44a28cb8015e94f314",
+    "consolidated_predictions_unchanged": "d6680b018c82aaba24c378cecffc25f3b3eac49f64bc911a9a50d7e3cfaf834f",
+    "files": 512,
+    "run_id": "4b70c3bb4bebcc1fa89a",
+    "scores_unchanged": "874be77557a0d506370d453c9f0ff65e8d6e31932e346e03133c304fa115d2e3",
+    "scratch_cache": "/fs/scratch/PAS2836/hananemoussa/parametric_memory_analysis/analysis_round1/completed_dev_prediction_caches/4b70c3bb4bebcc1fa89a"
+  },
+  {
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/completed_prediction_archives/50fbf86560c75914897b.zip",
+    "archive_sha256": "be3cbd4a122ea903c5cb80cefb0a0325f85359c85eed6a41c2e63986f192551c",
+    "consolidated_predictions_unchanged": "733adeec8407c9acc70fb259d80f83a4b920b7f31c925b574592ffd37007f8fc",
+    "files": 1096,
+    "run_id": "50fbf86560c75914897b",
+    "scores_unchanged": "509a45877e5242da7e06ac418b9464458746b00bc4b07d6aad75e40203f50fea",
+    "scratch_cache": "/fs/scratch/PAS2836/hananemoussa/parametric_memory_analysis/analysis_round1/completed_dev_prediction_caches/50fbf86560c75914897b"
+  },
+  {
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/completed_prediction_archives/c32abf621e44a76ecdd4.zip",
+    "archive_sha256": "f72170b32b365204d4124a76a3d52288b9529dad8d9c6043f7ce1ad20c9f226c",
+    "consolidated_predictions_unchanged": "dc586b729d2461ef0cb8d55c1d5dff43fce522847ca172bf78c13f468e748010",
+    "files": 1096,
+    "run_id": "c32abf621e44a76ecdd4",
+    "scores_unchanged": "0e14142edf20e2eabf4f669a2cfad8d84bf1fd74611a102c8235a6386a786835",
+    "scratch_cache": "/fs/scratch/PAS2836/hananemoussa/parametric_memory_analysis/analysis_round1/completed_dev_prediction_caches/c32abf621e44a76ecdd4"
+  },
+  {
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/completed_prediction_archives/c6b19f2677e0f8a88bae.zip",
+    "archive_sha256": "55c2f0237c0276562da22ca6692f37b77b609fbe710b5151a9b7bae0207538bd",
+    "consolidated_predictions_unchanged": "e6c46bb62c6e65978facf4847aa2239ea5c0d63f6ab23a33f3e89bdfdbe94c33",
+    "files": 1096,
+    "run_id": "c6b19f2677e0f8a88bae",
+    "scores_unchanged": "d09bdf220c5f7226868490b8cb63bc3953bd8e28a1df6e167d7c206b80cd09c3",
+    "scratch_cache": "/fs/scratch/PAS2836/hananemoussa/parametric_memory_analysis/analysis_round1/completed_dev_prediction_caches/c6b19f2677e0f8a88bae"
+  },
+  {
+    "archive": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/artifacts/completed_prediction_archives/f5b1328ac0817385f33f.zip",
+    "archive_sha256": "4b210272b74c27a77ab760c830495d25cf974f75d7551e1d1199b0f6c66c006e",
+    "consolidated_predictions_unchanged": "f8ac42dec387e4cc67bffb0167802edc2fe4e652e0878f77a83ef3169caceae6",
+    "files": 137,
+    "run_id": "f5b1328ac0817385f33f",
+    "scores_unchanged": "08c2c3dc6c1cfff58250e73628b241dbb3184bc0a0db6f351215f37b6983a649",
+    "scratch_cache": "/fs/scratch/PAS2836/hananemoussa/parametric_memory_analysis/analysis_round1/completed_dev_prediction_caches/f5b1328ac0817385f33f"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "checked_utc": "2026-11-18T07:08:52.324377+00:00",
+  "submission_complete": true,
+  "run_status_counts": {
+    "natural_axes": {
+      "ok": 108,
+      "running": 7
+    },
+    "natural_partitions": {
+      "ok": 32
+    },
+    "natural_wording": {
+      "ok": 16
+    },
+    "natural_preservation": {
+      "ok": 3,
+      "running": 8
+    },
+    "robust_evals": {},
+    "natural_load_recall": {}
+  },
+  "failed_run_reports": [],
+  "original_plan_sha256": "e015260e885a2c5e5df80502b7ef21677621cac86c93f61d535a6ed0929e0b41"
+}

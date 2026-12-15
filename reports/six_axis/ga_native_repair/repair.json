@@ -1,0 +1,214 @@
+{
+  "created_utc": "2026-11-19T14:34:44.275846+00:00",
+  "cause": "Our native-composition caller passed input_ids, but the pinned FastLoRA generate override requires inputs; _before_forward received None and asserted.",
+  "fix": "Use inputs=ids and use_cache=True, matching the validated core runner; preserve upstream code and all prior failed results.",
+  "affected_groups": [
+    0,
+    1,
+    16,
+    17,
+    32,
+    33,
+    48,
+    49,
+    64,
+    65,
+    80,
+    81,
+    96,
+    97,
+    112,
+    113,
+    128,
+    129,
+    144,
+    145,
+    160
+  ],
+  "previous_results": [
+    {
+      "group": 0,
+      "method": "ga",
+      "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+      "rows": 12,
+      "run_id": "fa72a088349d16f72206",
+      "status": "completed_with_failures"
+    },
+    {
+      "group": 1,
+      "method": "ga",
+      "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+      "rows": 6,
+      "run_id": "dffca1fa1c7488f1254d",
+      "status": "completed_with_failures"
+    },
+    {
+      "group": 16,
+      "method": "ga",
+      "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+      "rows": 6,
+      "run_id": "c0cb49bae93645fdcfb8",
+      "status": "completed_with_failures"
+    },
+    {
+      "group": 17,
+      "method": "ga",
+      "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+      "rows": 6,
+      "run_id": "5748f04e600c7f4ad527",
+      "status": "completed_with_failures"
+    },
+    {
+      "group": 32,
+      "method": "ga",
+      "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+      "rows": 12,
+      "run_id": "af541bcb904391842354",
+      "status": "completed_with_failures"
+    },
+    {
+      "group": 33,
+      "method": "ga",
+      "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+      "rows": 12,
+      "run_id": "ce4c21912b60223e86e8",
+      "status": "completed_with_failures"
+    },
+    {
+      "group": 48,
+      "method": "ga",
+      "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+      "rows": 9,
+      "run_id": "10e74d6cd661a56fd8cf",
+      "status": "completed_with_failures"
+    },
+    {
+      "group": 49,
+      "method": "ga",
+      "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+      "rows": 6,
+      "run_id": "a6bc5e420f5e616bbcb1",
+      "status": "completed_with_failures"
+    },
+    {
+      "group": 64,
+      "method": "ga",
+      "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+      "rows": 3,
+      "run_id": "8b396112e3160d7c9dc1",
+      "status": "completed_with_failures"
+    },
+    {
+      "group": 65,
+      "method": "ga",
+      "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+      "rows": 3,
+      "run_id": "c32c822807fa9a7ff0e7",
+      "status": "completed_with_failures"
+    },
+    {
+      "group": 80,
+      "method": "ga",
+      "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+      "rows": 3,
+      "run_id": "21d141369ea237bf3081",
+      "status": "completed_with_failures"
+    },
+    {
+      "group": 81,
+      "method": "ga",
+      "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+      "rows": 3,
+      "run_id": "4f998ba8db99e403c293",
+      "status": "completed_with_failures"
+    },
+    {
+      "group": 96,
+      "method": "ga",
+      "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+      "rows": 3,
+      "run_id": "f183d8bf2a2a3c06ee5c",
+      "status": "completed_with_failures"
+    },
+    {
+      "group": 97,
+      "method": "ga",
+      "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+      "rows": 3,
+      "run_id": "502a0082a751c6e9786f",
+      "status": "completed_with_failures"
+    },
+    {
+      "group": 112,
+      "method": "ga",
+      "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+      "rows": 3,
+      "run_id": "794c34988cfd5d889b63",
+      "status": "completed_with_failures"
+    },
+    {
+      "group": 113,
+      "method": "ga",
+      "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+      "rows": 3,
+      "run_id": "e3c4ff1b124179af98cd",
+      "status": "completed_with_failures"
+    },
+    {
+      "group": 128,
+      "method": "ga",
+      "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+      "rows": 30,
+      "run_id": "596b479b6915dedec949",
+      "status": "completed_with_failures"
+    },
+    {
+      "group": 129,
+      "method": "ga",
+      "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+      "rows": 30,
+      "run_id": "643c711ce2432f4b3bd2",
+      "status": "completed_with_failures"
+    },
+    {
+      "group": 144,
+      "method": "ga",
+      "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+      "rows": 30,
+      "run_id": "9ed3304a6aa113b17781",
+      "status": "completed_with_failures"
+    },
+    {
+      "group": 145,
+      "method": "ga",
+      "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+      "rows": 30,
+      "run_id": "5b219097004b30bf71f7",
+      "status": "completed_with_failures"
+    },
+    {
+      "group": 160,
+      "method": "ga",
+      "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+      "rows": 30,
+      "run_id": "4b097cbdbb1b44b71f56",
+      "status": "completed_with_failures"
+    }
+  ],
+  "validation": "Pinned API contract checked; first production rerun completed all 12 reads successfully; remaining 20 groups dependency queued.",
+  "before_sha256": "614cd3e947e40f11c7cc2a5b2ed6555cf523b32522467faf11a6bb7f3c39a014",
+  "after_sha256": "9469cf70ab6d59ad7a5d7e2f628f45d1c6ca5452a371f86168cfc07791d1d1e9",
+  "rerun_jobs": [
+    "8666946",
+    "8666947"
+  ],
+  "first_gpu_rerun": {
+    "group": 0,
+    "method": "ga",
+    "procedure": "Native accumulation of independently encoded fixed blocks, separate from whole-source rebalancing",
+    "rows": 12,
+    "run_id": "d7af63d4e4267fd6190f",
+    "status": "ok"
+  },
+  "checked_utc": "2026-11-19T14:36:55.004666+00:00"
+}

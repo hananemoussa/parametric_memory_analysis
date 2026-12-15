@@ -1,0 +1,5 @@
+correct,expected_questions,invalid_outputs,native_attempted_accuracy,output_limit_samples,questions,role,unconditional_accuracy,variant
+1445,3677,5,0.39351851851851855,5,3677,entigraph_base,0.392983410388904,original
+1467,3677,7,0.3997275204359673,5,3677,entigraph_base,0.39896654881697036,option_rotation
+2049,3677,17,0.5598360655737705,16,3677,entigraph,0.5572477563230894,original
+2047,3677,16,0.5591368478557771,12,3677,entigraph,0.5567038346478107,option_rotation

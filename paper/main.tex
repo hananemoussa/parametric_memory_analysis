@@ -1,0 +1,173 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=0.8in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{times,microtype,graphicx,booktabs,amsmath,xcolor}
+\usepackage{longtable}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\tabcolsep}{8pt}
+\renewcommand{\arraystretch}{1.16}
+\graphicspath{{figures/}}
+\hypersetup{pdftitle={Parametric memory: results by evaluation axis}}
+\newcommand{\axis}[2]{\section*{#1}\textbf{What we test.} #2}
+\newcommand{\setup}{\par\textbf{Setup.} }
+\newcommand{\result}{\par\textbf{Result.}\par}
+\newcommand{\comment}{\par\textbf{Comment.} }
+\begin{document}
+\textbf{New update: November 18, 2026 (18:57 UTC results).} Additional dated tables follow Axes 2, 3, 6 and 7. They include completed LIFT edits and training repeats, plus updated partial results. Earlier snapshots are retained; use the latest dated table when counts differ.
+
+\textbf{New results added November 18, 2026 (17:12 UTC snapshot).} All earlier text, tables and figures are retained. Dated additions immediately follow each axis and supersede earlier pending-status statements. Partial results show their actual counts.
+
+{\Large\bfseries Parametric memory: results by evaluation axis}\par
+Updated November 18, 2026. Identifier-based comparisons have been withdrawn from the main analysis, except for one memorization diagnostic. Their raw results remain archived. Completed runs on the old data do not count as completion of the replacements below.
+\axis{Axis 1 --- Remembering information}{Can the model answer questions about a document using only an adapter created from that document?}
+\setup GA and D2L use official checkpoints with Mistral-7B-Instruct-v0.2. LIFT uses the official teacher and training recipe, ported to Mistral; we train its adapters ourselves. Writers receive only source text, never evaluation questions, answers or choices.
+
+QASPER uses 64 papers and 188 questions; MultiFieldQA uses 64 passages and 64 questions. FictionalQA uses 64 released documents about 64 distinct fictional events and all 320 linked questions. Documents contain 706--1,379 tokens. Its four-option multiple-choice (MC) questions and choices come from the authors' March 2026 release. Accuracy uses the official evaluation-harness scorer and summed answer log likelihood. This is our memory experiment on that release, not a reproduction of the original paper's results.
+\result
+\begin{center}\begin{tabular}{lrr}\toprule
+Adapter & QASPER F1 & MultiFieldQA F1\\\midrule
+GA &21.2&22.2\\ D2L &0.7&7.0\\ LIFT &26.6&34.9\\\bottomrule
+\end{tabular}\end{center}
+\begin{center}\begin{tabular}{lrrr}\toprule
+FictionalQA accuracy (\%) & No memory & Adapter only & Document in prompt\\\midrule
+GA &30.3&70.3&84.4\\D2L &30.6&67.2&84.4\\LIFT &\multicolumn{3}{c}{Pending teacher generation and training}\\\bottomrule
+\end{tabular}\end{center}
+\comment FictionalQA provides useful starting accuracy for controlled comparisons: both adapters substantially outperform the approximately 30\% no-memory baseline (chance is 25\%). We retain all 320 questions; we do not select only questions answered correctly. The earlier generation/MC comparison also changed the prompt. A new submitted experiment crosses three fixed prompts with both readouts on identical input tokens (the same 64 documents/320 questions). Low generation exact match alone cannot distinguish missing information from answer-format effects.
+
+\textbf{One retained identifier diagnostic.} In 64 locally constructed contexts, 512 questions ask for arbitrary exact values. Adapter-only exact-match accuracy is 0.0\% for GA, 0.0\% for D2L and 12.5\% for LIFT; providing the text in the prompt gives approximately 92\%. This shows weak exact-value recall in this particular setting. We do not use this floor to infer robustness to edits, scaling, composition or task transfer.
+
+\input{generated/update_20261118_1712/axis1.tex}
+
+\newpage
+\axis{Axis 2 --- Using the right context and updating facts}{Does the model use the correct document, learn changed facts, and retain unchanged facts?}
+\setup The completed QASPER/MultiFieldQA comparison uses the correct adapter, an adapter from another document, and no adapter.
+
+The replacement edit experiment uses 64 released BioCite contexts, each with six biographical facts and six released questions: 384 unique questions. Each context has its original version and versions with one, two or three facts changed, giving 256 context versions. We replace values with other released values of the same attribute and record every edit. This is an explicitly modified benchmark condition; the questions are not invented. Each version gets a fresh adapter. The same 384 questions are asked at each edit count.
+
+BioCite contains short natural-language facts about fictional people (60--105 tokens in this selection). The earlier LIFT initialization repeats cover eight BioCite contexts. New FictionalQA controls cover 64 documents: identical-source reencoding, changes to surrounding book text, and full LIFT training/data seeds 42/43/44 using fixed teacher QA.
+\result
+\begin{center}\includegraphics[width=0.48\textwidth]{specificity.pdf}\end{center}
+{\small Correct adapter: filled points; different-document adapter: open points; no adapter: crosses. QASPER: 64 papers/188 questions; MultiFieldQA: 64 passages/64 questions.}
+
+GA/D2L BioCite runs are complete; LIFT is pending. Counts below use all changed questions at each edit count. Both correct means the original answer is correct before editing and the new answer is correct afterward.
+\begin{center}\small\begin{tabular}{llrrr}\toprule
+Method & Edits & Changed correct before $\to$ after & Both correct & Total\\\midrule
+GA &1&15 $\to$ 12&7&64\\
+GA &2&22 $\to$ 17&7&128\\
+GA &3&33 $\to$ 24&9&192\\
+D2L &1&0 $\to$ 1&0&64\\
+D2L &2&0 $\to$ 1&0&128\\
+D2L &3&0 $\to$ 1&0&192\\\bottomrule
+\end{tabular}\end{center}
+\comment D2L remains near zero on generated-answer exact match for BioCite; its conditional edit success is undefined when no original changed answer is correct. GA sometimes learns the replacement while losing other answers. At three edits, its unchanged accuracy stays 20/192, but five previously correct answers are lost and five others become correct. A zero net change is not preservation. Candidate automatic FictionalQA span edits were excluded before launch after semantic contradictions were found; no full-document edit claim is made.
+
+\input{generated/update_20261118_1712/axis2.tex}
+
+\input{generated/update_20261118_1857/axis2.tex}
+
+\newpage
+\axis{Axis 3 --- Context length, document load and position}{How does recall change with more surrounding text, more documents, or a later relevant document?}
+\setup The replacement uses the same 64 FictionalQA target documents and the same 320 released questions in each setting. Target text, questions and answer choices remain intact. Surrounding text comes from official PG-19 books, including the previously approved training text for long contexts. This is a locally controlled arrangement of existing benchmark text, not a new generated fact dataset.
+\begin{center}\begin{tabular}{lp{0.60\textwidth}}\toprule
+Comparison & Settings\\\midrule
+Context length & Approximately 4K, 16K, 32K, 64K and 128K tokens; target document near the middle.\\
+Number of documents & 1, 4 or 16 released documents in approximately 32K tokens; same target position.\\
+Position & Target document near 10\%, 50\% or 90\% of a 16K-token context.\\\bottomrule
+\end{tabular}\end{center}
+Actual token counts and positions are recorded. Additional documents come from events reserved separately from the 64 target events. They are reused across targets; comparisons and uncertainty therefore treat target events as the independent units, conditional on that background collection. Full-context baselines that exceed the reader's context limit are marked unavailable, not truncated or scored as zero.
+A further submitted test asks all five released questions for every stored document:5,20 or 80 questions per context at loads 1,4 or 16. Across 192 contexts this gives 6,720 repeated question evaluations from 420 unique questions on 84 documents. Report target/background separately, with the original document as an oracle control. Only the target questions are fixed across all loads.
+\result Replacement jobs are submitted and running; final paired results are pending. The previous identifier-based scaling curves are withdrawn.
+\comment This tests recall of natural-language information with a useful short-document baseline. \textbf{Document count is not exact fact count.} The original 32/128/512-fact experiment remains uncovered by this replacement; no equivalent fact-count claim will be made. The useful short-document baseline also does not guarantee good recall at long lengths---that is what this experiment measures.
+
+\input{generated/update_20261118_1712/axis3.tex}
+
+\input{generated/update_20261118_1857/axis3.tex}
+
+\newpage
+\axis{Axis 4 --- Combining adapters and reasoning across facts}{Can multiple document memories be combined without losing recall? Can the model use facts in different chunks?}
+\setup The replacement composition experiment uses 64 FictionalQA target documents and five questions per target (320 questions per setting). Combine the target adapter with zero, one or three adapters from separate released documents. Ask the same target questions at every adapter count. Compare sum, mean, SVD-sum and the pinned official TIES implementation, with rank controls and a singleton deployment control. Strength and TIES density are selected on eight separate development events with a separate background collection; test answers do not select settings.
+
+Native adapters written from the concatenated documents provide a separate reference. Native accumulation and replacement are submitted for GA/D2L. Both also completed a shifted-boundary write on the same 64 natural 16K-token contexts/320 questions; paired native-reference results are pending. Singleton-port likelihood differences and actual factor bytes are audited separately: equal rank is not equal storage.
+
+The retained BABILong boundary experiment has 31 contexts/31 reasoning questions for qa1 and 64/64 each for qa2 and qa3, at each placement. The 31 qa1 cases satisfy both methods' different chunk-boundary constraints; structural exclusions are reported.
+A new submitted MuSiQue test uses 64 released multi-hop questions (32 two-hop,16 three-hop,16 four-hop), each with 20 released paragraphs, plus 176 constituent questions. Writers see only paragraphs. Constituent-question references are resolved using earlier gold subanswers only at read time. Full-text and official-support controls are included.
+\result FictionalQA composition and MuSiQue results pending. The old identifier-based merger rankings and rank-loss claims are withdrawn.
+
+In the completed controlled BABILong qa2 comparison, separating the supporting facts reduces LIFT accuracy by 32.8 percentage points (95\% interval: $[-45.3,-21.9]$). However, LIFT never answers all separate supporting-fact questions correctly for a context.
+\comment The BABILong result does not isolate reasoning failure from failure to recall prerequisite facts. The new composition experiment addresses information retention under merging; it does not by itself measure reasoning across documents. MuSiQue will report main-answer accuracy and the fraction of failures among cases with every constituent answer correct, including the denominator. No merger is currently claimed to be best on the replacement data.
+
+\input{generated/update_20261118_1712/axis4.tex}
+
+\newpage
+\axis{Axis 5 --- New question wording and tasks}{Can an adapter support different question wordings, reasoning, code retrieval and questions without an answer?}
+\setup Retain the official BABILong and RepoQA tests. BABILong has 64 contexts and 64 questions per task. RepoQA has 96 code contexts and 96 requests: 16 per language, drawn from eight repositories per language. The ten genuine QASPER unanswerable questions on eight papers give 0/10 strict phrase-abstentions for all three adapters and the full-context control. This small, phrase-based check is not a broad abstention evaluation.
+
+We submitted 182 released alternate questions on 61 documents, paired with their original questions and fixed answer choices. Pairs share the authors' duplicate-fact annotation and the exact released answer; different-answer or same-wording cases are structurally excluded. This controlled pairing is our benchmark derivative. No paraphrases are generated. GA/D2L runs are complete; LIFT is pending. MuSiQue additionally uses the released answerable/unanswerable context pair for each of 64 questions (128 contexts total), a separate Yes/No evidence-sufficiency read, and the authors' joint answer/sufficiency metric. Both sufficiency decisions must be correct for joint credit. The old locally constructed two-record comparison is withdrawn.
+\result
+\begin{center}\begin{tabular}{lrrr}\toprule
+BABILong accuracy (\%) &GA&D2L&LIFT\\\midrule
+qa1&10.9&0.0&42.2\\qa2&3.1&0.0&3.1\\qa3&23.4&0.0&17.2\\\bottomrule
+\end{tabular}\end{center}
+RepoQA scores are zero except GA on Java (6.25\%).
+
+For the 182 paired alternate questions, the mean within-document change in adapter-only MC accuracy is +2.2 percentage points for GA (95\% interval: $[-1.5,6.0]$) and $-0.3$ for D2L ($[-2.3,1.6]$), averaged over 61 documents. These are paired changes, not a comparison of all 320 originals against the 182 alternates.
+\comment These are genuine benchmark null results, which remain informative about this setup. They do not establish a general reasoning or transfer limitation. In particular, qa2 accuracy is only 4.7\% even with the document in the prompt, so the reader/prompt already limits that test. We retain these limitations explicitly rather than treating a floor as evidence of invariance.
+
+\input{generated/update_20261118_1712/axis5.tex}
+
+\newpage
+\axis{Axis 6 --- Performance on unrelated tasks}{Does activating a useful document adapter interfere with unrelated capabilities?}
+\setup Use the 64 FictionalQA document adapters. With each adapter active, ask the same 96 GSM8K math questions, 96 IFEval prompts and 98 MMLU-Pro questions. These are 290 unique probes, repeated across 64 adapters: 6,144, 6,144 and 6,272 evaluations per method, respectively. Compare with no adapter and a disabled adapter.
+
+Reuse the frozen questions and official GSM8K/IFEval scorers. MMLU-Pro uses the explicitly documented five-shot, answer-letter-likelihood protocol rather than the official chain-of-thought leaderboard protocol. Confidence intervals must resample both document adapters and probe questions. The preservation margin remains $-3$ percentage points.
+\result Natural-document replacement results pending. The previous preservation table is withdrawn from the main report because those adapters were created from identifier contexts, despite using natural benchmark questions.
+\comment The submitted analysis resamples both memory documents and unique probe questions, keeping conditions paired; repeated probes do not become independent questions. This replacement asks whether adapters that recall meaningful document content preserve other abilities. Any interference is measured while the adapter is active; it does not imply permanent changes to the base model. The previous task scores cannot stand in for this experiment.
+
+\input{generated/update_20261118_1712/axis6.tex}
+
+\input{generated/update_20261118_1857/axis6.tex}
+
+\newpage
+\axis{Axis 7 --- Retrieval and computational cost}{Does memory help beyond the same retrieved text, and what does creating and using it cost?}
+\setup Retain within-document retrieval on 64 QASPER papers/188 questions and 64 MultiFieldQA passages/64 questions. Retrieval and retrieval-plus-adapter use exactly the same retrieved text and prompts. The table uses BM25 and a 1,024-token retrieval budget.
+
+Natural-source writing and storage costs will be collected with the new FictionalQA scaling runs. The existing QASPER and MultiFieldQA document-library comparisons also remain valid: candidate documents are restricted to the same natural dataset, even though physical index storage is shared. End-to-end accounting must include teacher generation, loading and indexing; cached training time alone is not total cost.
+\result
+\begin{center}\begin{tabular}{lrr}\toprule
+Retrieval $\to$ retrieval + adapter, F1 &QASPER&MultiFieldQA\\\midrule
+GA&17.1 $\to$ 27.0&31.6 $\to$ 46.7\\
+D2L&17.0 $\to$ 0.9&31.0 $\to$ 6.1\\
+LIFT&17.0 $\to$ 27.1&31.0 $\to$ 43.7\\\bottomrule
+\end{tabular}\end{center}
+The identifier-source cost curves are withdrawn. Natural-source timing/storage components are being recorded; generation and diagnostic-likelihood timers are separated in the new robustness runner. Complete end-to-end comparisons remain pending.
+\comment GA and LIFT improve natural QA with the same retrieved evidence, while D2L degrades it. These retained comparisons support a method-specific retrieval benefit. They do not establish total cost or a break-even number of queries.
+
+\input{generated/update_20261118_1712/axis7.tex}
+
+\input{generated/update_20261118_1857/axis7.tex}
+
+\newpage
+\axis{Separate EntiGraph evaluation}{Does continued pretraining improve QA, remain useful when answer options are reordered, work with retrieval, and preserve performance on unrelated tasks?}
+\setup Compare the released EntiGraph checkpoint with Meta-Llama-3-8B on 3,677 QuALITY questions from 212 distinct articles. The dataset contains 213 test records because one article is repeated. These articles were available during adaptation. Test the original and reordered answer options. Retrieval searches 265 articles using BM25 or dense retrieval.
+
+This Llama comparison is separate from the Mistral experiments. The released checkpoint cannot test writing new contexts, editing facts, or merging adapters. Invalid answers count as incorrect. The unrelated-task checks use the same 96 GSM8K questions, 96 IFEval prompts, and 98 MMLU-Pro questions as above, once per checkpoint.
+\result
+\begin{center}
+\begin{tabular}{lrr}\toprule
+Condition & Llama base & EntiGraph\\\midrule
+No context, original options (\%) & 39.3 & 55.7\\
+No context, reordered options (\%) & 39.9 & 55.7\\
+GSM8K: correct out of 96 & 47 & 38\\
+IFEval: correct out of 96 & 7 & 3\\
+MMLU-Pro: correct out of 98 & 35 & 33\\\bottomrule
+\end{tabular}
+\end{center}
+\begin{center}\includegraphics[width=\textwidth]{entigraph.pdf}\end{center}
+{\small Dotted lines: no context. Solid/dashed curves: BM25/dense retrieval.}
+\comment EntiGraph improves QA without context, and reordering answer options barely changes its score. Averaging the improvement equally across articles gives 16.3 percentage points (95\% confidence interval: [14.4, 18.3]). Retrieval improves the base model but reduces EntiGraph's accuracy; EntiGraph also produces more invalid answers. The prompt or the added text may contribute to this difference.
+
+Unrelated-task scores decrease. Full articles fit in the prompt for only 2,247 questions; on those questions, accuracy is 59.3\% for the base model and 44.7\% for EntiGraph, with 94 and 667 invalid answers. These subset scores cannot be compared directly with the no-context scores on all 3,677 questions.
+\end{document}

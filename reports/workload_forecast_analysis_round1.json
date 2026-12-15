@@ -1,0 +1,139 @@
+{
+  "deadline_target_dates": [
+    "2026-11-16",
+    "2026-11-17"
+  ],
+  "development_measurements": {
+    "lift_training_records": [
+      "2ab5c7efebee0c97c99a1b8045b62963ac49287f853bcd9e84f8926a5a8741c5",
+      "43502dfcdba576934fac6eee6aa5051d799362e67051c03ab5608c6da566f3b7",
+      "91b1ae265c06bb8614039b6c819a2710cde8015a3bf40bf7808e143909682c2f",
+      "f98e1f2760f42827144ae31c4501057505a9eea3c6ce43c5f80ce674c2fb223b",
+      "e02b21ce91c0f9c1cc349398d679abb36b685578f274a3745aa4fb30cff58669",
+      "4b959194fee10bf5570e856aeb30a95d807e5c38ebb658aab8e3b457208d9897",
+      "65b751b11246cefd78f516b48b2afa77b05a04187d4a8d2db97f3a6d3fbce7cb",
+      "d1213768d44f99672a83be78509ea0c1ce73325a01276dc007eb030c66242b70"
+    ],
+    "lift_training_seconds_per_qa_pair_range": [
+      0.25324411652863443,
+      0.2929087503739682
+    ],
+    "teacher_completion_tokens": 173975,
+    "teacher_generation_seconds_per_request": 0.277372336415743,
+    "teacher_generation_wall_seconds": 236.8759752990445,
+    "teacher_gpus": 4,
+    "teacher_prompt_tokens": 531152,
+    "teacher_requests": 854
+  },
+  "extra_lift_optimizer_seed_trainings": 512,
+  "generated_utc": "2026-11-14T01:16:08.794962+00:00",
+  "interpretation": [
+    "Teacher estimates exclude72Bserver startup, queue wait, preemption and malformed-response retries.",
+    "Teacher cross-source exact-request reuse can reduce actual work; counts here are before reuse.",
+    "Training estimate assumes five accepted QA per sentence and dev-like lengths; code/long-context QA may be substantially slower.",
+    "Ranges are empirical dev extrema, not statistical confidence intervals or bounds.",
+    "No measured long-sourceLIFTtraining yet: long-context extrapolation remains unvalidated.",
+    "Merger construction, read-generation, dense indexing, repeated seeds and queue wait are not included in the teacher/training estimates.",
+    "The3–4day write-up can report completed cells and missingness; full-matrix completion is not guaranteed."
+  ],
+  "registered_total_new_lift_trainings_including_composition_dev_and_seed_repeats": 2574,
+  "scope": "all-axis round; no dataset/recipe reduction",
+  "workloads": [
+    {
+      "lift_expected_pairs_if_all_native_requests_return_five": 169375,
+      "lift_training_gpu_hours_range_from_dev_pair_rates": [
+        11.914783954732627,
+        13.780949887386349
+      ],
+      "native_writes_per_method": 192,
+      "planned_source_count": 192,
+      "registered_read_requests_per_method": 31623,
+      "scope": "primary",
+      "sealed_source_count": 192,
+      "teacher_count_status": "sealed",
+      "teacher_gpu_hours_central_no_cross_source_reuse": 10.43998655120366,
+      "teacher_input_tokens": 22095693,
+      "teacher_requests": 33875
+    },
+    {
+      "lift_expected_pairs_if_all_native_requests_return_five": 3722715,
+      "lift_training_gpu_hours_range_from_dev_pair_rates": [
+        261.8765753508043,
+        302.89327740234086
+      ],
+      "native_writes_per_method": 1024,
+      "planned_source_count": 1024,
+      "registered_read_requests_per_method": 114688,
+      "scope": "variants",
+      "sealed_source_count": 1024,
+      "teacher_count_status": "sealed",
+      "teacher_gpu_hours_central_no_cross_source_reuse": 229.4618127466517,
+      "teacher_input_tokens": 526832157,
+      "teacher_requests": 744543
+    },
+    {
+      "lift_expected_pairs_if_all_native_requests_return_five": 660125,
+      "lift_training_gpu_hours_range_from_dev_pair_rates": [
+        46.436881228740226,
+        53.71010801128215
+      ],
+      "native_writes_per_method": 288,
+      "planned_source_count": 288,
+      "registered_read_requests_per_method": 1536,
+      "scope": "benchmarks",
+      "sealed_source_count": 288,
+      "teacher_count_status": "sealed",
+      "teacher_gpu_hours_central_no_cross_source_reuse": 40.688980794764966,
+      "teacher_input_tokens": 89988706,
+      "teacher_requests": 132025
+    },
+    {
+      "lift_expected_pairs_if_all_native_requests_return_five": 40405,
+      "lift_training_gpu_hours_range_from_dev_pair_rates": [
+        2.8423134800942984,
+        3.2874939052389403
+      ],
+      "native_writes_per_method": 48,
+      "planned_source_count": 48,
+      "registered_read_requests_per_method": 1280,
+      "scope": "composition_dev",
+      "sealed_source_count": 48,
+      "teacher_count_status": "sealed",
+      "teacher_gpu_hours_central_no_cross_source_reuse": 2.490495389528466,
+      "teacher_input_tokens": 5360884,
+      "teacher_requests": 8081
+    },
+    {
+      "lift_expected_pairs_if_all_native_requests_return_five": 279555,
+      "lift_training_gpu_hours_range_from_dev_pair_rates": [
+        19.665460832267332,
+        22.745584919665188
+      ],
+      "native_writes_per_method": 192,
+      "planned_source_count": 192,
+      "registered_read_requests_per_method": 7168,
+      "scope": "incremental",
+      "sealed_source_count": 192,
+      "teacher_count_status": "sealed",
+      "teacher_gpu_hours_central_no_cross_source_reuse": 17.231294112600676,
+      "teacher_input_tokens": 38896381,
+      "teacher_requests": 55911
+    },
+    {
+      "lift_expected_pairs_if_all_native_requests_return_five": 834260,
+      "lift_training_gpu_hours_range_from_dev_pair_rates": [
+        58.686510181994045,
+        67.87834835749631
+      ],
+      "native_writes_per_method": 318,
+      "planned_source_count": 318,
+      "registered_read_requests_per_method": 4080,
+      "scope": "controlled_babilong",
+      "sealed_source_count": 318,
+      "teacher_count_status": "sealed",
+      "teacher_gpu_hours_central_no_cross_source_reuse": 51.4223656395995,
+      "teacher_input_tokens": 113493785,
+      "teacher_requests": 166852
+    }
+  ]
+}

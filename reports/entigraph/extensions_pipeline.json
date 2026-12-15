@@ -1,0 +1,37 @@
+{
+  "created_utc": "2026-11-14T22:04:11.685220+00:00",
+  "jobs": {
+    "paired_preservation": 8590858,
+    "whole_corpus_index": 8591068,
+    "parallel_evidence_packing": 8591069,
+    "read_manifest_seal": 8591070,
+    "paired_retrieval_development": 8591071,
+    "retrieval_development_gate": 8591072,
+    "paired_retrieval_test": 8591073,
+    "paired_cost": 8591074,
+    "paired_extension_summary": 8591075
+  },
+  "status": "index_and_parallel_packing_submitted_preservation_running",
+  "technical_tests_passed": 4,
+  "scope": [
+    "whole_corpus_bm25_dense_R_H",
+    "eligible_full_context",
+    "paired_capability_preservation",
+    "isolated_read_time_storage_costs"
+  ],
+  "settings_fixed_before_extension_test": true,
+  "superseded_jobs": [
+    {
+      "jobs": {
+        "whole_corpus_index_and_reads": 8590854,
+        "paired_retrieval_development": 8590855,
+        "retrieval_development_gate": 8590856,
+        "paired_retrieval_test": 8590857,
+        "paired_cost": 8590859,
+        "paired_extension_summary": 8590860
+      },
+      "reason": "Source-only index finished; serial exact token-prefix packing was too slow. Parallel CPU packing uses unchanged packer and resumable per-question caches. No extension test reads started."
+    }
+  ],
+  "updated_utc": "2026-11-14T22:17:58.805540+00:00"
+}

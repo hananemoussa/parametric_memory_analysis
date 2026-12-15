@@ -1,0 +1,8 @@
+{
+  "MC_options_visible": true,
+  "R_H_identical": true,
+  "all_candidate_boundaries_exact": true,
+  "benchmark_fixture": "rf-fictionalqa-event_061_style_blog_num_000",
+  "memory_and_base_identical_prompt": true,
+  "status": "ok"
+}

@@ -1,0 +1,170 @@
+{
+  "created_utc": "2026-11-15T23:56:49.854554+00:00",
+  "tasks": [
+    {
+      "job": "8591160_5",
+      "units": [
+        36,
+        37,
+        38,
+        39
+      ],
+      "missing": [],
+      "verified_memories": 16
+    },
+    {
+      "job": "8591160_6",
+      "units": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "missing": [
+        "source-run report 21",
+        "source-run report 21"
+      ],
+      "verified_memories": 0
+    },
+    {
+      "job": "8591160_7",
+      "units": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "missing": [
+        "source-run report 22",
+        "source-run report 22"
+      ],
+      "verified_memories": 0
+    },
+    {
+      "job": "8591160_10",
+      "units": [
+        56,
+        57,
+        58,
+        59
+      ],
+      "missing": [],
+      "verified_memories": 16
+    },
+    {
+      "job": "8591160_11",
+      "units": [
+        60,
+        61,
+        62,
+        63
+      ],
+      "missing": [
+        "source-run report 30",
+        "source-run report 30"
+      ],
+      "verified_memories": 0
+    },
+    {
+      "job": "8591152_3",
+      "units": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "missing": [],
+      "verified_memories": 8
+    }
+  ],
+  "released": [
+    "8591160_5",
+    "8591160_10",
+    "8591152_3"
+  ],
+  "scientific_settings_unchanged": true,
+  "verified_artifacts": {
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/cfec4ab09516d5cba81ade4a7e1cb81a76b612d924bff4abbf86d7dd56815c83/adapter_model.safetensors": "480274a348350e61d7d335250dd73d0dc2cd3693a690404452a934dda3fae27d",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/a1edebb0edc2b97a4dc1d02ea87260d93f3f36d47478866cee2549d2497ab780/adapter_model.safetensors": "a7d80ac55e454a0827202681b7cae85b4f1a7512b76360cafadae118d835a18e",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/aafcadc1864a5d07bf799bba447abee808a5e9558174f77e0a93e7f286be68ef/adapter_model.safetensors": "30488e7c2358350472262b05dc53ca48dcb499ca321590cc8d923517558d474d",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/14ba6b08a6b1d5a961bf268ad01517384f8047423b80050d09680ae824877a6c/adapter_model.safetensors": "5c54b3556ef889c7e0a9bf3ad9debe00f8de860f20b57538f71fd8d55f5c147e",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/b53b87d6c05215deebc289a6c0075eebb7bd0b11b946cd128fd40e2fa8c3e0dc/adapter_model.safetensors": "e7f950704e6b14290db6de4396dadc41ccd5573fecc0169c6a36355945605e74",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/6c9bfdb496c1fc3280069973d67a429cfac703ece97fe2c0a84fcebd9c6b1ef1/adapter_model.safetensors": "2998f291fb169173462b0a50b82301ca298557acf8773e6e60c0493e1f86bbe6",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/55b07cdfe30b5ada0b2d7a425609150c2906fb5fd72e58b5620aad1b29260b3c/adapter_model.safetensors": "8fe40170fd04210dc0a0b7688f8a5023f99af341dde09ed47d56d966d3ca675c",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/21faf266edb1089ace04657679ca0426dd4c577b2cbdfd4920c0cfe66e98e07f/adapter_model.safetensors": "1049566e610afdfe40f3d1d93dc6c83d7bc08fb49aa06fec053fc479204ee4b6",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/82e8fb14dc2fd0e8ad32d348701faf32675ac25a2cc2e371590d518d032e00ee/adapter_model.safetensors": "ca42e5b25dfcd05dc84ca0d519ae8d3f2acf65cebd8a6171b491c9c3c7e563fd",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/d28c0edc862c30efb37f07469b93eef77fcffbe97d16e6083642a1a546dc6d0f/adapter_model.safetensors": "60461edea925c9a857a53b7f4295aeb807e17170746b97c313f2af964fc5ea8a",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/bcc4c996281cefa52007cfc0c241e5ff76e52ea3eaf423973ae38f7af50294aa/adapter_model.safetensors": "ef368d11d81ead00aeb139a6940928d5332a0fa88f680b2d3f8ad0993ee64692",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/43b1a8c1f636e77e0eb720116b4037405dc024e6468d71d902e0f0026b942b22/adapter_model.safetensors": "0d82f0fd60c5aaf70cdfb98055e0aa00e2ebdbba7c1f0660a55996da37b6341d",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/158d58d3e24c42e635a6598940e847b18299a4feb38bb9f19e69521b44243a39/adapter_model.safetensors": "b1ad34d786e1432f2e1641aa4d322b89997521e1098bbfea3f16d439dca4053e",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/f203fd9d24d118ecacd1fce8813453713160f32491a8d9bc7531aceb048f1690/adapter_model.safetensors": "a753f38a7b5225f1b32e60030e7f43209dd1324aa4ac729c9ee0b4258a42ba29",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/19a7d38d2f18fd9b47b3706cb13d254efc0817ff06a12078e2031bf08b79513e/adapter_model.safetensors": "f2d83ce3d5b4bfa08c19e117db2d7b719b6eb6e37c9c14ad603107d2ec691f63",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/ac0803175e55fb946ed8f56593333e7fde4c714e8bc27479cc0927256996d8df/adapter_model.safetensors": "91a2bcf8cb66705b8ff1914cc258b901a718fed3597297b8a082fbe8c4ecc563",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/3efdb936416aacd5b870d5058a51fcf071ce754de101d09b95932204ead8e6c5/adapter_model.safetensors": "57bdf58c4e53132ea0aa07351b0c68a2885fbaff633bd853b2ea7d26c3b74102",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/001a36f98c6cddf33736ac9fd5c32c6f11ef7eee2ed866e92dc89acd53b4ffcd/adapter_model.safetensors": "ab3099b7edbb2a1a31c64e00fd3d2a0ea661aa131316f2b24624e1bb4a997af6",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/36e2fa8bcb5903733bd5e1413f64f4059b1cafd7e30f05a283087813c877c8a0/adapter_model.safetensors": "297a3cf4050b6b84a00f8abe3f9010b5f801117feff840109e544b0f75e0d9dd",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/49ecae39f99e821dc560986e7f4a976f49a317311b9486cfbdefcdda7739998f/adapter_model.safetensors": "ddc75153380e5b90d33328374c335f4f850a93356b3034a3d34264fb791456ee",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/71ca8d197f9de00d1850b1c69ecb876da1c6c01193bc5fd74e4b95dc2d32e0bf/adapter_model.safetensors": "8bc9094624799e9613d47af198780efae5ab555f8507e355fdd544dbf07ae7db",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/5a57886516107d3cad743d89fcc01cf0cefa64d37f168e87bde51fed23933985/adapter_model.safetensors": "a6fa39e3dc9867d4b9a944b0fc3205dbdf193a5f51cfdec872585cb2bc3d69c1",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/51dee7002d5df64cc285bd0d826d1dbe0bf179c50d12af65e0beba1aeb46c7eb/adapter_model.safetensors": "f87f6d9ca23f94a144ef251bd7e09c619e466b6f3f6041bcdbb88b06ae72ac0f",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/2fff6fc23ea1cf3e7d221d864def8134753e285069bae917cec01bfc6905c971/adapter_model.safetensors": "5c02152df4adfb4e02a771e4ba465cf7d5580276f0ea3e7765d52546bf04fb39",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/e81fdbd3a47fa5db2ad77068aa42734c74763b69b16ca23e457c8866e8af62dd/adapter_model.safetensors": "7a9123aafc3f463f71a04e7a53262dfe677a362c8f1924eee16d081a2f99b695",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/467a8e55ecf4578757a2b38b60892261c56586583c3365e3323de7b1e62eb86b/adapter_model.safetensors": "c9cc4b1aec7675192a7e9c3958b41b4ed7f2d2a3f5e366872dab45a060cfda62",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/8967a7b4a7b642bbda33ca25faaf154893faadfc98fb05c3531ca7bac868230e/adapter_model.safetensors": "a4799ee0b6d1ad04851ffe207c7e883649b4fe3176ecab264dd1a5a4dbfb0295",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/20e9a2533ab9217ed8fa229101bf7bf877c3ac1e46783334056758bbac500d01/adapter_model.safetensors": "1b3bbd8aadc3923974c67e0a2fe8248794b6d81cfd2700134d8ed4fc45e36647",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/3e0381e97946b1a0167160fc7bbd6c957477abc387c639a654cd8a0bf75912aa/adapter_model.safetensors": "c539d02e7706e7c2f241bbebb44f4533bf0a91608b1dc1e276e0d60550ca4bd4",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/fc5d0cfa1588a351a9d3dc405a623ada579edee1ac8cccdc660d61ea7ac029e3/adapter_model.safetensors": "cba2a3cc712231f06ad5f94a5620357711dc79ef4131a51e2e3991455bd74697",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/498aac481c68cca8fbcccaabaee6aa1adb3c9c215ea2e6800d0d5032e8aa1f97/adapter_model.safetensors": "f663d0ab8bf6a1e676053497adfc47949d36b6a6e97207c9aaa45018f20287d7",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/87f432613872a3bf7259f269b3caac52f301fd8c65290dae25869dd418945f75/adapter_model.safetensors": "b3cc241bf6a1d71a6e916bea635b1fc5c9349c96ba8d502c777d894e83bf50c0",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/f3be0a653beefeba412e8563694d44503de6e82ab9cd8ea93d60872dfd87db34/adapter_model.safetensors": "de12b35b2ef5c6061e64624e6acac435f6e33c741c0a0083d066501a4f60ea19",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/50770d7f38721ff47cefee3adcfc14b3bf08b236764a9e9f1bb317e133ee467f/adapter_model.safetensors": "c270c64e2681300c0709722350a182f359e9e7a465094511ed519df7c5a461b5",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/50478e26a9b84026db097acbcf0d75a7ff56b3222224b78e55aad243b9a8a800/adapter_model.safetensors": "ef70e499e2633351353a7fb9ca011b8f1ab49c348cb5182e03cfe886a21bfa15",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/5f2f656acc2b16244868c678480fc85944c1e467350ef7e4101e2157dddc2b14/adapter_model.safetensors": "e7a7983f67e73054e8f65dc762917d4f098472123361faed741b36a1a3054242",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/397e4120a97f44a52e1091204ffbae05e7aee0221d7996625e80d41f4611d607/adapter_model.safetensors": "03ca6f225ae0dab07ebd86e61bcb09472409bd7f33210ba93fd905f7cbc5a8a3",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/ef846faeb3f9262ef523f5e6db0812804be61855b9a284607097ccd2b2d2deed/adapter_model.safetensors": "10d32b7baa4b3590d2b0366195e0d857b7ed5db016d7a4aa016c97b499a7cc5b",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/5f0e9537088900720e2b471d91d12a6beb790a243f937c399057ce9a8778a332/adapter_model.safetensors": "a1b6c1e299df17189bc035709705552ecf14c6b10ec07e2e3fba6f49eb39f9af",
+    "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/artifacts/memories/lift/0fa5b20b7a8307106ea08d79df6fa1c56d75cd8365b4137af221c7ef6000267c/adapter_model.safetensors": "ba99b63fafa170a470d7c390e2f9a9e5e524e50fed1bb03cf31e1f68e1140c31"
+  },
+  "dependency_refinements": "reports/dependency_refinements_nov15_evening.json",
+  "released_scope": {
+    "composition_families": 8,
+    "preservation_shards": 4,
+    "existing_array_tasks": 3
+  },
+  "failure_audit": "No new unresolved infrastructure failure; historical8590736_8 has successful replacement8592927_8. No new retry jobs submitted.",
+  "unchanged_plan_sha256": "e015260e885a2c5e5df80502b7ef21677621cac86c93f61d535a6ed0929e0b41",
+  "final_validation": {
+    "aggregate_generated_utc": "2026-11-15T23:59:17.278503+00:00",
+    "scored_shards": 828,
+    "processed_complete_cells": 42,
+    "csv_tables": 42,
+    "csv_hashes_and_row_counts": "passed",
+    "coverage_links": "all resolved",
+    "completed_composition_records": "allok; no failed or partial merger families"
+  },
+  "live_queue": [
+    "8569334|PENDING|0:00|(BeginTime)",
+    "8569333|PENDING|0:00|(BeginTime)",
+    "8591150|PENDING|0:00|(Dependency)",
+    "8591157_[12-15%4]|PENDING|0:00|(JobArrayTaskLimit)",
+    "8591154_[6-9%4]|PENDING|0:00|(JobArrayTaskLimit)",
+    "8591160_[4-11]|PENDING|0:00|(Dependency,JobArrayTaskLimit)",
+    "8591152_[3%3]|PENDING|0:00|(Priority)",
+    "8591157_11|RUNNING|3:44:18|a0019",
+    "8591157_10|RUNNING|3:45:44|a0016",
+    "8591157_9|RUNNING|4:14:15|a0005",
+    "8591157_8|RUNNING|4:39:11|a0021",
+    "8590736_22|RUNNING|8:10:18|a0001",
+    "8590736_21|RUNNING|9:19:21|a0008",
+    "8590736_20|RUNNING|9:24:04|a0010",
+    "8590737_30|RUNNING|8:56:19|a0013",
+    "8591154_5|RUNNING|3:43:45|a0017",
+    "8591154_4|RUNNING|3:44:18|a0019",
+    "8591154_3|RUNNING|5:08:21|a0007",
+    "8591154_2|RUNNING|5:30:41|a0001",
+    "8591160_1|RUNNING|3:41:34|a0010",
+    "8591160_2|RUNNING|3:41:34|a0006",
+    "8591160_3|RUNNING|3:39:32|a0006",
+    "8591160_0|RUNNING|3:46:22|a0005"
+  ]
+}

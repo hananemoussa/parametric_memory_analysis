@@ -1,0 +1,16 @@
+JobID|JobName|State|ExitCode|Elapsed|AllocTRES
+8560452|pma-format|COMPLETED|0:0|00:01:48|billing=10,cpu=10,gres/gpu:a100=1,gres/gpu=1,mem=96G,node=1
+8560452.batch|batch|COMPLETED|0:0|00:01:48|cpu=10,gres/gpu:a100=1,gres/gpu=1,mem=96G,node=1
+8560452.extern|extern|COMPLETED|0:0|00:01:48|billing=10,cpu=10,gres/gpu:a100=1,gres/gpu=1,mem=96G,node=1
+8560469|pma-ga-long|COMPLETED|0:0|00:01:29|billing=10,cpu=10,gres/gpu:a100=1,gres/gpu=1,mem=96G,node=1
+8560469.batch|batch|COMPLETED|0:0|00:01:29|cpu=10,gres/gpu:a100=1,gres/gpu=1,mem=96G,node=1
+8560469.extern|extern|COMPLETED|0:0|00:01:29|billing=10,cpu=10,gres/gpu:a100=1,gres/gpu=1,mem=96G,node=1
+8560495|pma-ga-dev4k|COMPLETED|0:0|00:08:15|billing=10,cpu=10,gres/gpu:a100=1,gres/gpu=1,mem=96G,node=1
+8560495.batch|batch|COMPLETED|0:0|00:08:15|cpu=10,gres/gpu:a100=1,gres/gpu=1,mem=96G,node=1
+8560495.extern|extern|COMPLETED|0:0|00:08:15|billing=10,cpu=10,gres/gpu:a100=1,gres/gpu=1,mem=96G,node=1
+8560507|pma-d2l-prepare|COMPLETED|0:0|00:04:54|billing=5,cpu=5,mem=48G,node=1
+8560507.batch|batch|COMPLETED|0:0|00:04:54|cpu=5,mem=48G,node=1
+8560507.extern|extern|COMPLETED|0:0|00:04:54|billing=5,cpu=5,mem=48G,node=1
+8560516|pma-ga-analysis|COMPLETED|0:0|00:00:01|billing=1,cpu=1,mem=4G,node=1
+8560516.batch|batch|COMPLETED|0:0|00:00:01|cpu=1,mem=4G,node=1
+8560516.extern|extern|COMPLETED|0:0|00:00:01|billing=1,cpu=1,mem=4G,node=1

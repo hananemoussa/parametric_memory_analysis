@@ -1,0 +1,157 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=0.8in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{times,microtype,graphicx,booktabs,amsmath,xcolor}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\tabcolsep}{8pt}
+\renewcommand{\arraystretch}{1.16}
+\graphicspath{{figures/}}
+\hypersetup{pdftitle={Parametric memory: results by evaluation axis}}
+\newcommand{\axis}[2]{\section*{#1}\textbf{Desideratum.} #2}
+\newcommand{\setup}{\par\textbf{Setup.} }
+\newcommand{\result}{\par\textbf{Result.}\par}
+\newcommand{\comment}{\par\textbf{Comment.} }
+\begin{document}
+{\Large\bfseries Parametric memory: results by evaluation axis}\par
+\axis{Axis 1 --- Information retention}{Recover the information written into memory, including precise values and answers to natural-language questions.}
+\setup We compare Generative Adapter (GA), Doc-to-LoRA (D2L), and LIFT-LoRA on the same Mistral-7B-Instruct-v0.2 reader. GA/D2L use official checkpoints; LIFT adapters are trained locally with the official teacher and recipe, ported to Mistral. Writers see only source text, then answer without that text in the prompt.
+
+Each dataset has 64 source families. Synthetic sources contain 32 records in roughly 4K tokens, with eight queried records per source. We test category generation, exact-value generation, and eight-option value recognition. QASPER and MultiFieldQA test natural QA. Scores are averaged within sources, then across sources; malformed outputs and failed writes remain incorrect.
+\result
+\begin{center}\input{generated/primary.tex}\end{center}
+{\small Category/Value/Choice: accuracy (\%). QASPER/MFQA: F1 on a 0--100 scale.}
+
+\begin{center}
+\begin{tabular}{lrrr}\toprule
+Diagnostic & GA & D2L & LIFT\\\midrule
+Invalid exact-value outputs (\%) & 97.7 & 100.0 & 27.1\\
+Exact recall with full source in prompt (\%) & 92.0 & 91.8 & 91.8\\\bottomrule
+\end{tabular}
+\end{center}
+\comment GA and LIFT show much stronger natural QA than exact-value recall. Formatting failures account for many unsuccessful generated answers; however, GA's mostly valid recognition answers also remain near the 12.5\% chance baseline.
+
+For LIFT, all 64 correctly recovered synthetic facts were among the 285/512 facts covered by teacher-generated supervision; none of the 227 uncovered facts was recovered. This suggests supervision coverage is one bottleneck, but does not establish causality. No primary synthetic source had a teacher-generation failure; the two primary failures were one QASPER and one MultiFieldQA source.
+
+\newpage
+\axis{Axis 2 --- Sensitivity, specificity, and invariance}{Use the correct source memory, respond to changed facts, and preserve unrelated facts when the source changes.}
+\setup Across 64 matched source families, compare correct memory, a different source's memory, and memory disabled. For synthetic sources, edit one counterbalanced fact, rewrite the memory, and test both the edited fact and unchanged anchors. Separate runs repeat identical writes and change LIFT optimizer seeds while holding teacher data fixed.
+\result
+\begin{center}\includegraphics[width=0.68\textwidth]{specificity.pdf}\end{center}
+{\small Natural QA: filled points = correct memory; open points = wrong memory; crosses = memory disabled.}
+\begin{center}\input{generated/sensitivity.tex}\end{center}
+{\small Joint: both original and updated values correct in their respective memories. Locality $\Delta$: change on unchanged facts, in percentage points (pp). Stale/New: exact old/new answer after rewriting (\%).}
+\comment GA and LIFT benefit from the correct source on natural QA. Exact factual updating is less reliable: LIFT answers the new value correctly in 14.1\% of families, with only 6.25\% joint success. Zero stale answers does not mean successful replacement, because most new answers are also wrong.
+
+LIFT's unchanged-fact mean difference is 0 pp (95\% interval $[-3.8,3.6]$). Identical rewriting has a zero mean score difference; additional optimizer seeds change scores by less than 1 pp. These observations concern scores, not identical predictions. GA/D2L's zero exact recall gives little sensitivity for detecting update errors.
+
+\newpage
+\axis{Axis 3 --- Scaling}{Retain the same facts as the source gets longer, contains more facts, or moves evidence to different positions.}
+\setup Use 64 paired synthetic families. Vary distractor length from 4K to 128K while keeping queried facts fixed; vary fact count from 32 to 512 at approximately 32K tokens; move a designated fact to 10\%, 50\%, or 90\% of a 16K source. Length/load curves use fixed anchor questions, and position uses only the moved target. Long distractors include the approved official PG-19 training-text extension. Shading shows 95\% source-family bootstrap intervals.
+\result
+\begin{center}\includegraphics[width=\textwidth]{scaling.pdf}\end{center}
+\begin{center}
+\begin{tabular}{lrr}\toprule
+LIFT paired contrast & Change (pp) & 95\% interval\\\midrule
+Length: 4K $\to$ 32K & +0.4 & [$-3.5$, +4.5]\\
+Fact load: 32 $\to$ 512 & $-7.4$ & [$-11.7$, $-3.1$]\\
+Target position: 10\% $\to$ 90\% & $-26.6$ & [$-40.6$, $-12.5$]\\\bottomrule
+\end{tabular}
+\end{center}
+\comment LIFT retention decreases with more facts and later target placement; moderate distractor growth alone has no clear effect. At 128K, accuracy falls to 2.9\%, but five of 64 sources failed teacher-data generation, so this endpoint mixes writing failures with retention losses. Position could affect both teacher coverage and adapter training. GA/D2L remain at zero exact recall, which prevents concluding that they are robust to these changes.
+
+\newpage
+\axis{Axis 4 --- Composition and integration}{Combine memories without losing facts, and use information distributed across pieces.}
+\setup Write four blocks per synthetic family (eight facts per block; two queried facts each). For 64 test families, combine one, two, or four memories with sum, mean, SVD-sum, or the official TIES implementation. Settings are selected on eight separate development families. Compare to isolated memories and vary the rank cap; the one-block control measures compression/deployment loss.
+
+For integration, place BABILong supporting facts within or across writing boundaries. Controlled qa1 has 31 structurally valid shared instances; qa2/qa3 have 64 each.
+\result
+\begin{center}\includegraphics[width=0.57\textwidth]{composition.pdf}\end{center}
+{\small LIFT change from isolated-memory exact recall. Rank-8 curves overlap.}
+\begin{center}
+\begin{tabular}{lrr}\toprule
+Four LIFT blocks, rank 128 & Recall change (pp) & 95\% interval\\\midrule
+Mean & $-19.5$ & [$-23.2$, $-16.0$]\\
+Sum / SVD-sum & $-17.6$ & [$-21.3$, $-13.9$]\\
+TIES & $-17.0$ & [$-20.5$, $-13.5$]\\\bottomrule
+\end{tabular}
+\end{center}
+\comment Every tested rule loses facts recovered in isolation. TIES has a slightly smaller point loss here, without establishing a general advantage. Rank 8 already loses 25 pp with one block, showing compression loss before merging; at rank 128 the singleton loses nothing.
+
+LIFT's controlled qa2 across-versus-within difference is $-32.8$ pp (95\% interval $[-45.3,-21.9]$). However, no LIFT instance passes every atomic prerequisite probe in either placement, so we cannot isolate integration failure from failure to recover the needed facts. GA/D2L's exact-recall floor also limits their merger comparisons.
+
+\newpage
+\axis{Axis 5 --- Transfer}{Reuse memory across question wording, multi-fact queries, and task types; avoid answering when the source lacks the answer.}
+\setup Reuse source memories for paraphrases and two-fact questions (64 families), ordinary BABILong qa1/qa2/qa3 (64 instances each), and RepoQA (eight source families per language across six languages). An answerability extension uses a lexical abstention parser on 72 families with absent-answer probes. These are separate tasks, not a pooled score.
+\result
+\begin{center}
+\begin{tabular}{lrrr}\toprule
+Memory-only task & GA & D2L & LIFT\\\midrule
+BABILong qa1 accuracy (\%) & 10.9 & 0.0 & 42.2\\
+BABILong qa2 accuracy (\%) & 3.1 & 0.0 & 3.1\\
+BABILong qa3 accuracy (\%) & 23.4 & 0.0 & 17.2\\
+Two-fact identifier accuracy (\%) & 55.5 & 0.0 & 24.6\\
+Absent-answer abstention score (\%) & 11.8 & 0.0 & 0.0\\\bottomrule
+\end{tabular}
+\end{center}
+\begin{center}
+\begin{tabular}{lp{0.64\textwidth}}\toprule
+Additional probe & Result\\\midrule
+LIFT paraphrases & $-1.2$ pp versus direct questions; 95\% interval [$-2.9$, +0.4].\\
+RepoQA & Zero except GA Java at 6.25 points; small per-language samples.\\\bottomrule
+\end{tabular}
+\end{center}
+\comment Transfer is uneven: LIFT performs best on qa1, while GA performs better on qa3. Paraphrasing produces no clear LIFT change. Several controls prevent stronger conclusions: full-context qa2 accuracy is only 4.7\%, and the two-fact probe's full-context and evidence-oracle controls score zero. The apparently higher memory-only two-fact scores therefore need a protocol investigation before being treated as successful reasoning.
+
+RepoQA is largely at zero, and lexical abstention is uncommon. These results do not establish general task transfer or calibrated knowledge of when to abstain.
+
+\newpage
+\axis{Axis 6 --- Capability preservation}{Keep unrelated abilities intact while a source memory is active.}
+\setup Activate each of 64 source memories and compare against the same method's memory-disabled reader. Evaluate 96 GSM8K math probes, 96 IFEval instruction-following probes, and 98 reduced MMLU-Pro knowledge probes. GSM8K/IFEval use official scorers; MMLU-Pro uses the declared candidate-likelihood derivative. Intervals resample both memories and probes. The no-material-harm criterion requires the lower interval bound to exceed $-3$ pp.
+\result
+\begin{center}\input{generated/preservation.tex}\end{center}
+{\small Accuracy (\%): memory disabled $\to$ memory active.}
+\begin{center}\includegraphics[width=\textwidth]{preservation.pdf}\end{center}
+{\small Paired differences with 95\% intervals; dotted line marks the $-3$ pp margin.}
+\comment All three recipes reduce unrelated-task performance and fail the no-material-harm criterion. GSM8K nearly collapses, while IFEval and MMLU-Pro also decrease substantially. Active adapters may change response format or task interpretation as well as competence; these measurements do not separate those mechanisms. They show interference while memory is active, not permanent erasure of the base model's abilities.
+
+\newpage
+\axis{Axis 7 --- Retrieval complementarity and cost}{Add value beyond retrieved text, with a practical storage and runtime tradeoff.}
+\setup Compare retrieval alone with retrieval plus the same source memory, using identical evidence and prompts (64 families per dataset). The displayed QA comparison uses the frozen 1,024-token BM25 budget; dense retrieval and other budgets are separate conditions. Measure stored update size, writing-phase time, and fixed-length read timing. Writing-phase times exclude teacher generation, model loading, and indexing.
+\result
+\begin{center}
+\begin{tabular}{lrr}\toprule
+Retrieval-only $\to$ hybrid F1 & QASPER & MultiFieldQA\\\midrule
+GA & 17.1 $\to$ 27.0 & 31.6 $\to$ 46.7\\
+D2L & 17.0 $\to$ 0.9 & 31.0 $\to$ 6.1\\
+LIFT & 17.0 $\to$ 27.1 & 31.0 $\to$ 43.7\\\bottomrule
+\end{tabular}
+\end{center}
+\begin{center}\includegraphics[width=\textwidth]{storage_writing.pdf}\end{center}
+{\small Successful-memory medians. LIFT timing is training with cached teacher QA; GA/D2L timing is writing inference. At 64K/128K, LIFT has 62/59 valid memories; quality still counts all 64.}
+\comment GA and LIFT improve on the same retrieved evidence; all four displayed paired gains have 95\% intervals above zero. D2L instead loses 16.1/24.9 F1 points on QASPER/MultiFieldQA. Parameter memory can complement retrieval, but the effect depends on the recipe.
+
+D2L's stored update grows from about 180 to 4,536 MiB as source length increases; GA/LIFT remain near 512/1,280 MiB. LIFT's recorded writing phase is much slower, even before teacher generation. These are different execution paths and incomplete costs: a matched end-to-end quality--cost comparison and break-even query count remain unavailable.
+
+\newpage
+\axis{Separate EntiGraph panel --- Retention, retrieval, and preservation}{Check whether corpus adaptation supports reusable QA gains, tolerates option changes, benefits from retrieval, and preserves unrelated abilities.}
+\setup Compare the released EntiGraph checkpoint with Meta-Llama-3-8B on 3,677 QuALITY questions from 212 unique test-text families. These articles were available to adaptation. Test original/rotated options and BM25/dense retrieval over all 265 corpus texts. This fixed Llama checkpoint comparison stays separate from the three Mistral methods. Invalid outputs count as wrong; it does not support new-source writing/edit/merger interventions.
+\result
+\begin{center}
+\begin{tabular}{lrr}\toprule
+Condition & Llama base & EntiGraph\\\midrule
+Closed book, original options (\%) & 39.3 & 55.7\\
+Closed book, rotated options (\%) & 39.9 & 55.7\\
+GSM8K preservation (correct / 96) & 47 & 38\\
+IFEval preservation (correct / 96) & 7 & 3\\
+Reduced MMLU-Pro (correct / 98) & 35 & 33\\\bottomrule
+\end{tabular}
+\end{center}
+\begin{center}\includegraphics[width=\textwidth]{entigraph.pdf}\end{center}
+{\small Dotted accuracy lines: closed book. Solid/dashed curves: BM25/dense retrieval.}
+\comment EntiGraph gives a strong closed-book gain that survives option rotation: the family-macro gain is 16.3 pp (95\% interval [14.4, 18.3]). Retrieval improves the base but lowers EntiGraph below its own closed-book score; invalid answers are also more common for the adapted model. Evidence/prompt compatibility may contribute, so this does not establish an inherent conflict between retrieval and adaptation.
+
+Unrelated-task scores decrease, with IFEval already near zero for the base. Full-source prompting is supported for only 2,247 questions: on that matched subset, accuracy is 59.3\%/44.7\% for base/EntiGraph, with 94/667 invalid answers. These results should not be compared directly to the full closed-book denominator.
+\end{document}

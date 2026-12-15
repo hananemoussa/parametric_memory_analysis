@@ -1,0 +1,87 @@
+{
+  "completed": [
+    {
+      "run_id": "a32ead90d894f1f79218",
+      "scope": "derived",
+      "shard": 12,
+      "source_ids": [
+        "qasper-1708.05521--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "b3d92b0def8e506f154b",
+      "scope": "derived",
+      "shard": 62,
+      "source_ids": [
+        "qasper-2003.13016--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "8e398b8c7aa860236034",
+      "scope": "derived",
+      "shard": 94,
+      "source_ids": [
+        "multifieldqa-051aec49ce6abbd24bf9--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "a0a1a02aa00341c51b3c",
+      "scope": "derived",
+      "shard": 120,
+      "source_ids": [
+        "multifieldqa-e25dc992b8fbe7bf3214--six-edit3"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "ae1062f589d72f1c1f9f",
+      "scope": "derived",
+      "shard": 144,
+      "source_ids": [
+        "multifieldqa-97fbae973671aa5152bc--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "23ca2e070df38ca56a3a",
+      "scope": "derived",
+      "shard": 175,
+      "source_ids": [
+        "multifieldqa-b0f3bf8fcfb2e3f88df4--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "5fbff1f6e2e27ec99424",
+      "scope": "derived",
+      "shard": 217,
+      "source_ids": [
+        "rf-fictionalqa-event_007_style_blog_num_001--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "2da2ae27302f63726f0e",
+      "scope": "derived",
+      "shard": 238,
+      "source_ids": [
+        "rf-fictionalqa-event_035_style_news_num_003--six-irrelevant"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "149a92f384ebcac39aae",
+      "scope": "derived",
+      "shard": 267,
+      "source_ids": [
+        "rf-fictionalqa-event_070_style_blog_num_000--six-irrelevant"
+      ],
+      "status": "ok"
+    }
+  ],
+  "job_id": "8676851",
+  "selection": "20261120T011701Z"
+}

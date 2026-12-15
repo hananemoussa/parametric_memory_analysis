@@ -1,0 +1,44 @@
+Natural-language adapter sensitivity — November 18, 2026
+
+Question
+Does a newly encoded adapter reflect one, two or three changed natural-language facts while retaining the unchanged facts? This compares independently created adapters. It is not an incremental update to an existing adapter.
+
+Data and intervention
+Use the author-released mkhalifa/BioCite dataset, pinned at 69f8c0da97df4dac81fa94b28596bf614fe7d7c0. Select 64 existing contexts with exactly six facts and six linked questions from the released out-of-domain QA split. These contexts contain short biographical statements about several fictional people; they are not full research papers or long biographies. Original and edited contexts range from 60 to105 Mistral tokens.
+Of50,000 released QA-linked contexts,44,361 lack exactly six facts/questions;84 six-fact contexts have ambiguous repeated answer spans. The remaining5,555 form the eligible pool. Select64 by a fixed hash ordering with seed20261118, without opening model predictions or scores. All six released questions per selected context are retained:384 unique question wordings.
+For each original context, select three facts by a fixed hash order. Create cumulative versions with the first one, first two and all three changed. Replace only the answer value in each selected sentence, using a different released value of the same attribute. No new people, arbitrary identifiers, distractor prose or question wordings are generated. Original contexts remain byte-identical to the release. Gold answers and supporting sentences are explicitly updated for changed facts. This is a locally constructed editing intervention on an existing dataset, not an official BioCite editing benchmark. The user's November18 request authorizes these edits.
+The192 changed facts comprise62 employers,55 universities,57 birthdates,12 majors and6 work cities. Token-length changes range from-13 to+13 and are recorded rather than hidden by truncation or padding. The same question-only prompt tokens are used before and after each edit.
+Example: 'Lucy Houston works at Kraft Heinz.' becomes 'Lucy Houston works at Chanel.' The next two interventions change different university facts in the same released context. Complete examples and all changes are recorded in manifests/natural_fact_edits/examples.json and edits.jsonl.
+
+Sample sizes
+Original:64 contexts,384 questions.
+One changed fact:64 changed-fact questions and320 unchanged-fact questions.
+Two changed facts:128 changed-fact questions and256 unchanged-fact questions.
+Three changed facts:192 changed-fact questions and192 unchanged-fact questions.
+There are256 context versions total, each encoded separately by GA, D2L and LIFT. Each method evaluates9,216 condition/question/version combinations. The repetitions across versions and controls are not additional independent questions.
+
+Methods and controls
+Unchanged pinned GA/D2L official checkpoints and source-only wrappers. LIFT-LoRA uses the official general-QA recipe ported to Mistral: pinned Qwen2.5-72B-Instruct teacher; up to five QA per sentence; rank128, alpha256, all linear layers; batch4, LR5e-5, five epochs; fresh source-free model and optimizer per context version. The writers and teacher never receive downstream questions or gold annotations.
+Teacher responses are cached by full request and serving configuration. If either the sentence or its preceding context changes, its full request changes and is generated again. Full identical requests can reuse cached responses; caches are not matched on sentence text alone. Teacher failures remain explicit failed memories with zero accuracy credit, rather than being omitted or retried indefinitely.
+Primary training seed42 is paired across original and edited versions. Eight contexts, fixed before evaluation, are additionally trained at seeds43 and44 for all four versions, using each version's fixed teacher QA. This adds64 LIFT training runs. These repeats measure optimizer variation, not independent teacher-generation variation.
+Controls: plain base without context(B), method with memory disabled(M0), correct adapter(P), unrelated adapter(W), base with the entire context(C), and base with the single supporting sentence(O). Wrong-source pairing is fixed across edit counts and never uses another version of the same context. O is an oracle diagnostic.
+
+Scoring and interpretation
+Use pinned official BioCite answer extraction, normalized exact match and token F1. Record generated answers, resource status and gold NLL. For changed facts also score the original answer and record its NLL.
+Report initial accuracy, correct new answers, old answers, joint original/new correctness, and correct answers retained/lost/gained on unchanged facts. Report all prespecified questions, plus a descriptive method-specific subset that was correct initially, with its exact denominator. An empty initially-correct subset is unavailable, not a zero success rate. Conditional confidence intervals resample whole contexts and recalculate denominators.
+A low initial score still limits conclusions about editing; the initial scores and C/O controls will expose that limitation. These short contexts test basic factual sensitivity, not long-context capacity. Independent LIFT teacher supervision can change alongside the source; the study measures the complete official writing recipe, not only a weight update mechanism.
+
+Implementation and checks
+Reuse existing validated writer runners and official metric functions; local additions are deterministic edits, paired data manifests, the old-answer likelihood diagnostic, per-seed output isolation, and paired analysis. Five regression/invariant tests passed: exact cumulative edits and answer mapping; unchanged question-only tokens and frozen hashes; source-only training inputs; lost/gained counts despite equal averages; unavailable conditional rate when initial recall is zero. Python and launcher syntax checks passed. Runtime reader-identity, native/cache compatibility and sealed-memory checks remain enabled.
+Code hashes:configs/natural_fact_edits.code.lock.json. Dataset and edit provenance:manifests/natural_fact_edits/. Changes are recorded separately in configs/implementation_registry.json. The original project plan and previous results are preserved.
+
+Execution
+All GPU jobs use preemptible-quad. Original evaluation arrays complete before each method's edited-context evaluation array. Edits and sample selection were sealed before initial evaluation; results cannot change the evaluation set.
+8645778:source-only LIFT request preparation.
+8645779:GA original contexts;8645780:GA edited contexts.
+8645781:D2L original contexts;8645782:D2L edited contexts.
+8645783:teacher array, at most two four-GPU jobs concurrently.
+8645784:LIFT original contexts;8645785:LIFT edited contexts.
+8645786:LIFT seed43;8645787:LIFT seed44 (eight contexts across all four versions).
+8645788:primary result summary;8645789:summary including seed repeats.
+Arrays are capped; there is no unbounded resubmission loop. The exact commands and dependencies are recorded in pipeline.json. Live processed counts and paired results are in summary.json and summary.txt. Final summaries run automatically after dependencies terminate; missing jobs remain explicitly missing.

@@ -1,0 +1,770 @@
+{
+  "conditional_counts": "LIFT denominators count paired document-seed observations; primary means weight each document equally",
+  "human_review": "pending",
+  "intervals": "2000 paired document bootstrap replicates; seeds averaged within documents, not counted as independent documents",
+  "results": [
+    {
+      "condition": "B",
+      "conditional_counts": {
+        "fine_given_coarse_denominator": 3,
+        "fine_given_coarse_numerator": 1
+      },
+      "dataset": "fictionalqa",
+      "documents": 60,
+      "human_review_status": "pending",
+      "method": "lift",
+      "metric_denominator_policy": "Fixed documents; operational metrics include failed writes/reads as incorrect. Inference-only metrics are separately shown for documents with every required read successful.",
+      "metrics": {
+        "coarse_correct": {
+          "ci95": [
+            0.0,
+            0.11666666666666667
+          ],
+          "mean": 0.05,
+          "n_documents": 60
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.0,
+            0.08333333333333333
+          ],
+          "mean": 0.03333333333333333,
+          "n_documents": 60
+        },
+        "fine_correct": {
+          "ci95": [
+            0.0,
+            0.05
+          ],
+          "mean": 0.016666666666666666,
+          "n_documents": 60
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.36666666666666664,
+            0.6166666666666667
+          ],
+          "mean": 0.5,
+          "n_documents": 60
+        },
+        "recognition_close": {
+          "ci95": [
+            0.4666666666666667,
+            0.7166666666666667
+          ],
+          "mean": 0.5833333333333334,
+          "n_documents": 60
+        }
+      },
+      "metrics_successful_documents_only": {
+        "coarse_correct": {
+          "ci95": [
+            0.0,
+            0.11666666666666667
+          ],
+          "mean": 0.05,
+          "n_documents": 60
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.0,
+            0.08333333333333333
+          ],
+          "mean": 0.03333333333333333,
+          "n_documents": 60
+        },
+        "fine_correct": {
+          "ci95": [
+            0.0,
+            0.05
+          ],
+          "mean": 0.016666666666666666,
+          "n_documents": 60
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.36666666666666664,
+            0.6166666666666667
+          ],
+          "mean": 0.5,
+          "n_documents": 60
+        },
+        "recognition_close": {
+          "ci95": [
+            0.4666666666666667,
+            0.7166666666666667
+          ],
+          "mean": 0.5833333333333334,
+          "n_documents": 60
+        }
+      },
+      "per_seed": {
+        "42": {
+          "coarse_correct": {
+            "mean": 0.05,
+            "n_documents": 60
+          },
+          "coarse_minus_fine": {
+            "mean": 0.03333333333333333,
+            "n_documents": 60
+          },
+          "fine_correct": {
+            "mean": 0.016666666666666666,
+            "n_documents": 60
+          },
+          "recognition_broad": {
+            "mean": 0.5,
+            "n_documents": 60
+          },
+          "recognition_close": {
+            "mean": 0.5833333333333334,
+            "n_documents": 60
+          }
+        }
+      },
+      "provisional": true,
+      "resource_status_counts": {
+        "ok": 180
+      },
+      "study_task": "granularity_v2",
+      "successful_documents": 60,
+      "target_documents": 64
+    },
+    {
+      "condition": "C",
+      "conditional_counts": {
+        "fine_given_coarse_denominator": 55,
+        "fine_given_coarse_numerator": 48
+      },
+      "dataset": "fictionalqa",
+      "documents": 60,
+      "human_review_status": "pending",
+      "method": "lift",
+      "metric_denominator_policy": "Fixed documents; operational metrics include failed writes/reads as incorrect. Inference-only metrics are separately shown for documents with every required read successful.",
+      "metrics": {
+        "coarse_correct": {
+          "ci95": [
+            0.85,
+            0.9833333333333333
+          ],
+          "mean": 0.9166666666666666,
+          "n_documents": 60
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.05,
+            0.2
+          ],
+          "mean": 0.11666666666666667,
+          "n_documents": 60
+        },
+        "fine_correct": {
+          "ci95": [
+            0.6833333333333333,
+            0.9
+          ],
+          "mean": 0.8,
+          "n_documents": 60
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.8666666666666667,
+            0.9833333333333333
+          ],
+          "mean": 0.9333333333333333,
+          "n_documents": 60
+        },
+        "recognition_close": {
+          "ci95": [
+            0.8166666666666667,
+            0.9666666666666667
+          ],
+          "mean": 0.9,
+          "n_documents": 60
+        }
+      },
+      "metrics_successful_documents_only": {
+        "coarse_correct": {
+          "ci95": [
+            0.85,
+            0.9833333333333333
+          ],
+          "mean": 0.9166666666666666,
+          "n_documents": 60
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.05,
+            0.2
+          ],
+          "mean": 0.11666666666666667,
+          "n_documents": 60
+        },
+        "fine_correct": {
+          "ci95": [
+            0.6833333333333333,
+            0.9
+          ],
+          "mean": 0.8,
+          "n_documents": 60
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.8666666666666667,
+            0.9833333333333333
+          ],
+          "mean": 0.9333333333333333,
+          "n_documents": 60
+        },
+        "recognition_close": {
+          "ci95": [
+            0.8166666666666667,
+            0.9666666666666667
+          ],
+          "mean": 0.9,
+          "n_documents": 60
+        }
+      },
+      "per_seed": {
+        "42": {
+          "coarse_correct": {
+            "mean": 0.9166666666666666,
+            "n_documents": 60
+          },
+          "coarse_minus_fine": {
+            "mean": 0.11666666666666667,
+            "n_documents": 60
+          },
+          "fine_correct": {
+            "mean": 0.8,
+            "n_documents": 60
+          },
+          "recognition_broad": {
+            "mean": 0.9333333333333333,
+            "n_documents": 60
+          },
+          "recognition_close": {
+            "mean": 0.9,
+            "n_documents": 60
+          }
+        }
+      },
+      "provisional": true,
+      "resource_status_counts": {
+        "ok": 180
+      },
+      "study_task": "granularity_v2",
+      "successful_documents": 60,
+      "target_documents": 64
+    },
+    {
+      "condition": "P",
+      "conditional_counts": {
+        "fine_given_coarse_denominator": 47,
+        "fine_given_coarse_numerator": 38
+      },
+      "dataset": "fictionalqa",
+      "documents": 60,
+      "human_review_status": "pending",
+      "method": "lift",
+      "metric_denominator_policy": "Fixed documents; operational metrics include failed writes/reads as incorrect. Inference-only metrics are separately shown for documents with every required read successful.",
+      "metrics": {
+        "coarse_correct": {
+          "ci95": [
+            0.6666666666666666,
+            0.8833333333333333
+          ],
+          "mean": 0.7833333333333333,
+          "n_documents": 60
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.06666666666666667,
+            0.25
+          ],
+          "mean": 0.15,
+          "n_documents": 60
+        },
+        "fine_correct": {
+          "ci95": [
+            0.5,
+            0.75
+          ],
+          "mean": 0.6333333333333333,
+          "n_documents": 60
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.5833333333333334,
+            0.8166666666666667
+          ],
+          "mean": 0.7,
+          "n_documents": 60
+        },
+        "recognition_close": {
+          "ci95": [
+            0.6,
+            0.8333333333333334
+          ],
+          "mean": 0.7166666666666667,
+          "n_documents": 60
+        }
+      },
+      "metrics_successful_documents_only": {
+        "coarse_correct": {
+          "ci95": [
+            0.6666666666666666,
+            0.8833333333333333
+          ],
+          "mean": 0.7833333333333333,
+          "n_documents": 60
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.06666666666666667,
+            0.25
+          ],
+          "mean": 0.15,
+          "n_documents": 60
+        },
+        "fine_correct": {
+          "ci95": [
+            0.5,
+            0.75
+          ],
+          "mean": 0.6333333333333333,
+          "n_documents": 60
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.5833333333333334,
+            0.8166666666666667
+          ],
+          "mean": 0.7,
+          "n_documents": 60
+        },
+        "recognition_close": {
+          "ci95": [
+            0.6,
+            0.8333333333333334
+          ],
+          "mean": 0.7166666666666667,
+          "n_documents": 60
+        }
+      },
+      "per_seed": {
+        "42": {
+          "coarse_correct": {
+            "mean": 0.7833333333333333,
+            "n_documents": 60
+          },
+          "coarse_minus_fine": {
+            "mean": 0.15,
+            "n_documents": 60
+          },
+          "fine_correct": {
+            "mean": 0.6333333333333333,
+            "n_documents": 60
+          },
+          "recognition_broad": {
+            "mean": 0.7,
+            "n_documents": 60
+          },
+          "recognition_close": {
+            "mean": 0.7166666666666667,
+            "n_documents": 60
+          }
+        }
+      },
+      "provisional": true,
+      "resource_status_counts": {
+        "ok": 180
+      },
+      "study_task": "granularity_v2",
+      "successful_documents": 60,
+      "target_documents": 64
+    },
+    {
+      "condition": "B",
+      "conditional_counts": {
+        "fine_given_coarse_denominator": 7,
+        "fine_given_coarse_numerator": 1
+      },
+      "dataset": "qasper",
+      "documents": 40,
+      "human_review_status": "pending",
+      "method": "lift",
+      "metric_denominator_policy": "Fixed documents; operational metrics include failed writes/reads as incorrect. Inference-only metrics are separately shown for documents with every required read successful.",
+      "metrics": {
+        "coarse_correct": {
+          "ci95": [
+            0.075,
+            0.3
+          ],
+          "mean": 0.175,
+          "n_documents": 40
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.05,
+            0.275
+          ],
+          "mean": 0.15,
+          "n_documents": 40
+        },
+        "fine_correct": {
+          "ci95": [
+            0.0,
+            0.075
+          ],
+          "mean": 0.025,
+          "n_documents": 40
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.25,
+            0.55
+          ],
+          "mean": 0.4,
+          "n_documents": 40
+        },
+        "recognition_close": {
+          "ci95": [
+            0.225,
+            0.525
+          ],
+          "mean": 0.375,
+          "n_documents": 40
+        }
+      },
+      "metrics_successful_documents_only": {
+        "coarse_correct": {
+          "ci95": [
+            0.075,
+            0.3
+          ],
+          "mean": 0.175,
+          "n_documents": 40
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.05,
+            0.275
+          ],
+          "mean": 0.15,
+          "n_documents": 40
+        },
+        "fine_correct": {
+          "ci95": [
+            0.0,
+            0.075
+          ],
+          "mean": 0.025,
+          "n_documents": 40
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.25,
+            0.55
+          ],
+          "mean": 0.4,
+          "n_documents": 40
+        },
+        "recognition_close": {
+          "ci95": [
+            0.225,
+            0.525
+          ],
+          "mean": 0.375,
+          "n_documents": 40
+        }
+      },
+      "per_seed": {
+        "42": {
+          "coarse_correct": {
+            "mean": 0.175,
+            "n_documents": 40
+          },
+          "coarse_minus_fine": {
+            "mean": 0.15,
+            "n_documents": 40
+          },
+          "fine_correct": {
+            "mean": 0.025,
+            "n_documents": 40
+          },
+          "recognition_broad": {
+            "mean": 0.4,
+            "n_documents": 40
+          },
+          "recognition_close": {
+            "mean": 0.375,
+            "n_documents": 40
+          }
+        }
+      },
+      "provisional": true,
+      "resource_status_counts": {
+        "ok": 120
+      },
+      "study_task": "granularity_v2",
+      "successful_documents": 40,
+      "target_documents": 64
+    },
+    {
+      "condition": "C",
+      "conditional_counts": {
+        "fine_given_coarse_denominator": 38,
+        "fine_given_coarse_numerator": 36
+      },
+      "dataset": "qasper",
+      "documents": 40,
+      "human_review_status": "pending",
+      "method": "lift",
+      "metric_denominator_policy": "Fixed documents; operational metrics include failed writes/reads as incorrect. Inference-only metrics are separately shown for documents with every required read successful.",
+      "metrics": {
+        "coarse_correct": {
+          "ci95": [
+            0.875,
+            1.0
+          ],
+          "mean": 0.95,
+          "n_documents": 40
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.0,
+            0.125
+          ],
+          "mean": 0.05,
+          "n_documents": 40
+        },
+        "fine_correct": {
+          "ci95": [
+            0.8,
+            0.975
+          ],
+          "mean": 0.9,
+          "n_documents": 40
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.925,
+            1.0
+          ],
+          "mean": 0.975,
+          "n_documents": 40
+        },
+        "recognition_close": {
+          "ci95": [
+            0.875,
+            1.0
+          ],
+          "mean": 0.95,
+          "n_documents": 40
+        }
+      },
+      "metrics_successful_documents_only": {
+        "coarse_correct": {
+          "ci95": [
+            0.875,
+            1.0
+          ],
+          "mean": 0.95,
+          "n_documents": 40
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.0,
+            0.125
+          ],
+          "mean": 0.05,
+          "n_documents": 40
+        },
+        "fine_correct": {
+          "ci95": [
+            0.8,
+            0.975
+          ],
+          "mean": 0.9,
+          "n_documents": 40
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.925,
+            1.0
+          ],
+          "mean": 0.975,
+          "n_documents": 40
+        },
+        "recognition_close": {
+          "ci95": [
+            0.875,
+            1.0
+          ],
+          "mean": 0.95,
+          "n_documents": 40
+        }
+      },
+      "per_seed": {
+        "42": {
+          "coarse_correct": {
+            "mean": 0.95,
+            "n_documents": 40
+          },
+          "coarse_minus_fine": {
+            "mean": 0.05,
+            "n_documents": 40
+          },
+          "fine_correct": {
+            "mean": 0.9,
+            "n_documents": 40
+          },
+          "recognition_broad": {
+            "mean": 0.975,
+            "n_documents": 40
+          },
+          "recognition_close": {
+            "mean": 0.95,
+            "n_documents": 40
+          }
+        }
+      },
+      "provisional": true,
+      "resource_status_counts": {
+        "ok": 120
+      },
+      "study_task": "granularity_v2",
+      "successful_documents": 40,
+      "target_documents": 64
+    },
+    {
+      "condition": "P",
+      "conditional_counts": {
+        "fine_given_coarse_denominator": 32,
+        "fine_given_coarse_numerator": 29
+      },
+      "dataset": "qasper",
+      "documents": 40,
+      "human_review_status": "pending",
+      "method": "lift",
+      "metric_denominator_policy": "Fixed documents; operational metrics include failed writes/reads as incorrect. Inference-only metrics are separately shown for documents with every required read successful.",
+      "metrics": {
+        "coarse_correct": {
+          "ci95": [
+            0.65,
+            0.925
+          ],
+          "mean": 0.8,
+          "n_documents": 40
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.0,
+            0.175
+          ],
+          "mean": 0.075,
+          "n_documents": 40
+        },
+        "fine_correct": {
+          "ci95": [
+            0.575,
+            0.875
+          ],
+          "mean": 0.725,
+          "n_documents": 40
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.45,
+            0.75
+          ],
+          "mean": 0.6,
+          "n_documents": 40
+        },
+        "recognition_close": {
+          "ci95": [
+            0.35,
+            0.65
+          ],
+          "mean": 0.5,
+          "n_documents": 40
+        }
+      },
+      "metrics_successful_documents_only": {
+        "coarse_correct": {
+          "ci95": [
+            0.65,
+            0.925
+          ],
+          "mean": 0.8,
+          "n_documents": 40
+        },
+        "coarse_minus_fine": {
+          "ci95": [
+            0.0,
+            0.175
+          ],
+          "mean": 0.075,
+          "n_documents": 40
+        },
+        "fine_correct": {
+          "ci95": [
+            0.575,
+            0.875
+          ],
+          "mean": 0.725,
+          "n_documents": 40
+        },
+        "recognition_broad": {
+          "ci95": [
+            0.45,
+            0.75
+          ],
+          "mean": 0.6,
+          "n_documents": 40
+        },
+        "recognition_close": {
+          "ci95": [
+            0.35,
+            0.65
+          ],
+          "mean": 0.5,
+          "n_documents": 40
+        }
+      },
+      "per_seed": {
+        "42": {
+          "coarse_correct": {
+            "mean": 0.8,
+            "n_documents": 40
+          },
+          "coarse_minus_fine": {
+            "mean": 0.075,
+            "n_documents": 40
+          },
+          "fine_correct": {
+            "mean": 0.725,
+            "n_documents": 40
+          },
+          "recognition_broad": {
+            "mean": 0.6,
+            "n_documents": 40
+          },
+          "recognition_close": {
+            "mean": 0.5,
+            "n_documents": 40
+          }
+        }
+      },
+      "provisional": true,
+      "resource_status_counts": {
+        "ok": 120
+      },
+      "study_task": "granularity_v2",
+      "successful_documents": 40,
+      "target_documents": 64
+    }
+  ],
+  "rows": 900
+}

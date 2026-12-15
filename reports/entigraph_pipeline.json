@@ -1,0 +1,67 @@
+{
+  "cpu_tests_passed": 60,
+  "jobs": {
+    "adapted_development": 8585843,
+    "base_development": 8585842,
+    "development_gate": 8585844,
+    "paired_summary": 8585846,
+    "paired_test": 8585845
+  },
+  "native_dev_questions_per_model": 64,
+  "partitions": [
+    "preemptible-nextgen",
+    "preemptible-quad"
+  ],
+  "prompt_audit": "reports/entigraph/prompt_audit.json",
+  "released_utc": "2026-11-13T22:58:33.430992+00:00",
+  "runtime_import_check": "passed",
+  "scope": [
+    "closed_book_retention",
+    "option_order_transfer",
+    "native_sampling_compatibility"
+  ],
+  "status": "closed_book_and_option_transfer_complete",
+  "submitted_utc": "2026-11-13T22:52:20.715944+00:00",
+  "test_questions_per_model": 3677,
+  "test_variants": 2,
+  "weight_inventory": {
+    "entigraph": {
+      "revision": "05e25760dd3dc1d7390be869ebaacd284a3ae776",
+      "tensor_bytes": 32121044992,
+      "weight_shards": 7
+    },
+    "entigraph_base": {
+      "revision": "8cde5ca8380496c9a6cc7ef3a8b46a0372a1d920",
+      "tensor_bytes": 16060522496,
+      "weight_shards": 4
+    }
+  },
+  "weights_lock_sha256": "5c9d61420b2369cc4e2dc9e1f07c5ab05c9569a62210cd5f18148e698c1e97fb",
+  "superseded_jobs": [
+    {
+      "jobs": {
+        "adapted_development": 8573014,
+        "base_development": 8573013,
+        "development_gate": 8573015,
+        "paired_summary": 8573017,
+        "paired_test": 8573016
+      },
+      "reason": "Missing main guard caused recursive vLLM spawn; no inference completed; scientific settings unchanged"
+    },
+    {
+      "jobs": {
+        "adapted_development": 8585701,
+        "base_development": 8585700,
+        "development_gate": 8585702,
+        "paired_summary": 8585704,
+        "paired_test": 8585703
+      },
+      "reason": "Development300token budget truncated4adapted outputs.600token calibration for both models, nativecompatibility remains300. No test read."
+    }
+  ],
+  "updated_utc": "2026-11-14T22:14:00.754003+00:00",
+  "development_gate": "reports/entigraph/dev_gate.json",
+  "controlled_output_budget": 600,
+  "native_compatibility_output_budget": 300,
+  "extensions_pipeline": "reports/entigraph/extensions_pipeline.json"
+}

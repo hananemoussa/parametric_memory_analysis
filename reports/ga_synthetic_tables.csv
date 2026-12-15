@@ -1,0 +1,17 @@
+condition,answer_type,families,scheduled_questions,resource_completed,correct,end_to_end_accuracy,accuracy_given_resource_completion,invalid_output,missing_or_failed
+B,category,4,32,32,0,0.0,0.0,32,0
+B,value,4,32,32,0,0.0,0.0,32,0
+M0,category,4,32,32,0,0.0,0.0,32,0
+M0,value,4,32,32,0,0.0,0.0,32,0
+P,category,4,32,32,0,0.0,0.0,26,0
+P,value,4,32,32,0,0.0,0.0,32,0
+W,category,4,32,32,0,0.0,0.0,25,0
+W,value,4,32,32,0,0.0,0.0,32,0
+C,category,4,32,32,26,0.8125,0.8125,4,0
+C,value,4,32,32,26,0.8125,0.8125,2,0
+O,category,4,32,32,2,0.0625,0.0625,30,0
+O,value,4,32,32,24,0.75,0.75,8,0
+R,category,4,32,32,14,0.4375,0.4375,17,0
+R,value,4,32,32,15,0.46875,0.46875,16,0
+H,category,4,32,32,23,0.71875,0.71875,7,0
+H,value,4,32,32,16,0.5,0.5,8,0

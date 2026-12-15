@@ -1,0 +1,13 @@
+{
+  "assistant_masked": true,
+  "effective_batch": 4,
+  "epochs": 5,
+  "gradient_checkpointing": false,
+  "lora_config": "/fs/ess/PAS2836/parametric_memory_analysis/third_party/lift/configs/adapter/lora_128.yaml",
+  "native_padded_examples_per_epoch": 8,
+  "native_unique_examples": 5,
+  "scheduler": "constant",
+  "scope": "Native dataset/collator/callback CPU invariants; full-source GPU training and native-backbone smoke remain separate checks.",
+  "status": "ok",
+  "stop_at_step": 10
+}

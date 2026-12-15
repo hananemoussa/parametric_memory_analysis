@@ -1,0 +1,1546 @@
+{
+  "estimated_gpu_hours": null,
+  "input_tokens": 6863204,
+  "maximum_output_tokens": 91592000,
+  "note": "Counts are exact; runtime awaits measurement. No downstream questions/options/golds accessed.",
+  "requests": 11449,
+  "source_count": 192,
+  "sources": [
+    {
+      "cache_key": "2c9ae3bef4196aed97947d0e6746213456245da14771f3cb0dc4ffab07ace5b4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_061_style_blog_num_000/2c9ae3bef4196aed97947d0e6746213456245da14771f3cb0dc4ffab07ace5b4",
+      "input_tokens": 9678,
+      "sentences": 21,
+      "source_hash": "41c279d6b13ec022e726bc949826cb7933c466073aa26b1a980370a9bbc0700f",
+      "source_id": "rf-fictionalqa-event_061_style_blog_num_000"
+    },
+    {
+      "cache_key": "393486c4955afefef5c7935501ffae568baee4d8040b9317b385aaaf0d84e0ff",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_031_style_corporate_num_001/393486c4955afefef5c7935501ffae568baee4d8040b9317b385aaaf0d84e0ff",
+      "input_tokens": 11905,
+      "sentences": 26,
+      "source_hash": "6bf7b52c7230f7807ba106dc0dc9fa04da72110c21c33c7492a9dc04faf98cde",
+      "source_id": "rf-fictionalqa-event_031_style_corporate_num_001"
+    },
+    {
+      "cache_key": "4acbd9c1daca0626feb3da97b8a3d007ca68a827beab732bd35fff3f53c961d8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_090_style_encyclopedia_num_001/4acbd9c1daca0626feb3da97b8a3d007ca68a827beab732bd35fff3f53c961d8",
+      "input_tokens": 11038,
+      "sentences": 22,
+      "source_hash": "ff33847c36fc7c410deda6924b2449f918825ed15ad400ecb6a51d573e770e70",
+      "source_id": "rf-fictionalqa-event_090_style_encyclopedia_num_001"
+    },
+    {
+      "cache_key": "87ef9942b75248d695d287c423c57860df7e9f69ed693f6d9d007e43152c0c2c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_089_style_news_num_004/87ef9942b75248d695d287c423c57860df7e9f69ed693f6d9d007e43152c0c2c",
+      "input_tokens": 8420,
+      "sentences": 18,
+      "source_hash": "8e029e2960dc74d95d87fa8f6cbb6a0f69341c19d63a6f1185780cf39136f7a1",
+      "source_id": "rf-fictionalqa-event_089_style_news_num_004"
+    },
+    {
+      "cache_key": "045db1b628d08438bf31f434ca2c7c2c669d86f4377d4447f89f92e61df63504",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_073_style_social_num_001/045db1b628d08438bf31f434ca2c7c2c669d86f4377d4447f89f92e61df63504",
+      "input_tokens": 17537,
+      "sentences": 36,
+      "source_hash": "bf3391fb3e969cec0dd529f3500613aa8e25c0d3a5e92765ef622a7f3a7a54ee",
+      "source_id": "rf-fictionalqa-event_073_style_social_num_001"
+    },
+    {
+      "cache_key": "89029cac22f2cc6846ca6b33a79b8d4d5084c7ebf877a518e66968f1a90eed6e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_062_style_blog_num_000/89029cac22f2cc6846ca6b33a79b8d4d5084c7ebf877a518e66968f1a90eed6e",
+      "input_tokens": 16468,
+      "sentences": 34,
+      "source_hash": "87cbeaf538515a46cd6875decce0c0f1e414911262e11ac4a4f7056683c053b2",
+      "source_id": "rf-fictionalqa-event_062_style_blog_num_000"
+    },
+    {
+      "cache_key": "43550a3b76d78b74c9c3c3c20336e3aae57ce0d9fefcf438d9f555b26aa39b84",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_093_style_corporate_num_002/43550a3b76d78b74c9c3c3c20336e3aae57ce0d9fefcf438d9f555b26aa39b84",
+      "input_tokens": 10690,
+      "sentences": 24,
+      "source_hash": "24c1b01262114cf064c0728253d36c43f456b3aec6b8679467bc807a0884f0cd",
+      "source_id": "rf-fictionalqa-event_093_style_corporate_num_002"
+    },
+    {
+      "cache_key": "8ddb5bb551c3ea204527f39d0b0ffb9d4439a4e9a0f2a43db650a39950aa64ee",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_069_style_encyclopedia_num_000/8ddb5bb551c3ea204527f39d0b0ffb9d4439a4e9a0f2a43db650a39950aa64ee",
+      "input_tokens": 13415,
+      "sentences": 27,
+      "source_hash": "380f3389ef979ca142c539dbf8434554d316966a32775a957002925097ce1a29",
+      "source_id": "rf-fictionalqa-event_069_style_encyclopedia_num_000"
+    },
+    {
+      "cache_key": "2eb65e771e57aa7719885c787bdfedfcaacc34a7c6ca317a707ca3a9852e1024",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_013_style_news_num_001/2eb65e771e57aa7719885c787bdfedfcaacc34a7c6ca317a707ca3a9852e1024",
+      "input_tokens": 10028,
+      "sentences": 22,
+      "source_hash": "f9d792019703cfb56087ab86b0a44e12888312d58cd8ca1d9c0da69ecef771ce",
+      "source_id": "rf-fictionalqa-event_013_style_news_num_001"
+    },
+    {
+      "cache_key": "66536ad7fc620d490aea85662a84cb5d3e5aed44da839c7c94a3f3a666d1763b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_091_style_social_num_002/66536ad7fc620d490aea85662a84cb5d3e5aed44da839c7c94a3f3a666d1763b",
+      "input_tokens": 17898,
+      "sentences": 36,
+      "source_hash": "41e94cec4e89f793e4b1c76758cc09f14f6f2499879c7d69845cfc73381a4f16",
+      "source_id": "rf-fictionalqa-event_091_style_social_num_002"
+    },
+    {
+      "cache_key": "9d7d4ea25d6cee8d348ba274292b36948f24a9999c34d6ec30675f92aad16cae",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_015_style_blog_num_001/9d7d4ea25d6cee8d348ba274292b36948f24a9999c34d6ec30675f92aad16cae",
+      "input_tokens": 12991,
+      "sentences": 27,
+      "source_hash": "c06dae27077ff3811d6c0a0fbe50137d0db25fc24b7d7e29e7c116ba3f7e262d",
+      "source_id": "rf-fictionalqa-event_015_style_blog_num_001"
+    },
+    {
+      "cache_key": "941f133a4cfa20ec8e943bda6a62952cdff4ab0cd9fc4d8bfe16995c84ecf4b0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_028_style_corporate_num_001/941f133a4cfa20ec8e943bda6a62952cdff4ab0cd9fc4d8bfe16995c84ecf4b0",
+      "input_tokens": 10416,
+      "sentences": 24,
+      "source_hash": "93326c4d8cd41bb85f1cc91eb36075852f47304ff3c009a01153d6a7cf8e5f42",
+      "source_id": "rf-fictionalqa-event_028_style_corporate_num_001"
+    },
+    {
+      "cache_key": "572f6617c2ac2f4325a765f36fbe7f5ce7f6f108d454f823e93c1bc3e9d20807",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_097_style_encyclopedia_num_001/572f6617c2ac2f4325a765f36fbe7f5ce7f6f108d454f823e93c1bc3e9d20807",
+      "input_tokens": 14008,
+      "sentences": 29,
+      "source_hash": "38ba8cd91394dabde4805464b65d72e4d32b5429575903a40a47fe633287978e",
+      "source_id": "rf-fictionalqa-event_097_style_encyclopedia_num_001"
+    },
+    {
+      "cache_key": "c0d60509981aacdcc365136da8e554dbb516dc0c3cd338070f2d7090ed344b28",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_024_style_news_num_000/c0d60509981aacdcc365136da8e554dbb516dc0c3cd338070f2d7090ed344b28",
+      "input_tokens": 10473,
+      "sentences": 21,
+      "source_hash": "e304a111fff81d8ad0416671c95f05585eb230d769b6ae146033f9ec10d5e2cc",
+      "source_id": "rf-fictionalqa-event_024_style_news_num_000"
+    },
+    {
+      "cache_key": "f7c5fe8e5378fb020d95993eca400fc2f820640f3bb2454ea20d13b3ea304c51",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_029_style_social_num_002/f7c5fe8e5378fb020d95993eca400fc2f820640f3bb2454ea20d13b3ea304c51",
+      "input_tokens": 34165,
+      "sentences": 60,
+      "source_hash": "31f053390a2a570d2fbf4b54766a70cd5d1f04458cfc12f765912ecb5683b632",
+      "source_id": "rf-fictionalqa-event_029_style_social_num_002"
+    },
+    {
+      "cache_key": "5dc6b0fdbb26c27aac382334dd00260ebe6fac96d96f620068500f1bd144ac7f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_007_style_blog_num_001/5dc6b0fdbb26c27aac382334dd00260ebe6fac96d96f620068500f1bd144ac7f",
+      "input_tokens": 13360,
+      "sentences": 26,
+      "source_hash": "41000f1cde967509a6eaab425ad932f080d0e1bee6b1767e6019cc0d668ef80a",
+      "source_id": "rf-fictionalqa-event_007_style_blog_num_001"
+    },
+    {
+      "cache_key": "d22ba2d4a0ec6dbff76acf40c3298bdd6133b62d2e4c086bf51c01fb49700161",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_055_style_corporate_num_001/d22ba2d4a0ec6dbff76acf40c3298bdd6133b62d2e4c086bf51c01fb49700161",
+      "input_tokens": 12689,
+      "sentences": 26,
+      "source_hash": "3d4a9daaa724484a4af102b77fdb0a6f9b18109fffeedd700b2064d8a6ea0542",
+      "source_id": "rf-fictionalqa-event_055_style_corporate_num_001"
+    },
+    {
+      "cache_key": "6daa92520bdaf37f0827645ad7288675377fa8b9dff9e0bf0af69270ad98e86a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_039_style_encyclopedia_num_001/6daa92520bdaf37f0827645ad7288675377fa8b9dff9e0bf0af69270ad98e86a",
+      "input_tokens": 18474,
+      "sentences": 36,
+      "source_hash": "b700a0b2cee81866ae012162090c4818afc76d150c6efdc9140ffaa2f77f29f4",
+      "source_id": "rf-fictionalqa-event_039_style_encyclopedia_num_001"
+    },
+    {
+      "cache_key": "fe01d7ed23ee8bb21e8a74fcd92a4260a1eee246e58f7845a89b770fbb17ffda",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_008_style_news_num_003/fe01d7ed23ee8bb21e8a74fcd92a4260a1eee246e58f7845a89b770fbb17ffda",
+      "input_tokens": 11266,
+      "sentences": 22,
+      "source_hash": "1d00b461279f3799da7ceb48142f4e6bd3b0001278e2bfdc2a2d31c34a5a556a",
+      "source_id": "rf-fictionalqa-event_008_style_news_num_003"
+    },
+    {
+      "cache_key": "014170fa2dd48e8f69d28d6c255f80760b131ebaacd1584f3058558e16f76436",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_079_style_social_num_002/014170fa2dd48e8f69d28d6c255f80760b131ebaacd1584f3058558e16f76436",
+      "input_tokens": 20688,
+      "sentences": 40,
+      "source_hash": "f0fd07af92af098da0e440763e95d2e1e921538e6648e357f67c1b85ea2011f8",
+      "source_id": "rf-fictionalqa-event_079_style_social_num_002"
+    },
+    {
+      "cache_key": "c339e2353b1480e8a3d25443ded5b7dd2273000a9a3b2e0fbb62c1ea0ea3550f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_082_style_blog_num_000/c339e2353b1480e8a3d25443ded5b7dd2273000a9a3b2e0fbb62c1ea0ea3550f",
+      "input_tokens": 15621,
+      "sentences": 32,
+      "source_hash": "892dbefd600ad6c0ac92a63188f73f1c562386722f5700788a8b4747cb36b35a",
+      "source_id": "rf-fictionalqa-event_082_style_blog_num_000"
+    },
+    {
+      "cache_key": "e7ee1d2303a6816b52108d880e6f2be97cc43021cb8f6d9a4d477455bd792fc4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_020_style_corporate_num_000/e7ee1d2303a6816b52108d880e6f2be97cc43021cb8f6d9a4d477455bd792fc4",
+      "input_tokens": 12841,
+      "sentences": 27,
+      "source_hash": "fa083a6a8c348ea636c39e2105d913d1211f3b09904d3980a85259ee7a8384db",
+      "source_id": "rf-fictionalqa-event_020_style_corporate_num_000"
+    },
+    {
+      "cache_key": "9f8fb02005186073f92eb20e80df5acd3c5998735b9744e0075e50128662d7a7",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_046_style_encyclopedia_num_001/9f8fb02005186073f92eb20e80df5acd3c5998735b9744e0075e50128662d7a7",
+      "input_tokens": 20473,
+      "sentences": 40,
+      "source_hash": "4ebd5a258ffac625c764e8b5edfe2e76bb5da46aa66e3e7986f1a142c2b07fa4",
+      "source_id": "rf-fictionalqa-event_046_style_encyclopedia_num_001"
+    },
+    {
+      "cache_key": "d21559497c463be3e6250fcd967c02c956deeddac0010babbdb083399e57ad98",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_041_style_news_num_003/d21559497c463be3e6250fcd967c02c956deeddac0010babbdb083399e57ad98",
+      "input_tokens": 10061,
+      "sentences": 21,
+      "source_hash": "93db1661841273aa5cb70b795679ccb78de767843d2a032b2f649ddbc36f77d7",
+      "source_id": "rf-fictionalqa-event_041_style_news_num_003"
+    },
+    {
+      "cache_key": "fbec129722a1e7cdf14a3ddc0dadb3d2deef11d6ee560bb9cc75bbf0c875c1cf",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_049_style_social_num_002/fbec129722a1e7cdf14a3ddc0dadb3d2deef11d6ee560bb9cc75bbf0c875c1cf",
+      "input_tokens": 15911,
+      "sentences": 30,
+      "source_hash": "a0a86d9382cfb93209391d6b793647210445090e3ea7b6ab5280b1b04aa40795",
+      "source_id": "rf-fictionalqa-event_049_style_social_num_002"
+    },
+    {
+      "cache_key": "85e003d942e55b0326416de5d477595fd4ef9ceeb69eb8e921c976de83dee27f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_032_style_blog_num_000/85e003d942e55b0326416de5d477595fd4ef9ceeb69eb8e921c976de83dee27f",
+      "input_tokens": 13254,
+      "sentences": 28,
+      "source_hash": "02339356760dcfb72f4dd2ac3bc1720394e860487f3f53cce1688829837a0365",
+      "source_id": "rf-fictionalqa-event_032_style_blog_num_000"
+    },
+    {
+      "cache_key": "b623fe436753eb0f45183de96fee7d6b75a956cef8e9af4795587d22e5a3006a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_037_style_corporate_num_000/b623fe436753eb0f45183de96fee7d6b75a956cef8e9af4795587d22e5a3006a",
+      "input_tokens": 9262,
+      "sentences": 20,
+      "source_hash": "e6602d822e8639def4d1696f9b471d60c12204f4dbb561f61941619e96f16f7c",
+      "source_id": "rf-fictionalqa-event_037_style_corporate_num_000"
+    },
+    {
+      "cache_key": "b89823249de7c6321311c3d9bc9ec0a0c02b416d5837ee539a56134aa5ac9722",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_054_style_encyclopedia_num_001/b89823249de7c6321311c3d9bc9ec0a0c02b416d5837ee539a56134aa5ac9722",
+      "input_tokens": 9426,
+      "sentences": 19,
+      "source_hash": "d317c05704da99a5df6eedd7c17bae8cd5062e5be5fb3fbba7eb15dbdd73f017",
+      "source_id": "rf-fictionalqa-event_054_style_encyclopedia_num_001"
+    },
+    {
+      "cache_key": "54bb7370b4bccc1634f2254d0b9f106bf822c4d0cf450554b67200b266f70ec9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_035_style_news_num_003/54bb7370b4bccc1634f2254d0b9f106bf822c4d0cf450554b67200b266f70ec9",
+      "input_tokens": 12051,
+      "sentences": 24,
+      "source_hash": "b0ec34e57f7ef51f14958459b5ee7cc752f85e391a5081cdeac07abb98419d7d",
+      "source_id": "rf-fictionalqa-event_035_style_news_num_003"
+    },
+    {
+      "cache_key": "9ace09dfc90219421e72802a42553f374c51a14585f5c9cdc441bfacd11aa0bd",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_064_style_social_num_000/9ace09dfc90219421e72802a42553f374c51a14585f5c9cdc441bfacd11aa0bd",
+      "input_tokens": 14757,
+      "sentences": 29,
+      "source_hash": "56f4c76760b8998bd3ec7bf472477e99862ef77c242b463e0e58c2c0c617cbe9",
+      "source_id": "rf-fictionalqa-event_064_style_social_num_000"
+    },
+    {
+      "cache_key": "b1cdb5a0cbfcf255fc516558d64c66c3efbdf8c33b966fde615ff9d61c7e4944",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_060_style_blog_num_001/b1cdb5a0cbfcf255fc516558d64c66c3efbdf8c33b966fde615ff9d61c7e4944",
+      "input_tokens": 14954,
+      "sentences": 31,
+      "source_hash": "b516c0d6ffcc032769b05b58f4a7f0a48cbb785061e1d1136566448be57253cd",
+      "source_id": "rf-fictionalqa-event_060_style_blog_num_001"
+    },
+    {
+      "cache_key": "ca1d43bdc41306a37c394dfc7dacfdbeaa903c889a2a1715138033206dac058b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_011_style_corporate_num_000/ca1d43bdc41306a37c394dfc7dacfdbeaa903c889a2a1715138033206dac058b",
+      "input_tokens": 8961,
+      "sentences": 19,
+      "source_hash": "a740940f39b0324e3168578cd781f494ee88ab7957eda3bf9b771d7d8ad5878d",
+      "source_id": "rf-fictionalqa-event_011_style_corporate_num_000"
+    },
+    {
+      "cache_key": "6efc09f1deddaddbf30875ef719872d1e9d979c12afc2184d133164a96949d8f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_009_style_encyclopedia_num_001/6efc09f1deddaddbf30875ef719872d1e9d979c12afc2184d133164a96949d8f",
+      "input_tokens": 17201,
+      "sentences": 32,
+      "source_hash": "a4dc72f2f7029e75f14548fcef483932cfc949e3546704966887de14c0141f5c",
+      "source_id": "rf-fictionalqa-event_009_style_encyclopedia_num_001"
+    },
+    {
+      "cache_key": "91d81647e53636f89183e513e788bba6a0195b80603e2853f688ab47c973ac48",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_094_style_news_num_000/91d81647e53636f89183e513e788bba6a0195b80603e2853f688ab47c973ac48",
+      "input_tokens": 10295,
+      "sentences": 22,
+      "source_hash": "f28ffa61c8756f8803a725126ac2805e8d808fa3d01fbca9179d7c292198f00a",
+      "source_id": "rf-fictionalqa-event_094_style_news_num_000"
+    },
+    {
+      "cache_key": "dce676067bd45ff11475bef69a411599ed9f323b7dbf69df9b8eca23cd4735aa",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_096_style_social_num_000/dce676067bd45ff11475bef69a411599ed9f323b7dbf69df9b8eca23cd4735aa",
+      "input_tokens": 18651,
+      "sentences": 38,
+      "source_hash": "c44ece74b0d7d81a2c0f30c56ed985e857e94e80e355310aabaaf688a34f724d",
+      "source_id": "rf-fictionalqa-event_096_style_social_num_000"
+    },
+    {
+      "cache_key": "a659bb8c3c75796ce1da0939426380cb4fe5b51aed0d4d112412277e00774d7b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_080_style_blog_num_000/a659bb8c3c75796ce1da0939426380cb4fe5b51aed0d4d112412277e00774d7b",
+      "input_tokens": 12837,
+      "sentences": 26,
+      "source_hash": "db4ae596f867170d0a2f7702416702daf853b875f93a0dca79fec980307733ce",
+      "source_id": "rf-fictionalqa-event_080_style_blog_num_000"
+    },
+    {
+      "cache_key": "a439561c4a9b8432d8e67366e6d91af980ee2d362f17f182dda08c9292769fd0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_059_style_corporate_num_001/a439561c4a9b8432d8e67366e6d91af980ee2d362f17f182dda08c9292769fd0",
+      "input_tokens": 12271,
+      "sentences": 27,
+      "source_hash": "8ea375a2671a15e2122fa33381ac10903a787f4980c23d341f390d065d12b891",
+      "source_id": "rf-fictionalqa-event_059_style_corporate_num_001"
+    },
+    {
+      "cache_key": "533e7ea6c94ffca04921632ce3c84a7b12fca582516a2fa3ea40c3c9c14eddf2",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_012_style_encyclopedia_num_001/533e7ea6c94ffca04921632ce3c84a7b12fca582516a2fa3ea40c3c9c14eddf2",
+      "input_tokens": 13276,
+      "sentences": 25,
+      "source_hash": "c68e23c26609fe290ab31e23f6369b9a4b731dbb4d180bc532a2001dad50b6ca",
+      "source_id": "rf-fictionalqa-event_012_style_encyclopedia_num_001"
+    },
+    {
+      "cache_key": "e89fa4910ac6d604e7861012e2d262e4e13cc905b44ecfc15deaf1f3786ae7e3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_075_style_news_num_002/e89fa4910ac6d604e7861012e2d262e4e13cc905b44ecfc15deaf1f3786ae7e3",
+      "input_tokens": 8066,
+      "sentences": 17,
+      "source_hash": "4bb741624a8b6bb9e89c41d0df1802e5eac56d2e8ac9e5574ad056eaea7ec580",
+      "source_id": "rf-fictionalqa-event_075_style_news_num_002"
+    },
+    {
+      "cache_key": "b036357da38d6fe5100eee2ca2c87c6ae917d99ed5b36f03111e06b4bea091cd",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_050_style_social_num_002/b036357da38d6fe5100eee2ca2c87c6ae917d99ed5b36f03111e06b4bea091cd",
+      "input_tokens": 15220,
+      "sentences": 31,
+      "source_hash": "11a4089408edeb0d7242d72538f6e81bf1a68f3a45b6a20b2d0afd610f390f25",
+      "source_id": "rf-fictionalqa-event_050_style_social_num_002"
+    },
+    {
+      "cache_key": "b0406c1a6d0ccdc930815b2c8259042094a19d445a77ef07fd232acbfe57a025",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_057_style_blog_num_001/b0406c1a6d0ccdc930815b2c8259042094a19d445a77ef07fd232acbfe57a025",
+      "input_tokens": 16618,
+      "sentences": 35,
+      "source_hash": "dc366f4ee02993b8772fd4c7cdb00c7c196985439afffb131d8b638bb71be7a1",
+      "source_id": "rf-fictionalqa-event_057_style_blog_num_001"
+    },
+    {
+      "cache_key": "18d0aee9087c13e242451123c22070f2402ac3318d7661774cd12c74299ac2f3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_044_style_corporate_num_002/18d0aee9087c13e242451123c22070f2402ac3318d7661774cd12c74299ac2f3",
+      "input_tokens": 18416,
+      "sentences": 38,
+      "source_hash": "30589d1954a34c2b19de24d3ca7c4cb62a996490019cc57d7696fa33383f1f25",
+      "source_id": "rf-fictionalqa-event_044_style_corporate_num_002"
+    },
+    {
+      "cache_key": "49b82a610769a140c7cf7a917333dcf92a167eac72ff208f390710b381cf075d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_018_style_encyclopedia_num_001/49b82a610769a140c7cf7a917333dcf92a167eac72ff208f390710b381cf075d",
+      "input_tokens": 20248,
+      "sentences": 40,
+      "source_hash": "0f6118441aa4875247112ce71a68fa103d525a37dce217c8b2f8284ccf95a363",
+      "source_id": "rf-fictionalqa-event_018_style_encyclopedia_num_001"
+    },
+    {
+      "cache_key": "cb459062ab05d87e47556cd01b26991feb9c6c1d345fe5bf0072ebf1b1ff09e9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_056_style_news_num_002/cb459062ab05d87e47556cd01b26991feb9c6c1d345fe5bf0072ebf1b1ff09e9",
+      "input_tokens": 13867,
+      "sentences": 29,
+      "source_hash": "a80038572ace0c80a41fbe602ffb7fe94dd8d608f0dc2d72817e7b01ace27b27",
+      "source_id": "rf-fictionalqa-event_056_style_news_num_002"
+    },
+    {
+      "cache_key": "869353260dede06f98544bf3fe3c2cff543b06b0ccc346b0bb5f91310f45d990",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_022_style_social_num_001/869353260dede06f98544bf3fe3c2cff543b06b0ccc346b0bb5f91310f45d990",
+      "input_tokens": 23900,
+      "sentences": 46,
+      "source_hash": "42b62e1ecdb2a98b9a9e09c2aed24693e977078d7fa6a994290b4426cf06e6ea",
+      "source_id": "rf-fictionalqa-event_022_style_social_num_001"
+    },
+    {
+      "cache_key": "1993f472d2d520cfa16902e084aa5e48ca4cdfebb59a6ec28e35761e2670f8f1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_001_style_blog_num_000/1993f472d2d520cfa16902e084aa5e48ca4cdfebb59a6ec28e35761e2670f8f1",
+      "input_tokens": 17104,
+      "sentences": 34,
+      "source_hash": "b36b83b4c74f8041cdad9a5d07fc043d1e274265212ad256b3587117228d991e",
+      "source_id": "rf-fictionalqa-event_001_style_blog_num_000"
+    },
+    {
+      "cache_key": "2f92c3e3326c24a92cb13687b818e832e8f4a948364ee8dc3b9a1589baac50a7",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_083_style_corporate_num_000/2f92c3e3326c24a92cb13687b818e832e8f4a948364ee8dc3b9a1589baac50a7",
+      "input_tokens": 10438,
+      "sentences": 23,
+      "source_hash": "53b7c4af439b30f586a51083b60aea6c9bc22dbe301c4bf0494ef652658fe02c",
+      "source_id": "rf-fictionalqa-event_083_style_corporate_num_000"
+    },
+    {
+      "cache_key": "f8b5ccb83df657bad377f503d55a38f775ce72ecd562b29fe3c0d4331d31ba5c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_072_style_encyclopedia_num_000/f8b5ccb83df657bad377f503d55a38f775ce72ecd562b29fe3c0d4331d31ba5c",
+      "input_tokens": 16147,
+      "sentences": 31,
+      "source_hash": "74d1d6268c44add0d29eb56b71ffbb4280658c2bd35f68e62437b655c9b59613",
+      "source_id": "rf-fictionalqa-event_072_style_encyclopedia_num_000"
+    },
+    {
+      "cache_key": "5c521a6dd6f697d72f7105684fc1510a91ba08e532221511a9b099b4f9fa577d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_003_style_news_num_001/5c521a6dd6f697d72f7105684fc1510a91ba08e532221511a9b099b4f9fa577d",
+      "input_tokens": 12289,
+      "sentences": 24,
+      "source_hash": "32ec0ab2337fe509722ddeb620e7ab213bd8442de2411a73ec81efbd0f9d7012",
+      "source_id": "rf-fictionalqa-event_003_style_news_num_001"
+    },
+    {
+      "cache_key": "f94c5642742cdf446f34aac7287fa2a87f69fd030d3ba47149955ec72adb9812",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_095_style_social_num_002/f94c5642742cdf446f34aac7287fa2a87f69fd030d3ba47149955ec72adb9812",
+      "input_tokens": 15715,
+      "sentences": 35,
+      "source_hash": "109a4ddf78fdff42f409f0fea8f430a1092e6dc9704aa63b9e6316ff988a5f49",
+      "source_id": "rf-fictionalqa-event_095_style_social_num_002"
+    },
+    {
+      "cache_key": "7ea6edbed3d8482f6db7b9149cb3898c0fb4431e2b8f24cbae6c3df1f8356251",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_070_style_blog_num_000/7ea6edbed3d8482f6db7b9149cb3898c0fb4431e2b8f24cbae6c3df1f8356251",
+      "input_tokens": 14529,
+      "sentences": 32,
+      "source_hash": "c17763359f67fb80d97961eb88f36761521e4311e777f3ba3176ee23fd410813",
+      "source_id": "rf-fictionalqa-event_070_style_blog_num_000"
+    },
+    {
+      "cache_key": "f534dfb7c9c96cd56567bff041d992b7e606d1401f2e4cc0c29622604cf4d6c8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_042_style_corporate_num_002/f534dfb7c9c96cd56567bff041d992b7e606d1401f2e4cc0c29622604cf4d6c8",
+      "input_tokens": 16589,
+      "sentences": 34,
+      "source_hash": "17a3088410b081c3e71afc6974eb64da3eaa308fd939fabf696975bdb086aaf9",
+      "source_id": "rf-fictionalqa-event_042_style_corporate_num_002"
+    },
+    {
+      "cache_key": "512e91f1e0b6e626848cabc0557ade78a7444394eb49c4a42b862f0db84ad938",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_002_style_encyclopedia_num_000/512e91f1e0b6e626848cabc0557ade78a7444394eb49c4a42b862f0db84ad938",
+      "input_tokens": 16543,
+      "sentences": 32,
+      "source_hash": "4deb437d7ff8f1c6d8575fd34d553463ca8f705ef37c7ec74079e8b78ad34d22",
+      "source_id": "rf-fictionalqa-event_002_style_encyclopedia_num_000"
+    },
+    {
+      "cache_key": "32a92b581fb9a3ac31065579c213c40a82404610ffdf99df2957417e809f59d6",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_026_style_news_num_003/32a92b581fb9a3ac31065579c213c40a82404610ffdf99df2957417e809f59d6",
+      "input_tokens": 10672,
+      "sentences": 22,
+      "source_hash": "a4a2d03cc76d2c364cb6ae14d6a6bdd75344bbfc5652c52fa1361e9a1d75edf8",
+      "source_id": "rf-fictionalqa-event_026_style_news_num_003"
+    },
+    {
+      "cache_key": "2a1cf1722919b9ac9f7d5f382c92aeff6d0d30ed1e64ecdddf469da1d489216f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_033_style_social_num_000/2a1cf1722919b9ac9f7d5f382c92aeff6d0d30ed1e64ecdddf469da1d489216f",
+      "input_tokens": 21318,
+      "sentences": 42,
+      "source_hash": "053fbe8ee32887f02ad5fba9896bbb53ac3e931b649f0912bf440996f1eb43ac",
+      "source_id": "rf-fictionalqa-event_033_style_social_num_000"
+    },
+    {
+      "cache_key": "acb15933d64744c383c4c0931be6bd3d34948d7ef00cb2f5b3003fb51a9baed4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_077_style_blog_num_001/acb15933d64744c383c4c0931be6bd3d34948d7ef00cb2f5b3003fb51a9baed4",
+      "input_tokens": 15130,
+      "sentences": 32,
+      "source_hash": "a5bf5eb4496eed0c13d1bb937c2713fcee8a0eb0f4e7ab7fe7e0319352a7ee21",
+      "source_id": "rf-fictionalqa-event_077_style_blog_num_001"
+    },
+    {
+      "cache_key": "bd4d24eb80bcbaafc95a75edb51e685bb373fb61e7be4c385eb6bb0f5d0d21f3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_000_style_corporate_num_000/bd4d24eb80bcbaafc95a75edb51e685bb373fb61e7be4c385eb6bb0f5d0d21f3",
+      "input_tokens": 15435,
+      "sentences": 32,
+      "source_hash": "bc32b81952b071c001b97326e086810506832399c3445dc11d1a469ab4916133",
+      "source_id": "rf-fictionalqa-event_000_style_corporate_num_000"
+    },
+    {
+      "cache_key": "7c2e9225355c0eadfb9d7b2ff6b43da376c69af5d5c0283063981146ab9ff9de",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_065_style_encyclopedia_num_001/7c2e9225355c0eadfb9d7b2ff6b43da376c69af5d5c0283063981146ab9ff9de",
+      "input_tokens": 10058,
+      "sentences": 20,
+      "source_hash": "3b1b01e0da67653207a40fccc5f4257f56d66f602cad4b8c6e8848254960ac3d",
+      "source_id": "rf-fictionalqa-event_065_style_encyclopedia_num_001"
+    },
+    {
+      "cache_key": "b56a3c1eb412eeb51a062b133f6ec2ac79c193f9619e8d039f2f57a53232aeb3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_016_style_news_num_004/b56a3c1eb412eeb51a062b133f6ec2ac79c193f9619e8d039f2f57a53232aeb3",
+      "input_tokens": 12283,
+      "sentences": 24,
+      "source_hash": "68957167f759b695b3a2d8aaed616faf9d2cb0fb52d0f15e9edb4a5b503b4e33",
+      "source_id": "rf-fictionalqa-event_016_style_news_num_004"
+    },
+    {
+      "cache_key": "feb7391aee827467344486372f1eb2f6e9364a22a9faaedd95a847b1c815e70d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_085_style_social_num_002/feb7391aee827467344486372f1eb2f6e9364a22a9faaedd95a847b1c815e70d",
+      "input_tokens": 18208,
+      "sentences": 35,
+      "source_hash": "67baa92f2512338868af629d50d923d6ccab5720548dd0124473181a401dea37",
+      "source_id": "rf-fictionalqa-event_085_style_social_num_002"
+    },
+    {
+      "cache_key": "c3587dac59a4f0530a5d8684d839a9552de78c9d04de026051d9467382895aee",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_038_style_blog_num_001/c3587dac59a4f0530a5d8684d839a9552de78c9d04de026051d9467382895aee",
+      "input_tokens": 17172,
+      "sentences": 34,
+      "source_hash": "41138c896d3b0d4a526820b21c70bc19f7cfef6e322ea31f9d197415db189a1e",
+      "source_id": "rf-fictionalqa-event_038_style_blog_num_001"
+    },
+    {
+      "cache_key": "6074339e254d3242f757e293100ed07b83e1ce7d68c42930425783f49206d70b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_098_style_corporate_num_001/6074339e254d3242f757e293100ed07b83e1ce7d68c42930425783f49206d70b",
+      "input_tokens": 12869,
+      "sentences": 27,
+      "source_hash": "fc360e2568b8933031b1ef089004cba89c7955edc6137ebbb348e97b5aff0271",
+      "source_id": "rf-fictionalqa-event_098_style_corporate_num_001"
+    },
+    {
+      "cache_key": "70a31a6ace6efc1864af2fb97fae4fa4d9f18a581dd88f369b3946c13562baac",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_086_style_encyclopedia_num_000/70a31a6ace6efc1864af2fb97fae4fa4d9f18a581dd88f369b3946c13562baac",
+      "input_tokens": 27143,
+      "sentences": 48,
+      "source_hash": "02c7f427fdce6a9613727a76cdc6ac20bf921ce207246eb7552acfda8838db46",
+      "source_id": "rf-fictionalqa-event_086_style_encyclopedia_num_000"
+    },
+    {
+      "cache_key": "bdc52bec4538e2efd45cfc9910df2eee572cdd8e43b368c2da6ed8168cdf28c0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/rf-fictionalqa-event_048_style_news_num_002/bdc52bec4538e2efd45cfc9910df2eee572cdd8e43b368c2da6ed8168cdf28c0",
+      "input_tokens": 13210,
+      "sentences": 27,
+      "source_hash": "cee0a448716894fcb2638877c2e7318fa304c4c9dbfa4748cc8ef01264ef84fd",
+      "source_id": "rf-fictionalqa-event_048_style_news_num_002"
+    },
+    {
+      "cache_key": "c6d81ad533ac1a30f95e6f8b44475fe2ed27181b90b8aac2ba935da68cbd7acc",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__711307_49925_13759_736921--answerable/c6d81ad533ac1a30f95e6f8b44475fe2ed27181b90b8aac2ba935da68cbd7acc",
+      "input_tokens": 49325,
+      "sentences": 79,
+      "source_hash": "a2f07f85aec23911a1c45426ad54cfb7291fbd49d9359d98e0b5cb3b60fd4910",
+      "source_id": "robust-musique-4hop1__711307_49925_13759_736921--answerable"
+    },
+    {
+      "cache_key": "491685cceaca56b95fba594be7b7beb8e9223225064736182ffc5f0def267b1c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__711307_49925_13759_736921--unanswerable/491685cceaca56b95fba594be7b7beb8e9223225064736182ffc5f0def267b1c",
+      "input_tokens": 46930,
+      "sentences": 74,
+      "source_hash": "71c6959430568cd7244c8c9e0a96f4fc3eba2d73d0e8f530dd2470eed98fe1a3",
+      "source_id": "robust-musique-4hop1__711307_49925_13759_736921--unanswerable"
+    },
+    {
+      "cache_key": "e56c094b473778ad192d0a9faadda3cbaab1baa25d1dd3971ec361fc64fdb7f1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__767417_624859_355213_203322--answerable/e56c094b473778ad192d0a9faadda3cbaab1baa25d1dd3971ec361fc64fdb7f1",
+      "input_tokens": 41324,
+      "sentences": 68,
+      "source_hash": "4b4c0c743f9e30d132988f4c9b07d4a176b76000e2dd2ec17be4974b78966231",
+      "source_id": "robust-musique-4hop1__767417_624859_355213_203322--answerable"
+    },
+    {
+      "cache_key": "adc14b74b5149ed71b9894fa5d8b3a58a47aa96d20239f7a472d99f415c54991",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__767417_624859_355213_203322--unanswerable/adc14b74b5149ed71b9894fa5d8b3a58a47aa96d20239f7a472d99f415c54991",
+      "input_tokens": 41654,
+      "sentences": 68,
+      "source_hash": "a0e0829ee8f708a75fc86006cabcb372dff17bd2c42976759c2a3361846ba495",
+      "source_id": "robust-musique-4hop1__767417_624859_355213_203322--unanswerable"
+    },
+    {
+      "cache_key": "f54cec783b549297cd70981869608d1d3e40c7bdb1df0af4611c09388aa67595",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__707078_378185_282674_759393--answerable/f54cec783b549297cd70981869608d1d3e40c7bdb1df0af4611c09388aa67595",
+      "input_tokens": 37169,
+      "sentences": 62,
+      "source_hash": "ba2a1816f48d4ea0c88730cb74af6f92eeb9c7d2d3230da45f2075149917f9da",
+      "source_id": "robust-musique-4hop1__707078_378185_282674_759393--answerable"
+    },
+    {
+      "cache_key": "ca60280eac03c924bea0e73e4e6fdbf52aee41642959b217a3b38dd9a3294df8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__707078_378185_282674_759393--unanswerable/ca60280eac03c924bea0e73e4e6fdbf52aee41642959b217a3b38dd9a3294df8",
+      "input_tokens": 42332,
+      "sentences": 70,
+      "source_hash": "5dc2d7d0311a5485eabe12b2e4cabf2ab648cc57dbc9367748677c9ab78865ae",
+      "source_id": "robust-musique-4hop1__707078_378185_282674_759393--unanswerable"
+    },
+    {
+      "cache_key": "07e494ae82ce086fe056cd38d1f8ee3d77790c9670119bf9bb4f826a2e04cb9f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__146971_698949_157828_162309--answerable/07e494ae82ce086fe056cd38d1f8ee3d77790c9670119bf9bb4f826a2e04cb9f",
+      "input_tokens": 50494,
+      "sentences": 84,
+      "source_hash": "48769d3112e8109a14c7dcca1027779a905af0c3cb9cdb4ecdb45c3d934d4eb9",
+      "source_id": "robust-musique-4hop1__146971_698949_157828_162309--answerable"
+    },
+    {
+      "cache_key": "2b792970fa620487e1bd24b6f3b621b2cf4c81f9c75eb540494b341ede868245",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__146971_698949_157828_162309--unanswerable/2b792970fa620487e1bd24b6f3b621b2cf4c81f9c75eb540494b341ede868245",
+      "input_tokens": 46262,
+      "sentences": 77,
+      "source_hash": "78a4daeed4987ae4bfa1c82ea8f7834a06971f64aeeef9c631f593d80890d4f7",
+      "source_id": "robust-musique-4hop1__146971_698949_157828_162309--unanswerable"
+    },
+    {
+      "cache_key": "17cba009dd1937b85778bf17665afbeaf1c5f04112cbe773a987013418943081",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__58323_375563_161848_67585--answerable/17cba009dd1937b85778bf17665afbeaf1c5f04112cbe773a987013418943081",
+      "input_tokens": 41860,
+      "sentences": 70,
+      "source_hash": "dae8037b18a24f85a1e9330f97f34064b59af1253864df7050a03cdc4d77c542",
+      "source_id": "robust-musique-4hop1__58323_375563_161848_67585--answerable"
+    },
+    {
+      "cache_key": "e16e63cc37a6c01f187721f627d797d4fecbfdb9860f64de661e4eb9fdc52fd4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__58323_375563_161848_67585--unanswerable/e16e63cc37a6c01f187721f627d797d4fecbfdb9860f64de661e4eb9fdc52fd4",
+      "input_tokens": 47382,
+      "sentences": 77,
+      "source_hash": "eaf4d7d964035118522c17ebc334951a8c539c29433d9acd426f571a048b0dea",
+      "source_id": "robust-musique-4hop1__58323_375563_161848_67585--unanswerable"
+    },
+    {
+      "cache_key": "23cdc5e6525d6748d1a12706643a987c29cbf38f1721221e7f827c5ccbaf3f30",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__320457_508773_85832_745702--answerable/23cdc5e6525d6748d1a12706643a987c29cbf38f1721221e7f827c5ccbaf3f30",
+      "input_tokens": 43897,
+      "sentences": 73,
+      "source_hash": "f0b7c3c748ef27cd79eb88377bfff7970b0580a0e9c93638458de2abb851d5a7",
+      "source_id": "robust-musique-4hop1__320457_508773_85832_745702--answerable"
+    },
+    {
+      "cache_key": "3ddcff561aa3a4c633f6b808f21ca449d6bffc9da95e93d8cab79ca305b173bd",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__320457_508773_85832_745702--unanswerable/3ddcff561aa3a4c633f6b808f21ca449d6bffc9da95e93d8cab79ca305b173bd",
+      "input_tokens": 48420,
+      "sentences": 77,
+      "source_hash": "6b66a189d0e4bfb16597bad99f917e8df579903fab7c9589aa44ac14d09e8df5",
+      "source_id": "robust-musique-4hop1__320457_508773_85832_745702--unanswerable"
+    },
+    {
+      "cache_key": "aceb8d30e94e2fd0ee14d5d92f42492d3308aa87fe2b563a9854828d93b46765",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__130508_32392_823060_610794--answerable/aceb8d30e94e2fd0ee14d5d92f42492d3308aa87fe2b563a9854828d93b46765",
+      "input_tokens": 44970,
+      "sentences": 77,
+      "source_hash": "4e62d41e059c036eabb509d82840ad908a2149b06d360e8848b38567ca7d1cc2",
+      "source_id": "robust-musique-4hop1__130508_32392_823060_610794--answerable"
+    },
+    {
+      "cache_key": "f8ecc08a2c0b060a30a7b57a9c0d1bfdbdd5feeb1bc7ee3127be706470a53aa5",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__130508_32392_823060_610794--unanswerable/f8ecc08a2c0b060a30a7b57a9c0d1bfdbdd5feeb1bc7ee3127be706470a53aa5",
+      "input_tokens": 42571,
+      "sentences": 72,
+      "source_hash": "4ee7db175496d2b9e101a7b0185193aaecdc8be6b771d79ac5120dec939e92ee",
+      "source_id": "robust-musique-4hop1__130508_32392_823060_610794--unanswerable"
+    },
+    {
+      "cache_key": "675801021eb1575a153ac6cdd104d666c864313739168f8917dd8468f18fffa3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__151903_5274_458768_33633--answerable/675801021eb1575a153ac6cdd104d666c864313739168f8917dd8468f18fffa3",
+      "input_tokens": 39284,
+      "sentences": 65,
+      "source_hash": "955bd9c2cc3d44aa1865b53295c2283f5bbc9bebb6976dc70c01955c765511d7",
+      "source_id": "robust-musique-4hop1__151903_5274_458768_33633--answerable"
+    },
+    {
+      "cache_key": "7ca0e5cf87850c9d6563e2dbaaa31434e76c1cd9bb2efe0d19bf15ddf3437ac7",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__151903_5274_458768_33633--unanswerable/7ca0e5cf87850c9d6563e2dbaaa31434e76c1cd9bb2efe0d19bf15ddf3437ac7",
+      "input_tokens": 35654,
+      "sentences": 60,
+      "source_hash": "1ff068fa4b80195088684730175118053f955745431704650c3b5953eee6e30c",
+      "source_id": "robust-musique-4hop1__151903_5274_458768_33633--unanswerable"
+    },
+    {
+      "cache_key": "9a48b62c884e0dacdfcc604eef4beaf00f67248724da9047245f7b0966aa56de",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop3__373866_5189_38229_86687--answerable/9a48b62c884e0dacdfcc604eef4beaf00f67248724da9047245f7b0966aa56de",
+      "input_tokens": 47119,
+      "sentences": 83,
+      "source_hash": "a349c9840a431c9f2462637addac821d1cabd9d1921cc56714f3c83b21e63662",
+      "source_id": "robust-musique-4hop3__373866_5189_38229_86687--answerable"
+    },
+    {
+      "cache_key": "b44863c108ef895d37b571cc392630c13faa50c0f9421f180d385797ea6535a2",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop3__373866_5189_38229_86687--unanswerable/b44863c108ef895d37b571cc392630c13faa50c0f9421f180d385797ea6535a2",
+      "input_tokens": 45590,
+      "sentences": 79,
+      "source_hash": "2d058c3622ba25a986d3fe087be6fcb1cf5d90aafdc66634c85709b39519c704",
+      "source_id": "robust-musique-4hop3__373866_5189_38229_86687--unanswerable"
+    },
+    {
+      "cache_key": "512bfe631570251fecb46096c9e73f03f7d1d728086624071d1096efae805609",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__310029_153080_33897_81096--answerable/512bfe631570251fecb46096c9e73f03f7d1d728086624071d1096efae805609",
+      "input_tokens": 46304,
+      "sentences": 67,
+      "source_hash": "1c120be59410f910d0faad10480bd7604ab88e2d98a770a09a347c3044070f94",
+      "source_id": "robust-musique-4hop1__310029_153080_33897_81096--answerable"
+    },
+    {
+      "cache_key": "21bcd4b449d6c8edaad9ecda9498ba95049cc1e90b8bd9ae6d3bd92542517814",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__310029_153080_33897_81096--unanswerable/21bcd4b449d6c8edaad9ecda9498ba95049cc1e90b8bd9ae6d3bd92542517814",
+      "input_tokens": 50226,
+      "sentences": 75,
+      "source_hash": "e2cb8b4782f0393b7115ad50e8b0cd2cd07bd991d295e9e0f59c7d0883e73a9e",
+      "source_id": "robust-musique-4hop1__310029_153080_33897_81096--unanswerable"
+    },
+    {
+      "cache_key": "4e2a3d14109c5baa2cc333a9c718e84b6a01c18503606408cf700b2ac00a7f1c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop3__862_846_613770_7713--answerable/4e2a3d14109c5baa2cc333a9c718e84b6a01c18503606408cf700b2ac00a7f1c",
+      "input_tokens": 56867,
+      "sentences": 88,
+      "source_hash": "1f32ad73cf818f0940cc2a728350b3bdddd091ebff1f1d8fbcbb3c220f1bdef3",
+      "source_id": "robust-musique-4hop3__862_846_613770_7713--answerable"
+    },
+    {
+      "cache_key": "db6d97fd7895ae95d80f28b40af0ebd1e39c6fe3ea7386a2eda162eae0da202c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop3__862_846_613770_7713--unanswerable/db6d97fd7895ae95d80f28b40af0ebd1e39c6fe3ea7386a2eda162eae0da202c",
+      "input_tokens": 48316,
+      "sentences": 76,
+      "source_hash": "0501e0faa7b20e2c1ff50b8521c310275fb5a32483251ecc2704ae5b2e26a08c",
+      "source_id": "robust-musique-4hop3__862_846_613770_7713--unanswerable"
+    },
+    {
+      "cache_key": "7e10f3af522012c671bc364e4f2d056c7d6f6ef645f365356900eb5389d06bc2",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__130276_59747_211319_557671--answerable/7e10f3af522012c671bc364e4f2d056c7d6f6ef645f365356900eb5389d06bc2",
+      "input_tokens": 40864,
+      "sentences": 66,
+      "source_hash": "42e295749414ce448802016324c3684bfa6c49e862a52a78f96f19a7472b3940",
+      "source_id": "robust-musique-4hop1__130276_59747_211319_557671--answerable"
+    },
+    {
+      "cache_key": "e628367f43f80de639d5d8b292badcea1f314fd645b4d9989abb6a5887f57030",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__130276_59747_211319_557671--unanswerable/e628367f43f80de639d5d8b292badcea1f314fd645b4d9989abb6a5887f57030",
+      "input_tokens": 42475,
+      "sentences": 69,
+      "source_hash": "69776b91859c63062c3b0f183142f875cb19f0e1bc3ce1cc7e8ed234d1ffbe6b",
+      "source_id": "robust-musique-4hop1__130276_59747_211319_557671--unanswerable"
+    },
+    {
+      "cache_key": "9b88dd25c94a2b0345ee095b65867a040d05a5c55b39813f1de7bd11aec443ed",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop3__152056_698586_57596_54362--answerable/9b88dd25c94a2b0345ee095b65867a040d05a5c55b39813f1de7bd11aec443ed",
+      "input_tokens": 49963,
+      "sentences": 81,
+      "source_hash": "d8e896b6c9e1d17f668f3a8cda537afb742126e8d7d24f5206037858e1e0c5b8",
+      "source_id": "robust-musique-4hop3__152056_698586_57596_54362--answerable"
+    },
+    {
+      "cache_key": "6214612e372faa9d9538c891b8aa44ab9baa0e1a73472558f77c985b668da483",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop3__152056_698586_57596_54362--unanswerable/6214612e372faa9d9538c891b8aa44ab9baa0e1a73472558f77c985b668da483",
+      "input_tokens": 49664,
+      "sentences": 79,
+      "source_hash": "be5db046c8a95f81075b63104d748fcec0ee73db3cb2b59140de78f9c0a10d76",
+      "source_id": "robust-musique-4hop3__152056_698586_57596_54362--unanswerable"
+    },
+    {
+      "cache_key": "70888893ba75a505b9224614eabb184bea350308bd7328f70ad1896a71bd5d8a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__56270_53706_795904_580996--answerable/70888893ba75a505b9224614eabb184bea350308bd7328f70ad1896a71bd5d8a",
+      "input_tokens": 49193,
+      "sentences": 79,
+      "source_hash": "30f09f4b8b15c9ca822895d1962ed83c19687304d4a46e057ad6e0422d9471a5",
+      "source_id": "robust-musique-4hop1__56270_53706_795904_580996--answerable"
+    },
+    {
+      "cache_key": "9234db44cf39791d6fdf651f9e0fe55d27a21bea4afc30d79e80daee7ef3ff64",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__56270_53706_795904_580996--unanswerable/9234db44cf39791d6fdf651f9e0fe55d27a21bea4afc30d79e80daee7ef3ff64",
+      "input_tokens": 47283,
+      "sentences": 79,
+      "source_hash": "5bab6e3165af1dbd408c9a6900e911b8f1d012498ac8428c1259c23dbe2b906b",
+      "source_id": "robust-musique-4hop1__56270_53706_795904_580996--unanswerable"
+    },
+    {
+      "cache_key": "1ddb9cd65b66e6745c920999b2706a0fba55aaa586eba442c6bd00c050a58d8c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop3__754156_88460_30152_20999--answerable/1ddb9cd65b66e6745c920999b2706a0fba55aaa586eba442c6bd00c050a58d8c",
+      "input_tokens": 59312,
+      "sentences": 98,
+      "source_hash": "3250e6d98b0baa220b0865a2c73b634f703ae0d3d84a291566722a68e7e24d1d",
+      "source_id": "robust-musique-4hop3__754156_88460_30152_20999--answerable"
+    },
+    {
+      "cache_key": "f3709e4cfd3803c7f376f2222d8585a25ee399198ea191f0ca65d9b3e1a69691",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop3__754156_88460_30152_20999--unanswerable/f3709e4cfd3803c7f376f2222d8585a25ee399198ea191f0ca65d9b3e1a69691",
+      "input_tokens": 55013,
+      "sentences": 92,
+      "source_hash": "fab336fb25c389c24c3ad0d4deed91392ca0a8c22aa755d5c7a46c7e09da00be",
+      "source_id": "robust-musique-4hop3__754156_88460_30152_20999--unanswerable"
+    },
+    {
+      "cache_key": "21079259d7b200e7994afbb318aaa05842a1c020f3d83f14f68972ca99a9bb61",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__105688_17130_70784_61381--answerable/21079259d7b200e7994afbb318aaa05842a1c020f3d83f14f68972ca99a9bb61",
+      "input_tokens": 46308,
+      "sentences": 72,
+      "source_hash": "a96bb9409f18e3b9143705c49673dea239e2b6699031306ed79f7099af7a23b9",
+      "source_id": "robust-musique-4hop1__105688_17130_70784_61381--answerable"
+    },
+    {
+      "cache_key": "16deafb9ca08bf18ca6abc1fbf41cf441de0b400e00ee393304ade7eaa6d7e1e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-4hop1__105688_17130_70784_61381--unanswerable/16deafb9ca08bf18ca6abc1fbf41cf441de0b400e00ee393304ade7eaa6d7e1e",
+      "input_tokens": 35025,
+      "sentences": 58,
+      "source_hash": "3e7d61fe6aee555cb1b7c4c57d8165d4c0bfc42ecaba5b7e0c411a952bc7d736",
+      "source_id": "robust-musique-4hop1__105688_17130_70784_61381--unanswerable"
+    },
+    {
+      "cache_key": "00a552fd7cf7a1299b9f0d6d706d0d18a292851d782aae3d3c18884bef58a312",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__433054_831637_91775--answerable/00a552fd7cf7a1299b9f0d6d706d0d18a292851d782aae3d3c18884bef58a312",
+      "input_tokens": 39369,
+      "sentences": 62,
+      "source_hash": "f61ff6c06df165398a00def293ba1aa7e2eca042c94ce036bbd189e250807e08",
+      "source_id": "robust-musique-3hop1__433054_831637_91775--answerable"
+    },
+    {
+      "cache_key": "82cfa2574ba8cc954bdd57d3de9edde8fe7dc22b4c3b570da111395338f8b96d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__433054_831637_91775--unanswerable/82cfa2574ba8cc954bdd57d3de9edde8fe7dc22b4c3b570da111395338f8b96d",
+      "input_tokens": 43634,
+      "sentences": 68,
+      "source_hash": "2962aaa45bb59f36de230ed86e48a7bcf4b997d846e5b36ada0dd064d7ad8d53",
+      "source_id": "robust-musique-3hop1__433054_831637_91775--unanswerable"
+    },
+    {
+      "cache_key": "b48143f4529a2363f61224e2f6673dd77676302d19ff964f58275a1d5b302f8d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__326941_366209_84283--answerable/b48143f4529a2363f61224e2f6673dd77676302d19ff964f58275a1d5b302f8d",
+      "input_tokens": 34620,
+      "sentences": 57,
+      "source_hash": "580a6e7a49264d54e0eb69bdae7b59462a5f216240f2139073fd5068f70c2784",
+      "source_id": "robust-musique-3hop1__326941_366209_84283--answerable"
+    },
+    {
+      "cache_key": "dcc6881f0bde7b6e471b37e12d893033a09185abef2f00fcd16656e98ab490f5",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__326941_366209_84283--unanswerable/dcc6881f0bde7b6e471b37e12d893033a09185abef2f00fcd16656e98ab490f5",
+      "input_tokens": 36314,
+      "sentences": 59,
+      "source_hash": "5370df98261953cfaac6a47e85694b6f4af217c7b841641c2d6df1a151ea0a07",
+      "source_id": "robust-musique-3hop1__326941_366209_84283--unanswerable"
+    },
+    {
+      "cache_key": "9cab083f3f821cec2e32dfa40d2b7673f0df14764448b32ab4773dd2f316dccf",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__135392_87694_64412--answerable/9cab083f3f821cec2e32dfa40d2b7673f0df14764448b32ab4773dd2f316dccf",
+      "input_tokens": 40876,
+      "sentences": 62,
+      "source_hash": "edcbe448c8aedd39abfe191cd9aaf0628628cbda52971eb5f26d97ab8bf9e607",
+      "source_id": "robust-musique-3hop1__135392_87694_64412--answerable"
+    },
+    {
+      "cache_key": "e22f35b6bedf392189206d04fdd34a76aca619363d695958a8b9f345dd20da04",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__135392_87694_64412--unanswerable/e22f35b6bedf392189206d04fdd34a76aca619363d695958a8b9f345dd20da04",
+      "input_tokens": 45175,
+      "sentences": 71,
+      "source_hash": "bc48eee89b74122351e81924b1463c3e4f2cdb6c44178c27a829b254da6ae608",
+      "source_id": "robust-musique-3hop1__135392_87694_64412--unanswerable"
+    },
+    {
+      "cache_key": "3759ded07364a489c0ecbc3fd7cdbcae43d43a1a6ccd7ca0c03cd822e9bcf7e1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__157177_625046_613900--answerable/3759ded07364a489c0ecbc3fd7cdbcae43d43a1a6ccd7ca0c03cd822e9bcf7e1",
+      "input_tokens": 45999,
+      "sentences": 75,
+      "source_hash": "9a427ca626b6d5a3c78951ba2bcceb4d0fc52759c8f9acddf98690f763a1864d",
+      "source_id": "robust-musique-3hop1__157177_625046_613900--answerable"
+    },
+    {
+      "cache_key": "720c3995704573b3798f390b7d6c32ec8501d5dc9395c8156cbbf062e6dfbccc",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__157177_625046_613900--unanswerable/720c3995704573b3798f390b7d6c32ec8501d5dc9395c8156cbbf062e6dfbccc",
+      "input_tokens": 48224,
+      "sentences": 77,
+      "source_hash": "c7b694321a2811ea8802e8dc4b57dc8245006ffee7de00ba7f2fccb50a0b0631",
+      "source_id": "robust-musique-3hop1__157177_625046_613900--unanswerable"
+    },
+    {
+      "cache_key": "e31f744a46fb08746daac0fbf35850792ce0601e458fb06bb129065706e17a54",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__389955_132457_47686--answerable/e31f744a46fb08746daac0fbf35850792ce0601e458fb06bb129065706e17a54",
+      "input_tokens": 44675,
+      "sentences": 69,
+      "source_hash": "ce634bfc5426409f8d65c426f49d20e6e396e2da32f9bf0ae6295f667bc6570d",
+      "source_id": "robust-musique-3hop1__389955_132457_47686--answerable"
+    },
+    {
+      "cache_key": "239b8c2348c9b8e41c4b052602e87a18c2e6f5de5430c079155bcb0b389bafc9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__389955_132457_47686--unanswerable/239b8c2348c9b8e41c4b052602e87a18c2e6f5de5430c079155bcb0b389bafc9",
+      "input_tokens": 46208,
+      "sentences": 70,
+      "source_hash": "fd7fb49fb7b932e73cc8c4c087d0c871ea38682c35b7fd01a1e8dd61e69042db",
+      "source_id": "robust-musique-3hop1__389955_132457_47686--unanswerable"
+    },
+    {
+      "cache_key": "b6137b6f05f201a5ebbba1ed2aa4577944e3aba9f40ca3272feded9fa9c34673",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__649930_15840_36002--answerable/b6137b6f05f201a5ebbba1ed2aa4577944e3aba9f40ca3272feded9fa9c34673",
+      "input_tokens": 47076,
+      "sentences": 76,
+      "source_hash": "9be3f69b82585b44bb1247e1354f91edc742e06920d6dc22eda7aff14176f4bb",
+      "source_id": "robust-musique-3hop1__649930_15840_36002--answerable"
+    },
+    {
+      "cache_key": "596a74076334beb2064ca570d920b81934f71c17e2155a5c0c399b4c8b62e1fa",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__649930_15840_36002--unanswerable/596a74076334beb2064ca570d920b81934f71c17e2155a5c0c399b4c8b62e1fa",
+      "input_tokens": 46208,
+      "sentences": 72,
+      "source_hash": "a66fb2d863a68941d75e158dece00ca199d2fe28527c6486bf81fd5b5e74f8e5",
+      "source_id": "robust-musique-3hop1__649930_15840_36002--unanswerable"
+    },
+    {
+      "cache_key": "ddc0ad3f22c9b7a05cf57447fda750fade4efa506950011c6560b4a12eeb3d01",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__280834_547811_80702--answerable/ddc0ad3f22c9b7a05cf57447fda750fade4efa506950011c6560b4a12eeb3d01",
+      "input_tokens": 50966,
+      "sentences": 77,
+      "source_hash": "c625a03295199baf244dba9c0698da03663a18fd2095c157cd6b9cd991eb5d93",
+      "source_id": "robust-musique-3hop1__280834_547811_80702--answerable"
+    },
+    {
+      "cache_key": "c5486cf4a732eb22ed65e430f1428a28e984cccc168e8dfc885c6014b334cd74",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__280834_547811_80702--unanswerable/c5486cf4a732eb22ed65e430f1428a28e984cccc168e8dfc885c6014b334cd74",
+      "input_tokens": 47560,
+      "sentences": 75,
+      "source_hash": "1aac02ec05c19d230a2e27c708a7cb9f79f38f1ebd06433a401b463ab879346b",
+      "source_id": "robust-musique-3hop1__280834_547811_80702--unanswerable"
+    },
+    {
+      "cache_key": "48a5db32a6c0a95762f62a3b10c5e7df12ea59b4f58c6da17ee467390ab97b8c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__582007_160713_77246--answerable/48a5db32a6c0a95762f62a3b10c5e7df12ea59b4f58c6da17ee467390ab97b8c",
+      "input_tokens": 68484,
+      "sentences": 113,
+      "source_hash": "710e71a1cc5af64f11bd7ae5d6c4b617ac8211e419c2cd6782e7abffd4367361",
+      "source_id": "robust-musique-3hop1__582007_160713_77246--answerable"
+    },
+    {
+      "cache_key": "91b16a92fcf7751ad40398ccd2ac72e12e757b0c8bab148e350f642f606614da",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__582007_160713_77246--unanswerable/91b16a92fcf7751ad40398ccd2ac72e12e757b0c8bab148e350f642f606614da",
+      "input_tokens": 48698,
+      "sentences": 81,
+      "source_hash": "c85f0f1e3d65237ec0e98ad4cbbd6c7a080a31d09f60dfad4319c2c7d7d36e01",
+      "source_id": "robust-musique-3hop1__582007_160713_77246--unanswerable"
+    },
+    {
+      "cache_key": "d46e6b61a3b7b9d5fa0ab2c376f66defe34f78e9215612dcb25ed561a1500b6c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__24980_42197_18397--answerable/d46e6b61a3b7b9d5fa0ab2c376f66defe34f78e9215612dcb25ed561a1500b6c",
+      "input_tokens": 63213,
+      "sentences": 109,
+      "source_hash": "68f7151ec040cee62a7ee7ebfabffc99e034ccc3edaf4822da4f35b6eb4bd416",
+      "source_id": "robust-musique-3hop1__24980_42197_18397--answerable"
+    },
+    {
+      "cache_key": "0525cc481d2d4817377097adca34c8291a2fa23c8c85ae51ad2e3eaed5a02255",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__24980_42197_18397--unanswerable/0525cc481d2d4817377097adca34c8291a2fa23c8c85ae51ad2e3eaed5a02255",
+      "input_tokens": 61231,
+      "sentences": 103,
+      "source_hash": "3d24fd05fcdf5ce017231e4cc679c7685ebf682a19abeb7e9145d7ff2c33c3a0",
+      "source_id": "robust-musique-3hop1__24980_42197_18397--unanswerable"
+    },
+    {
+      "cache_key": "5ac35509438f91021d9c3bd8cb757feb40fdea39b1360af1864bd6e9c49c07c1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop2__304722_423353_63959--answerable/5ac35509438f91021d9c3bd8cb757feb40fdea39b1360af1864bd6e9c49c07c1",
+      "input_tokens": 46772,
+      "sentences": 68,
+      "source_hash": "f1fd801fcf45ccf4370cf125a2d7cd0ed2655082d831717037a0b85391bb7bd7",
+      "source_id": "robust-musique-3hop2__304722_423353_63959--answerable"
+    },
+    {
+      "cache_key": "502fe2f4133f3ef750b8bf0e952e54936e2fccaf118afc5f05d5a0219b3efac0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop2__304722_423353_63959--unanswerable/502fe2f4133f3ef750b8bf0e952e54936e2fccaf118afc5f05d5a0219b3efac0",
+      "input_tokens": 43502,
+      "sentences": 65,
+      "source_hash": "e74f01c1ec4a024693e956b70bade38b47dd1e3f423710eb58f1664d14d6b38e",
+      "source_id": "robust-musique-3hop2__304722_423353_63959--unanswerable"
+    },
+    {
+      "cache_key": "cbb012f52d4bd93d111e54a6f472e916a45cf2e416ea50153c73610cc31374ca",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop2__43892_23308_28343--answerable/cbb012f52d4bd93d111e54a6f472e916a45cf2e416ea50153c73610cc31374ca",
+      "input_tokens": 56358,
+      "sentences": 93,
+      "source_hash": "cb2ca3d8ca21bbfba668c4609951e13c64909a44f00233e7c68816d5c9a11e63",
+      "source_id": "robust-musique-3hop2__43892_23308_28343--answerable"
+    },
+    {
+      "cache_key": "9c66953b66f36a7156bff53630b3e04ba5e9b4c939c0d38753ed22257942feb4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop2__43892_23308_28343--unanswerable/9c66953b66f36a7156bff53630b3e04ba5e9b4c939c0d38753ed22257942feb4",
+      "input_tokens": 51894,
+      "sentences": 90,
+      "source_hash": "9932e0e099d36c590e3d6e73ffb200696935d013ac7bd01b047fc0b84f13c03c",
+      "source_id": "robust-musique-3hop2__43892_23308_28343--unanswerable"
+    },
+    {
+      "cache_key": "f8c65f4a132a380334f7ee1fdb6003284ac1c46e23bbad98323c1bce7887f2ba",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop2__140194_49541_51068--answerable/f8c65f4a132a380334f7ee1fdb6003284ac1c46e23bbad98323c1bce7887f2ba",
+      "input_tokens": 41919,
+      "sentences": 66,
+      "source_hash": "d485a441c85957a99c8ebfe487f2261b5be6112a1b019f1bf258b8193a2452ad",
+      "source_id": "robust-musique-3hop2__140194_49541_51068--answerable"
+    },
+    {
+      "cache_key": "86510714b2d4b5a6b7aec725b0d1a52b1734484104ccf963a21200a84e85ed15",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop2__140194_49541_51068--unanswerable/86510714b2d4b5a6b7aec725b0d1a52b1734484104ccf963a21200a84e85ed15",
+      "input_tokens": 46961,
+      "sentences": 73,
+      "source_hash": "af342f09c7635c905290329554986abef28dad40a50754770f8cc7fd016897ea",
+      "source_id": "robust-musique-3hop2__140194_49541_51068--unanswerable"
+    },
+    {
+      "cache_key": "b8ce4a3633435429b0bffb08197a5d9265e695216251cb4467fb9258ef7ed3a4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop2__90098_19639_10557--answerable/b8ce4a3633435429b0bffb08197a5d9265e695216251cb4467fb9258ef7ed3a4",
+      "input_tokens": 53793,
+      "sentences": 88,
+      "source_hash": "30fb74dee73b6fe0a1429421bb8caa506c0e4aa3ff6bb4058cb21b6c30f21271",
+      "source_id": "robust-musique-3hop2__90098_19639_10557--answerable"
+    },
+    {
+      "cache_key": "737ef3045c94f863c0fde3858b2b826177b40e65c746b9af9e1af30d0fe8bd1c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop2__90098_19639_10557--unanswerable/737ef3045c94f863c0fde3858b2b826177b40e65c746b9af9e1af30d0fe8bd1c",
+      "input_tokens": 48502,
+      "sentences": 78,
+      "source_hash": "423cf760f246906b5f1970e85fa8c0281bef59de317e531004d89c44010fe28b",
+      "source_id": "robust-musique-3hop2__90098_19639_10557--unanswerable"
+    },
+    {
+      "cache_key": "03a7e62423e01c1ee0c7efcdf247ca374c39f254e1bac975708062c9392c52ba",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__93963_170667_18967--answerable/03a7e62423e01c1ee0c7efcdf247ca374c39f254e1bac975708062c9392c52ba",
+      "input_tokens": 50867,
+      "sentences": 81,
+      "source_hash": "5a131bfcc14431d63e5360b395100734d8ea441a9eb3789c994cfbd2eefd881c",
+      "source_id": "robust-musique-3hop1__93963_170667_18967--answerable"
+    },
+    {
+      "cache_key": "bb02c64061482cf46f2fcbd084e9c312acbcde7255056c9a1c87cc1183f4350f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__93963_170667_18967--unanswerable/bb02c64061482cf46f2fcbd084e9c312acbcde7255056c9a1c87cc1183f4350f",
+      "input_tokens": 47493,
+      "sentences": 77,
+      "source_hash": "55046619da3fad6bd950790ac99df7b0de8ae4e320bb38a84c217bb3022403fb",
+      "source_id": "robust-musique-3hop1__93963_170667_18967--unanswerable"
+    },
+    {
+      "cache_key": "4e5fd18c728111a50eace2a5086dfdd43b7f925203909635aa14dc447fdc651f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__395211_503371_21711--answerable/4e5fd18c728111a50eace2a5086dfdd43b7f925203909635aa14dc447fdc651f",
+      "input_tokens": 36088,
+      "sentences": 54,
+      "source_hash": "3e28920bd6ea4a23f1119d5fb83a5853f89e956734d70dee4d58f3cb3b1c71d5",
+      "source_id": "robust-musique-3hop1__395211_503371_21711--answerable"
+    },
+    {
+      "cache_key": "2d9e7eaa9ae689bc85c5628b01c90e6d597ff74bdcbb3a69ab977e08c2b3f2d6",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__395211_503371_21711--unanswerable/2d9e7eaa9ae689bc85c5628b01c90e6d597ff74bdcbb3a69ab977e08c2b3f2d6",
+      "input_tokens": 40823,
+      "sentences": 67,
+      "source_hash": "ec5a2b5c3ddd2e379c325e33a460efcc142de8f0757bf9173302e5ce376600fb",
+      "source_id": "robust-musique-3hop1__395211_503371_21711--unanswerable"
+    },
+    {
+      "cache_key": "2b90a3a7cc925ac49ee807feffb2cfef20c39232bb671c7cb889227ea5ea6c6e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__92251_34179_23375--answerable/2b90a3a7cc925ac49ee807feffb2cfef20c39232bb671c7cb889227ea5ea6c6e",
+      "input_tokens": 53245,
+      "sentences": 90,
+      "source_hash": "ef67c0d5aa516edb622f164a72af72e5307091bc447f001eb1b370e8f7eba100",
+      "source_id": "robust-musique-3hop1__92251_34179_23375--answerable"
+    },
+    {
+      "cache_key": "a07e19f8f5deb09301e1083a0b60a6f48daec9d9da7159ed12dfc9671acc0cec",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-3hop1__92251_34179_23375--unanswerable/a07e19f8f5deb09301e1083a0b60a6f48daec9d9da7159ed12dfc9671acc0cec",
+      "input_tokens": 46686,
+      "sentences": 77,
+      "source_hash": "ca6c82f8857a224a3ff1322bb7b5dc336f38d56338e21640cce1a6c3035cc813",
+      "source_id": "robust-musique-3hop1__92251_34179_23375--unanswerable"
+    },
+    {
+      "cache_key": "1a260170690706efe3df64d0f8764dbdecbed6119b3d8f7bc7b2ca4d80a240ad",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__158275_35739--answerable/1a260170690706efe3df64d0f8764dbdecbed6119b3d8f7bc7b2ca4d80a240ad",
+      "input_tokens": 58265,
+      "sentences": 95,
+      "source_hash": "72a2c23297593de044b1dbddd86d3ec740b3b99122eac089cc6ed290af0f1c14",
+      "source_id": "robust-musique-2hop__158275_35739--answerable"
+    },
+    {
+      "cache_key": "e246c01bfa57d5ab49db35ed33be3d12b17f5ab2d050106f7f9efbbea0efe1f3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__158275_35739--unanswerable/e246c01bfa57d5ab49db35ed33be3d12b17f5ab2d050106f7f9efbbea0efe1f3",
+      "input_tokens": 64097,
+      "sentences": 98,
+      "source_hash": "f4cb417dab8b7024e4aeab0f8e6165b20354e619d8ea6af899fe0baac0351ab2",
+      "source_id": "robust-musique-2hop__158275_35739--unanswerable"
+    },
+    {
+      "cache_key": "35c36f9eb7ab550f7fa56b3c97780cb9d617bfbd7414986c553c53bf0a5166eb",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__678516_179720--answerable/35c36f9eb7ab550f7fa56b3c97780cb9d617bfbd7414986c553c53bf0a5166eb",
+      "input_tokens": 41393,
+      "sentences": 61,
+      "source_hash": "73864ec0cd6a1b0ab0e48bd0fefca5bcc6479dc83a95f52ea26017e88ac79e8b",
+      "source_id": "robust-musique-2hop__678516_179720--answerable"
+    },
+    {
+      "cache_key": "78d3cfed96288999622372c86bea4f1f9d5f63fa93d67534a644db8bfb0731b8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__678516_179720--unanswerable/78d3cfed96288999622372c86bea4f1f9d5f63fa93d67534a644db8bfb0731b8",
+      "input_tokens": 44887,
+      "sentences": 68,
+      "source_hash": "35efc81b9686379e28ac213b46275a78b6cd8194ab8e982157de444833942fdd",
+      "source_id": "robust-musique-2hop__678516_179720--unanswerable"
+    },
+    {
+      "cache_key": "12e6dc52b458faef324b65daf02606247035964e88238734b86d7d2bdfacb2b9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__580458_139390--answerable/12e6dc52b458faef324b65daf02606247035964e88238734b86d7d2bdfacb2b9",
+      "input_tokens": 46340,
+      "sentences": 75,
+      "source_hash": "314d4f48ba27dc366b0196665b78d16aa5bc457a35c1df28fae999460e1f3e82",
+      "source_id": "robust-musique-2hop__580458_139390--answerable"
+    },
+    {
+      "cache_key": "61c49d91e2d9988e93c22f0e5e1a9bdc3e77eb920b9033959944540655115bb3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__580458_139390--unanswerable/61c49d91e2d9988e93c22f0e5e1a9bdc3e77eb920b9033959944540655115bb3",
+      "input_tokens": 40971,
+      "sentences": 69,
+      "source_hash": "87719f07607c7266907a1472995ba04fc7a2f7aef009881536fee2f480b8ae9b",
+      "source_id": "robust-musique-2hop__580458_139390--unanswerable"
+    },
+    {
+      "cache_key": "6520ae6138826f7243f9d1c65c1202af8b8f3b873b7452c6bfe78056fd878531",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__284789_52835--answerable/6520ae6138826f7243f9d1c65c1202af8b8f3b873b7452c6bfe78056fd878531",
+      "input_tokens": 49800,
+      "sentences": 77,
+      "source_hash": "e7277fea5e6fc958130c8ba0a6c2502e8e909d20c77607f521f384ea8cc15711",
+      "source_id": "robust-musique-2hop__284789_52835--answerable"
+    },
+    {
+      "cache_key": "b8811fc537f61e5997de66a6eb018b62408b1c6915d97ccbfc793a9c63651197",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__284789_52835--unanswerable/b8811fc537f61e5997de66a6eb018b62408b1c6915d97ccbfc793a9c63651197",
+      "input_tokens": 46563,
+      "sentences": 74,
+      "source_hash": "64f437eebd83eaa5d37c0cc2eec4c2a1e9ccf4ce9f75b6ab533ac540eb94624e",
+      "source_id": "robust-musique-2hop__284789_52835--unanswerable"
+    },
+    {
+      "cache_key": "6e5d1024185d070691c4dcb559b26f070cc2dfb5d34acdc3f466da863839202f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__596188_297986--answerable/6e5d1024185d070691c4dcb559b26f070cc2dfb5d34acdc3f466da863839202f",
+      "input_tokens": 42127,
+      "sentences": 70,
+      "source_hash": "b150a43a6e182ded6d434a6e6f997b30a025f431ad8c8950303f506ff5a11aff",
+      "source_id": "robust-musique-2hop__596188_297986--answerable"
+    },
+    {
+      "cache_key": "f06e4ad3a0d703a88b84acc96887ba457b621d7f9f664df8a3a5322142cb35f0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__596188_297986--unanswerable/f06e4ad3a0d703a88b84acc96887ba457b621d7f9f664df8a3a5322142cb35f0",
+      "input_tokens": 43395,
+      "sentences": 73,
+      "source_hash": "0195ecffeb3495c8355b66356edfa0b127fb779f06268ee034d0a33b27452d3e",
+      "source_id": "robust-musique-2hop__596188_297986--unanswerable"
+    },
+    {
+      "cache_key": "fbff1aa155d703ce7d387dd20bb7effea191ad239912298d820bfa465e7bb4d3",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__179149_396277--answerable/fbff1aa155d703ce7d387dd20bb7effea191ad239912298d820bfa465e7bb4d3",
+      "input_tokens": 45431,
+      "sentences": 71,
+      "source_hash": "f4385765bb2dfa75a2eaca5b559869b50054a4c6e1024a10d402962845979047",
+      "source_id": "robust-musique-2hop__179149_396277--answerable"
+    },
+    {
+      "cache_key": "69ca53af43a35fb2b1361ebc0c5ea183006044af14fb8cb61bf80dcb6ae1e2df",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__179149_396277--unanswerable/69ca53af43a35fb2b1361ebc0c5ea183006044af14fb8cb61bf80dcb6ae1e2df",
+      "input_tokens": 39032,
+      "sentences": 61,
+      "source_hash": "0f211f7453fdd8ff8ff88176c6ba9eaadff3dd16b0cdea63e0907e0abd657abc",
+      "source_id": "robust-musique-2hop__179149_396277--unanswerable"
+    },
+    {
+      "cache_key": "4184b971ba9806e31c80516e3a7a88c31461bc20456b76c13cd2a6e6352222dc",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__538735_3296--answerable/4184b971ba9806e31c80516e3a7a88c31461bc20456b76c13cd2a6e6352222dc",
+      "input_tokens": 41637,
+      "sentences": 70,
+      "source_hash": "a6e229582963f10e68dfce0992e8557a6dc5e253e5ae9d1418312e3b00127ad3",
+      "source_id": "robust-musique-2hop__538735_3296--answerable"
+    },
+    {
+      "cache_key": "07c730d8b3718f42da3f4e8b4e8c0b90d1d3ebc4e53530942a40491ed70377b0",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__538735_3296--unanswerable/07c730d8b3718f42da3f4e8b4e8c0b90d1d3ebc4e53530942a40491ed70377b0",
+      "input_tokens": 50195,
+      "sentences": 85,
+      "source_hash": "ea3541e6cc4237f80832d3641349a8dccf8e50e91ebaf41e892f6b79ebf5922d",
+      "source_id": "robust-musique-2hop__538735_3296--unanswerable"
+    },
+    {
+      "cache_key": "7bd7a83753c9229607acedb4e35e03cd929e767feb8f4a665fe4bee922c6390a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__850984_7292--answerable/7bd7a83753c9229607acedb4e35e03cd929e767feb8f4a665fe4bee922c6390a",
+      "input_tokens": 26963,
+      "sentences": 46,
+      "source_hash": "64465db47838cb8c127925765804decddf625bd8917a1dd5e9d6adaa295b9514",
+      "source_id": "robust-musique-2hop__850984_7292--answerable"
+    },
+    {
+      "cache_key": "ad4a5a3055c7ba12e32b78e405561d2426d0c7b059c9a1aabb1878b5fc8d0612",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__850984_7292--unanswerable/ad4a5a3055c7ba12e32b78e405561d2426d0c7b059c9a1aabb1878b5fc8d0612",
+      "input_tokens": 24971,
+      "sentences": 43,
+      "source_hash": "b7bbe6b4697e71238f96b0296e66168788da291c7172c9a6e0768bbf5a2811fa",
+      "source_id": "robust-musique-2hop__850984_7292--unanswerable"
+    },
+    {
+      "cache_key": "675e323efda566d4a4b8b94a2dbe5e3fb5195284a683a9d389996c75fb807553",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__656411_345851--answerable/675e323efda566d4a4b8b94a2dbe5e3fb5195284a683a9d389996c75fb807553",
+      "input_tokens": 42557,
+      "sentences": 67,
+      "source_hash": "6f01171e433b9b174fd547d66a0691177516ebdadba8dc10e66565a70953122f",
+      "source_id": "robust-musique-2hop__656411_345851--answerable"
+    },
+    {
+      "cache_key": "e7bd09c0cee41bdf92ae77bdb7f1e8374f306120edc34552213832e015309e61",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__656411_345851--unanswerable/e7bd09c0cee41bdf92ae77bdb7f1e8374f306120edc34552213832e015309e61",
+      "input_tokens": 40162,
+      "sentences": 63,
+      "source_hash": "88523dfe5e0bd5d3de822314043d87d0d685f54604581b33d9f71e14eca5bef4",
+      "source_id": "robust-musique-2hop__656411_345851--unanswerable"
+    },
+    {
+      "cache_key": "a07a34ca5c0a58bae49e99dfb93d1b278400d06dae23e29b8b29d7837c36934c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__809096_491515--answerable/a07a34ca5c0a58bae49e99dfb93d1b278400d06dae23e29b8b29d7837c36934c",
+      "input_tokens": 42233,
+      "sentences": 68,
+      "source_hash": "3330af6111153280c56139c0684bde01fbbbf3c0c5d804e8c589a6bf15772e3c",
+      "source_id": "robust-musique-2hop__809096_491515--answerable"
+    },
+    {
+      "cache_key": "2be9fa5080798ba593f2521c9ad0f732683cdf7fd50151176dd6190a2620df73",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__809096_491515--unanswerable/2be9fa5080798ba593f2521c9ad0f732683cdf7fd50151176dd6190a2620df73",
+      "input_tokens": 43351,
+      "sentences": 69,
+      "source_hash": "675e3a900323ef40c83fbda19c2cc69aada57dada38c1403f476df91c2aa9d72",
+      "source_id": "robust-musique-2hop__809096_491515--unanswerable"
+    },
+    {
+      "cache_key": "fab61c1f4c263c878732413963656bd8f45b18eb73f221a2ecb1de2242e09e19",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__215124_83837--answerable/fab61c1f4c263c878732413963656bd8f45b18eb73f221a2ecb1de2242e09e19",
+      "input_tokens": 52510,
+      "sentences": 82,
+      "source_hash": "7a8909660b92080605adca32155cc5ccd8cb1556fae33a5bc1b4c5a15e6878cf",
+      "source_id": "robust-musique-2hop__215124_83837--answerable"
+    },
+    {
+      "cache_key": "44160cc4e44b17eaaa1ee4ebabbc0d2fc86e7d3ab72af9950bf64096da887070",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__215124_83837--unanswerable/44160cc4e44b17eaaa1ee4ebabbc0d2fc86e7d3ab72af9950bf64096da887070",
+      "input_tokens": 51395,
+      "sentences": 78,
+      "source_hash": "080313095dc9cc547a0eed92a9b56710ab0d729d4ee1ab0500b62308d1aab638",
+      "source_id": "robust-musique-2hop__215124_83837--unanswerable"
+    },
+    {
+      "cache_key": "1672684f8bcf1626b177fa5236a98bd55fc9bf97b4c6ba0c7ba2db9c1d21d54f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__132909_33564--answerable/1672684f8bcf1626b177fa5236a98bd55fc9bf97b4c6ba0c7ba2db9c1d21d54f",
+      "input_tokens": 36789,
+      "sentences": 62,
+      "source_hash": "9966cb8c7da0d013699913a8bc9c6cc5535534909792e98d7fb8eea372b37043",
+      "source_id": "robust-musique-2hop__132909_33564--answerable"
+    },
+    {
+      "cache_key": "cc9a44d4a2d955169ed2496b908454796fdc2b09f563402a3e6ce745778bbb05",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__132909_33564--unanswerable/cc9a44d4a2d955169ed2496b908454796fdc2b09f563402a3e6ce745778bbb05",
+      "input_tokens": 35376,
+      "sentences": 59,
+      "source_hash": "44c8939e31b18691c936b9ffc0b8141f1be6c5bb202262ebdda606ff6dd3cd40",
+      "source_id": "robust-musique-2hop__132909_33564--unanswerable"
+    },
+    {
+      "cache_key": "7159ebc5ff45b701fc7beb9344075f82bdbd189c9e8c775cc2b5ddbb9d1b8bca",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__96137_62765--answerable/7159ebc5ff45b701fc7beb9344075f82bdbd189c9e8c775cc2b5ddbb9d1b8bca",
+      "input_tokens": 47694,
+      "sentences": 75,
+      "source_hash": "a64795eed0b0116374fdcfeec2e12e31e76fc3c8aeb7089498c3f842494a1a63",
+      "source_id": "robust-musique-2hop__96137_62765--answerable"
+    },
+    {
+      "cache_key": "29a9aa94c7b74bd1402e452c0b0ec598da923d82684a63c6b3f017736011b934",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__96137_62765--unanswerable/29a9aa94c7b74bd1402e452c0b0ec598da923d82684a63c6b3f017736011b934",
+      "input_tokens": 46441,
+      "sentences": 77,
+      "source_hash": "57560f475cd739329b8dcd1c9c3a659d8389c1c3fe21676483f70f54cd695eb0",
+      "source_id": "robust-musique-2hop__96137_62765--unanswerable"
+    },
+    {
+      "cache_key": "58bc696c0a69e0417199d7dba1484d3196f0c7ffbfea93d04271ddc4a9b8e62c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__283_574195--answerable/58bc696c0a69e0417199d7dba1484d3196f0c7ffbfea93d04271ddc4a9b8e62c",
+      "input_tokens": 42106,
+      "sentences": 70,
+      "source_hash": "33a46c2a70984d6c186df16731442ffc258e6520049dbf383f06f3aa75ef1640",
+      "source_id": "robust-musique-2hop__283_574195--answerable"
+    },
+    {
+      "cache_key": "8d8ff917f3281ef4d6499c7020ef59dcf3f9f5300095ba2afd829dd18e25aa88",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__283_574195--unanswerable/8d8ff917f3281ef4d6499c7020ef59dcf3f9f5300095ba2afd829dd18e25aa88",
+      "input_tokens": 38081,
+      "sentences": 63,
+      "source_hash": "db08f1b2ba3354d29cf68a8561fb8d8092dc082e27db4af659a07d4f89f2e1ea",
+      "source_id": "robust-musique-2hop__283_574195--unanswerable"
+    },
+    {
+      "cache_key": "7916c326c37a1848b670d937f0160018803c38ea7064d6fb58cadb0dd557bc4a",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__731228_609866--answerable/7916c326c37a1848b670d937f0160018803c38ea7064d6fb58cadb0dd557bc4a",
+      "input_tokens": 37780,
+      "sentences": 66,
+      "source_hash": "ee8fa28d65dc0a72c04252fb34c00fd32cfa2ef59a94c380f310db704e3b4739",
+      "source_id": "robust-musique-2hop__731228_609866--answerable"
+    },
+    {
+      "cache_key": "4e87cee00bd874b623ae1ecd174b694fd5b45956bfe8e0010adb23b3e2b7143d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__731228_609866--unanswerable/4e87cee00bd874b623ae1ecd174b694fd5b45956bfe8e0010adb23b3e2b7143d",
+      "input_tokens": 36849,
+      "sentences": 63,
+      "source_hash": "3236f04ae5902f9b6f2c8d6672c787bf4f6c3141e92426642ab6ea2c3fbf1741",
+      "source_id": "robust-musique-2hop__731228_609866--unanswerable"
+    },
+    {
+      "cache_key": "05962d58ee9a393f2b14d4b4a10a313e0b3a7c264e6b59a8193a4429fae612d6",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__147260_623159--answerable/05962d58ee9a393f2b14d4b4a10a313e0b3a7c264e6b59a8193a4429fae612d6",
+      "input_tokens": 48679,
+      "sentences": 80,
+      "source_hash": "d8b81c7633ada5ae969f248e414054cd76d98853adfea082943e9b64a6d6a264",
+      "source_id": "robust-musique-2hop__147260_623159--answerable"
+    },
+    {
+      "cache_key": "aeedeb7751679a0913706177b1bce57eb0154b2f616220dbe02ffcbf4905fafa",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__147260_623159--unanswerable/aeedeb7751679a0913706177b1bce57eb0154b2f616220dbe02ffcbf4905fafa",
+      "input_tokens": 47479,
+      "sentences": 80,
+      "source_hash": "a860182c69946c90ff71f3a7add8dafffdd02d6604fa9e0b1fe0bbb942bcdf23",
+      "source_id": "robust-musique-2hop__147260_623159--unanswerable"
+    },
+    {
+      "cache_key": "fe4a599f5417e8256396a7305605af3f937f75ce88f81b105cb9b4df0052d2a4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__2416_86208--answerable/fe4a599f5417e8256396a7305605af3f937f75ce88f81b105cb9b4df0052d2a4",
+      "input_tokens": 46702,
+      "sentences": 77,
+      "source_hash": "a69847583b24cccdb4ffab40fa615e78bc73a2ea24b9f508fb74524b422398ba",
+      "source_id": "robust-musique-2hop__2416_86208--answerable"
+    },
+    {
+      "cache_key": "eda8ea1d901c4dfb453e80b1b3a4a5f1f267205bca6cba5ae7e4b5ec3956137e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__2416_86208--unanswerable/eda8ea1d901c4dfb453e80b1b3a4a5f1f267205bca6cba5ae7e4b5ec3956137e",
+      "input_tokens": 48172,
+      "sentences": 80,
+      "source_hash": "4214361a168ebea55eaa9505046d23bac7e457469981828d402af8c0f2a1d0de",
+      "source_id": "robust-musique-2hop__2416_86208--unanswerable"
+    },
+    {
+      "cache_key": "2b6bd2db69c2925983d96c2710e69165a222210b46f0bb9c1f2c469a063172c1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__92590_43786--answerable/2b6bd2db69c2925983d96c2710e69165a222210b46f0bb9c1f2c469a063172c1",
+      "input_tokens": 55589,
+      "sentences": 89,
+      "source_hash": "721f0e19c70e23cc26b29d4447b15d1357179247d95d598345fb4905d0a46840",
+      "source_id": "robust-musique-2hop__92590_43786--answerable"
+    },
+    {
+      "cache_key": "96a1824107d8b0462d93731ba70857f6f0cdb41af529014d5e83992d5e93ce25",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__92590_43786--unanswerable/96a1824107d8b0462d93731ba70857f6f0cdb41af529014d5e83992d5e93ce25",
+      "input_tokens": 57591,
+      "sentences": 90,
+      "source_hash": "06d2be9fc957e704aee03ece0120dae2a83cb2c3cab01e04dc4d6b928200e6c2",
+      "source_id": "robust-musique-2hop__92590_43786--unanswerable"
+    },
+    {
+      "cache_key": "22eafa55eb350a90a98fc46ee74e5179f8d8306f60168ce0ef7af9d111641ce2",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__89657_289940--answerable/22eafa55eb350a90a98fc46ee74e5179f8d8306f60168ce0ef7af9d111641ce2",
+      "input_tokens": 55657,
+      "sentences": 84,
+      "source_hash": "8e39e1443e934d2ee771778ff27cbdf052e1cca8ddac4e6769ef4f25a84b9df3",
+      "source_id": "robust-musique-2hop__89657_289940--answerable"
+    },
+    {
+      "cache_key": "c4ad1a9c94fab752eef3cfddd2d8d5cb4b6d2256fba16a36bcd6fb06ec5288e8",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__89657_289940--unanswerable/c4ad1a9c94fab752eef3cfddd2d8d5cb4b6d2256fba16a36bcd6fb06ec5288e8",
+      "input_tokens": 40203,
+      "sentences": 64,
+      "source_hash": "31ac0bc3e0442b996ccd5b6c795d4736c2cdf787a4d96b3747e242147f167bd9",
+      "source_id": "robust-musique-2hop__89657_289940--unanswerable"
+    },
+    {
+      "cache_key": "2c795b73530ad153e73efacb4eafd0115df1345158382e2d6e621f792153aa5c",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__61714_64633--answerable/2c795b73530ad153e73efacb4eafd0115df1345158382e2d6e621f792153aa5c",
+      "input_tokens": 53130,
+      "sentences": 87,
+      "source_hash": "029cbe8f60c718c59edac1f77d0829adf5454e6f177f34c5c2a67e7df2c672f6",
+      "source_id": "robust-musique-2hop__61714_64633--answerable"
+    },
+    {
+      "cache_key": "ab90de1e6a98fddac18fc1731ebad79f2c3b031296b34df5860087420644daf4",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__61714_64633--unanswerable/ab90de1e6a98fddac18fc1731ebad79f2c3b031296b34df5860087420644daf4",
+      "input_tokens": 40164,
+      "sentences": 65,
+      "source_hash": "6009e0d918ae715d96f1acf74624de0fabf0d9554514e3bf19135356ef2430d2",
+      "source_id": "robust-musique-2hop__61714_64633--unanswerable"
+    },
+    {
+      "cache_key": "de06f9d65cf1c4aa8f317be0e835274d228512ac12ff03a0dcee232e784bf82d",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__167577_31122--answerable/de06f9d65cf1c4aa8f317be0e835274d228512ac12ff03a0dcee232e784bf82d",
+      "input_tokens": 53781,
+      "sentences": 88,
+      "source_hash": "72465dbca61886ab5dc32acb9130dc461bc2bab6c95f2327a1a3b7c782aee1b4",
+      "source_id": "robust-musique-2hop__167577_31122--answerable"
+    },
+    {
+      "cache_key": "f8776d70835a62683e2c69bcb3cdfbbaee51a7b7ca07d46c5cb1725ee8e95a3b",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__167577_31122--unanswerable/f8776d70835a62683e2c69bcb3cdfbbaee51a7b7ca07d46c5cb1725ee8e95a3b",
+      "input_tokens": 56705,
+      "sentences": 93,
+      "source_hash": "a5098251372c061931b26d04bb52a3d219232263e04b3b39161fd8783309bf09",
+      "source_id": "robust-musique-2hop__167577_31122--unanswerable"
+    },
+    {
+      "cache_key": "5d8ec60650cc040697aaa3fea85a218a33532436c7d24e43d208c63eaf789467",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__122140_37168--answerable/5d8ec60650cc040697aaa3fea85a218a33532436c7d24e43d208c63eaf789467",
+      "input_tokens": 57419,
+      "sentences": 94,
+      "source_hash": "b58577ac71860c5361b02f830782546e2f67fe3cb9da54e35998cbcb02922d67",
+      "source_id": "robust-musique-2hop__122140_37168--answerable"
+    },
+    {
+      "cache_key": "cb845d80a8836425dc93700583dceecc9d9e34d844300a5d17741711a40fc01e",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__122140_37168--unanswerable/cb845d80a8836425dc93700583dceecc9d9e34d844300a5d17741711a40fc01e",
+      "input_tokens": 60872,
+      "sentences": 99,
+      "source_hash": "08860145f9395cab38193f0db58caf2f1b44dc3069d5d52a6a9340d49defaa21",
+      "source_id": "robust-musique-2hop__122140_37168--unanswerable"
+    },
+    {
+      "cache_key": "87d32dff9a3fbdddaf40f337ed32bea2a27c1741c51be744428b3aff202e29cf",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__171254_383727--answerable/87d32dff9a3fbdddaf40f337ed32bea2a27c1741c51be744428b3aff202e29cf",
+      "input_tokens": 32697,
+      "sentences": 52,
+      "source_hash": "b19b327ff918efb95323fd8a6f1406758d215b1c8e65c381c696ea5f42ffaadf",
+      "source_id": "robust-musique-2hop__171254_383727--answerable"
+    },
+    {
+      "cache_key": "6f7025a6e0bd1b58c5a6bc311fd4017843f43c57a9f0f6935cbdd3cc1a2a6ddb",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__171254_383727--unanswerable/6f7025a6e0bd1b58c5a6bc311fd4017843f43c57a9f0f6935cbdd3cc1a2a6ddb",
+      "input_tokens": 32972,
+      "sentences": 53,
+      "source_hash": "c13459b22071a1346600eb2722a79ae628ca8bbaddf08a1cb57a6db6f393ced2",
+      "source_id": "robust-musique-2hop__171254_383727--unanswerable"
+    },
+    {
+      "cache_key": "41abef2e4498af7f026d9b108ca7653ac17a0e0045b8a1ab482baa7e8c364053",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__257831_123283--answerable/41abef2e4498af7f026d9b108ca7653ac17a0e0045b8a1ab482baa7e8c364053",
+      "input_tokens": 58044,
+      "sentences": 92,
+      "source_hash": "aecbad4f2d3072e794075233c2193234eb1d2f8cac4feff8a7cedb3c80af5125",
+      "source_id": "robust-musique-2hop__257831_123283--answerable"
+    },
+    {
+      "cache_key": "e2bd5aa12f27fad53c150c77875aea41b4dc5a28be75a545c31fcfb8d238f594",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__257831_123283--unanswerable/e2bd5aa12f27fad53c150c77875aea41b4dc5a28be75a545c31fcfb8d238f594",
+      "input_tokens": 57368,
+      "sentences": 91,
+      "source_hash": "28998e9b28301e7dce0e6bf75621abb5b9f1179a1ae1e0a3322ba6e696be454b",
+      "source_id": "robust-musique-2hop__257831_123283--unanswerable"
+    },
+    {
+      "cache_key": "fd8e39ce4690384bdb7b05dbe22ef245a6406c86b8af4267f45fb7bf41cb64ff",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__107548_124896--answerable/fd8e39ce4690384bdb7b05dbe22ef245a6406c86b8af4267f45fb7bf41cb64ff",
+      "input_tokens": 50227,
+      "sentences": 84,
+      "source_hash": "fa0fda80e39a7b50eae042bf9aa37043db10bc87f0b6922238a1fa87306bf523",
+      "source_id": "robust-musique-2hop__107548_124896--answerable"
+    },
+    {
+      "cache_key": "4142d6eba193a48ffd9130cdca1bd447d2178181e45c8147cf7a7654d34c3493",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__107548_124896--unanswerable/4142d6eba193a48ffd9130cdca1bd447d2178181e45c8147cf7a7654d34c3493",
+      "input_tokens": 56672,
+      "sentences": 90,
+      "source_hash": "1b0f0e1dc6e0bad7b1c2345a446ad04055d66ed4a83f86b99c9c1079fe451ce4",
+      "source_id": "robust-musique-2hop__107548_124896--unanswerable"
+    },
+    {
+      "cache_key": "f955ee5a13d7dafe3fa07762194cbfc1fa3e91de391f77cbf03f6618c64099c9",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__820739_250752--answerable/f955ee5a13d7dafe3fa07762194cbfc1fa3e91de391f77cbf03f6618c64099c9",
+      "input_tokens": 41125,
+      "sentences": 62,
+      "source_hash": "f1e7d1100cc3e78d7ad9527c48ca9bdf0135549b496c2bfe4f72878a3cc974a2",
+      "source_id": "robust-musique-2hop__820739_250752--answerable"
+    },
+    {
+      "cache_key": "fc57539f53adaf71c5552bf083420a61e6bfe5f8cb8d10c5090a4aa484c0a1bd",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__820739_250752--unanswerable/fc57539f53adaf71c5552bf083420a61e6bfe5f8cb8d10c5090a4aa484c0a1bd",
+      "input_tokens": 40598,
+      "sentences": 60,
+      "source_hash": "07b4429dde83c3d3bf163404222a2482160d2e87ab9e07aaf468b81c6bca45dc",
+      "source_id": "robust-musique-2hop__820739_250752--unanswerable"
+    },
+    {
+      "cache_key": "b3eed5d292349a0220dd7941b870f387ff150daf04a9a44662ce4852ae103c37",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__403712_793210--answerable/b3eed5d292349a0220dd7941b870f387ff150daf04a9a44662ce4852ae103c37",
+      "input_tokens": 47391,
+      "sentences": 74,
+      "source_hash": "633c7ca7c2376d20383301fca3ed03ef698ef7df59d403546087c98182c5b1ab",
+      "source_id": "robust-musique-2hop__403712_793210--answerable"
+    },
+    {
+      "cache_key": "02e33923c2a9b38e0e08a49cf56544205e8570af39d0b8e15ce7ba9047db2d39",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__403712_793210--unanswerable/02e33923c2a9b38e0e08a49cf56544205e8570af39d0b8e15ce7ba9047db2d39",
+      "input_tokens": 44995,
+      "sentences": 72,
+      "source_hash": "3592f9b2f87b1e9c3d06f4696cb115ec21601d8b73a1348fb4d9ec1ffb362893",
+      "source_id": "robust-musique-2hop__403712_793210--unanswerable"
+    },
+    {
+      "cache_key": "fe3f18f7597f2586debb67da11471109029d16d18c3d075fcd302d74ca3849b1",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__24976_25002--answerable/fe3f18f7597f2586debb67da11471109029d16d18c3d075fcd302d74ca3849b1",
+      "input_tokens": 44246,
+      "sentences": 73,
+      "source_hash": "17c20f57cb43d886fd381c8375fcf3af85b8abd3edf5e04c15bc703a2f9e649e",
+      "source_id": "robust-musique-2hop__24976_25002--answerable"
+    },
+    {
+      "cache_key": "7f62b7c13d0ad4b2e769241dd4bd1a6b59064da2ad67ae5f1335d9f201faf7fd",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__24976_25002--unanswerable/7f62b7c13d0ad4b2e769241dd4bd1a6b59064da2ad67ae5f1335d9f201faf7fd",
+      "input_tokens": 42303,
+      "sentences": 72,
+      "source_hash": "baf27519b46fb203235aef32841f04bf4b7f9243f1221dac562747a6b106ee96",
+      "source_id": "robust-musique-2hop__24976_25002--unanswerable"
+    },
+    {
+      "cache_key": "25f2ec903d455e3c342a6a751739b0dce61adcd17d7b3ccc58cbd428863e3a69",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__744371_78851--answerable/25f2ec903d455e3c342a6a751739b0dce61adcd17d7b3ccc58cbd428863e3a69",
+      "input_tokens": 48184,
+      "sentences": 81,
+      "source_hash": "cb102bce795c1bb5359e6c6e9ec73a1805e7b8e66bb449f43da241a4563402b7",
+      "source_id": "robust-musique-2hop__744371_78851--answerable"
+    },
+    {
+      "cache_key": "6e54e279b5db8064cf8e248583736c45fb38a480fe539bf912a1a59b7f33f918",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__744371_78851--unanswerable/6e54e279b5db8064cf8e248583736c45fb38a480fe539bf912a1a59b7f33f918",
+      "input_tokens": 45994,
+      "sentences": 75,
+      "source_hash": "0fb8ceb217c24eab6cd740773e23a536ea688f17c2c036ec53e224280f9e30de",
+      "source_id": "robust-musique-2hop__744371_78851--unanswerable"
+    },
+    {
+      "cache_key": "58ed9f50f424f2bb030edc878bb90262f662cb12acfb84b040e427001be1fb61",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__67660_67223--answerable/58ed9f50f424f2bb030edc878bb90262f662cb12acfb84b040e427001be1fb61",
+      "input_tokens": 54767,
+      "sentences": 84,
+      "source_hash": "eafc211ac03874529e4b1841cce4f7e8d2d7c9174a97913ade868943734f37e9",
+      "source_id": "robust-musique-2hop__67660_67223--answerable"
+    },
+    {
+      "cache_key": "7af6d67103cac7322ce0fbb63926d348020cdb827c9fdcbb74fd1b0a2bb53109",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__67660_67223--unanswerable/7af6d67103cac7322ce0fbb63926d348020cdb827c9fdcbb74fd1b0a2bb53109",
+      "input_tokens": 60000,
+      "sentences": 95,
+      "source_hash": "7cfac080495dca00866e35f82342687d2cfbcee671a3e0794cda3c871c7d70a5",
+      "source_id": "robust-musique-2hop__67660_67223--unanswerable"
+    },
+    {
+      "cache_key": "22fe81925ba8bc2c6cd44563605bc6ab6a676bb8ebefef74155ebddc2872cfa6",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__744055_408817--answerable/22fe81925ba8bc2c6cd44563605bc6ab6a676bb8ebefef74155ebddc2872cfa6",
+      "input_tokens": 34744,
+      "sentences": 55,
+      "source_hash": "c22413b09349ceeaf3f1ddb42e2276410d8dd2856608aec3072a484edebaa4ea",
+      "source_id": "robust-musique-2hop__744055_408817--answerable"
+    },
+    {
+      "cache_key": "1caf01425fa862a0aa530687ea492bb01040961fdc07c425fbfb3bcc6b326842",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__744055_408817--unanswerable/1caf01425fa862a0aa530687ea492bb01040961fdc07c425fbfb3bcc6b326842",
+      "input_tokens": 38514,
+      "sentences": 60,
+      "source_hash": "796a281221ad2fb3dd170c3f04d27412b17abc4d8ecd99f4333485f8a3fb042b",
+      "source_id": "robust-musique-2hop__744055_408817--unanswerable"
+    },
+    {
+      "cache_key": "3048f6a3f71a28ac50820c0189c0c1c8934d78a255132d1dc8d6f5dfb980282f",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__60229_38663--answerable/3048f6a3f71a28ac50820c0189c0c1c8934d78a255132d1dc8d6f5dfb980282f",
+      "input_tokens": 40983,
+      "sentences": 65,
+      "source_hash": "3c9bb9072fd2adef70eba2f59fc1cea9824254d223a8345cab068e6183b60750",
+      "source_id": "robust-musique-2hop__60229_38663--answerable"
+    },
+    {
+      "cache_key": "c204510882ff105a5429731848bfa30ba42f99cc77f53a0a31ec8d820cb24d87",
+      "directory": "/fs/ess/PAS2836/hananemoussa/parametric_memory_analysis/work/analysis_round1/lift_teacher/robust-musique-2hop__60229_38663--unanswerable/c204510882ff105a5429731848bfa30ba42f99cc77f53a0a31ec8d820cb24d87",
+      "input_tokens": 40466,
+      "sentences": 63,
+      "source_hash": "f961de1e6b0aa55c54e5a74c381dde33e57e74bac45f054f27d9f285a35d48a2",
+      "source_id": "robust-musique-2hop__60229_38663--unanswerable"
+    }
+  ]
+}

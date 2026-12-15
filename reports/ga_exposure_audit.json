@@ -1,0 +1,40 @@
+{
+  "dataset_row_counts": {
+    "booksum": 5802,
+    "coqa": 7199,
+    "drop": 5541,
+    "longalpaca": 4746,
+    "metaicl": 11888,
+    "msmarco": 19331,
+    "narrativeqa": 1102,
+    "pubmedqa": 1000,
+    "quail": 560
+  },
+  "excluded_tokenized_auxiliary_files": 910,
+  "files": [
+    {
+      "bytes": 699390870,
+      "exact_normalized_source_matches": [],
+      "file": "sft/sft-v4.jsonl",
+      "long_shingle_matches": [],
+      "rows": 57169,
+      "sha256": "7135bd531288fd81fa85a8e8cdb5631baf71eed48580c01e84bfe2923b1a8ff4",
+      "text_fields": 96863
+    }
+  ],
+  "files_complete": 1,
+  "files_planned": 1,
+  "job_id": "8592933",
+  "limitations": "Post-selection audit, no retroactive exclusion. Matches are exposure candidates requiring review; no matches cannot rule out pretraining, unexposed data, or paraphrases. D2L exposure remains separately unknown.",
+  "matched_sources": 0,
+  "method": "16 deterministically spaced64-word normalized shingles per selected source; match8-word anchors then verify full64words; exact normalized full-source hash also checked",
+  "official_tokenizer_evidence": "third_party/ga/scripts/data/instruction-tuning-data-v4.ipynb, explicit Llama-2-7b-hf and torch.load for MetaICL; decoded component included in sft-v4",
+  "revision": "9aacaed191b2d3dcd75cb36120ee44c1b6ed3db3",
+  "scope": "Released readable sft/sft-v4.jsonl, including its decoded MetaICL component. The910MetaICL auxiliary .jsonl files are actually torch-serialized Llama2 tokens per official preparation code, and are excluded rather than decoded with an assumed tokenizer.",
+  "script_sha256": "707c0dcfb53a73adfc53965d6d8c6cc2d0f028f0bacb2a8809891ed984a2774f",
+  "selection_changes_permitted": false,
+  "source_count": 128,
+  "source_manifest_sha256": "be4b41b2fb49401929aecb30d2f4d2c815b5420c7da58645afc480db0cc46988",
+  "source_shingle_matches": {},
+  "status": "ok"
+}

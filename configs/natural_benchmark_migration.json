@@ -1,0 +1,80 @@
+{
+  "authorization": "User November18: retain one identifier memorization evaluation; replace identifier-dependent analysis across every axis with natural-language benchmarks.",
+  "axes": [
+    {
+      "axis": 1,
+      "identifier_use": "Category/exact-value/MC retention on random registry records",
+      "replacement": "Released BioCite and FictionalQA baseline evaluations",
+      "retain": "One exact-value memorization diagnostic only; QASPER/MultiFieldQA natural QA",
+      "status": "All three methods complete on released BioCite/FictionalQA and matched-prompt controls"
+    },
+    {
+      "axis": 2,
+      "identifier_use": "Factual/irrelevant edits, identical reencoding and optimizer variation",
+      "replacement": "BioCite0/1/2/3 factual edits (already submitted); FictionalQA irrelevant-text and identical-source controls",
+      "retain": "QASPER/MultiFieldQA correct/wrong/no-memory controls",
+      "status": "GA/D2L BioCite edits and natural sensitivity complete; LIFT edits and extra seeds running"
+    },
+    {
+      "axis": 3,
+      "identifier_use": "All context-length, fact-load and position curves",
+      "replacement": "FictionalQA unchanged target documents at4K/16K/32K/64K/128K;1/4/16 document loads at32K;early/middle/late placement in16K",
+      "retain": "No identifier-based scaling inference",
+      "status": "GA/D2L all265 shards complete; LIFT24/265; all-stored-document reads GA16/24, D2L queued, LIFT dependency-queued"
+    },
+    {
+      "axis": 4,
+      "identifier_use": "All sum/mean/SVD/TIES merger, rank and native-maintenance comparisons",
+      "replacement": "FictionalQA distinct-document adapters;1/2/4 composition;sum/mean/SVD/TIES and native accumulation;natural development events only",
+      "retain": "Official BABILong reasoning/controlled-placement results, with weak-recall caveats",
+      "status": "GA/D2L native maintenance and paired boundary tests complete; MuSiQue complete for all methods; held-out merger tests queued"
+    },
+    {
+      "axis": 5,
+      "identifier_use": "Paraphrases, numerical two-record comparisons, synthetic missing-key questions",
+      "replacement": "Released alternate FictionalQA question wordings and generation/MC read formats; keep natural multi-hop/code benchmarks",
+      "retain": "BABILong, RepoQA, and QASPER genuine unanswerable questions, reported separately",
+      "status": "Released alternate-wording and MuSiQue answerability complete for all three methods; conditional reasoning denominators remain small"
+    },
+    {
+      "axis": 6,
+      "identifier_use": "Memory-producing contexts are synthetic even though GSM8K/IFEval/MMLU-Pro probes are natural",
+      "replacement": "Adapters created from64 FictionalQA documents",
+      "retain": "Same official unrelated-task probes and scoring",
+      "status": "GA/D2L complete with crossed intervals; LIFT9/32 scored shards and continuing"
+    },
+    {
+      "axis": 7,
+      "identifier_use": "Synthetic retention retrieval rows, storage/writing curves, incremental/cached-cost workloads; synthetic distractor-library rows",
+      "replacement": "Natural-source scaling cost records and retain existing same-dataset natural document-library retrieval; charge teacher/index/load costs explicitly",
+      "retain": "QASPER/MultiFieldQA natural-only within-document AND same-dataset-library retrieval/hybrid results",
+      "status": "Natural writing/storage components refreshed; retained retrieval results unchanged; matched end-to-end cost remains unfinished"
+    },
+    {
+      "axis": "Panel B",
+      "identifier_use": "None",
+      "replacement": null,
+      "retain": "Released EntiGraph/QuALITY results and preservation checks",
+      "status": "Retained"
+    }
+  ],
+  "floor_policy": "Report original/full-context controls and denominators; conditional results initially-correct only as separately labelled descriptive analysis. No guarantee every method succeeds on every benchmark.",
+  "identifier_policy": "Archived raw results retained; no further identifier sweeps; active report shows one exact-value diagnostic only. Do not interpret zero changes at floor as invariance, robustness, capacity, or composition.",
+  "latest_progress": "reports/latest_progress.txt",
+  "methodology_review": "reports/methodology_review.txt",
+  "remaining_scientific_gaps": [
+    "Validated full-document fact edits",
+    "Exact fact-count scaling (document load is distinct)",
+    "Fully byte-matched cross-method capacity",
+    "Complete end-to-end cost",
+    "Completion of queued evaluations"
+  ],
+  "robust_followup_protocol": "configs/robust_evals.protocol.json",
+  "robust_job_ledger": "reports/robust_evals/pipeline.json",
+  "selection_policy": "Use official released text/questions/options; explicit document transformations are labelled controlled derivatives. Freeze dataset selection and interventions before new test execution. Never discard individual test examples because a method failed.",
+  "source_exclusions": [
+    "round1-synthetic-*",
+    "composition-dev-* random registry construction"
+  ],
+  "updated_utc": "2026-11-18T16:45:52.376457+00:00"
+}

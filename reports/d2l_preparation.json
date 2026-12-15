@@ -1,0 +1,35 @@
+{
+  "checkpoint_loaded_on_gpu": false,
+  "files": [
+    {
+      "bytes": 5612,
+      "file": "mistral_7b_d2l/args.yaml",
+      "path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--SakanaAI--doc-to-lora/snapshots/7514da3cf18439265aef805f2a00170199e44456/mistral_7b_d2l/args.yaml",
+      "sha256": "ee0775a15de9ce3760c7b918736c4c3ecb7ca6df8b849ec45ff91a887823ef21"
+    },
+    {
+      "bytes": 2296925054,
+      "file": "mistral_7b_d2l/checkpoint-20000/pytorch_model.bin",
+      "path": "/fs/ess/PAS2836/parametric_memory_analysis/.cache/huggingface/hub/models--SakanaAI--doc-to-lora/snapshots/7514da3cf18439265aef805f2a00170199e44456/mistral_7b_d2l/checkpoint-20000/pytorch_model.bin",
+      "sha256": "baa4ea0e54478e483a128080095a7a2e00c58649e3625f83d9f2aea3913fd3db"
+    }
+  ],
+  "model": {
+    "repo_id": "SakanaAI/doc-to-lora",
+    "revision": "7514da3cf18439265aef805f2a00170199e44456"
+  },
+  "native_lock_sha256": "aad28ccd5f4acb3f555743ece818ffc9d6553ed4370ff69cc2a5001cf7003394",
+  "remaining": "Implement pinned Mistral preprocessing/batched writer and native parity checks.",
+  "slurm_job_id": "8560507",
+  "status": "environment_and_checkpoint_ready",
+  "versions": {
+    "accelerate": "1.6.0",
+    "bitsandbytes": "0.46.1",
+    "flash-attn": "2.7.4.post1",
+    "peft": "0.15.2",
+    "tokenizers": "0.21.0",
+    "torch": "2.6.0+cu124",
+    "transformers": "4.51.3",
+    "vllm": "0.8.5.post1"
+  }
+}

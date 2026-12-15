@@ -1,0 +1,16 @@
+{
+  "checked_shards": {
+    "core": 48
+  },
+  "checks": [
+    "manifest hashes",
+    "different-document wrong adapters",
+    "identical retrieval/hybrid evidence and input tokens",
+    "writer-source schema excludes QA",
+    "no disabled scientific condition",
+    "explicit unavailable long reads",
+    "complete target text retained"
+  ],
+  "semantic_validation": "separate; automatic annotations and adjudications require human review",
+  "status": "ok"
+}

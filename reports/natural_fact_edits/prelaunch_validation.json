@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "Exact nested 1/2/3 sentence changes, invertible to released original",
+    "Question wording and question-only prompt tokens identical across versions",
+    "Frozen source/evaluation/read/wrong-source hashes",
+    "Unchanged-fact loss/gain and zero-denominator regressions",
+    "Source-only teacher/trainer inputs and separate seed memory paths"
+  ],
+  "original_plan_sha256": "e015260e885a2c5e5df80502b7ef21677621cac86c93f61d535a6ed0929e0b41",
+  "status": "passed",
+  "test_file": "tests/test_natural_fact_edits.py",
+  "tests": 5
+}

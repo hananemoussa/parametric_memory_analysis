@@ -1,0 +1,42 @@
+{
+  "scope": "observed GA development writes only",
+  "hardware": "NVIDIA A100-SXM4-80GB",
+  "slurm_gpu_job_elapsed_seconds": 495,
+  "writes": [
+    {
+      "source_id": "synthetic-dev-00",
+      "write_inference_seconds": 1.481000154002686,
+      "write_total_seconds": 2.792057664002641,
+      "factor_bytes": 536890326,
+      "statistics_bytes": 67125346,
+      "writer_tokens": 4097
+    },
+    {
+      "source_id": "synthetic-dev-01",
+      "write_inference_seconds": 1.3818222660047468,
+      "write_total_seconds": 2.609012312008417,
+      "factor_bytes": 536890326,
+      "statistics_bytes": 67125346,
+      "writer_tokens": 4097
+    },
+    {
+      "source_id": "synthetic-dev-02",
+      "write_inference_seconds": 1.3824436959985178,
+      "write_total_seconds": 2.5808030829939526,
+      "factor_bytes": 536890326,
+      "statistics_bytes": 67125346,
+      "writer_tokens": 4097
+    },
+    {
+      "source_id": "synthetic-dev-03",
+      "write_inference_seconds": 1.3812343290046556,
+      "write_total_seconds": 2.6177463040075963,
+      "factor_bytes": 536890326,
+      "statistics_bytes": 67125346,
+      "writer_tokens": 4097
+    }
+  ],
+  "mean_write_inference_seconds": 1.4066251112526515,
+  "mean_write_total_seconds": 2.649904840753152,
+  "limitations": "Not steady-state latency or a full three-method forecast. No LIFT teacher/training cost measured."
+}

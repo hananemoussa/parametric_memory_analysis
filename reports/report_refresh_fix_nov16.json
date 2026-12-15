@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-11-16T19:53:56.265193+00:00",
+  "issue": "Dated output stem wrote a fresh dated aggregate, but CSV exporter/figures still read the previous canonical aggregate.",
+  "fix": "Dated summary invocations now also publish canonical aggregate before exporting; current canonical JSON/Markdown replaced by November16 snapshot, CSVs/figures rebuilt.",
+  "snapshot": "2026-11-16T14:01:36.823719+00:00",
+  "validated_tables": 42,
+  "changed_script": "scripts/summarize_analysis_round.py",
+  "script_sha256": "f6105ab1982a46944b7e534438456fdd2abeea2abd540aff1de8e2b9174ccbf8",
+  "scientific_settings_unchanged": true
+}

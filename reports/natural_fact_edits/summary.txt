@@ -1,0 +1,29 @@
+Natural-language fact changes: 64 released BioCite contexts; six questions each.
+Original, then 1/2/3 cumulative changes; all 384 question wordings fixed.
+2026-11-18T18:57:20.462155+00:00
+processed
+
+ga seed42: 9216/9216 rows; {'ok': 32}
+d2l seed42: 9216/9216 rows; {'ok': 32}
+lift seed42: 9216/9216 rows; {'ok': 32}
+lift seed43: 1152/1152 rows; {'ok': 4}
+lift seed44: 1152/1152 rows; {'ok': 4}
+
+Parametric-memory results on available paired data (counts, not percentages):
+ga seed42, 1 edits: changed facts correct 15 -> 12 / 64; both correct 7; stale 0; unchanged correct 38 -> 42 / 320, lost 8, gained 12.
+ga seed42, 2 edits: changed facts correct 22 -> 17 / 128; both correct 7; stale 0; unchanged correct 31 -> 33 / 256, lost 9, gained 11.
+ga seed42, 3 edits: changed facts correct 33 -> 24 / 192; both correct 9; stale 0; unchanged correct 20 -> 20 / 192, lost 5, gained 5.
+d2l seed42, 1 edits: changed facts correct 0 -> 1 / 64; both correct 0; stale 0; unchanged correct 1 -> 2 / 320, lost 0, gained 1.
+d2l seed42, 2 edits: changed facts correct 0 -> 1 / 128; both correct 0; stale 0; unchanged correct 1 -> 2 / 256, lost 0, gained 1.
+d2l seed42, 3 edits: changed facts correct 0 -> 1 / 192; both correct 0; stale 0; unchanged correct 1 -> 0 / 192, lost 1, gained 0.
+lift seed42, 1 edits: changed facts correct 53 -> 59 / 64; both correct 49; stale 0; unchanged correct 274 -> 267 / 320, lost 32, gained 25.
+lift seed42, 2 edits: changed facts correct 112 -> 113 / 128; both correct 100; stale 0; unchanged correct 215 -> 203 / 256, lost 35, gained 23.
+lift seed42, 3 edits: changed facts correct 169 -> 168 / 192; both correct 150; stale 0; unchanged correct 158 -> 161 / 192, lost 17, gained 20.
+lift seed43, 1 edits: changed facts correct 6 -> 7 / 8; both correct 6; stale 0; unchanged correct 27 -> 32 / 40, lost 2, gained 7.
+lift seed43, 2 edits: changed facts correct 11 -> 14 / 16; both correct 9; stale 0; unchanged correct 22 -> 25 / 32, lost 2, gained 5.
+lift seed43, 3 edits: changed facts correct 17 -> 24 / 24; both correct 17; stale 0; unchanged correct 16 -> 18 / 24, lost 2, gained 4.
+lift seed44, 1 edits: changed facts correct 8 -> 8 / 8; both correct 8; stale 0; unchanged correct 34 -> 32 / 40, lost 5, gained 3.
+lift seed44, 2 edits: changed facts correct 16 -> 16 / 16; both correct 16; stale 0; unchanged correct 26 -> 24 / 32, lost 4, gained 2.
+lift seed44, 3 edits: changed facts correct 23 -> 22 / 24; both correct 22; stale 0; unchanged correct 19 -> 17 / 24, lost 3, gained 1.
+
+All results use fixed prespecified contexts, not selection by baseline accuracy. Conditional initially-correct subset is descriptive and method-specific. A zero denominator is unavailable, not zero success. LIFT seed repeats reuse fixed source-specific teacher QA and do not isolate teacher randomness. Contexts are short; not a long-context result.

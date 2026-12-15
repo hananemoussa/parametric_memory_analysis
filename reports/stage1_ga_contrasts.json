@@ -1,0 +1,395 @@
+{
+  "caution": "Development pilot has only four synthetic and two families per natural task; intervals are descriptive.",
+  "contrasts": [
+    {
+      "answer_type": "natural",
+      "ci95": [
+        -0.10702341137123744,
+        0.2190476190476191
+      ],
+      "contrast": "P-M0",
+      "dataset": "multifieldqa",
+      "families": 2,
+      "mean": 0.05601210383819083,
+      "resamples": 10000,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "natural",
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "contrast": "P-W",
+      "dataset": "multifieldqa",
+      "families": 2,
+      "mean": 0.0,
+      "resamples": 10000,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "natural",
+      "ci95": [
+        0.0,
+        0.2236842105263157
+      ],
+      "contrast": "H-R",
+      "dataset": "multifieldqa",
+      "families": 2,
+      "mean": 0.11184210526315785,
+      "resamples": 10000,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "natural",
+      "ci95": [
+        0.45964912280701753,
+        0.7391304347826086
+      ],
+      "contrast": "R-B",
+      "dataset": "multifieldqa",
+      "families": 2,
+      "mean": 0.599389778794813,
+      "resamples": 10000,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "natural",
+      "ci95": [
+        0.48888888888888893,
+        0.7391304347826086
+      ],
+      "contrast": "C-B",
+      "dataset": "multifieldqa",
+      "families": 2,
+      "mean": 0.6140096618357488,
+      "resamples": 10000,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "natural",
+      "ci95": [
+        0.043717879001130236,
+        0.10135360186959774
+      ],
+      "contrast": "P-M0",
+      "dataset": "qasper",
+      "families": 2,
+      "mean": 0.07253574043536398,
+      "resamples": 10000,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "natural",
+      "ci95": [
+        0.03512239535312557,
+        0.036596119929453275
+      ],
+      "contrast": "P-W",
+      "dataset": "qasper",
+      "families": 2,
+      "mean": 0.03585925764128942,
+      "resamples": 10000,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "natural",
+      "ci95": [
+        -0.053060184006591606,
+        0.023492063492063477
+      ],
+      "contrast": "H-R",
+      "dataset": "qasper",
+      "families": 2,
+      "mean": -0.014784060257264064,
+      "resamples": 10000,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "natural",
+      "ci95": [
+        0.016112581999281495,
+        0.02142414860681115
+      ],
+      "contrast": "R-B",
+      "dataset": "qasper",
+      "families": 2,
+      "mean": 0.018768365303046323,
+      "resamples": 10000,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "natural",
+      "ci95": [
+        -0.025984842525646454,
+        0.05735007453273707
+      ],
+      "contrast": "C-B",
+      "dataset": "qasper",
+      "families": 2,
+      "mean": 0.015682616003545306,
+      "resamples": 10000,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "category",
+      "ci95": [
+        0.0,
+        0.09375
+      ],
+      "contrast": "P-M0",
+      "dataset": "synthetic",
+      "families": 4,
+      "mean": 0.03125,
+      "resamples": 10000,
+      "variant": "choice"
+    },
+    {
+      "answer_type": "category",
+      "ci95": [
+        -0.09375,
+        0.09375
+      ],
+      "contrast": "P-W",
+      "dataset": "synthetic",
+      "families": 4,
+      "mean": 0.0,
+      "resamples": 10000,
+      "variant": "choice"
+    },
+    {
+      "answer_type": "category",
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "contrast": "H-R",
+      "dataset": "synthetic",
+      "families": 4,
+      "mean": 0.0,
+      "resamples": 10000,
+      "variant": "choice"
+    },
+    {
+      "answer_type": "category",
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "contrast": "R-B",
+      "dataset": "synthetic",
+      "families": 4,
+      "mean": 0.0,
+      "resamples": 10000,
+      "variant": "choice"
+    },
+    {
+      "answer_type": "category",
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "contrast": "C-B",
+      "dataset": "synthetic",
+      "families": 4,
+      "mean": 0.0,
+      "resamples": 10000,
+      "variant": "choice"
+    },
+    {
+      "answer_type": "category",
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "contrast": "P-M0",
+      "dataset": "synthetic",
+      "families": 4,
+      "mean": 0.0,
+      "resamples": 10000,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "category",
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "contrast": "P-W",
+      "dataset": "synthetic",
+      "families": 4,
+      "mean": 0.0,
+      "resamples": 10000,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "category",
+      "ci95": [
+        0.125,
+        0.5
+      ],
+      "contrast": "H-R",
+      "dataset": "synthetic",
+      "families": 4,
+      "mean": 0.28125,
+      "resamples": 10000,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "category",
+      "ci95": [
+        0.3125,
+        0.5625
+      ],
+      "contrast": "R-B",
+      "dataset": "synthetic",
+      "families": 4,
+      "mean": 0.4375,
+      "resamples": 10000,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "category",
+      "ci95": [
+        0.75,
+        0.875
+      ],
+      "contrast": "C-B",
+      "dataset": "synthetic",
+      "families": 4,
+      "mean": 0.8125,
+      "resamples": 10000,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "value",
+      "ci95": [
+        0.0,
+        0.125
+      ],
+      "contrast": "P-M0",
+      "dataset": "synthetic",
+      "families": 4,
+      "mean": 0.0625,
+      "resamples": 10000,
+      "variant": "choice"
+    },
+    {
+      "answer_type": "value",
+      "ci95": [
+        0.0,
+        0.09375
+      ],
+      "contrast": "P-W",
+      "dataset": "synthetic",
+      "families": 4,
+      "mean": 0.03125,
+      "resamples": 10000,
+      "variant": "choice"
+    },
+    {
+      "answer_type": "value",
+      "ci95": [
+        0.0,
+        0.25
+      ],
+      "contrast": "H-R",
+      "dataset": "synthetic",
+      "families": 4,
+      "mean": 0.125,
+      "resamples": 10000,
+      "variant": "choice"
+    },
+    {
+      "answer_type": "value",
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "contrast": "R-B",
+      "dataset": "synthetic",
+      "families": 4,
+      "mean": 0.0,
+      "resamples": 10000,
+      "variant": "choice"
+    },
+    {
+      "answer_type": "value",
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "contrast": "C-B",
+      "dataset": "synthetic",
+      "families": 4,
+      "mean": 0.0,
+      "resamples": 10000,
+      "variant": "choice"
+    },
+    {
+      "answer_type": "value",
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "contrast": "P-M0",
+      "dataset": "synthetic",
+      "families": 4,
+      "mean": 0.0,
+      "resamples": 10000,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "value",
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "contrast": "P-W",
+      "dataset": "synthetic",
+      "families": 4,
+      "mean": 0.0,
+      "resamples": 10000,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "value",
+      "ci95": [
+        0.0,
+        0.09375
+      ],
+      "contrast": "H-R",
+      "dataset": "synthetic",
+      "families": 4,
+      "mean": 0.03125,
+      "resamples": 10000,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "value",
+      "ci95": [
+        0.375,
+        0.5625
+      ],
+      "contrast": "R-B",
+      "dataset": "synthetic",
+      "families": 4,
+      "mean": 0.46875,
+      "resamples": 10000,
+      "variant": "generation"
+    },
+    {
+      "answer_type": "value",
+      "ci95": [
+        0.75,
+        0.875
+      ],
+      "contrast": "C-B",
+      "dataset": "synthetic",
+      "families": 4,
+      "mean": 0.8125,
+      "resamples": 10000,
+      "variant": "generation"
+    }
+  ]
+}

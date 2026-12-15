@@ -1,0 +1,213 @@
+{
+  "completed": [
+    {
+      "run_id": "794fa0884e9a90bdd109",
+      "scope": "factload",
+      "shard": 13,
+      "source_ids": [
+        "qasper-1708.05521--six-factload2"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "b814c4cadd577a345c5b",
+      "scope": "factload",
+      "shard": 31,
+      "source_ids": [
+        "qasper-1804.08000--six-factload2"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "bb8767c52bb4c8b59ffc",
+      "scope": "factload",
+      "shard": 51,
+      "source_ids": [
+        "qasper-2003.11528--six-factload1"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "9e2d6e3de0b0a0b81c06",
+      "scope": "factload",
+      "shard": 62,
+      "source_ids": [
+        "qasper-1910.09362--six-factload4"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "f473ae2b2430955d92f7",
+      "scope": "factload",
+      "shard": 77,
+      "source_ids": [
+        "qasper-2003.13016--six-factload4"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "f3c940f07fb72a940afd",
+      "scope": "factload",
+      "shard": 85,
+      "source_ids": [
+        "qasper-2003.09244--six-factload2"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "f41e02719afd8b39cc0d",
+      "scope": "factload",
+      "shard": 102,
+      "source_ids": [
+        "qasper-1804.01155--six-factload1"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "39d2b9907cc9ef33da8b",
+      "scope": "factload",
+      "shard": 116,
+      "source_ids": [
+        "multifieldqa-051aec49ce6abbd24bf9--six-factload4"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "42783907dce874bddda9",
+      "scope": "factload",
+      "shard": 134,
+      "source_ids": [
+        "multifieldqa-375bc1084a9405cb30fe--six-factload4"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "42c3827313420c653f5e",
+      "scope": "factload",
+      "shard": 145,
+      "source_ids": [
+        "multifieldqa-e25dc992b8fbe7bf3214--six-factload2"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "c2b49f533b2d6efc3b85",
+      "scope": "factload",
+      "shard": 162,
+      "source_ids": [
+        "multifieldqa-08c5dddd0a9fc4638558--six-factload1"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "53e700fb8fba732fec6c",
+      "scope": "factload",
+      "shard": 172,
+      "source_ids": [
+        "multifieldqa-697eb967cae17420dfab--six-factload2"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "683b83465cb2d7708b6f",
+      "scope": "factload",
+      "shard": 180,
+      "source_ids": [
+        "multifieldqa-207b9c660bcab7a9b915--six-factload1"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "76856296b2af40907ec9",
+      "scope": "factload",
+      "shard": 190,
+      "source_ids": [
+        "multifieldqa-69b67585e0ae38bbf3af--six-factload2"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "3e5bd9417b5451d8d2b4",
+      "scope": "factload",
+      "shard": 224,
+      "source_ids": [
+        "rf-fictionalqa-event_015_style_blog_num_001--six-factload4"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "ab6fcc6bcd22a9ec2c7e",
+      "scope": "factload",
+      "shard": 236,
+      "source_ids": [
+        "rf-fictionalqa-event_007_style_blog_num_001--six-factload4"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "6ca1ae5250ea85ec60c8",
+      "scope": "factload",
+      "shard": 246,
+      "source_ids": [
+        "rf-fictionalqa-event_082_style_blog_num_000--six-factload1"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "b1dbe311efe2a85fe74a",
+      "scope": "factload",
+      "shard": 254,
+      "source_ids": [
+        "rf-fictionalqa-event_041_style_news_num_003--six-factload4"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "4f61a91ee6aa0d1e9516",
+      "scope": "factload",
+      "shard": 265,
+      "source_ids": [
+        "rf-fictionalqa-event_060_style_blog_num_001--six-factload2"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "541f1c5deda9acea0283",
+      "scope": "factload",
+      "shard": 279,
+      "source_ids": [
+        "rf-fictionalqa-event_012_style_encyclopedia_num_001--six-factload1"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "c792a93a8d7b973df227",
+      "scope": "factload",
+      "shard": 291,
+      "source_ids": [
+        "rf-fictionalqa-event_022_style_social_num_001--six-factload1"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "12081795abbb52f86cb1",
+      "scope": "factload",
+      "shard": 299,
+      "source_ids": [
+        "rf-fictionalqa-event_083_style_corporate_num_000--six-factload4"
+      ],
+      "status": "ok"
+    },
+    {
+      "run_id": "1302bb54ac8c86dfe89f",
+      "scope": "factload",
+      "shard": 319,
+      "source_ids": [
+        "rf-fictionalqa-event_077_style_blog_num_001--six-factload2"
+      ],
+      "status": "ok"
+    }
+  ],
+  "job_id": "8677547",
+  "selection": "20261120T011701Z"
+}
